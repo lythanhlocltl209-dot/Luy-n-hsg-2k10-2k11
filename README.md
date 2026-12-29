@@ -41,8 +41,9 @@ VITE_FIREBASE_APP_ID=...
 - `exams/{examId}`: chỉ lưu đề bài, metadata, lịch mở/đóng (`startTime`, `endTime`, `endTimeTs`, `autoUnlockAfterClose`), **không chứa đáp án**.
 - `exam_solutions/{examId}`: lưu riêng gợi ý, đáp án cuối, lời giải chi tiết, biểu điểm 0,25đ và mở rộng/bẫy.
 - `submissions/{examId}_{uid}`: tiến độ, ghi chú nháp, điểm tự chấm, thời gian làm và số lần rời tab.
+- `settings/auth`: cấu hình mặc định khi học sinh tự đăng ký (`defaultSignupStatus`: `"locked"` chờ giáo viên duyệt hoặc `"active"` mở ngay).
 
 ## Triển khai GitHub Pages
 
 1. Đặt `VITE_BASE_PATH=/<ten-repo>/` trong workflow build (hoặc `.env.production`).
-2. Chạy `npm run build` và xuất thư mục `dist/`. Toàn bộ logo, watermark, favicon và `manifest.webmanifest` đều dùng đường dẫn tương đối để không lỗi 404.
+2. Chạy `npm run build` và xuất thư mục `dist/`. Toàn bộ logo, watermark, favicon, `manifest.webmanifest` và tệp dữ liệu đều tự động chuẩn hóa theo `VITE_BASE_PATH` (fallback `/`) để không lỗi 404.

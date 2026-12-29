@@ -28,7 +28,7 @@ export const BrandMark: React.FC<BrandMarkProps> = ({
       ) : (
         <span
           aria-hidden="true"
-          className={`${imgSize} rounded-full border border-[#003D8E] dark:border-[#38BDF8] flex items-center justify-center font-serif text-[9px] font-bold text-[#003D8E] dark:text-[#7DD3FC] shrink-0`}
+          className={`${imgSize} rounded-full border border-[#003D8E] dark:border-[#38BDF8] bg-white/90 dark:bg-slate-800/90 flex items-center justify-center font-serif text-[9px] font-bold text-[#003D8E] dark:text-[#7DD3FC] shrink-0`}
         >
           LTL
         </span>

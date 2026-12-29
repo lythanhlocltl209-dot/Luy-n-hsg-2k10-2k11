@@ -1,4 +1,4 @@
-import React, { useMemo, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   AlertCircle,
   ArrowLeft,
@@ -6,6 +6,7 @@ import {
   CalendarClock,
   Check,
   CheckCircle2,
+  Clock,
   Cloud,
   Copy,
   Download,
@@ -20,6 +21,7 @@ import {
   Pencil,
   Plus,
   QrCode,
+  ShieldCheck,
   Sun,
   Trash2,
   Unlock,
@@ -31,6 +33,7 @@ import { STANDARD_JSON_TEMPLATE } from '../data/defaultExam';
 import { STANDARD_PRACTICE_TEMPLATE } from '../data/defaultPractice';
 import { isFirebaseConfigured } from '../lib/firebase';
 import {
+  AccountStatus,
   ContentCategory,
   DEFAULT_WATERMARK_PATH,
   ExamPaper,
@@ -85,6 +88,8 @@ interface AdminPanelProps {
   }) => Promise<void>;
   onToggleCloudUserStatus?: (user: UserAccount) => Promise<void>;
   onDeleteCloudUser?: (user: UserAccount) => Promise<void>;
+  signupDefaultStatus: AccountStatus;
+  onChangeSignupDefaultStatus: (status: AccountStatus) => void | Promise<void>;
   onUpdateWatermark: (config: WatermarkConfig) => boolean;
   onBackToExam: () => void;
 }
@@ -116,6 +121,8 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
   onCreateCloudUser,
   onToggleCloudUserStatus,
   onDeleteCloudUser,
+  signupDefaultStatus,
+  onChangeSignupDefaultStatus,
   onUpdateWatermark,
   onBackToExam,
 }) => {
@@ -219,11 +226,35 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
   const [userNotice, setUserNotice] = useState<{ type: 'ok' | 'err'; text: string } | null>(null);
   const [editingPwdId, setEditingPwdId] = useState<string | null>(null);
   const [editingPwdVal, setEditingPwdVal] = useState('');
+  const [savingPolicy, setSavingPolicy] = useState(false);
   const usersFileRef = useRef<HTMLInputElement>(null);
+
+  const pendingUsersCount = useMemo(
+    () => users.filter((u) => u.status === 'locked' && u.pendingApproval).length,
+    [users]
+  );
+
+  const sortedUsers = useMemo(() => {
+    return [...users].sort((a, b) => {
+      const aPending = a.status === 'locked' && a.pendingApproval ? 1 : 0;
+      const bPending = b.status === 'locked' && b.pendingApproval ? 1 : 0;
+      if (aPending !== bPending) return bPending - aPending;
+      return 0;
+    });
+  }, [users]);
 
   // Watermark state
   const [wmNotice, setWmNotice] = useState<{ type: 'ok' | 'err'; text: string } | null>(null);
+  const [wmPreviewFailed, setWmPreviewFailed] = useState(false);
   const wmFileRef = useRef<HTMLInputElement>(null);
+  const wmPreviewSrc =
+    watermark.type === 'custom' && watermark.customDataUrl
+      ? watermark.customDataUrl
+      : DEFAULT_WATERMARK_PATH;
+
+  useEffect(() => {
+    setWmPreviewFailed(false);
+  }, [wmPreviewSrc, watermark.type]);
 
   const handleImportJsonText = () => {
     setJsonErrors([]);
@@ -347,6 +378,29 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
     });
   };
 
+  const handleSelectSignupPolicy = async (nextStatus: AccountStatus) => {
+    if (nextStatus === signupDefaultStatus || savingPolicy) return;
+    setSavingPolicy(true);
+    setUserNotice(null);
+    try {
+      await onChangeSignupDefaultStatus(nextStatus);
+      setUserNotice({
+        type: 'ok',
+        text:
+          nextStatus === 'active'
+            ? 'Đã chuyển chế độ tự đăng ký sang "Mở ngay (active)". Học sinh đăng ký xong sẽ tự động vào làm bài.'
+            : 'Đã chuyển chế độ tự đăng ký sang "Chờ giáo viên duyệt (locked)". Tài khoản mới cần giáo viên bấm mở khóa.',
+      });
+    } catch (err: any) {
+      setUserNotice({
+        type: 'err',
+        text: err?.message ?? 'Không thể lưu cấu hình duyệt tài khoản.',
+      });
+    } finally {
+      setSavingPolicy(false);
+    }
+  };
+
   const toggleUserLock = async (u: UserAccount) => {
     if (u.id === currentUser.id) {
       setUserNotice({
@@ -355,6 +409,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
       });
       return;
     }
+    const wasPending = u.status === 'locked' && Boolean(u.pendingApproval);
     if (isFirebaseConfigured && onToggleCloudUserStatus) {
       try {
         await onToggleCloudUserStatus(u);
@@ -363,17 +418,21 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
           text:
             u.status === 'active'
               ? `Đã KHÓA tài khoản "${u.username}" (áp dụng thời gian thực).`
-              : `Đã MỞ KHÓA tài khoản "${u.username}".`,
+              : wasPending
+                ? `Đã DUYỆT và mở khóa tài khoản "${u.username}".`
+                : `Đã MỞ KHÓA tài khoản "${u.username}".`,
         });
       } catch (err: any) {
         setUserNotice({ type: 'err', text: err?.message ?? 'Không cập nhật được trạng thái.' });
       }
       return;
     }
-    const nextStatus = u.status === 'active' ? 'locked' : 'active';
+    const nextStatus: AccountStatus = u.status === 'active' ? 'locked' : 'active';
     onUpdateUsers(
       users.map((item) =>
-        item.id === u.id ? { ...item, status: nextStatus } : item
+        item.id === u.id
+          ? { ...item, status: nextStatus, pendingApproval: false }
+          : item
       )
     );
     setUserNotice({
@@ -381,7 +440,9 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
       text:
         nextStatus === 'locked'
           ? `Đã KHÓA tài khoản "${u.username}".`
-          : `Đã MỞ KHÓA tài khoản "${u.username}".`,
+          : wasPending
+            ? `Đã DUYỆT và mở khóa tài khoản "${u.username}".`
+            : `Đã MỞ KHÓA tài khoản "${u.username}".`,
     });
   };
 
@@ -592,7 +653,10 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
               }`}
             >
               <Users className="w-3.5 h-3.5" />
-              <span>Tài khoản ({users.length})</span>
+              <span>
+                Tài khoản ({users.length}
+                {pendingUsersCount > 0 ? ` · ${pendingUsersCount} chờ duyệt` : ''})
+              </span>
             </button>
             <button
               type="button"
@@ -1061,6 +1125,92 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
         {/* TAB 3: Users & Lock Management */}
         {tab === 'users' && (
           <div className="space-y-6">
+            {/* Teacher approval policy for student self-registration */}
+            <section className="ltl-card rounded-lg p-5 sm:p-6 space-y-4">
+              <div className="pb-2.5 border-b border-[#A0E9F8]/80 dark:border-sky-400/20 flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <ShieldCheck className="w-5 h-5 text-[#003D8E] dark:text-[#7DD3FC]" />
+                  <h2 className="font-serif text-lg font-bold text-[#003D8E] dark:text-[#7DD3FC]">
+                    Tài khoản tự đăng ký mặc định
+                  </h2>
+                </div>
+                {savingPolicy && (
+                  <span className="inline-flex items-center gap-1.5 text-xs text-[#0079BC] dark:text-[#38BDF8]">
+                    <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                    <span>Đang lưu...</span>
+                  </span>
+                )}
+              </div>
+
+              <div
+                role="radiogroup"
+                aria-label="Cấu hình tài khoản tự đăng ký mặc định"
+                className="grid grid-cols-1 md:grid-cols-2 gap-3"
+              >
+                <button
+                  type="button"
+                  role="radio"
+                  aria-checked={signupDefaultStatus === 'active'}
+                  disabled={savingPolicy}
+                  onClick={() => handleSelectSignupPolicy('active')}
+                  className={`text-left rounded-md border p-3.5 transition-colors cursor-pointer disabled:opacity-60 ${
+                    signupDefaultStatus === 'active'
+                      ? 'border-[#003D8E] dark:border-[#38BDF8] bg-[#E0F8FA]/80 dark:bg-sky-950/50'
+                      : 'border-[#A0E9F8] dark:border-sky-400/25 bg-white/80 dark:bg-slate-900/60 hover:bg-[#F4FAFC] dark:hover:bg-slate-800/70'
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-sm font-bold text-[#003D8E] dark:text-[#7DD3FC]">
+                      Mở ngay (active)
+                    </span>
+                    <span
+                      className={`w-4 h-4 rounded-full border flex items-center justify-center shrink-0 ${
+                        signupDefaultStatus === 'active'
+                          ? 'border-[#003D8E] dark:border-[#38BDF8] bg-[#003D8E] dark:bg-[#0284C7] text-white'
+                          : 'border-[#94A3B8] dark:border-slate-600'
+                      }`}
+                    >
+                      {signupDefaultStatus === 'active' && <Check className="w-3 h-3" />}
+                    </span>
+                  </div>
+                  <p className="mt-1.5 text-xs text-[#334155] dark:text-slate-300 leading-relaxed">
+                    Học sinh đăng ký xong sẽ tự động đăng nhập và vào làm bài ngay.
+                  </p>
+                </button>
+
+                <button
+                  type="button"
+                  role="radio"
+                  aria-checked={signupDefaultStatus === 'locked'}
+                  disabled={savingPolicy}
+                  onClick={() => handleSelectSignupPolicy('locked')}
+                  className={`text-left rounded-md border p-3.5 transition-colors cursor-pointer disabled:opacity-60 ${
+                    signupDefaultStatus === 'locked'
+                      ? 'border-[#003D8E] dark:border-[#38BDF8] bg-[#E0F8FA]/80 dark:bg-sky-950/50'
+                      : 'border-[#A0E9F8] dark:border-sky-400/25 bg-white/80 dark:bg-slate-900/60 hover:bg-[#F4FAFC] dark:hover:bg-slate-800/70'
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-sm font-bold text-[#003D8E] dark:text-[#7DD3FC]">
+                      Chờ giáo viên duyệt (locked)
+                    </span>
+                    <span
+                      className={`w-4 h-4 rounded-full border flex items-center justify-center shrink-0 ${
+                        signupDefaultStatus === 'locked'
+                          ? 'border-[#003D8E] dark:border-[#38BDF8] bg-[#003D8E] dark:bg-[#0284C7] text-white'
+                          : 'border-[#94A3B8] dark:border-slate-600'
+                      }`}
+                    >
+                      {signupDefaultStatus === 'locked' && <Check className="w-3 h-3" />}
+                    </span>
+                  </div>
+                  <p className="mt-1.5 text-xs text-[#334155] dark:text-slate-300 leading-relaxed">
+                    Tài khoản mới ở trạng thái chờ duyệt để tránh người lạ vào xem đề; giáo viên bấm &ldquo;Duyệt / Mở khóa&rdquo; mới đăng nhập được.
+                  </p>
+                </button>
+              </div>
+            </section>
+
             <section className="ltl-card rounded-lg p-5 sm:p-6 space-y-4">
               <div className="pb-2.5 border-b border-[#A0E9F8]/80 dark:border-sky-400/20 flex flex-wrap items-center justify-between gap-2">
                 <h2 className="font-serif text-lg font-bold text-[#003D8E] dark:text-[#7DD3FC]">
@@ -1176,7 +1326,19 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
             </section>
 
             {/* User Table */}
-            <section className="ltl-card rounded-lg p-5 sm:p-6">
+            <section className="ltl-card rounded-lg p-5 sm:p-6 space-y-3">
+              <div className="pb-2.5 border-b border-[#A0E9F8]/80 dark:border-sky-400/20 flex flex-wrap items-center justify-between gap-2">
+                <h2 className="font-serif text-lg font-bold text-[#003D8E] dark:text-[#7DD3FC]">
+                  Danh sách tài khoản ({users.length})
+                </h2>
+                {pendingUsersCount > 0 && (
+                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-800 dark:text-amber-300">
+                    <Clock className="w-3.5 h-3.5 shrink-0" />
+                    <span>{pendingUsersCount} tài khoản đang chờ duyệt</span>
+                  </span>
+                )}
+              </div>
+
               <div className="overflow-x-auto">
                 <table className="w-full text-sm border-collapse">
                   <thead>
@@ -1190,111 +1352,125 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
                     </tr>
                   </thead>
                   <tbody>
-                    {users.map((u) => (
-                      <tr
-                        key={u.id}
-                        className="border-b border-[#A0E9F8]/60 dark:border-sky-400/15 last:border-b-0 text-xs sm:text-[13px]"
-                      >
-                        <td className="py-3 pr-3 font-bold text-[#003D8E] dark:text-[#7DD3FC]">
-                          {u.username}
-                        </td>
-                        <td className="py-3 px-2 text-[#0F172A] dark:text-slate-100">
-                          {u.fullName}
-                        </td>
-                        <td className="py-3 px-2 text-[#334155] dark:text-slate-300">
-                          {u.role === 'admin' ? 'Giáo viên' : 'Học sinh'}
-                        </td>
-                        <td className="py-3 px-2">
-                          {editingPwdId === u.id ? (
-                            <div className="flex items-center gap-1.5">
-                              <input
-                                type="text"
-                                value={editingPwdVal}
-                                onChange={(e) => setEditingPwdVal(e.target.value)}
-                                className="w-24 px-2 py-1 text-xs border border-[#0079BC] dark:border-sky-400/50 rounded bg-white dark:bg-slate-900 text-[#0F172A] dark:text-slate-100"
-                                placeholder="MK mới"
-                              />
+                    {sortedUsers.map((u) => {
+                      const isPending = u.status === 'locked' && Boolean(u.pendingApproval);
+                      return (
+                        <tr
+                          key={u.id}
+                          className={`border-b border-[#A0E9F8]/60 dark:border-sky-400/15 last:border-b-0 text-xs sm:text-[13px] ${
+                            isPending ? 'bg-amber-50/50 dark:bg-amber-950/20' : ''
+                          }`}
+                        >
+                          <td className="py-3 pr-3 font-bold text-[#003D8E] dark:text-[#7DD3FC]">
+                            {u.username}
+                          </td>
+                          <td className="py-3 px-2 text-[#0F172A] dark:text-slate-100">
+                            {u.fullName}
+                          </td>
+                          <td className="py-3 px-2 text-[#334155] dark:text-slate-300">
+                            {u.role === 'admin' ? 'Giáo viên' : 'Học sinh'}
+                          </td>
+                          <td className="py-3 px-2">
+                            {!isFirebaseConfigured && editingPwdId === u.id ? (
+                              <div className="flex items-center gap-1.5">
+                                <input
+                                  type="text"
+                                  value={editingPwdVal}
+                                  onChange={(e) => setEditingPwdVal(e.target.value)}
+                                  className="w-24 px-2 py-1 text-xs border border-[#0079BC] dark:border-sky-400/50 rounded bg-white dark:bg-slate-900 text-[#0F172A] dark:text-slate-100"
+                                  placeholder="MK mới"
+                                />
+                                <button
+                                  type="button"
+                                  onClick={() => handleSavePassword(u.id)}
+                                  className="px-2 py-1 rounded bg-[#003D8E] dark:bg-[#0284C7] text-white text-[11px] font-semibold cursor-pointer"
+                                >
+                                  Lưu
+                                </button>
+                                <button
+                                  type="button"
+                                  onClick={() => setEditingPwdId(null)}
+                                  className="px-2 py-1 rounded border border-[#A0E9F8] dark:border-sky-400/30 text-[#334155] dark:text-slate-300 text-[11px] cursor-pointer"
+                                >
+                                  Hủy
+                                </button>
+                              </div>
+                            ) : (
+                              <span className="font-mono text-[#334155] dark:text-slate-300">
+                                {u.password}
+                              </span>
+                            )}
+                          </td>
+                          <td className="py-3 px-2 whitespace-nowrap">
+                            {isPending ? (
+                              <span className="inline-flex items-center gap-1 font-semibold text-amber-800 dark:text-amber-300">
+                                <Clock className="w-3.5 h-3.5 shrink-0" />
+                                <span>Chờ duyệt</span>
+                              </span>
+                            ) : (
+                              <span
+                                className={`font-semibold ${
+                                  u.status === 'locked'
+                                    ? 'text-rose-700 dark:text-rose-300'
+                                    : 'text-emerald-700 dark:text-emerald-300'
+                                }`}
+                              >
+                                {u.status === 'locked' ? 'Đang khóa' : 'Đang mở'}
+                              </span>
+                            )}
+                          </td>
+                          <td className="py-3 pl-2 text-right whitespace-nowrap">
+                            <div className="inline-flex items-center gap-1.5">
+                              {!isFirebaseConfigured && (
+                                <button
+                                  type="button"
+                                  onClick={() => {
+                                    setEditingPwdId(u.id);
+                                    setEditingPwdVal(u.password);
+                                  }}
+                                  className="p-1.5 rounded border border-[#A0E9F8] dark:border-sky-400/30 bg-white/80 dark:bg-slate-800/80 hover:bg-[#E0F8FA] dark:hover:bg-slate-700 text-[#003D8E] dark:text-[#7DD3FC] cursor-pointer"
+                                  title="Đổi mật khẩu"
+                                >
+                                  <KeyRound className="w-3.5 h-3.5" />
+                                </button>
+                              )}
+
                               <button
                                 type="button"
-                                onClick={() => handleSavePassword(u.id)}
-                                className="px-2 py-1 rounded bg-[#003D8E] dark:bg-[#0284C7] text-white text-[11px] font-semibold cursor-pointer"
+                                onClick={() => toggleUserLock(u)}
+                                className={`inline-flex items-center gap-1 px-2.5 py-1 rounded border text-xs font-semibold cursor-pointer ${
+                                  u.status === 'locked'
+                                    ? 'bg-emerald-50 dark:bg-emerald-950/50 border-emerald-300 dark:border-emerald-500/40 text-emerald-800 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60'
+                                    : 'bg-amber-50 dark:bg-amber-950/50 border-amber-300 dark:border-amber-500/40 text-amber-800 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-900/60'
+                                }`}
                               >
-                                Lưu
+                                {u.status === 'locked' ? (
+                                  <>
+                                    <Unlock className="w-3 h-3" />
+                                    <span>{isPending ? 'Duyệt / Mở khóa' : 'Mở khóa'}</span>
+                                  </>
+                                ) : (
+                                  <>
+                                    <Lock className="w-3 h-3" />
+                                    <span>Khóa</span>
+                                  </>
+                                )}
                               </button>
+
                               <button
                                 type="button"
-                                onClick={() => setEditingPwdId(null)}
-                                className="px-2 py-1 rounded border border-[#A0E9F8] dark:border-sky-400/30 text-[#334155] dark:text-slate-300 text-[11px] cursor-pointer"
+                                disabled={u.id === currentUser.id}
+                                onClick={() => handleDeleteUser(u)}
+                                className="p-1.5 rounded border border-[#A0E9F8] dark:border-rose-400/30 bg-white/80 dark:bg-slate-800/80 hover:bg-rose-50 dark:hover:bg-rose-950/60 hover:border-rose-300 text-rose-700 dark:text-rose-300 disabled:opacity-40 cursor-pointer"
+                                title="Xóa tài khoản"
                               >
-                                Hủy
+                                <Trash2 className="w-3.5 h-3.5" />
                               </button>
                             </div>
-                          ) : (
-                            <span className="font-mono text-[#334155] dark:text-slate-300">
-                              {u.password}
-                            </span>
-                          )}
-                        </td>
-                        <td className="py-3 px-2 whitespace-nowrap">
-                          <span
-                            className={`font-semibold ${
-                              u.status === 'locked'
-                                ? 'text-rose-700 dark:text-rose-300'
-                                : 'text-emerald-700 dark:text-emerald-300'
-                            }`}
-                          >
-                            {u.status === 'locked' ? 'Đang khóa' : 'Đang mở'}
-                          </span>
-                        </td>
-                        <td className="py-3 pl-2 text-right whitespace-nowrap">
-                          <div className="inline-flex items-center gap-1.5">
-                            <button
-                              type="button"
-                              onClick={() => {
-                                setEditingPwdId(u.id);
-                                setEditingPwdVal(u.password);
-                              }}
-                              className="p-1.5 rounded border border-[#A0E9F8] dark:border-sky-400/30 bg-white/80 dark:bg-slate-800/80 hover:bg-[#E0F8FA] dark:hover:bg-slate-700 text-[#003D8E] dark:text-[#7DD3FC] cursor-pointer"
-                              title="Đổi mật khẩu"
-                            >
-                              <KeyRound className="w-3.5 h-3.5" />
-                            </button>
-
-                            <button
-                              type="button"
-                              onClick={() => toggleUserLock(u)}
-                              className={`inline-flex items-center gap-1 px-2.5 py-1 rounded border text-xs font-semibold cursor-pointer ${
-                                u.status === 'locked'
-                                  ? 'bg-emerald-50 dark:bg-emerald-950/50 border-emerald-300 dark:border-emerald-500/40 text-emerald-800 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60'
-                                  : 'bg-amber-50 dark:bg-amber-950/50 border-amber-300 dark:border-amber-500/40 text-amber-800 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-900/60'
-                              }`}
-                            >
-                              {u.status === 'locked' ? (
-                                <>
-                                  <Unlock className="w-3 h-3" />
-                                  <span>Mở khóa</span>
-                                </>
-                              ) : (
-                                <>
-                                  <Lock className="w-3 h-3" />
-                                  <span>Khóa</span>
-                                </>
-                              )}
-                            </button>
-
-                            <button
-                              type="button"
-                              disabled={u.id === currentUser.id}
-                              onClick={() => handleDeleteUser(u)}
-                              className="p-1.5 rounded border border-[#A0E9F8] dark:border-rose-400/30 bg-white/80 dark:bg-slate-800/80 hover:bg-rose-50 dark:hover:bg-rose-950/60 hover:border-rose-300 text-rose-700 dark:text-rose-300 disabled:opacity-40 cursor-pointer"
-                              title="Xóa tài khoản"
-                            >
-                              <Trash2 className="w-3.5 h-3.5" />
-                            </button>
-                          </div>
-                        </td>
-                      </tr>
-                    ))}
+                          </td>
+                        </tr>
+                      );
+                    })}
                   </tbody>
                 </table>
               </div>
@@ -1443,7 +1619,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
 
               {/* Preview paper frame (always white to preview printed paper accurately) */}
               <div className="relative rounded-lg border border-[#A0E9F8] bg-white h-72 flex items-center justify-center overflow-hidden p-6">
-                {watermark.type === 'monogram' ? (
+                {watermark.type === 'monogram' || wmPreviewFailed ? (
                   <div
                     className="flex flex-col items-center justify-center border-2 border-[#003D8E] rounded-full w-44 h-44"
                     style={{ opacity: watermark.opacity ?? 0.15 }}
@@ -1457,12 +1633,9 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
                   </div>
                 ) : (
                   <img
-                    src={
-                      watermark.type === 'custom' && watermark.customDataUrl
-                        ? watermark.customDataUrl
-                        : DEFAULT_WATERMARK_PATH
-                    }
+                    src={wmPreviewSrc}
                     alt="Xem trước watermark"
+                    onError={() => setWmPreviewFailed(true)}
                     referrerPolicy="no-referrer"
                     className="w-52 h-52 object-contain"
                     style={{ opacity: watermark.opacity ?? 0.15 }}

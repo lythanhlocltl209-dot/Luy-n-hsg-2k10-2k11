@@ -1,5 +1,6 @@
 import { DEFAULT_USERS } from '../data/defaultExam';
 import {
+  AccountStatus,
   computeExamSelfScore,
   ContentCategory,
   ExamMode,
@@ -24,6 +25,7 @@ const KEYS = {
   ACTIVE_EXAM_ID: 'ltl_hsg_active_exam_id_v1',
   WATERMARK: 'ltl_hsg_watermark_v1',
   THEME: 'ltl_hsg_theme_v1',
+  SIGNUP_POLICY: 'ltl_hsg_signup_policy_v1',
   EXAM_PROGRESS_PREFIX: 'ltl_hsg_progress_v1_',
   PRACTICE_PROGRESS_PREFIX: 'ltl_hsg_practice_progress_v1_',
 };
@@ -161,6 +163,15 @@ export function loadUsers(): UserAccount[] {
 
 export function saveUsers(users: UserAccount[]): void {
   safeWrite(KEYS.USERS, users);
+}
+
+export function loadSignupDefaultStatus(): AccountStatus {
+  const saved = safeRead<AccountStatus | null>(KEYS.SIGNUP_POLICY, null);
+  return saved === 'active' ? 'active' : 'locked';
+}
+
+export function saveSignupDefaultStatus(status: AccountStatus): void {
+  safeWrite(KEYS.SIGNUP_POLICY, status === 'active' ? 'active' : 'locked');
 }
 
 export function loadSessionUserId(): string | null {

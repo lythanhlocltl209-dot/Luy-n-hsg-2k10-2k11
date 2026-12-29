@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { DEFAULT_WATERMARK_PATH, WatermarkConfig } from '../types';
 
 interface WatermarkLayerProps {
@@ -18,6 +18,10 @@ export const WatermarkLayer: React.FC<WatermarkLayerProps> = ({
       : config.type === 'default-pisces'
       ? DEFAULT_WATERMARK_PATH
       : null;
+
+  useEffect(() => {
+    setImgError(false);
+  }, [src]);
 
   const opacity = Math.min(0.28, Math.max(0.06, config.opacity ?? 0.13));
 

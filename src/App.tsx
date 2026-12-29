@@ -14,6 +14,7 @@ import {
   deleteExamFromCloud,
   fetchExamSolutionsFromCloud,
   mergeSolutionsIntoExam,
+  registerCloudStudent,
   saveExamToCloud,
   saveSubmissionToCloud,
   signInCloudWithUsername,
@@ -21,10 +22,12 @@ import {
   subscribeAllSubmissionsCloud,
   subscribeCurrentUserProfile,
   subscribeExamsCloud,
+  subscribeSignupDefaultStatusCloud,
   subscribeUsersCloud,
   subscribeUserSubmissionsCloud,
   updateCloudUserStatus,
   updateExamMetaInCloud,
+  updateSignupDefaultStatusCloud,
 } from './services/cloudSync';
 import {
   entryToStubPaper,
@@ -35,6 +38,7 @@ import {
   sortPapersStrict,
 } from './services/dataCatalog';
 import {
+  AccountStatus,
   ContentCategory,
   ExamPaper,
   PrintLayoutMode,
@@ -56,6 +60,7 @@ import {
   loadDeletedStaticIds,
   loadMetaOverrides,
   loadSessionUserId,
+  loadSignupDefaultStatus,
   loadStudentProgress,
   loadTheme,
   loadUsers,
@@ -66,6 +71,7 @@ import {
   saveCustomPracticeSets,
   saveMetaOverride,
   saveSessionUserId,
+  saveSignupDefaultStatus,
   saveStudentProgress,
   saveTheme,
   saveUsers,
@@ -141,7 +147,12 @@ export default function App() {
     isFirebaseConfigured ? null : loadSessionUserId()
   );
   const [cloudUser, setCloudUser] = useState<UserAccount | null>(null);
+  const [authUid, setAuthUid] = useState<string | null>(null);
   const [authNotice, setAuthNotice] = useState<string | null>(null);
+  const [signupDefaultStatus, setSignupDefaultStatus] = useState<AccountStatus>(
+    () => loadSignupDefaultStatus()
+  );
+  const suppressAuthListenerRef = useRef(false);
 
   // Catalog state: lightweight stubs from public/data/manifest.json + custom/cloud items
   const [exams, setExams] = useState<ExamPaper[]>([]);
@@ -251,40 +262,47 @@ export default function App() {
     };
   }, []);
 
-  // Firebase Auth & real-time profile lock listener
+  // Sync teacher signup approval policy (settings/auth) when Firebase is configured
+  useEffect(() => {
+    if (!isFirebaseConfigured) return;
+    return subscribeSignupDefaultStatusCloud((status) => {
+      setSignupDefaultStatus(status);
+      saveSignupDefaultStatus(status);
+    });
+  }, []);
+
+  // Firebase Auth session listener (defers during active login/signup to avoid premature kick-out)
   useEffect(() => {
     if (!isFirebaseConfigured || !auth) return;
-    let unsubProfile: (() => void) | null = null;
-
-    const unsubAuth = onAuthStateChanged(auth, (fbUser) => {
-      if (unsubProfile) {
-        unsubProfile();
-        unsubProfile = null;
-      }
+    return onAuthStateChanged(auth, (fbUser) => {
+      if (suppressAuthListenerRef.current) return;
       if (!fbUser) {
+        setAuthUid(null);
         setCloudUser(null);
         return;
       }
-      unsubProfile = subscribeCurrentUserProfile(
-        fbUser.uid,
-        (profile) => {
-          setCloudUser(profile);
-          setAuthNotice(null);
-        },
-        (message) => {
-          setAuthNotice(message);
-          setCloudUser(null);
-          signOutCloud().catch(() => {});
-          setRoute('hub');
-        }
-      );
+      setAuthUid(fbUser.uid);
     });
-
-    return () => {
-      unsubAuth();
-      if (unsubProfile) unsubProfile();
-    };
   }, []);
+
+  // Real-time Firestore profile & account lock listener
+  useEffect(() => {
+    if (!isFirebaseConfigured || !authUid) return;
+    return subscribeCurrentUserProfile(
+      authUid,
+      (profile) => {
+        setCloudUser(profile);
+        setAuthNotice(null);
+      },
+      (message) => {
+        setAuthNotice(message);
+        setCloudUser(null);
+        setAuthUid(null);
+        signOutCloud().catch(() => {});
+        setRoute('hub');
+      }
+    );
+  }, [authUid]);
 
   // Active authenticated user (Cloud or localStorage fallback)
   const currentUser = useMemo(() => {
@@ -587,10 +605,74 @@ export default function App() {
   }, [currentUser, catalogLoaded, exams, practiceSets, handleOpenItem]);
 
   const handleLoginCloud = async (username: string, password: string) => {
-    const account = await signInCloudWithUsername(username, password);
-    setCloudUser(account);
-    setAuthNotice(null);
-    return account;
+    suppressAuthListenerRef.current = true;
+    try {
+      const account = await signInCloudWithUsername(username, password);
+      setCloudUser(account);
+      setAuthUid(account.uid ?? account.id);
+      setAuthNotice(null);
+      return account;
+    } finally {
+      suppressAuthListenerRef.current = false;
+    }
+  };
+
+  const handleRegisterCloud = async (payload: {
+    username: string;
+    fullName: string;
+    password: string;
+  }) => {
+    suppressAuthListenerRef.current = true;
+    try {
+      const result = await registerCloudStudent(payload);
+      if (result.status === 'active') {
+        setCloudUser(result.user);
+        setAuthUid(result.user.uid ?? result.user.id);
+        setAuthNotice(null);
+      } else {
+        setCloudUser(null);
+        setAuthUid(null);
+      }
+      return result;
+    } finally {
+      suppressAuthListenerRef.current = false;
+    }
+  };
+
+  const handleRegisterLocal = (payload: {
+    username: string;
+    fullName: string;
+    password: string;
+  }): { user: UserAccount; status: AccountStatus } => {
+    const normalizedUsername = payload.username.trim().toLowerCase();
+    if (users.some((u) => u.username.toLowerCase() === normalizedUsername)) {
+      throw new Error(
+        'Tên đăng nhập này đã có người sử dụng. Vui lòng chọn tên khác.'
+      );
+    }
+    const status: AccountStatus = signupDefaultStatus;
+    const created: UserAccount = {
+      id: `u-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+      username: normalizedUsername,
+      fullName: payload.fullName.trim(),
+      password: payload.password,
+      role: 'student',
+      status,
+      pendingApproval: status === 'locked',
+      createdAt: new Date().toISOString().slice(0, 10),
+    };
+    const nextUsers = [...users, created];
+    setUsers(nextUsers);
+    saveUsers(nextUsers);
+    return { user: created, status };
+  };
+
+  const handleChangeSignupDefaultStatus = async (status: AccountStatus) => {
+    setSignupDefaultStatus(status);
+    saveSignupDefaultStatus(status);
+    if (isFirebaseConfigured) {
+      await updateSignupDefaultStatusCloud(status);
+    }
   };
 
   const handleLoginSuccess = (user: UserAccount) => {
@@ -607,6 +689,7 @@ export default function App() {
     deepLinkAppliedRef.current = false;
     if (isFirebaseConfigured) {
       signOutCloud().catch(() => {});
+      setAuthUid(null);
       setCloudUser(null);
     } else {
       setSessionUserId(null);
@@ -871,8 +954,11 @@ export default function App() {
           watermark={watermark}
           theme={theme}
           noticeMessage={authNotice}
+          signupDefaultStatus={signupDefaultStatus}
           onToggleTheme={toggleTheme}
           onLoginCloud={isFirebaseConfigured ? handleLoginCloud : undefined}
+          onRegisterCloud={isFirebaseConfigured ? handleRegisterCloud : undefined}
+          onRegisterLocal={handleRegisterLocal}
           onLoginSuccess={handleLoginSuccess}
         />
       ) : route === 'admin' && currentUser.role === 'admin' ? (
@@ -907,6 +993,8 @@ export default function App() {
           onDeleteCloudUser={
             isFirebaseConfigured ? handleDeleteCloudUser : undefined
           }
+          signupDefaultStatus={signupDefaultStatus}
+          onChangeSignupDefaultStatus={handleChangeSignupDefaultStatus}
           onUpdateWatermark={handleUpdateWatermark}
           onBackToExam={() => setRoute('hub')}
         />

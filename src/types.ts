@@ -10,6 +10,7 @@ export interface UserAccount {
   fullName: string;
   role: UserRole;
   status: AccountStatus;
+  pendingApproval?: boolean;
   createdAt: string;
 }
 
@@ -144,8 +145,23 @@ export type WatermarkConfig = {
   opacity: number;
 };
 
-export const DEFAULT_LOGO_PATH = `${import.meta.env.BASE_URL}ltl-logo.webp`;
-export const DEFAULT_WATERMARK_PATH = `${import.meta.env.BASE_URL}ltl-watermark.webp`;
+export function resolvePublicAsset(relativePath: string): string {
+  const rawBase = (import.meta.env.BASE_URL ?? '/').trim();
+  let base = '/';
+  if (rawBase && rawBase !== '/') {
+    if (rawBase === '.' || rawBase === './') {
+      base = './';
+    } else {
+      const withLeading = rawBase.startsWith('/') ? rawBase : `/${rawBase}`;
+      base = withLeading.endsWith('/') ? withLeading : `${withLeading}/`;
+    }
+  }
+  const cleanPath = relativePath.replace(/^(\.\/|\/)+/, '');
+  return `${base}${cleanPath}`;
+}
+
+export const DEFAULT_LOGO_PATH = resolvePublicAsset('ltl-logo.webp');
+export const DEFAULT_WATERMARK_PATH = resolvePublicAsset('ltl-watermark.webp');
 export const BRAND_NAME = 'Lý Vân Phong – LTL';
 
 export function computeQuestionSelfScore(

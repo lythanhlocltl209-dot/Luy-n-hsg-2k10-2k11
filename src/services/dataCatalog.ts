@@ -3,6 +3,7 @@ import {
   ExamHeaderMeta,
   ExamPaper,
   ManifestEntry,
+  resolvePublicAsset,
 } from '../types';
 import { validateAndNormalizeExamJson } from '../utils/examParser';
 
@@ -76,7 +77,7 @@ function parseLeadingNumber(title: string): number {
 
 export async function fetchManifest(): Promise<ManifestEntry[]> {
   if (manifestCache) return manifestCache;
-  const res = await fetch(`${import.meta.env.BASE_URL}data/manifest.json`, {
+  const res = await fetch(resolvePublicAsset('data/manifest.json'), {
     cache: 'no-cache',
   });
   if (!res.ok) {
@@ -148,7 +149,7 @@ export async function loadStaticPaper(stub: ExamPaper): Promise<ExamPaper> {
     throw new Error(`Không tìm thấy đường dẫn dữ liệu cho "${stub.title}".`);
   }
 
-  const res = await fetch(`${import.meta.env.BASE_URL}${stub.file}`);
+  const res = await fetch(resolvePublicAsset(stub.file));
   if (!res.ok) {
     throw new Error(`Không tải được "${stub.title}" (HTTP ${res.status}).`);
   }

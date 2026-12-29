@@ -56,17 +56,51 @@ service cloud.firestore {
       );
     }
 
+    function authSettingsPath() {
+      return /databases/$(database)/documents/settings/auth;
+    }
+
+    function expectedSignupStatus() {
+      return (
+        exists(authSettingsPath()) &&
+        get(authSettingsPath()).data.defaultSignupStatus == 'active'
+      ) ? 'active' : 'locked';
+    }
+
+    // ===== settings/auth (Signup approval policy) =====
+    match /settings/auth {
+      allow read: if true;
+      allow create, update: if isAdmin() &&
+        request.resource.data.defaultSignupStatus in ['active', 'locked'];
+      allow delete: if false;
+    }
+
     // ===== users/{uid} =====
-    // Owner can always read their own profile so locked accounts receive immediate
-    // real-time status updates and are signed out cleanly.
+    // Owner can always read their own profile so locked/pending accounts receive
+    // immediate real-time status updates and are signed out cleanly.
     match /users/{uid} {
       allow read: if isOwner(uid) || isAdmin();
 
-      // Only admin can create/update/delete users or change role/status.
-      allow create: if isAdmin() &&
+      // Admin can create any user; self-registering students can ONLY create
+      // their own profile with role == 'student' and status matching settings/auth.
+      allow create: if (
+        isAdmin() &&
         request.resource.data.keys().hasAll(['username', 'fullName', 'role', 'status', 'createdAt']) &&
         request.resource.data.role in ['admin', 'student'] &&
-        request.resource.data.status in ['active', 'locked'];
+        request.resource.data.status in ['active', 'locked']
+      ) || (
+        isOwner(uid) &&
+        !exists(userPath(uid)) &&
+        request.resource.data.keys().hasAll(['username', 'fullName', 'role', 'status', 'createdAt']) &&
+        request.resource.data.role == 'student' &&
+        request.resource.data.status == expectedSignupStatus() &&
+        request.resource.data.username is string &&
+        request.resource.data.username.matches('^[a-z0-9_]{3,24}$') &&
+        request.auth.token.email == (request.resource.data.username + '@ltl-hsg.local') &&
+        request.resource.data.fullName is string &&
+        request.resource.data.fullName.size() >= 1 &&
+        request.resource.data.fullName.size() <= 80
+      );
 
       allow update: if isAdmin() &&
         request.resource.data.role in ['admin', 'student'] &&

@@ -85,8 +85,11 @@ export const TrackingTab: React.FC<TrackingTabProps> = ({
 
   const rows: RowData[] = useMemo(() => {
     if (!activeExam) return [];
-    const totalQ = activeExam.questions.length;
-    const maxScore = activeExam.questions.reduce((s, q) => s + q.points, 0);
+    const totalQ = activeExam.questions.length || activeExam.questionCount || 0;
+    const maxScore =
+      activeExam.questions.length > 0
+        ? activeExam.questions.reduce((s, q) => s + q.points, 0)
+        : activeExam.totalPoints || 20;
     const totalDurationSec = Math.max(0, activeExam.durationMinutes) * 60;
 
     return students.map((student) => {

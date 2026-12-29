@@ -39,7 +39,52 @@ const COLS = {
   EXAMS: 'exams',
   SOLUTIONS: 'exam_solutions',
   SUBMISSIONS: 'submissions',
+  SETTINGS: 'settings',
 } as const;
+
+const AUTH_SETTINGS_DOC = 'auth';
+
+export function mapFirebaseAuthErrorVi(err: unknown): string {
+  const anyErr = err as { code?: string; message?: string } | null;
+  const code = String(anyErr?.code ?? '');
+  const msg = String(anyErr?.message ?? '');
+
+  if (msg.includes('đang chờ giáo viên duyệt')) {
+    return 'Tài khoản của bạn đang chờ giáo viên duyệt mở khóa.';
+  }
+  if (msg.includes('bị khóa')) {
+    return 'Tài khoản của bạn đã bị khóa, vui lòng liên hệ giáo viên';
+  }
+  if (code.includes('email-already-in-use')) {
+    return 'Tên đăng nhập này đã được sử dụng. Vui lòng chọn tên đăng nhập khác.';
+  }
+  if (code.includes('weak-password')) {
+    return 'Mật khẩu quá yếu. Vui lòng dùng mật khẩu tối thiểu 6 ký tự.';
+  }
+  if (
+    code.includes('invalid-credential') ||
+    code.includes('wrong-password') ||
+    code.includes('user-not-found')
+  ) {
+    return 'Tên đăng nhập hoặc mật khẩu chưa chính xác.';
+  }
+  if (code.includes('invalid-email')) {
+    return 'Tên đăng nhập không hợp lệ (chỉ dùng chữ thường, số và dấu gạch dưới).';
+  }
+  if (code.includes('too-many-requests')) {
+    return 'Bạn thao tác quá nhiều lần. Vui lòng đợi ít phút rồi thử lại.';
+  }
+  if (code.includes('network-request-failed')) {
+    return 'Không thể kết nối máy chủ. Vui lòng kiểm tra kết nối mạng.';
+  }
+  if (code.includes('operation-not-allowed')) {
+    return 'Tính năng đăng nhập/đăng ký bằng Email & Mật khẩu chưa được bật trên Firebase.';
+  }
+  if (code.includes('permission-denied')) {
+    return 'Không có quyền thực hiện thao tác này. Vui lòng liên hệ giáo viên.';
+  }
+  return msg || 'Đã xảy ra lỗi xác thực. Vui lòng thử lại sau.';
+}
 
 interface QuestionSolutionPayload {
   hint: string;
@@ -212,6 +257,102 @@ export function stripFirestoreToExam(raw: Record<string, unknown>): ExamPaper {
   };
 }
 
+export async function fetchSignupDefaultStatusCloud(): Promise<AccountStatus> {
+  if (!db || !isFirebaseConfigured) return 'locked';
+  try {
+    const snap = await getDoc(doc(db, COLS.SETTINGS, AUTH_SETTINGS_DOC));
+    if (!snap.exists()) return 'locked';
+    return snap.data()?.defaultSignupStatus === 'active' ? 'active' : 'locked';
+  } catch {
+    return 'locked';
+  }
+}
+
+export function subscribeSignupDefaultStatusCloud(
+  onData: (status: AccountStatus) => void
+): () => void {
+  if (!db || !isFirebaseConfigured) return () => {};
+  return onSnapshot(
+    doc(db, COLS.SETTINGS, AUTH_SETTINGS_DOC),
+    (snap) => {
+      if (!snap.exists()) {
+        onData('locked');
+        return;
+      }
+      onData(snap.data()?.defaultSignupStatus === 'active' ? 'active' : 'locked');
+    },
+    () => {
+      onData('locked');
+    }
+  );
+}
+
+export async function updateSignupDefaultStatusCloud(
+  status: AccountStatus
+): Promise<void> {
+  if (!db || !isFirebaseConfigured) return;
+  await setDoc(
+    doc(db, COLS.SETTINGS, AUTH_SETTINGS_DOC),
+    {
+      defaultSignupStatus: status === 'active' ? 'active' : 'locked',
+      updatedAt: new Date().toISOString(),
+    },
+    { merge: true }
+  );
+}
+
+export async function registerCloudStudent(payload: {
+  username: string;
+  fullName: string;
+  password: string;
+}): Promise<{ user: UserAccount; status: AccountStatus }> {
+  if (!auth || !db || !isFirebaseConfigured) {
+    throw new Error('Firebase chưa được cấu hình.');
+  }
+  const cleanUsername = payload.username.trim().toLowerCase();
+  const cleanFullName = payload.fullName.trim();
+  const defaultStatus = await fetchSignupDefaultStatusCloud();
+  const email = toInternalEmail(cleanUsername);
+
+  const cred = await createUserWithEmailAndPassword(auth, email, payload.password);
+  const createdAt = new Date().toISOString().slice(0, 10);
+  const pendingApproval = defaultStatus === 'locked';
+
+  const profileData = {
+    username: cleanUsername,
+    fullName: cleanFullName,
+    role: 'student' as const,
+    status: defaultStatus,
+    pendingApproval,
+    createdAt,
+  };
+
+  try {
+    await setDoc(doc(db, COLS.USERS, cred.user.uid), profileData);
+  } catch (err) {
+    await signOut(auth).catch(() => {});
+    throw err;
+  }
+
+  if (defaultStatus === 'locked') {
+    await signOut(auth);
+  }
+
+  const user: UserAccount = {
+    id: cred.user.uid,
+    uid: cred.user.uid,
+    username: cleanUsername,
+    password: '',
+    fullName: cleanFullName,
+    role: 'student',
+    status: defaultStatus,
+    pendingApproval,
+    createdAt,
+  };
+
+  return { user, status: defaultStatus };
+}
+
 export async function signInCloudWithUsername(
   username: string,
   password: string
@@ -231,6 +372,9 @@ export async function signInCloudWithUsername(
   const data = snap.data();
   if (data.status === 'locked') {
     await signOut(auth);
+    if (data.pendingApproval === true) {
+      throw new Error('Tài khoản của bạn đang chờ giáo viên duyệt mở khóa.');
+    }
     throw new Error('Tài khoản của bạn đã bị khóa, vui lòng liên hệ giáo viên');
   }
   return {
@@ -240,7 +384,8 @@ export async function signInCloudWithUsername(
     password: '',
     fullName: String(data.fullName ?? username.trim()),
     role: data.role === 'admin' ? 'admin' : 'student',
-    status: data.status === 'locked' ? 'locked' : 'active',
+    status: 'active',
+    pendingApproval: false,
     createdAt: String(data.createdAt ?? ''),
   };
 }
@@ -269,7 +414,9 @@ export function subscribeCurrentUserProfile(
       const data = snap.data();
       if (data.status === 'locked') {
         onLockedOrMissing(
-          'Tài khoản của bạn đã bị khóa, vui lòng liên hệ giáo viên'
+          data.pendingApproval === true
+            ? 'Tài khoản của bạn đang chờ giáo viên duyệt mở khóa.'
+            : 'Tài khoản của bạn đã bị khóa, vui lòng liên hệ giáo viên'
         );
         return;
       }
@@ -281,6 +428,7 @@ export function subscribeCurrentUserProfile(
         fullName: String(data.fullName ?? ''),
         role: data.role === 'admin' ? 'admin' : 'student',
         status: 'active',
+        pendingApproval: false,
         createdAt: String(data.createdAt ?? ''),
       });
     },
@@ -307,6 +455,7 @@ export function subscribeUsersCloud(
           fullName: String(data.fullName ?? ''),
           role: data.role === 'admin' ? 'admin' : 'student',
           status: data.status === 'locked' ? 'locked' : 'active',
+          pendingApproval: Boolean(data.pendingApproval),
           createdAt: String(data.createdAt ?? ''),
         };
       });
@@ -356,7 +505,10 @@ export async function updateCloudUserStatus(
   status: AccountStatus
 ): Promise<void> {
   if (!db) return;
-  await updateDoc(doc(db, COLS.USERS, uid), { status });
+  await updateDoc(doc(db, COLS.USERS, uid), {
+    status,
+    pendingApproval: false,
+  });
 }
 
 export async function deleteCloudUserProfile(uid: string): Promise<void> {
