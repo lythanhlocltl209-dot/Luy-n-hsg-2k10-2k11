@@ -19,7 +19,7 @@ export const WatermarkLayer: React.FC<WatermarkLayerProps> = ({
       ? DEFAULT_WATERMARK_PATH
       : null;
 
-  const opacity = Math.min(0.28, Math.max(0.06, config.opacity ?? 0.15));
+  const opacity = Math.min(0.28, Math.max(0.06, config.opacity ?? 0.13));
 
   return (
     <div
@@ -32,18 +32,18 @@ export const WatermarkLayer: React.FC<WatermarkLayerProps> = ({
           alt=""
           onError={() => setImgError(true)}
           referrerPolicy="no-referrer"
-          className="w-[340px] h-[340px] sm:w-[440px] sm:h-[440px] md:w-[500px] md:h-[500px] object-contain"
+          className="ltl-watermark-img w-[340px] h-[340px] sm:w-[440px] sm:h-[440px] md:w-[500px] md:h-[500px] object-contain"
           style={{ opacity }}
         />
       ) : (
         <div
-          className="flex flex-col items-center justify-center border-2 border-[#003D8E] rounded-full w-[300px] h-[300px] sm:w-[380px] sm:h-[380px]"
+          className="flex flex-col items-center justify-center border-2 border-[#003D8E] dark:border-[#38BDF8] rounded-full w-[300px] h-[300px] sm:w-[380px] sm:h-[380px]"
           style={{ opacity }}
         >
-          <span className="font-serif text-7xl sm:text-8xl font-bold tracking-[0.18em] text-[#003D8E] pl-[0.18em]">
+          <span className="font-serif text-7xl sm:text-8xl font-bold tracking-[0.18em] text-[#003D8E] dark:text-[#7DD3FC] pl-[0.18em]">
             LTL
           </span>
-          <span className="font-serif italic text-sm tracking-widest text-[#0079BC] mt-2">
+          <span className="font-serif italic text-sm tracking-widest text-[#0079BC] dark:text-[#38BDF8] mt-2">
             Lý Vân Phong
           </span>
         </div>

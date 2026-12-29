@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 @import "katex/dist/katex.min.css";
 
 @theme {
@@ -19,12 +20,17 @@
     background-color: #F4FAFC;
   }
 
+  html.dark {
+    color: #E2E8F0;
+    background-color: #0B1220;
+  }
+
   .tabular-nums {
     font-variant-numeric: tabular-nums;
   }
 }
 
-/* KaTeX responsive horizontal scroll on narrow screens */
+/* KaTeX responsive horizontal scroll on narrow screens (display math only) */
 .katex-display {
   overflow-x: auto;
   overflow-y: hidden;
@@ -41,7 +47,7 @@
 
 .katex {
   font-size: 1.04em;
-  color: #0F172A;
+  color: inherit;
 }
 
 /* Lined draft/solution paper using exact #90DDF2 solid lines */
@@ -60,6 +66,18 @@
   background-attachment: local;
 }
 
+html.dark .ltl-ruled-textarea {
+  background-color: rgba(15, 23, 42, 0.72);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 31px,
+    rgba(56, 189, 248, 0.28) 31px,
+    rgba(56, 189, 248, 0.28) 32px
+  );
+  color: #E2E8F0;
+}
+
 .ltl-ruled-line {
   height: 28px;
   border-bottom: 1px solid #90DDF2;
@@ -71,15 +89,34 @@
   border-bottom: 1pt solid #003D8E;
 }
 
+html.dark .ltl-header-rule {
+  border-bottom: 1pt solid #38BDF8;
+}
+
 /* Translucent card surfaces so the Song Ngu - LTL watermark shines through */
 .ltl-card {
   background-color: rgba(255, 255, 255, 0.68);
   border: 1px solid #A0E9F8;
 }
 
+html.dark .ltl-card {
+  background-color: rgba(17, 28, 48, 0.76);
+  border: 1px solid rgba(56, 189, 248, 0.26);
+}
+
 .ltl-card-tint {
   background-color: rgba(224, 248, 250, 0.45);
   border: 1px solid #A0E9F8;
+}
+
+html.dark .ltl-card-tint {
+  background-color: rgba(26, 43, 69, 0.6);
+  border: 1px solid rgba(56, 189, 248, 0.24);
+}
+
+/* Watermark inversion in dark mode so Song Ngu lines stay softly visible */
+html.dark .ltl-watermark-img {
+  filter: invert(1) hue-rotate(180deg) brightness(1.05);
 }
 
 /* Subtle custom scrollbars for math and question nav */
@@ -101,14 +138,24 @@
   background: #0079BC;
 }
 
-/* Print Layout — exact A4 fidelity with repeating header/footer & watermark */
+html.dark ::-webkit-scrollbar-thumb {
+  background: rgba(56, 189, 248, 0.35);
+}
+
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #38BDF8;
+}
+
+/* Print Layout — ALWAYS crisp light A4 paper even when Dark Mode is enabled */
 @page {
   size: A4 portrait;
   margin: 18mm 14mm 18mm 14mm;
 }
 
 @media print {
-  html, body {
+  html,
+  html.dark,
+  body {
     background: #FFFFFF !important;
     color: #0F172A !important;
     -webkit-print-color-adjust: exact !important;
@@ -131,9 +178,14 @@
     transform: translate(-50%, -50%) !important;
     width: 115mm !important;
     height: 115mm !important;
-    opacity: 0.15 !important;
+    opacity: 0.14 !important;
     z-index: 0 !important;
     pointer-events: none !important;
+  }
+
+  html.dark .ltl-watermark-img,
+  .ltl-watermark-img {
+    filter: none !important;
   }
 
   .print-running-header {
@@ -141,7 +193,7 @@
     top: 0;
     left: 0;
     right: 0;
-    background: rgba(255, 255, 255, 0.96);
+    background: rgba(255, 255, 255, 0.96) !important;
     border-bottom: 1pt solid #003D8E !important;
     padding-bottom: 4px;
     z-index: 20;
@@ -152,7 +204,7 @@
     bottom: 0;
     left: 0;
     right: 0;
-    background: rgba(255, 255, 255, 0.96);
+    background: rgba(255, 255, 255, 0.96) !important;
     padding-top: 4px;
     z-index: 20;
   }
@@ -163,14 +215,21 @@
   }
 
   .ltl-card,
-  .ltl-card-tint {
+  html.dark .ltl-card {
     background-color: rgba(255, 255, 255, 0.65) !important;
     border-color: #A0E9F8 !important;
     box-shadow: none !important;
   }
 
-  .ltl-card-tint {
+  .ltl-card-tint,
+  html.dark .ltl-card-tint {
     background-color: rgba(224, 248, 250, 0.45) !important;
+    border-color: #A0E9F8 !important;
+    box-shadow: none !important;
+  }
+
+  .katex {
+    color: #0F172A !important;
   }
 
   .katex-display {

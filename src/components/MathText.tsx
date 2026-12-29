@@ -101,7 +101,6 @@ export const MathText: React.FC<MathTextProps> = ({ text, className = '' }) => {
         return (
           <span
             key={idx}
-            className="inline-block max-w-full overflow-x-auto align-middle"
             dangerouslySetInnerHTML={{ __html: html }}
           />
         );

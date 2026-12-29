@@ -1,0 +1,194 @@
+import {
+  ContentCategory,
+  ExamHeaderMeta,
+  ExamPaper,
+  ManifestEntry,
+} from '../types';
+import { validateAndNormalizeExamJson } from '../utils/examParser';
+
+const paperCache = new Map<string, ExamPaper>();
+let manifestCache: ManifestEntry[] | null = null;
+
+export function buildDefaultHeaderMeta(
+  category: ContentCategory,
+  opts: {
+    number?: number;
+    primaryTopic?: string;
+    questionCount: number;
+    totalPoints: number;
+    durationMinutes: number;
+  }
+): ExamHeaderMeta {
+  const codeNum =
+    opts.number && opts.number > 0
+      ? String(opts.number).padStart(2, '0')
+      : 'XX';
+
+  if (category === 'practice') {
+    return {
+      showOfficialHeader: true,
+      departmentLine1: 'TRƯỜNG TRUNG HỌC PHỔ THÔNG',
+      departmentLine2: 'NGUYỄN TRUNG TRỰC 1',
+      examCodeLabel: `CHUYÊN ĐỀ ${codeNum}`,
+      pageCountLabel: `(Bộ đề gồm ${opts.questionCount} câu tự luận)`,
+      contestTitle: 'LUYỆN TẬP CHUYÊN ĐỀ HSG THPT',
+      examDate: opts.primaryTopic || 'Chuyên đề trọng tâm',
+      subjectLine: 'Môn : TOÁN',
+      durationLine: `Thang điểm ${opts.totalPoints.toFixed(1).replace('.', ',')} · Bám sát cấu trúc tự luận`,
+    };
+  }
+
+  return {
+    showOfficialHeader: true,
+    departmentLine1: 'SỞ GIÁO DỤC VÀ ĐÀO TẠO',
+    departmentLine2: 'AN GIANG',
+    examCodeLabel: `ĐỀ MINH HỌA SỐ ${codeNum}`,
+    pageCountLabel: '(Đề thi gồm 03 trang)',
+    contestTitle: 'KỲ THI CHỌN HỌC SINH GIỎI CẤP THPT',
+    examDate: 'Khóa ngày .../.../2026',
+    subjectLine: 'Môn : TOÁN',
+    durationLine: `Thời gian làm bài ${opts.durationMinutes} phút, không kể thời gian phát đề`,
+  };
+}
+
+export function sortPapersStrict(
+  items: ExamPaper[],
+  category: ContentCategory
+): ExamPaper[] {
+  return [...items].sort((a, b) => {
+    const numA =
+      category === 'practice'
+        ? a.topicNumber ?? parseLeadingNumber(a.title)
+        : a.examNumber ?? parseLeadingNumber(a.title);
+    const numB =
+      category === 'practice'
+        ? b.topicNumber ?? parseLeadingNumber(b.title)
+        : b.examNumber ?? parseLeadingNumber(b.title);
+    if (numA !== numB) return numA - numB;
+    return a.title.localeCompare(b.title, 'vi');
+  });
+}
+
+function parseLeadingNumber(title: string): number {
+  const m = title.match(/\d+/);
+  return m ? Number(m[0]) : 999;
+}
+
+export async function fetchManifest(): Promise<ManifestEntry[]> {
+  if (manifestCache) return manifestCache;
+  const res = await fetch(`${import.meta.env.BASE_URL}data/manifest.json`, {
+    cache: 'no-cache',
+  });
+  if (!res.ok) {
+    throw new Error(`Không tải được manifest.json (HTTP ${res.status}).`);
+  }
+  const data = (await res.json()) as ManifestEntry[];
+  manifestCache = Array.isArray(data) ? data : [];
+  return manifestCache;
+}
+
+export function entryToStubPaper(entry: ManifestEntry): ExamPaper {
+  return {
+    id: entry.id,
+    category: entry.category,
+    examNumber: entry.category === 'exam' ? entry.number : undefined,
+    topicNumber: entry.category === 'practice' ? entry.number : undefined,
+    primaryTopic: entry.primaryTopic,
+    title: entry.title,
+    subtitle: entry.subtitle,
+    durationMinutes: entry.durationMinutes || 180,
+    totalPoints: entry.totalPoints || 20,
+    questionCount: entry.questionCount || 10,
+    mode: 'practice',
+    answersUnlocked: false,
+    autoUnlockAfterClose: false,
+    createdAt: '2026-03-20',
+    file: entry.file,
+    isStatic: true,
+    isLoaded: false,
+    solutionsLoaded: false,
+    headerMeta: buildDefaultHeaderMeta(entry.category, {
+      number: entry.number,
+      primaryTopic: entry.primaryTopic,
+      questionCount: entry.questionCount || 10,
+      totalPoints: entry.totalPoints || 20,
+      durationMinutes: entry.durationMinutes || 180,
+    }),
+    questions: [],
+  };
+}
+
+export function getCachedPaper(id: string): ExamPaper | undefined {
+  return paperCache.get(id);
+}
+
+export function setCachedPaper(paper: ExamPaper): void {
+  paperCache.set(paper.id, paper);
+}
+
+export async function loadStaticPaper(stub: ExamPaper): Promise<ExamPaper> {
+  if (stub.isLoaded && stub.questions.length > 0) {
+    return stub;
+  }
+  const cached = paperCache.get(stub.id);
+  if (cached && cached.questions.length > 0) {
+    return {
+      ...cached,
+      mode: stub.mode,
+      answersUnlocked: stub.answersUnlocked,
+      autoUnlockAfterClose: stub.autoUnlockAfterClose,
+      startTime: stub.startTime,
+      endTime: stub.endTime,
+      headerMeta: stub.headerMeta ?? cached.headerMeta,
+      solutionsLoaded: true,
+    };
+  }
+
+  if (!stub.file) {
+    throw new Error(`Không tìm thấy đường dẫn dữ liệu cho "${stub.title}".`);
+  }
+
+  const res = await fetch(`${import.meta.env.BASE_URL}${stub.file}`);
+  if (!res.ok) {
+    throw new Error(`Không tải được "${stub.title}" (HTTP ${res.status}).`);
+  }
+  const rawText = await res.text();
+  const parsed = validateAndNormalizeExamJson(rawText, stub.category);
+  if (!parsed.ok) {
+    throw new Error(parsed.errors.join(' '));
+  }
+
+  const fullPaper: ExamPaper = {
+    ...parsed.data,
+    id: stub.id,
+    category: stub.category,
+    examNumber: stub.examNumber ?? parsed.data.examNumber,
+    topicNumber: stub.topicNumber ?? parsed.data.topicNumber,
+    primaryTopic: stub.primaryTopic ?? parsed.data.primaryTopic,
+    title: stub.title || parsed.data.title,
+    subtitle: stub.subtitle || parsed.data.subtitle,
+    mode: stub.mode,
+    answersUnlocked: stub.answersUnlocked,
+    autoUnlockAfterClose: stub.autoUnlockAfterClose,
+    startTime: stub.startTime,
+    endTime: stub.endTime,
+    file: stub.file,
+    isStatic: true,
+    isLoaded: true,
+    solutionsLoaded: true,
+    questionCount: parsed.data.questions.length,
+    headerMeta: buildDefaultHeaderMeta(stub.category, {
+      number:
+        stub.category === 'practice'
+          ? stub.topicNumber ?? parsed.data.topicNumber
+          : stub.examNumber ?? parsed.data.examNumber,
+      primaryTopic: stub.primaryTopic ?? parsed.data.primaryTopic,
+      questionCount: parsed.data.questions.length,
+      totalPoints: parsed.data.totalPoints,
+      durationMinutes: parsed.data.durationMinutes,
+    }),
+  };
+
+  paperCache.set(stub.id, fullPaper);
+  return fullPaper;
+}

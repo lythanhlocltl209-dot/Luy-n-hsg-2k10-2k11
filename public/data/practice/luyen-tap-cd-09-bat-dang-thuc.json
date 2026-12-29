@@ -1,0 +1,121 @@
+{
+  "topicNumber": 9,
+  "title": "Chuyên đề 09: Bất đẳng thức",
+  "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
+  "tag": "LTL",
+  "type": "essay",
+  "totalPoints": 20.0,
+  "questionCount": 10,
+  "questions": [
+    {
+      "number": 1,
+      "method": "Biến đổi tương đương thành bình phương",
+      "idea": "Chuyển vế đưa về $\\left(a-b\\right)^{2}\\ge 0$ luôn đúng.",
+      "hint": "Đưa về tổng bình phương $\\ge 0$",
+      "difficulty": "Dễ",
+      "points": 2.0,
+      "stem": "Chứng minh rằng với mọi số thực $a,b$, ta có:\n$$a^{2}+b^{2}\\ge 2ab.$$",
+      "solution": "- $a^{2}+b^{2}-2ab=\\left(a-b\\right)^{2}\\ge 0$ (luôn đúng). Dấu '=' khi $a=b$. (2,00đ)",
+      "finalAnswer": "$a^{2}+b^{2}-2ab=\\left(a-b\\right)^{2}\\ge 0$ (luôn đúng). Dấu '=' khi $a=b$"
+    },
+    {
+      "number": 2,
+      "method": "AM-GM (Cô-si) cho 2 số dương",
+      "idea": "Hai số nghịch đảo có tích bằng $1$, áp dụng $u+v\\ge 2\\sqrt{uv}$.",
+      "hint": "Hai phân thức nghịch đảo",
+      "difficulty": "Dễ - TB",
+      "points": 2.0,
+      "stem": "Chứng minh rằng với mọi số thực dương $a,b$, ta có:\n$$\\frac{a}{b}+\\frac{b}{a}\\ge 2.$$",
+      "solution": "- $\\frac{a}{b}+\\frac{b}{a}\\ge 2\\sqrt{\\frac{a}{b}\\cdot \\frac{b}{a}}=2$. Dấu '=' khi $a=b$. (2,00đ)",
+      "finalAnswer": "$\\frac{a}{b}+\\frac{b}{a}\\ge 2\\sqrt{\\frac{a}{b}\\cdot \\frac{b}{a}}=2$. Dấu '=' khi $a=b$"
+    },
+    {
+      "number": 3,
+      "method": "Nhân các bất đẳng thức AM-GM cùng chiều dương",
+      "idea": "Áp dụng AM-GM cho từng nhân tử $a+b,b+c,c+a$ rồi nhân lại.",
+      "hint": "Tích các tổng đối xứng dương",
+      "difficulty": "TB",
+      "points": 2.0,
+      "stem": "Cho $a,b,c>0$. Chứng minh rằng:\n$$\\left(a+b\\right)\\left(b+c\\right)\\left(c+a\\right)\\ge 8abc.$$",
+      "solution": "- $a+b\\ge 2\\sqrt{ab}$, $b+c\\ge 2\\sqrt{bc}$, $c+a\\ge 2\\sqrt{ca}$. (1,25đ)\n- Nhân vế theo vế (đều dương): $\\left(a+b\\right)\\left(b+c\\right)\\left(c+a\\right)\\ge 8abc$. Dấu '=' khi $a=b=c$. (0,75đ)",
+      "finalAnswer": "Nhân vế theo vế (đều dương): $\\left(a+b\\right)\\left(b+c\\right)\\left(c+a\\right)\\ge 8abc$. Dấu '=' khi $a=b=c$"
+    },
+    {
+      "number": 4,
+      "method": "Cực trị từ AM-GM (tổng cố định $\\Rightarrow$ tích max)",
+      "idea": "$ab\\le \\left(\\frac{a+b}{2}\\right)^{2}$.",
+      "hint": "Tìm max tích $ab$ khi $a+b=k$",
+      "difficulty": "TB",
+      "points": 2.0,
+      "stem": "Cho $a,b>0$ thỏa mãn $a+b=2$. Tìm giá trị lớn nhất của $P=ab$.",
+      "solution": "- $P=ab\\le \\left(\\frac{a+b}{2}\\right)^{2}=1$. Dấu '=' khi $a=b=1$. (2,00đ)",
+      "finalAnswer": "$P=ab\\le \\left(\\frac{a+b}{2}\\right)^{2}=1$. Dấu '=' khi $a=b=1$"
+    },
+    {
+      "number": 5,
+      "method": "Cauchy-Schwarz dạng Engel (Cộng mẫu)",
+      "idea": "$\\frac{1}{x}+\\frac{1}{y}\\ge \\frac{\\left(1+1\\right)^{2}}{x+y}$.",
+      "hint": "Tổng $\\sum \\frac{x_{i}^{2}}{y_{i}}$",
+      "difficulty": "TB - Khá",
+      "points": 2.0,
+      "stem": "Cho $x,y>0$ thỏa mãn $x+y=1$. Chứng minh rằng:\n$$\\frac{1}{x}+\\frac{1}{y}\\ge 4.$$",
+      "solution": "- $\\frac{1}{x}+\\frac{1}{y}\\ge \\frac{4}{x+y}=4$. Dấu '=' khi $x=y=\\frac{1}{2}$. (2,00đ)",
+      "finalAnswer": "$\\frac{1}{x}+\\frac{1}{y}\\ge \\frac{4}{x+y}=4$. Dấu '=' khi $x=y=\\frac{1}{2}$"
+    },
+    {
+      "number": 6,
+      "method": "Bất đẳng thức Bunyakovsky (Cauchy-Schwarz)",
+      "idea": "$\\left(1^{2}+1^{2}+1^{2}\\right)\\left(a^{2}+b^{2}+c^{2}\\right)\\ge \\left(a+b+c\\right)^{2}$.",
+      "hint": "Liên hệ $\\sum a^{2}$ và $\\left(\\sum a\\right)^{2}$",
+      "difficulty": "Khá",
+      "points": 2.0,
+      "stem": "Cho $a,b,c$ là các số thực thỏa mãn $a+b+c=3$. Tìm giá trị nhỏ nhất của $Q=a^{2}+b^{2}+c^{2}$.",
+      "solution": "- $3\\left(a^{2}+b^{2}+c^{2}\\right)\\ge \\left(a+b+c\\right)^{2}=9\\Rightarrow Q\\ge 3$. (1,25đ)\n- Dấu '=' xảy ra khi $a=b=c=1$. Vậy $\\minQ=3$. (0,75đ)",
+      "finalAnswer": "$\\minQ=3$"
+    },
+    {
+      "number": 7,
+      "method": "Đặt ẩn phụ mẫu số (chứng minh Nesbitt)",
+      "idea": "Đặt $x=b+c,y=c+a,z=a+b$ để biểu diễn tử số theo $x,y,z$ rồi ghép cặp nghịch đảo.",
+      "hint": "Phân thức dạng Nesbitt",
+      "difficulty": "Khá",
+      "points": 2.0,
+      "stem": "Cho $a,b,c>0$. Chứng minh bất đẳng thức Nesbitt:\n$$\\frac{a}{b+c}+\\frac{b}{c+a}+\\frac{c}{a+b}\\ge \\frac{3}{2}.$$",
+      "solution": "- Đặt $x=b+c,y=c+a,z=a+b>0$. Ta có $2a=y+z-x$ (tương tự $2b,2c$). (0,75đ)\n- $2VT=\\left(\\frac{y}{x}+\\frac{x}{y}\\right)+\\left(\\frac{z}{y}+\\frac{y}{z}\\right)+\\left(\\frac{x}{z}+\\frac{z}{x}\\right)-3\\ge 2+2+2-3=3$. (1,00đ)\n- Chia 2 thu được $VT\\ge \\frac{3}{2}$. Dấu '=' khi $a=b=c$. (0,25đ)",
+      "finalAnswer": "Chia 2 thu được $VT\\ge \\frac{3}{2}$. Dấu '=' khi $a=b=c$"
+    },
+    {
+      "number": 8,
+      "method": "Đổi biến $a=x^{3},b=y^{3},c=z^{3}$ (đồng bậc hóa)",
+      "idea": "Dùng $x^{3}+y^{3}\\ge xy\\left(x+y\\right)$ để khử hằng số $1=xyz$ ở mẫu số.",
+      "hint": "Điều kiện $abc=1$ với mẫu $a+b+1$",
+      "difficulty": "Khó",
+      "points": 2.0,
+      "stem": "Cho $a,b,c>0$ thỏa mãn $abc=1$. Chứng minh rằng:\n$$\\frac{1}{a+b+1}+\\frac{1}{b+c+1}+\\frac{1}{c+a+1}\\le 1.$$",
+      "solution": "- Đặt $a=x^{3},b=y^{3},c=z^{3}$ ($x,y,z>0,xyz=1$). (0,50đ)\n- Vì $x^{3}+y^{3}+xyz\\ge xy\\left(x+y\\right)+xyz=xy\\left(x+y+z\\right)\\Rightarrow \\frac{1}{x^{3}+y^{3}+1}\\le \\frac{z}{x+y+z}$. (1,00đ)\n- Cộng ba bất đẳng thức tương tự: $VT\\le \\frac{x+y+z}{x+y+z}=1$. Dấu '=' khi $a=b=c=1$. (0,50đ)",
+      "finalAnswer": "Cộng ba bất đẳng thức tương tự: $VT\\le \\frac{x+y+z}{x+y+z}=1$. Dấu '=' khi $a=b=c=1$"
+    },
+    {
+      "number": 9,
+      "method": "Kỹ thuật AM-GM ngược dấu",
+      "idea": "Tách phân thức $\\frac{a}{1+b^{2}}=a-\\frac{ab^{2}}{1+b^{2}}$ rồi dùng AM-GM ở mẫu $1+b^{2}\\ge 2b$.",
+      "hint": "Mẫu dạng $1+b^{2}$, tử bậc 1",
+      "difficulty": "Khó",
+      "points": 2.0,
+      "stem": "Cho $a,b,c>0$ thỏa mãn $a+b+c=3$. Tìm giá trị nhỏ nhất của biểu thức:\n$$M=\\frac{a}{1+b^{2}}+\\frac{b}{1+c^{2}}+\\frac{c}{1+a^{2}}.$$",
+      "solution": "- $\\frac{a}{1+b^{2}}=a-\\frac{ab^{2}}{1+b^{2}}\\ge a-\\frac{ab^{2}}{2b}=a-\\frac{ab}{2}$. (1,00đ)\n- Cộng 3 BĐT tương tự: $M\\ge \\left(a+b+c\\right)-\\frac{ab+bc+ca}{2}$. (0,50đ)\n- Mà $ab+bc+ca\\le \\frac{\\left(a+b+c\\right)^{2}}{3}=3$, nên $M\\ge 3-\\frac{3}{2}=\\frac{3}{2}$. Dấu '=' khi $a=b=c=1$. (0,50đ)",
+      "finalAnswer": "Mà $ab+bc+ca\\le \\frac{\\left(a+b+c\\right)^{2}}{3}=3$, nên $M\\ge 3-\\frac{3}{2}=\\frac{3}{2}$. Dấu '=' khi $a=b=c=1$"
+    },
+    {
+      "number": 10,
+      "method": "AM-GM ghép đối xứng (khử mẫu)",
+      "idea": "Ghép $\\frac{a^{2}}{b+c}+\\frac{b+c}{4}\\ge a$ để triệt tiêu hoàn toàn mẫu số.",
+      "hint": "Dạng $\\frac{a^{2}}{b+c}$ cộng $\\frac{b+c}{4}$",
+      "difficulty": "VDC",
+      "points": 2.0,
+      "stem": "Cho $a,b,c>0$. Chứng minh rằng:\n$$\\frac{a^{2}}{b+c}+\\frac{b^{2}}{c+a}+\\frac{c^{2}}{a+b}\\ge \\frac{a+b+c}{2}.$$\n----- HẾT -----",
+      "solution": "- Theo AM-GM: $\\frac{a^{2}}{b+c}+\\frac{b+c}{4}\\ge 2\\sqrt{\\frac{a^{2}}{4}}=a$. (1,00đ)\n- Cộng 3 BĐT tương tự: $VT+\\frac{a+b+c}{2}\\ge a+b+c$. (0,75đ)\n- Trừ hai vế cho $\\frac{a+b+c}{2}$, được đpcm. Dấu '=' khi $a=b=c$. (0,25đ)",
+      "finalAnswer": "Trừ hai vế cho $\\frac{a+b+c}{2}$, được đpcm. Dấu '=' khi $a=b=c$"
+    }
+  ]
+}

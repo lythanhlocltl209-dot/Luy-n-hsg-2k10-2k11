@@ -1,0 +1,121 @@
+{
+  "topicNumber": 6,
+  "title": "Chuyên đề 06: Đạo hàm và Tối ưu thực tế",
+  "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
+  "tag": "LTL",
+  "type": "essay",
+  "totalPoints": 20.0,
+  "questionCount": 10,
+  "questions": [
+    {
+      "number": 1,
+      "method": "Quy tắc đạo hàm hàm đa thức cơ bản",
+      "idea": "Áp dụng $\\left(x^{n}\\right)'=nx^{n-1}$ và đạo hàm hằng số bằng $0$.",
+      "hint": "Tính trực tiếp $y'$",
+      "difficulty": "Dễ",
+      "points": 2.0,
+      "stem": "Tính đạo hàm của hàm số:\n$$y=x^{3}-3x^{2}+2x-5.$$",
+      "solution": "- $y'=3x^{2}-6x+2$. (2,00đ)",
+      "finalAnswer": "$y'=3x^{2}-6x+2$"
+    },
+    {
+      "number": 2,
+      "method": "Phương trình tiếp tuyến tại một điểm",
+      "idea": "Tiếp tuyến tại $M\\left(x_{0};y_{0}\\right)$ có phương trình $y=f'\\left(x_{0}\\right)\\left(x-x_{0}\\right)+y_{0}$.",
+      "hint": "Cho hoành độ tiếp điểm $x_{0}$",
+      "difficulty": "Dễ - TB",
+      "points": 2.0,
+      "stem": "Viết phương trình tiếp tuyến của đồ thị hàm số $y=x^{3}-2x+1$ tại điểm có hoành độ $x_{0}=2$.",
+      "solution": "- $y_{0}=f\\left(2\\right)=8-4+1=5$; $f'\\left(x\\right)=3x^{2}-2\\Rightarrow f'\\left(2\\right)=10$. (1,00đ)\n- Phương trình tiếp tuyến: $y=10\\left(x-2\\right)+5\\Leftrightarrow y=10x-15$. (1,00đ)",
+      "finalAnswer": "Phương trình tiếp tuyến: $y=10\\left(x-2\\right)+5\\Leftrightarrow y=10x-15$"
+    },
+    {
+      "number": 3,
+      "method": "Xét dấu $y'$ tìm khoảng đơn điệu",
+      "idea": "Tính $y'$, tìm nghiệm $y'=0$, lập bảng xét dấu để kết luận.",
+      "hint": "Khoảng tăng / giảm của hàm số",
+      "difficulty": "TB",
+      "points": 2.0,
+      "stem": "Xét tính đồng biến, nghịch biến của hàm số:\n$$y=-x^{3}+3x^{2}-1.$$",
+      "solution": "- $y'=-3x^{2}+6x=-3x\\left(x-2\\right)=0\\Leftrightarrow x=0$ hoặc $x=2$. (1,00đ)\n- Hàm đồng biến trên $\\left(0;2\\right)$ và nghịch biến trên $\\left(-\\infty;0\\right)$ và $\\left(2;+\\infty\\right)$. (1,00đ)",
+      "finalAnswer": "Hàm đồng biến trên $\\left(0;2\\right)$ và nghịch biến trên $\\left(-\\infty;0\\right)$ và $\\left(2;+\\infty\\right)$"
+    },
+    {
+      "number": 4,
+      "method": "GTLN - GTNN trên đoạn đóng $[a;b]$",
+      "idea": "So sánh giá trị hàm số tại các điểm tới hạn trong $\\left(a;b\\right)$ và hai đầu mút $a,b$.",
+      "hint": "So sánh cực trị và hai đầu mút",
+      "difficulty": "TB",
+      "points": 2.0,
+      "stem": "Tìm giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y=x^{3}-3x+2$ trên đoạn $[0;2]$.",
+      "solution": "- $y'=3x^{2}-3=0\\Leftrightarrow x=\\pm 1$. Trên $[0;2]$, nhận $x=1$. (0,75đ)\n- Tính $y\\left(0\\right)=2$, $y\\left(1\\right)=0$, $y\\left(2\\right)=4$. (0,75đ)\n- Kết luận: $\\min_{[0;2]}y=0$ (tại $x=1$) và $\\max_{[0;2]}y=4$ (tại $x=2$). (0,50đ)",
+      "finalAnswer": "$\\min_{[0;2]}y=0$ (tại $x=1$) và $\\max_{[0;2]}y=4$ (tại $x=2$)"
+    },
+    {
+      "number": 5,
+      "method": "Ý nghĩa cơ học của đạo hàm ($v=s'$, $a=s''$)",
+      "idea": "Vận tốc là đạo hàm cấp 1 của quãng đường, gia tốc là đạo hàm cấp 2.",
+      "hint": "Chuyển động $s\\left(t\\right)$",
+      "difficulty": "TB - Khá",
+      "points": 2.0,
+      "stem": "Một chất điểm chuyển động theo phương trình $s\\left(t\\right)=t^{3}-6t^{2}+9t+2$ ($t$ tính bằng giây, $s$ tính bằng mét). Tìm vận tốc tức thời và gia tốc tại thời điểm $t=2$ giây.",
+      "solution": "- $v\\left(t\\right)=s'\\left(t\\right)=3t^{2}-12t+9\\Rightarrow v\\left(2\\right)=12-24+9=-3$ m/s. (1,00đ)\n- $a\\left(t\\right)=v'\\left(t\\right)=6t-12\\Rightarrow a\\left(2\\right)=12-12=0$ m/s$^2$. (1,00đ)",
+      "finalAnswer": "$a\\left(t\\right)=v'\\left(t\\right)=6t-12\\Rightarrow a\\left(2\\right)=12-12=0$ m/s$^2$"
+    },
+    {
+      "number": 6,
+      "method": "Chứng minh bất đẳng thức bằng khảo sát hàm",
+      "idea": "Đưa về $f\\left(x\\right)=e^{x}-x-1\\ge 0$ và chứng minh $\\min_{\\mathbb{R}}f\\left(x\\right)=f\\left(0\\right)=0$.",
+      "hint": "Chứa $e^{x},\\ln x$ và đa thức",
+      "difficulty": "Khá",
+      "points": 2.0,
+      "stem": "Chứng minh rằng bất đẳng thức $e^{x}\\ge 1+x$ đúng với mọi số thực $x$.",
+      "solution": "- Đặt $f\\left(x\\right)=e^{x}-x-1$, ta có $f'\\left(x\\right)=e^{x}-1=0\\Leftrightarrow x=0$. (0,75đ)\n- $f'\\left(x\\right)<0$ với $x<0$ và $f'\\left(x\\right)>0$ với $x>0$. (0,75đ)\n- Do đó $f\\left(x\\right)\\ge f\\left(0\\right)=0\\Leftrightarrow e^{x}\\ge 1+x$ với mọi $x\\in \\mathbb{R}$. (0,50đ)",
+      "finalAnswer": "Do đó $f\\left(x\\right)\\ge f\\left(0\\right)=0\\Leftrightarrow e^{x}\\ge 1+x$ với mọi $x\\in \\mathbb{R}$"
+    },
+    {
+      "number": 7,
+      "method": "Tối ưu diện tích từ chu vi cố định",
+      "idea": "Đưa diện tích $S=x\\left(20-x\\right)$ về hàm một biến rồi tìm cực đại.",
+      "hint": "Hình chữ nhật ràng buộc tuyến tính",
+      "difficulty": "Khá",
+      "points": 2.0,
+      "stem": "Trong tất cả các hình chữ nhật có chu vi bằng $40$ cm, hình chữ nhật nào có diện tích lớn nhất?",
+      "solution": "- Gọi chiều rộng là $x$ ($0<x<20$), chiều dài là $20-x$. $S\\left(x\\right)=20x-x^{2}$. (0,75đ)\n- $S'\\left(x\\right)=20-2x=0\\Leftrightarrow x=10$. Bảng biến thiên khẳng định $S$ đạt max tại $x=10$. (0,75đ)\n- Hình chữ nhật cần tìm là hình vuông cạnh $10$ cm ($S_{\\max}=100$ cm$^2$). (0,50đ)",
+      "finalAnswer": "Hình chữ nhật cần tìm là hình vuông cạnh $10$ cm ($S_{\\max}=100$ cm$^2$)"
+    },
+    {
+      "number": 8,
+      "method": "Tối ưu thể tích hình học không gian (mô hình 1 biến)",
+      "idea": "Lập hàm thể tích $V\\left(x\\right)=x\\left(12-2x\\right)^{2}$ trên khoảng xác định $\\left(0;6\\right)$.",
+      "hint": "Đa thức bậc 3 trên khoảng mở",
+      "difficulty": "Khó",
+      "points": 2.0,
+      "stem": "Một tấm bìa hình vuông cạnh $12$ cm. Người ta cắt bỏ $4$ hình vuông nhỏ bằng nhau có cạnh $x$ (cm) ở $4$ góc rồi gấp lên thành một hộp không nắp. Tìm $x$ để thể tích hộp lớn nhất.",
+      "solution": "- ĐK: $0<x<6$. Thể tích $V\\left(x\\right)=x\\left(12-2x\\right)^{2}=4x^{3}-48x^{2}+144x$. (0,75đ)\n- $V'\\left(x\\right)=12x^{2}-96x+144=12\\left(x-2\\right)\\left(x-6\\right)=0\\Rightarrow x=2$ (nhận). (0,75đ)\n- Với $x=2$ cm, thể tích lớn nhất $V_{\\max}=2\\cdot 8^{2}=128$ cm$^3$. (0,50đ)",
+      "finalAnswer": "Với $x=2$ cm, thể tích lớn nhất $V_{\\max}=2\\cdot 8^{2}=128$ cm$^3$"
+    },
+    {
+      "number": 9,
+      "method": "Điều kiện hàm bậc ba đơn điệu trên $\\mathbb{R}$ ($\\Delta '\\le 0$)",
+      "idea": "Hàm bậc 3 ($a>0$) đồng biến trên $\\mathbb{R}\\Leftrightarrow y'\\ge 0$ với mọi $x\\in \\mathbb{R}\\Leftrightarrow \\Delta '_{y'}\\le 0$.",
+      "hint": "Dùng $\\Delta '_{y'}\\le 0$",
+      "difficulty": "Khó",
+      "points": 2.0,
+      "stem": "Tìm tất cả các giá trị thực của tham số $m$ để hàm số $y=x^{3}-3mx^{2}+3x+1$ đồng biến trên toàn trục số $\\mathbb{R}$.",
+      "solution": "- $y'=3x^{2}-6mx+3\\ge 0$ với mọi $x\\in \\mathbb{R}$. (0,75đ)\n- $\\Delta '=9m^{2}-9\\le 0\\Leftrightarrow m^{2}\\le 1\\Leftrightarrow -1\\le m\\le 1$. (1,25đ)",
+      "finalAnswer": "$\\Delta '=9m^{2}-9\\le 0\\Leftrightarrow m^{2}\\le 1\\Leftrightarrow -1\\le m\\le 1$"
+    },
+    {
+      "number": 10,
+      "method": "Tối ưu thời gian (bài toán đường đi bờ biển - đảo)",
+      "idea": "Đặt $MH=x$ ($0\\le x\\le 8$), lập hàm thời gian $T\\left(x\\right)=\\frac{8-x}{5}+\\frac{\\sqrt{x^{2}+9}}{3}$ rồi giải $T'\\left(x\\right)=0$.",
+      "hint": "Kết hợp hai vận tốc khác nhau",
+      "difficulty": "VDC",
+      "points": 2.0,
+      "stem": "Từ một điểm $A$ trên bờ biển thẳng, một người cần đi đến một hòn đảo $B$ cách bờ $3$ km; hình chiếu vuông góc $H$ của $B$ lên bờ cách $A$ đúng $8$ km. Vận tốc chạy bộ trên bờ là $5$ km/h và vận tốc chèo thuyền trên biển là $3$ km/h. Người đó nên rời bờ tại điểm $M$ cách $H$ bao xa để thời gian di chuyển từ $A$ đến $B$ là ngắn nhất?\n----- HẾT -----",
+      "solution": "- Thời gian $T\\left(x\\right)=\\frac{8-x}{5}+\\frac{\\sqrt{x^{2}+9}}{3}$ trên $[0;8]$. (0,75đ)\n- $T'\\left(x\\right)=-\\frac{1}{5}+\\frac{x}{3\\sqrt{x^{2}+9}}=0\\Leftrightarrow 5x=3\\sqrt{x^{2}+9}\\Leftrightarrow 16x^{2}=81\\Leftrightarrow x=\\frac{9}{4}=2,25$ km. (0,75đ)\n- Vì $T'\\left(x\\right)$ đổi dấu từ âm sang dương qua $x=2,25$, thời gian ngắn nhất khi $MH=2,25$ km ($T_{\\min}=2,4$ giờ). (0,50đ)",
+      "finalAnswer": "Vì $T'\\left(x\\right)$ đổi dấu từ âm sang dương qua $x=2,25$, thời gian ngắn nhất khi $MH=2,25$ km ($T_{\\min}=2,4$ giờ)"
+    }
+  ]
+}

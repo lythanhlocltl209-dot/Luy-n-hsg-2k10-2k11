@@ -1,0 +1,121 @@
+{
+  "topicNumber": 4,
+  "title": "Chuyên đề 04: Giới hạn và Liên tục",
+  "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
+  "tag": "LTL",
+  "type": "essay",
+  "totalPoints": 20.0,
+  "questionCount": 10,
+  "questions": [
+    {
+      "number": 1,
+      "method": "Phân tích đa thức khử dạng $0/0$",
+      "idea": "Tử số bằng $0$ tại $x=2$, nên chắc chắn tách được nhân tử $\\left(x-2\\right)$.",
+      "hint": "Phân thức đa thức cùng bằng 0 tại $x_{0}$",
+      "difficulty": "Dễ",
+      "points": 2.0,
+      "stem": "Tính giới hạn:\n$$\\lim_{x\\to 2}\\frac{x^{2}-5x+6}{x-2}.$$",
+      "solution": "- $\\frac{x^{2}-5x+6}{x-2}=\\frac{\\left(x-2\\right)\\left(x-3\\right)}{x-2}=x-3$ (với $x\\ne 2$). (1,25đ)\n- Thay $x=2$, giới hạn bằng $2-3=-1$. (0,75đ)",
+      "finalAnswer": "Thay $x=2$, giới hạn bằng $2-3=-1$"
+    },
+    {
+      "number": 2,
+      "method": "Chia tử mẫu cho bậc cao nhất ($\\infty /\\infty$)",
+      "idea": "Cả tử và mẫu đều bậc $2$, chia cho $x^{2}$ để các phân thức bậc thấp tiến về $0$.",
+      "hint": "Phân thức đa thức khi $x\\to \\pm \\infty$",
+      "difficulty": "Dễ - TB",
+      "points": 2.0,
+      "stem": "Tính giới hạn:\n$$\\lim_{x\\to +\\infty}\\frac{3x^{2}-2x+1}{2x^{2}+5}.$$",
+      "solution": "- Chia cả tử và mẫu cho $x^{2}$: $\\lim_{x\\to +\\infty}\\frac{3-2/x+1/x^{2}}{2+5/x^{2}}$. (1,25đ)\n- Vì $\\frac{1}{x}\\to 0$ và $\\frac{1}{x^{2}}\\to 0$, giới hạn bằng $\\frac{3}{2}$. (0,75đ)",
+      "finalAnswer": "Vì $\\frac{1}{x}\\to 0$ và $\\frac{1}{x^{2}}\\to 0$, giới hạn bằng $\\frac{3}{2}$"
+    },
+    {
+      "number": 3,
+      "method": "Nhân lượng liên hợp bậc hai",
+      "idea": "Gặp $\\sqrt{A}-B$ dạng $0/0$, nhân cả tử và mẫu với $\\sqrt{A}+B$.",
+      "hint": "Hiệu có chứa căn bậc hai tại $x_{0}$",
+      "difficulty": "TB",
+      "points": 2.0,
+      "stem": "Tính giới hạn:\n$$\\lim_{x\\to 0}\\frac{\\sqrt{1+3x}-1}{x}.$$",
+      "solution": "- $\\frac{\\sqrt{1+3x}-1}{x}=\\frac{\\left(1+3x\\right)-1}{x\\left(\\sqrt{1+3x}+1\\right)}=\\frac{3}{\\sqrt{1+3x}+1}$. (1,25đ)\n- Cho $x\\to 0$, giới hạn bằng $\\frac{3}{1+1}=\\frac{3}{2}$. (0,75đ)",
+      "finalAnswer": "Cho $x\\to 0$, giới hạn bằng $\\frac{3}{1+1}=\\frac{3}{2}$"
+    },
+    {
+      "number": 4,
+      "method": "Liên hợp khử dạng $\\infty -\\infty$",
+      "idea": "Chuyển $\\sqrt{x^{2}+4x}-x$ về dạng phân thức $\\infty /\\infty$ rồi chia cho $x$.",
+      "hint": "Hiệu $\\sqrt{ax^{2}+bx}-\\sqrt{a}x$",
+      "difficulty": "TB",
+      "points": 2.0,
+      "stem": "Tính giới hạn:\n$$\\lim_{x\\to +\\infty}\\left(\\sqrt{x^{2}+4x}-x\\right).$$",
+      "solution": "- $\\sqrt{x^{2}+4x}-x=\\frac{4x}{\\sqrt{x^{2}+4x}+x}$. (1,00đ)\n- Với $x>0$, chia tử và mẫu cho $x$: $\\frac{4}{\\sqrt{1+4/x}+1}\\to \\frac{4}{2}=2$. (1,00đ)",
+      "finalAnswer": "Với $x>0$, chia tử và mẫu cho $x$: $\\frac{4}{\\sqrt{1+4/x}+1}\\to \\frac{4}{2}=2$"
+    },
+    {
+      "number": 5,
+      "method": "Giới hạn lượng giác cơ bản $\\lim\\frac{\\sinu}{u}=1$",
+      "idea": "Dùng công thức hạ bậc $1-\\cos4x=2\\sin^{2}2x$ để đưa về giới hạn chuẩn.",
+      "hint": "Chứa $\\sinu,1-\\cosu$ khi $u\\to 0$",
+      "difficulty": "TB - Khá",
+      "points": 2.0,
+      "stem": "Tính giới hạn:\n$$\\lim_{x\\to 0}\\frac{1-\\cos4x}{x^{2}}.$$",
+      "solution": "- $\\frac{1-\\cos4x}{x^{2}}=\\frac{2\\sin^{2}2x}{x^{2}}=8\\cdot \\left(\\frac{\\sin2x}{2x}\\right)^{2}$. (1,25đ)\n- Vì $\\lim_{x\\to 0}\\frac{\\sin2x}{2x}=1$, giới hạn bằng $8$. (0,75đ)",
+      "finalAnswer": "Vì $\\lim_{x\\to 0}\\frac{\\sin2x}{2x}=1$, giới hạn bằng $8$"
+    },
+    {
+      "number": 6,
+      "method": "Nhân lượng liên hợp bậc ba",
+      "idea": "Dùng hằng đẳng thức $a^{3}-b^{3}=\\left(a-b\\right)\\left(a^{2}+ab+b^{2}\\right)$ với $a=\\sqrt[3]{1+6x},b=1$.",
+      "hint": "Hiệu có chứa căn bậc ba tại $x_{0}$",
+      "difficulty": "Khá",
+      "points": 2.0,
+      "stem": "Tính giới hạn:\n$$\\lim_{x\\to 0}\\frac{\\sqrt[3]{1+6x}-1}{x}.$$",
+      "solution": "- Nhân tử mẫu với $\\left(\\sqrt[3]{1+6x}\\right)^{2}+\\sqrt[3]{1+6x}+1$, tử số còn $6x$. (1,25đ)\n- Rút gọn $x$, cho $x\\to 0$ thu được $\\frac{6}{1+1+1}=2$. (0,75đ)",
+      "finalAnswer": "Rút gọn $x$, cho $x\\to 0$ thu được $\\frac{6}{1+1+1}=2$"
+    },
+    {
+      "number": 7,
+      "method": "Điều kiện liên tục tại một điểm",
+      "idea": "Hàm số liên tục tại $x_{0}$ khi và chỉ khi $\\lim_{x\\to x_{0}}f\\left(x\\right)=f\\left(x_{0}\\right)$.",
+      "hint": "Hàm rẽ nhánh chứa tham số $a$",
+      "difficulty": "Khá",
+      "points": 2.0,
+      "stem": "Tìm giá trị thực của tham số $a$ để hàm số sau liên tục tại $x=1$:\n$$f\\left(x\\right)=\\frac{x^{2}-1}{x-1}khix\\ne 1; f\\left(1\\right)=a.$$",
+      "solution": "- $\\lim_{x\\to 1}f\\left(x\\right)=\\lim_{x\\to 1}\\left(x+1\\right)=2$. (1,00đ)\n- Để hàm liên tục tại $x=1$: $f\\left(1\\right)=\\lim_{x\\to 1}f\\left(x\\right)\\Leftrightarrow a=2$. (1,00đ)",
+      "finalAnswer": "Để hàm liên tục tại $x=1$: $f\\left(1\\right)=\\lim_{x\\to 1}f\\left(x\\right)\\Leftrightarrow a=2$"
+    },
+    {
+      "number": 8,
+      "method": "Kỹ thuật thêm bớt tách giới hạn",
+      "idea": "Khi hai căn khác bậc (bậc 2 và bậc 3), thêm bớt giá trị chung tại $x=0$ là $1$ để tách làm hai giới hạn cơ bản.",
+      "hint": "Hiệu căn bậc 2 và căn bậc 3",
+      "difficulty": "Khó",
+      "points": 2.0,
+      "stem": "Tính giới hạn bằng cách thêm bớt để tách hai căn thức:\n$$\\lim_{x\\to 0}\\frac{\\sqrt{1+2x}-\\sqrt[3]{1+3x}}{x}.$$",
+      "solution": "- Tách $\\frac{\\left(\\sqrt{1+2x}-1\\right)-\\left(\\sqrt[3]{1+3x}-1\\right)}{x}$. (0,50đ)\n- Tính $\\lim_{x\\to 0}\\frac{\\sqrt{1+2x}-1}{x}=\\frac{2}{1+1}=1$. (0,75đ)\n- Tính $\\lim_{x\\to 0}\\frac{\\sqrt[3]{1+3x}-1}{x}=\\frac{3}{1+1+1}=1$. Hiệu bằng $1-1=0$. (0,75đ)",
+      "finalAnswer": "Tính $\\lim_{x\\to 0}\\frac{\\sqrt[3]{1+3x}-1}{x}=\\frac{3}{1+1+1}=1$. Hiệu bằng $1-1=0$"
+    },
+    {
+      "number": 9,
+      "method": "Định lí giá trị trung gian (tìm điểm đổi dấu)",
+      "idea": "Hàm đa thức liên tục trên $\\mathbb{R}$; chỉ cần tìm 4 mốc làm $f\\left(x\\right)$ đổi dấu liên tiếp 3 lần.",
+      "hint": "Chứng minh đa thức có ít nhất $k$ nghiệm",
+      "difficulty": "Khó",
+      "points": 2.0,
+      "stem": "Chứng minh rằng phương trình $x^{5}-5x+1=0$ có ít nhất $3$ nghiệm thực phân biệt.",
+      "solution": "- Đặt $f\\left(x\\right)=x^{5}-5x+1$ liên tục trên $\\mathbb{R}$. (0,25đ)\n- Tính: $f\\left(-2\\right)=-21<0$, $f\\left(0\\right)=1>0$, $f\\left(1\\right)=-3<0$, $f\\left(2\\right)=23>0$. (1,00đ)\n- Do $f$ đổi dấu trên $\\left(-2;0\\right)$, $\\left(0;1\\right)$ và $\\left(1;2\\right)$, nên phương trình có ít nhất 3 nghiệm phân biệt. (0,75đ)",
+      "finalAnswer": "Do $f$ đổi dấu trên $\\left(-2;0\\right)$, $\\left(0;1\\right)$ và $\\left(1;2\\right)$, nên phương trình có ít nhất 3 nghiệm phân biệt"
+    },
+    {
+      "number": 10,
+      "method": "Xây dựng hàm phụ & định lí giá trị trung gian",
+      "idea": "Chuyển vế $f\\left(c+\\frac{1}{2}\\right)-f\\left(c\\right)=0$ để đặt hàm phụ $g\\left(x\\right)=f\\left(x+\\frac{1}{2}\\right)-f\\left(x\\right)$, rồi tính $g\\left(0\\right)+g\\left(\\frac{1}{2}\\right)$.",
+      "hint": "Khẳng định $f\\left(c+d\\right)=f\\left(c\\right)$ trên $[a;b]$",
+      "difficulty": "VDC",
+      "points": 2.0,
+      "stem": "Cho hàm số $f\\left(x\\right)$ liên tục trên đoạn $[0;1]$ thỏa mãn $f\\left(0\\right)=f\\left(1\\right)$. Chứng minh rằng tồn tại $c\\in [0;\\frac{1}{2}]$ sao cho $f\\left(c+\\frac{1}{2}\\right)=f\\left(c\\right)$.\n----- HẾT -----",
+      "solution": "- Đặt $g\\left(x\\right)=f\\left(x+\\frac{1}{2}\\right)-f\\left(x\\right)$, liên tục trên $[0;\\frac{1}{2}]$. (0,50đ)\n- Ta có $g\\left(0\\right)=f\\left(\\frac{1}{2}\\right)-f\\left(0\\right)$ và $g\\left(\\frac{1}{2}\\right)=f\\left(1\\right)-f\\left(\\frac{1}{2}\\right)$. (0,50đ)\n- Do $f\\left(0\\right)=f\\left(1\\right)$ nên $g\\left(0\\right)+g\\left(\\frac{1}{2}\\right)=0\\Rightarrow g\\left(0\\right)\\cdot g\\left(\\frac{1}{2}\\right)\\le 0$. (0,50đ)\n- Theo định lí giá trị trung gian, tồn tại $c\\in [0;\\frac{1}{2}]$ sao cho $g\\left(c\\right)=0\\Leftrightarrow f\\left(c+\\frac{1}{2}\\right)=f\\left(c\\right)$. (0,50đ)",
+      "finalAnswer": "Theo định lí giá trị trung gian, tồn tại $c\\in [0;\\frac{1}{2}]$ sao cho $g\\left(c\\right)=0\\Leftrightarrow f\\left(c+\\frac{1}{2}\\right)=f\\left(c\\right)$"
+    }
+  ]
+}

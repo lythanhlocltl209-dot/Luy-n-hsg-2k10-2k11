@@ -1,0 +1,121 @@
+{
+  "topicNumber": 5,
+  "title": "Chuyên đề 05: Dãy số",
+  "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
+  "tag": "LTL",
+  "type": "essay",
+  "totalPoints": 20.0,
+  "questionCount": 10,
+  "questions": [
+    {
+      "number": 1,
+      "method": "Công thức cấp số cộng (CSC)",
+      "idea": "Áp dụng trực tiếp $u_{n}=u_{1}+\\left(n-1\\right)d$ và $S_{n}=\\frac{n\\left(u_{1}+u_{n}\\right)}{2}$.",
+      "hint": "Hiệu hai số hạng liên tiếp không đổi",
+      "difficulty": "Dễ",
+      "points": 2.0,
+      "stem": "Cho cấp số cộng $\\left(u_{n}\\right)$ có $u_{1}=3$ và công sai $d=4$. Tìm $u_{20}$ và tổng $S_{20}$ của $20$ số hạng đầu tiên.",
+      "solution": "- $u_{20}=3+19\\cdot 4=79$. (1,00đ)\n- $S_{20}=\\frac{20\\left(3+79\\right)}{2}=10\\cdot 82=820$. (1,00đ)",
+      "finalAnswer": "$S_{20}=\\frac{20\\left(3+79\\right)}{2}=10\\cdot 82=820$"
+    },
+    {
+      "number": 2,
+      "method": "Công thức cấp số nhân (CSN)",
+      "idea": "Dùng tỉ số $\\frac{u_{5}}{u_{2}}=q^{3}$ để tìm công bội $q$ trước.",
+      "hint": "Tỉ số hai số hạng liên tiếp không đổi",
+      "difficulty": "Dễ - TB",
+      "points": 2.0,
+      "stem": "Cho cấp số nhân $\\left(u_{n}\\right)$ có $u_{2}=6$ và $u_{5}=48$. Tìm số hạng đầu $u_{1}$, công bội $q$ và tổng $S_{8}$.",
+      "solution": "- $q^{3}=\\frac{48}{6}=8\\Rightarrow q=2\\Rightarrow u_{1}=\\frac{u_{2}}{q}=3$. (1,00đ)\n- $S_{8}=u_{1}\\frac{q^{8}-1}{q-1}=3\\left(256-1\\right)=765$. (1,00đ)",
+      "finalAnswer": "$S_{8}=u_{1}\\frac{q^{8}-1}{q-1}=3\\left(256-1\\right)=765$"
+    },
+    {
+      "number": 3,
+      "method": "Dãy phụ tuyến tính cấp 1 ($v_{n}=u_{n}-c$)",
+      "idea": "Tìm hằng số $c$ thỏa mãn $c=3c-4\\Leftrightarrow c=2$, rồi đặt $v_{n}=u_{n}-2$ thành cấp số nhân.",
+      "hint": "Truy hồi $u_{n+1}=au_{n}+b$",
+      "difficulty": "TB",
+      "points": 2.0,
+      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=2$ và $u_{n+1}=3u_{n}-4$ ($\\forall n\\ge 1$). Tìm công thức số hạng tổng quát $u_{n}$.",
+      "solution": "- Trừ $2$ hai vế: $u_{n+1}-2=3\\left(u_{n}-2\\right)$. Đặt $v_{n}=u_{n}-2$ ($v_{1}=0$!). (1,00đ)\n- Nhận xét $v_{1}=2-2=0$, nên $v_{n}=0$ với mọi $n\\ge 1\\Rightarrow u_{n}=2$ (dãy hằng). (1,00đ)",
+      "finalAnswer": "Nhận xét $v_{1}=2-2=0$, nên $v_{n}=0$ với mọi $n\\ge 1\\Rightarrow u_{n}=2$ (dãy hằng)"
+    },
+    {
+      "number": 4,
+      "method": "Sai phân cộng dồn",
+      "idea": "Viết $u_{k+1}-u_{k}=2k+1$ cho $k=1,\\ldots,n-1$ rồi cộng vế theo vế.",
+      "hint": "Truy hồi $u_{n+1}=u_{n}+f\\left(n\\right)$",
+      "difficulty": "TB",
+      "points": 2.0,
+      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=1$ và $u_{n+1}=u_{n}+2n+1$ ($\\forall n\\ge 1$). Tìm công thức số hạng tổng quát $u_{n}$.",
+      "solution": "- $u_{n}-u_{1}=\\sum_{k=1}^{n-1}\\left(2k+1\\right)=\\left(n-1\\right)\\left(n+1\\right)=n^{2}-1$. (1,25đ)\n- Vì $u_{1}=1$, suy ra $u_{n}=n^{2}$ ($\\forall n\\ge 1$). (0,75đ)",
+      "finalAnswer": "Vì $u_{1}=1$, suy ra $u_{n}=n^{2}$ ($\\forall n\\ge 1$)"
+    },
+    {
+      "number": 5,
+      "method": "Tách phân thức triệt tiêu (telescoping)",
+      "idea": "Dùng $\\frac{1}{k\\left(k+1\\right)}=\\frac{1}{k}-\\frac{1}{k+1}$ để các số hạng giữa tự triệt tiêu.",
+      "hint": "Tổng các phân thức dạng $\\frac{1}{k\\left(k+1\\right)}$",
+      "difficulty": "TB - Khá",
+      "points": 2.0,
+      "stem": "Tính tổng sau theo $n$:\n$$S_{n}=\\frac{1}{1\\cdot 2}+\\frac{1}{2\\cdot 3}+\\cdots +\\frac{1}{n\\left(n+1\\right)}.$$",
+      "solution": "- $S_{n}=\\left(1-\\frac{1}{2}\\right)+\\left(\\frac{1}{2}-\\frac{1}{3}\\right)+\\cdots +\\left(\\frac{1}{n}-\\frac{1}{n+1}\\right)$. (1,25đ)\n- Thu gọn: $S_{n}=1-\\frac{1}{n+1}=\\frac{n}{n+1}$. (0,75đ)",
+      "finalAnswer": "Thu gọn: $S_{n}=1-\\frac{1}{n+1}=\\frac{n}{n+1}$"
+    },
+    {
+      "number": 6,
+      "method": "Định lí Weierstrass (đơn điệu & bị chặn)",
+      "idea": "Chứng minh $u_{n}<2$ bằng quy nạp, sau đó chứng minh $u_{n+1}>u_{n}$ để suy ra dãy có giới hạn hữu hạn $L$.",
+      "hint": "Dãy chứa căn $u_{n+1}=\\sqrt{a+u_{n}}$",
+      "difficulty": "Khá",
+      "points": 2.0,
+      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=1$ và $u_{n+1}=\\sqrt{2+u_{n}}$ ($\\forall n\\ge 1$). Chứng minh rằng $\\left(u_{n}\\right)$ bị chặn trên bởi $2$ và tăng nghiêm ngặt, từ đó tìm $\\limu_{n}$.",
+      "solution": "- Quy nạp: $u_{1}=1<2$; nếu $u_{k}<2$ thì $u_{k+1}=\\sqrt{2+u_{k}}<\\sqrt{4}=2$. (0,75đ)\n- Xét $u_{n+1}>u_{n}\\Leftrightarrow 2+u_{n}>u_{n}^{2}\\Leftrightarrow \\left(2-u_{n}\\right)\\left(u_{n}+1\\right)>0$ (đúng do $0<u_{n}<2$). (0,75đ)\n- Dãy tăng bị chặn trên nên có giới hạn $L\\in (1;2]$. Qua giới hạn $L=\\sqrt{2+L}\\Rightarrow L=2$. (0,50đ)",
+      "finalAnswer": "Dãy tăng bị chặn trên nên có giới hạn $L\\in (1;2]$. Qua giới hạn $L=\\sqrt{2+L}\\Rightarrow L=2$"
+    },
+    {
+      "number": 7,
+      "method": "Phương trình đặc trưng tuyến tính cấp 2",
+      "idea": "Giải phương trình đặc trưng $r^{2}-5r+6=0$ để tìm dạng tổng quát $u_{n}=A\\cdot 2^{n}+B\\cdot 3^{n}$.",
+      "hint": "Truy hồi $u_{n+2}=pu_{n+1}+qu_{n}$",
+      "difficulty": "Khá",
+      "points": 2.0,
+      "stem": "Cho dãy số $\\left(u_{n}\\right)$ thỏa mãn $u_{1}=3$, $u_{2}=7$ và $u_{n+2}=5u_{n+1}-6u_{n}$ ($\\forall n\\ge 1$). Tìm số hạng tổng quát $u_{n}$.",
+      "solution": "- $r^{2}-5r+6=0\\Leftrightarrow r=2$ hoặc $r=3\\Rightarrow u_{n}=A\\cdot 2^{n}+B\\cdot 3^{n}$. (0,75đ)\n- Thay $n=1,2$: $2A+3B=3$ và $4A+9B=7\\Rightarrow A=1,B=\\frac{1}{3}$. (0,75đ)\n- Vậy $u_{n}=2^{n}+3^{n-1}$ ($\\forall n\\ge 1$). (0,50đ)",
+      "finalAnswer": "$u_{n}=2^{n}+3^{n-1}$ ($\\forall n\\ge 1$)"
+    },
+    {
+      "number": 8,
+      "method": "Nghịch đảo dãy số (tuyến tính hóa)",
+      "idea": "Lấy nghịch đảo $v_{n}=\\frac{1}{u_{n}}$ biến phép chia phức tạp thành cấp số cộng đơn giản.",
+      "hint": "Truy hồi phân thức $u_{n+1}=\\frac{u_{n}}{au_{n}+b}$",
+      "difficulty": "Khó",
+      "points": 2.0,
+      "stem": "Cho dãy số $\\left(u_{n}\\right)$ thỏa mãn $u_{1}=1$ và $u_{n+1}=\\frac{u_{n}}{2u_{n}+1}$ ($\\forall n\\ge 1$). Tìm $u_{n}$ theo $n$.",
+      "solution": "- Đặt $v_{n}=\\frac{1}{u_{n}}$ ($u_{n}>0$): $v_{n+1}=\\frac{2u_{n}+1}{u_{n}}=v_{n}+2$. (1,00đ)\n- $\\left(v_{n}\\right)$ là CSC với $v_{1}=1,d=2\\Rightarrow v_{n}=2n-1\\Rightarrow u_{n}=\\frac{1}{2n-1}$. (1,00đ)",
+      "finalAnswer": "$\\left(v_{n}\\right)$ là CSC với $v_{1}=1,d=2\\Rightarrow v_{n}=2n-1\\Rightarrow u_{n}=\\frac{1}{2n-1}$"
+    },
+    {
+      "number": 9,
+      "method": "Quy nạp giới hạn bằng bất đẳng thức $x_{n+1}-x_{n}\\ge 0$",
+      "idea": "Chứng minh $u_{n}\\in [0;1]$ rồi dùng AM-GM hoặc hiệu $u_{n+1}-u_{n}=\\frac{\\left(u_{n}-1\\right)^{2}}{2}\\ge 0$.",
+      "hint": "Dãy đa thức $u_{n+1}=\\frac{u_{n}^{2}+1}{2}$",
+      "difficulty": "Khó",
+      "points": 2.0,
+      "stem": "Cho dãy số $\\left(u_{n}\\right)$ thỏa mãn $u_{1}=\\frac{1}{2}$ và $u_{n+1}=\\frac{u_{n}^{2}+1}{2}$ ($\\forall n\\ge 1$). Tìm $\\limu_{n}$.",
+      "solution": "- Quy nạp: $u_{n}\\in (0;1]$ với mọi $n\\ge 1$. (0,75đ)\n- $u_{n+1}-u_{n}=\\frac{u_{n}^{2}-2u_{n}+1}{2}=\\frac{\\left(u_{n}-1\\right)^{2}}{2}\\ge 0$ (dãy tăng). (0,75đ)\n- Dãy có giới hạn $L\\in [\\frac{1}{2};1]$ thỏa $L=\\frac{L^{2}+1}{2}\\Leftrightarrow \\left(L-1\\right)^{2}=0\\Leftrightarrow L=1$. (0,50đ)",
+      "finalAnswer": "Dãy có giới hạn $L\\in [\\frac{1}{2};1]$ thỏa $L=\\frac{L^{2}+1}{2}\\Leftrightarrow \\left(L-1\\right)^{2}=0\\Leftrightarrow L=1$"
+    },
+    {
+      "number": 10,
+      "method": "Nguyên lí ánh xạ co & định lí kẹp",
+      "idea": "Ước lượng khoảng cách tới điểm bất động $L=2$ giảm theo cấp số nhân với công bội $q=\\frac{1}{2}<1$.",
+      "hint": "Đánh giá $\\mid u_{n+1}-L\\mid \\le q\\mid u_{n}-L\\mid$ ($q<1$)",
+      "difficulty": "VDC",
+      "points": 2.0,
+      "stem": "Cho dãy số $\\left(u_{n}\\right)$ thỏa mãn $u_{1}=1$ và $u_{n+1}=1+\\frac{1}{2}u_{n}$ ($\\forall n\\ge 1$). Chứng minh $\\mid u_{n+1}-2\\mid =\\frac{1}{2}\\mid u_{n}-2\\mid$ và suy ra $\\limu_{n}$.\n----- HẾT -----",
+      "solution": "- $u_{n+1}-2=\\left(1+\\frac{1}{2}u_{n}\\right)-2=\\frac{1}{2}\\left(u_{n}-2\\right)\\Rightarrow \\mid u_{n+1}-2\\mid =\\frac{1}{2}\\mid u_{n}-2\\mid$. (0,75đ)\n- Lặp $n-1$ lần: $\\mid u_{n}-2\\mid =\\left(\\frac{1}{2}\\right)^{n-1}\\mid u_{1}-2\\mid =\\frac{1}{2^{n-1}}$. (0,75đ)\n- Vì $\\lim\\frac{1}{2^{n-1}}=0$, theo định lí kẹp $\\limu_{n}=2$. (0,50đ)",
+      "finalAnswer": "Vì $\\lim\\frac{1}{2^{n-1}}=0$, theo định lí kẹp $\\limu_{n}=2$"
+    }
+  ]
+}

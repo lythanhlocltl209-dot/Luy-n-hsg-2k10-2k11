@@ -1,0 +1,121 @@
+{
+  "topicNumber": 3,
+  "title": "Chuyên đề 03: Tổ hợp và Đếm",
+  "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
+  "tag": "LTL",
+  "type": "essay",
+  "totalPoints": 20.0,
+  "questionCount": 10,
+  "questions": [
+    {
+      "number": 1,
+      "method": "Quy tắc cộng - nhân & chia trường hợp số $0$",
+      "idea": "Chữ số tận cùng $c$ ảnh hưởng đến cách chọn chữ số đầu $a$ (vì $a\\ne 0$), nên tách $c=0$ và $c\\in {2;4}$.",
+      "hint": "Chữ số $0$ ảnh hưởng vị trí đầu",
+      "difficulty": "Dễ",
+      "points": 2.0,
+      "stem": "Từ các chữ số $0,1,2,3,4,5$, có thể lập được bao nhiêu số tự nhiên chẵn gồm $3$ chữ số đôi một khác nhau?",
+      "solution": "- TH1: $c=0$ (1 cách). Chọn $a,b$ khác nhau từ 5 số còn lại: $A_{5}^{2}=20$ cách. (0,75đ)\n- TH2: $c\\in {2;4}$ (2 cách). Chọn $a\\ne 0,c$ (4 cách), chọn $b$ còn lại (4 cách): $2\\cdot 4\\cdot 4=32$ cách. (0,75đ)\n- Tổng cộng: $20+32=52$ số. (0,50đ)",
+      "finalAnswer": "$20+32=52$ số"
+    },
+    {
+      "number": 2,
+      "method": "Phương pháp đếm phần bù",
+      "idea": "'Ít nhất 1 nữ' phức tạp hơn phần bù 'không có nữ nào' (tức cả 4 đều là nam).",
+      "hint": "Từ khóa 'ít nhất 1', 'không quá'",
+      "difficulty": "Dễ - TB",
+      "points": 2.0,
+      "stem": "Một tổ có $6$ học sinh nam và $5$ học sinh nữ. Hỏi có bao nhiêu cách chọn một đội gồm $4$ học sinh sao cho có ít nhất $1$ học sinh nữ?",
+      "solution": "- Tổng số cách chọn 4 học sinh tùy ý từ 11 học sinh: $C_{11}^{4}=330$ cách. (0,75đ)\n- Số cách chọn 4 học sinh toàn nam: $C_{6}^{4}=15$ cách. (0,75đ)\n- Số cách thỏa mãn: $330-15=315$ cách. (0,50đ)",
+      "finalAnswer": "$330-15=315$ cách"
+    },
+    {
+      "number": 3,
+      "method": "Hoán vị lặp (chọn vị trí)",
+      "idea": "Vì các sách cùng môn giống nhau, ta chỉ cần chọn 4 vị trí trong 7 vị trí cho sách Toán (3 vị trí còn lại tự động là Lý).",
+      "hint": "Sắp xếp các vật giống nhau",
+      "difficulty": "TB",
+      "points": 2.0,
+      "stem": "Có $4$ cuốn sách Toán giống nhau và $3$ cuốn sách Vật lí giống nhau xếp thành một hàng ngang. Hỏi có bao nhiêu cách xếp?",
+      "solution": "- Số cách xếp bằng $\\frac{7!}{4!3!}=C_{7}^{4}=\\frac{7\\cdot 6\\cdot 5}{6}=35$ cách. (2,00đ)",
+      "finalAnswer": "Số cách xếp bằng $\\frac{7!}{4!3!}=C_{7}^{4}=\\frac{7\\cdot 6\\cdot 5}{6}=35$ cách"
+    },
+    {
+      "number": 4,
+      "method": "Xếp theo vị trí chẵn - lẻ (xen kẽ)",
+      "idea": "Số nam bằng số nữ nên có 2 kiểu mẫu: Nam đứng đầu (Nam ở vị trí lẻ) hoặc Nữ đứng đầu (Nữ ở vị trí lẻ).",
+      "hint": "Hai nhóm người không kề nhau cùng số lượng",
+      "difficulty": "TB",
+      "points": 2.0,
+      "stem": "Có $5$ bạn nam và $5$ bạn nữ xếp thành một hàng ngang. Hỏi có bao nhiêu cách xếp sao cho nam và nữ đứng xen kẽ nhau?",
+      "solution": "- Kiểu 1 (Nam-Nữ-Nam-...): xếp 5 nam (5! cách), xếp 5 nữ (5! cách) $\\Rightarrow \\left(5!\\right)^{2}$. (0,75đ)\n- Kiểu 2 (Nữ-Nam-Nữ-...): tương tự có $\\left(5!\\right)^{2}$ cách. (0,75đ)\n- Tổng cộng: $2\\cdot \\left(5!\\right)^{2}=2\\cdot 14400=28800$ cách. (0,50đ)",
+      "finalAnswer": "$2\\cdot \\left(5!\\right)^{2}=2\\cdot 14400=28800$ cách"
+    },
+    {
+      "number": 5,
+      "method": "Số hạng tổng quát nhị thức Newton",
+      "idea": "Viết số hạng thứ $k+1$ dưới dạng $C_{9}^{k}\\cdot x^{m\\left(k\\right)}$ rồi cho số mũ $m\\left(k\\right)=0$.",
+      "hint": "Tìm hệ số / số hạng chứa $x^{m}$",
+      "difficulty": "TB - Khá",
+      "points": 2.0,
+      "stem": "Tìm số hạng không chứa $x$ trong khai triển nhị thức Newton:\n$$\\left(x^{2}+\\frac{1}{x}\\right)^{9}.$$",
+      "solution": "- $T_{k+1}=C_{9}^{k}\\left(x^{2}\\right)^{9-k}\\left(x^{-1}\\right)^{k}=C_{9}^{k}x^{18-3k}$ ($0\\le k\\le 9$). (1,00đ)\n- Số hạng không chứa $x\\Leftrightarrow 18-3k=0\\Leftrightarrow k=6$. (0,50đ)\n- Giá trị số hạng: $C_{9}^{6}=C_{9}^{3}=84$. (0,50đ)",
+      "finalAnswer": "Giá trị số hạng: $C_{9}^{6}=C_{9}^{3}=84$"
+    },
+    {
+      "number": 6,
+      "method": "Hoán vị vòng quanh (cố định 1 phần tử)",
+      "idea": "Để khử sự trùng lặp do phép quay bàn tròn, cố định 1 học sinh làm mốc rồi xếp 5 người còn lại.",
+      "hint": "Xếp quanh bàn tròn, vòng cổ",
+      "difficulty": "Khá",
+      "points": 2.0,
+      "stem": "Có bao nhiêu cách xếp $6$ học sinh ngồi quanh một bàn tròn (hai cách xếp được coi là giống nhau nếu có thể quay bàn tròn để trùng nhau)?",
+      "solution": "- Cố định 1 học sinh tại vị trí bất kỳ (1 cách). (0,50đ)\n- Xếp 5 học sinh còn lại vào 5 vị trí trống: $5!=120$ cách. (1,50đ)",
+      "finalAnswer": "Xếp 5 học sinh còn lại vào 5 vị trí trống: $5!=120$ cách"
+    },
+    {
+      "number": 7,
+      "method": "Bài toán chia kẹo Euler (vách ngăn)",
+      "idea": "Xếp 12 viên kẹo thành hàng ngang, giữa chúng có 11 khoảng trống; đặt 3 vách ngăn để chia thành 4 phần khác rỗng.",
+      "hint": "Chia vật giống nhau cho người khác nhau",
+      "difficulty": "Khá",
+      "points": 2.0,
+      "stem": "Có bao nhiêu cách chia $12$ chiếc kẹo giống nhau cho $4$ em nhỏ sao cho mỗi em nhận được ít nhất $1$ chiếc kẹo?",
+      "solution": "- Số nghiệm nguyên dương của $x_{1}+x_{2}+x_{3}+x_{4}=12$ là $C_{12-1}^{4-1}=C_{11}^{3}$. (1,25đ)\n- Tính $C_{11}^{3}=\\frac{11\\cdot 10\\cdot 9}{6}=165$ cách. (0,75đ)",
+      "finalAnswer": "Tính $C_{11}^{3}=\\frac{11\\cdot 10\\cdot 9}{6}=165$ cách"
+    },
+    {
+      "number": 8,
+      "method": "Kỹ thuật buộc (hoặc chèn khe) để tránh kề nhau",
+      "idea": "Dùng phần bù buộc cặp $\\left(1;2\\right)$ thành 1 khối duy nhất rồi trừ khỏi tổng số hoán vị.",
+      "hint": "Yêu cầu 2 phần tử không đứng cạnh",
+      "difficulty": "Khó",
+      "points": 2.0,
+      "stem": "Từ các chữ số $1,2,3,4,5$, có thể lập được bao nhiêu số tự nhiên gồm $5$ chữ số đôi một khác nhau mà trong đó $1$ và $2$ không đứng cạnh nhau?",
+      "solution": "- Tổng số các số có 5 chữ số khác nhau: $5!=120$. (0,50đ)\n- Buộc 1 và 2 thành 1 khối (có 2! cách đổi chỗ trong khối), xếp cùng 3 số còn lại (4! cách): $2!\\cdot 4!=48$ số. (1,00đ)\n- Số cách thỏa mãn: $120-48=72$ số. (0,50đ)",
+      "finalAnswer": "$120-48=72$ số"
+    },
+    {
+      "number": 9,
+      "method": "Phương trình tổ hợp $C_{n}^{k}$",
+      "idea": "Mỗi ván đấu ứng với duy nhất 1 tổ hợp chập 2 từ $n$ kỳ thủ.",
+      "hint": "Tìm $n$ từ tổng số cặp/tam giác/đường chéo",
+      "difficulty": "Khó",
+      "points": 2.0,
+      "stem": "Trong một giải đấu cờ vua có $n$ kỳ thủ ($n\\ge 2$), hai kỳ thủ bất kỳ đấu với nhau đúng $1$ ván. Biết tổng số ván đấu đã diễn ra là $66$ ván. Tìm $n$.",
+      "solution": "- Ta có $C_{n}^{2}=66\\Leftrightarrow \\frac{n\\left(n-1\\right)}{2}=66\\Leftrightarrow n^{2}-n-132=0$. (1,00đ)\n- Giải phương trình: $\\left(n-12\\right)\\left(n+11\\right)=0$. Vì $n\\ge 2$ nên $n=12$. (1,00đ)",
+      "finalAnswer": "Giải phương trình: $\\left(n-12\\right)\\left(n+11\\right)=0$. Vì $n\\ge 2$ nên $n=12$"
+    },
+    {
+      "number": 10,
+      "method": "Nguyên lí bao hàm - loại trừ (PIE)",
+      "idea": "Trừ số bội của $2,3,5$; cộng lại bội chung đôi một ($6,10,15$); trừ đi bội chung cả ba ($30$).",
+      "hint": "Loại trừ nhiều điều kiện chia hết giao nhau",
+      "difficulty": "VDC",
+      "points": 2.0,
+      "stem": "Có bao nhiêu số nguyên dương từ $1$ đến $1000$ không chia hết cho $2$, cũng không chia hết cho $3$ và cũng không chia hết cho $5$?\n----- HẾT -----",
+      "solution": "- $\\mid A\\mid =⌊1000/2⌋=500$, $\\mid B\\mid =⌊1000/3⌋=333$, $\\mid C\\mid =⌊1000/5⌋=200$. (0,50đ)\n- $\\mid A\\cap B\\mid =166$, $\\mid A\\cap C\\mid =100$, $\\mid B\\cap C\\mid =66$, $\\mid A\\cap B\\cap C\\mid =33$. (0,75đ)\n- $\\mid A\\cup B\\cup C\\mid =500+333+200-\\left(166+100+66\\right)+33=734$. (0,50đ)\n- Số lượng thỏa mãn: $1000-734=266$ số. (0,25đ)",
+      "finalAnswer": "$1000-734=266$ số"
+    }
+  ]
+}

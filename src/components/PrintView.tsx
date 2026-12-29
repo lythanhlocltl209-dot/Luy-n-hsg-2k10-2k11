@@ -15,6 +15,7 @@ interface PrintViewProps {
   exam: ExamPaper;
   watermark: WatermarkConfig;
   initialMode: PrintLayoutMode;
+  canViewAnswers: boolean;
   onClose: () => void;
 }
 
@@ -22,12 +23,16 @@ export const PrintView: React.FC<PrintViewProps> = ({
   exam,
   watermark,
   initialMode,
+  canViewAnswers,
   onClose,
 }) => {
-  const [layoutMode, setLayoutMode] = useState<PrintLayoutMode>(initialMode);
+  const [layoutMode, setLayoutMode] = useState<PrintLayoutMode>(
+    canViewAnswers ? initialMode : 'lined-worksheet'
+  );
   const [showOfficialHeader, setShowOfficialHeader] = useState<boolean>(
     exam.headerMeta.showOfficialHeader
   );
+  const [autoLinesByDifficulty, setAutoLinesByDifficulty] = useState<boolean>(true);
   const [linesPerQuestion, setLinesPerQuestion] = useState<number>(10);
   const [includeRubric, setIncludeRubric] = useState<boolean>(true);
   const [includeHint, setIncludeHint] = useState<boolean>(false);
@@ -42,7 +47,7 @@ export const PrintView: React.FC<PrintViewProps> = ({
   };
 
   return (
-    <div className="min-h-screen bg-[#E9F5F9] print:bg-white relative">
+    <div className="min-h-screen bg-[#E9F5F9] print:bg-white relative text-[#0F172A]">
       {/* Watermark visible both on preview and printed pages */}
       <WatermarkLayer config={watermark} />
 
@@ -60,17 +65,19 @@ export const PrintView: React.FC<PrintViewProps> = ({
             </button>
 
             <div className="flex items-center p-1 rounded-md bg-[#E0F8FA]/80 border border-[#A0E9F8]">
-              <button
-                type="button"
-                onClick={() => setLayoutMode('exam-with-answers')}
-                className={`px-3 py-1.5 rounded text-xs font-semibold transition-colors whitespace-nowrap cursor-pointer ${
-                  layoutMode === 'exam-with-answers'
-                    ? 'bg-[#003D8E] text-white'
-                    : 'text-[#003D8E] hover:bg-white/70'
-                }`}
-              >
-                In Đề + Đáp án
-              </button>
+              {canViewAnswers && (
+                <button
+                  type="button"
+                  onClick={() => setLayoutMode('exam-with-answers')}
+                  className={`px-3 py-1.5 rounded text-xs font-semibold transition-colors whitespace-nowrap cursor-pointer ${
+                    layoutMode === 'exam-with-answers'
+                      ? 'bg-[#003D8E] text-white'
+                      : 'text-[#003D8E] hover:bg-white/70'
+                  }`}
+                >
+                  In Đề + Đáp án
+                </button>
+              )}
               <button
                 type="button"
                 onClick={() => setLayoutMode('lined-worksheet')}
@@ -93,24 +100,41 @@ export const PrintView: React.FC<PrintViewProps> = ({
                 onChange={(e) => setShowOfficialHeader(e.target.checked)}
                 className="accent-[#003D8E]"
               />
-              <span>Khối đầu đề Sở GD&ĐT</span>
+              <span>Khối đầu đề 2 cột</span>
             </label>
 
             {layoutMode === 'lined-worksheet' ? (
-              <label className="inline-flex items-center gap-2">
-                <span>Số dòng kẻ:</span>
-                <select
-                  value={linesPerQuestion}
-                  onChange={(e) => setLinesPerQuestion(Number(e.target.value))}
-                  className="px-2 py-1 rounded border border-[#A0E9F8] bg-white text-[#003D8E] font-semibold"
-                >
-                  <option value={6}>6 dòng</option>
-                  <option value={8}>8 dòng</option>
-                  <option value={10}>10 dòng</option>
-                  <option value={12}>12 dòng</option>
-                  <option value={16}>16 dòng</option>
-                </select>
-              </label>
+              <div className="flex flex-wrap items-center gap-3">
+                <label className="inline-flex items-center gap-1.5 cursor-pointer select-none">
+                  <input
+                    type="checkbox"
+                    checked={autoLinesByDifficulty}
+                    onChange={(e) => setAutoLinesByDifficulty(e.target.checked)}
+                    className="accent-[#003D8E]"
+                  />
+                  <span className="font-medium text-[#003D8E]">
+                    Tự động số dòng theo độ khó (8 / 14)
+                  </span>
+                </label>
+
+                {!autoLinesByDifficulty && (
+                  <label className="inline-flex items-center gap-1.5">
+                    <span>Cố định:</span>
+                    <select
+                      value={linesPerQuestion}
+                      onChange={(e) => setLinesPerQuestion(Number(e.target.value))}
+                      className="px-2 py-1 rounded border border-[#A0E9F8] bg-white text-[#003D8E] font-semibold"
+                    >
+                      <option value={6}>6 dòng</option>
+                      <option value={8}>8 dòng</option>
+                      <option value={10}>10 dòng</option>
+                      <option value={12}>12 dòng</option>
+                      <option value={14}>14 dòng</option>
+                      <option value={16}>16 dòng</option>
+                    </select>
+                  </label>
+                )}
+              </div>
             ) : (
               <>
                 <label className="inline-flex items-center gap-1.5 cursor-pointer select-none">
@@ -210,25 +234,57 @@ export const PrintView: React.FC<PrintViewProps> = ({
                 </div>
               )}
 
-              {layoutMode === 'lined-worksheet' ? (
-                <div className="mt-3">
-                  <p className="font-serif font-bold text-[14px] text-[#003D8E] mb-1">
-                    Lời giải:
-                  </p>
-                  <div className="w-full">
-                    {Array.from({ length: linesPerQuestion }).map((_, i) => (
-                      <div key={i} className="ltl-ruled-line" />
-                    ))}
+              {layoutMode === 'lined-worksheet' ? (() => {
+                const count = autoLinesByDifficulty
+                  ? q.difficulty === 'Vận dụng cao / Phân loại HSG'
+                    ? 14
+                    : 8
+                  : linesPerQuestion;
+                return (
+                  <div className="mt-3">
+                    <div className="flex items-center justify-between mb-1">
+                      <p className="font-serif font-bold text-[14px] text-[#003D8E]">
+                        Lời giải:
+                      </p>
+                      <span className="no-print text-[11px] font-sans text-[#334155]/70">
+                        {count} dòng
+                      </span>
+                    </div>
+                    <div className="w-full">
+                      {Array.from({ length: count }).map((_, i) => (
+                        <div key={i} className="ltl-ruled-line" />
+                      ))}
+                    </div>
                   </div>
-                </div>
-              ) : (
+                );
+              })() : (
                 <div className="mt-3 ltl-card-tint rounded-md p-3.5 space-y-2.5">
                   {includeHint && (
-                    <div className="text-[13.5px] leading-relaxed font-serif">
-                      <span className="font-bold text-[#0079BC]">
-                        Gợi ý:{' '}
-                      </span>
-                      <MathText text={q.hint} />
+                    <div className="text-[13.5px] leading-relaxed font-serif space-y-1">
+                      {q.method && (
+                        <div>
+                          <span className="font-bold text-[#003D8E]">
+                            Phương pháp:{' '}
+                          </span>
+                          <MathText text={q.method} />
+                        </div>
+                      )}
+                      {q.idea && (
+                        <div>
+                          <span className="font-bold text-[#0079BC]">
+                            Ý tưởng:{' '}
+                          </span>
+                          <MathText text={q.idea} />
+                        </div>
+                      )}
+                      {(!q.idea || !q.hint.includes(q.idea)) && (
+                        <div>
+                          <span className="font-bold text-[#0079BC]">
+                            Gợi ý:{' '}
+                          </span>
+                          <MathText text={q.hint} />
+                        </div>
+                      )}
                     </div>
                   )}
 
@@ -250,6 +306,20 @@ export const PrintView: React.FC<PrintViewProps> = ({
                         <MathText text={step} />
                       </div>
                     ))}
+                    {q.solutionImages && q.solutionImages.length > 0 && (
+                      <div className="pt-2 space-y-2">
+                        {q.solutionImages.map((src, imgIdx) => (
+                          <div key={imgIdx} className="flex justify-center">
+                            <img
+                              src={src}
+                              alt={`Hình lời giải Câu ${q.number} (${imgIdx + 1})`}
+                              referrerPolicy="no-referrer"
+                              className="max-w-full max-h-[380px] object-contain bg-white border border-[#A0E9F8]/70 rounded p-1"
+                            />
+                          </div>
+                        ))}
+                      </div>
+                    )}
                   </div>
 
                   {includeRubric && q.rubric.length > 0 && (

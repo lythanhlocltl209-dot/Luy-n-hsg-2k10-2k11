@@ -1,0 +1,112 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===== Helper Functions =====
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function userPath(uid) {
+      return /databases/$(database)/documents/users/$(uid);
+    }
+
+    function hasUserDoc() {
+      return isSignedIn() && exists(userPath(request.auth.uid));
+    }
+
+    function userDoc() {
+      return get(userPath(request.auth.uid)).data;
+    }
+
+    function isActive() {
+      return hasUserDoc() && userDoc().status == 'active';
+    }
+
+    function isAdmin() {
+      return isActive() && userDoc().role == 'admin';
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function examPath(examId) {
+      return /databases/$(database)/documents/exams/$(examId);
+    }
+
+    function submissionPath(examId, uid) {
+      return /databases/$(database)/documents/submissions/$(examId + '_' + uid);
+    }
+
+    function canReadExamSolutions(examId) {
+      return isActive() && exists(examPath(examId)) && (
+        isAdmin() ||
+        get(examPath(examId)).data.mode != 'mock' ||
+        get(examPath(examId)).data.answersUnlocked == true ||
+        (
+          get(examPath(examId)).data.autoUnlockAfterClose == true &&
+          get(examPath(examId)).data.endTimeTs != null &&
+          request.time > get(examPath(examId)).data.endTimeTs
+        ) ||
+        (
+          exists(submissionPath(examId, request.auth.uid)) &&
+          get(submissionPath(examId, request.auth.uid)).data.submitted == true
+        )
+      );
+    }
+
+    // ===== users/{uid} =====
+    // Owner can always read their own profile so locked accounts receive immediate
+    // real-time status updates and are signed out cleanly.
+    match /users/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+
+      // Only admin can create/update/delete users or change role/status.
+      allow create: if isAdmin() &&
+        request.resource.data.keys().hasAll(['username', 'fullName', 'role', 'status', 'createdAt']) &&
+        request.resource.data.role in ['admin', 'student'] &&
+        request.resource.data.status in ['active', 'locked'];
+
+      allow update: if isAdmin() &&
+        request.resource.data.role in ['admin', 'student'] &&
+        request.resource.data.status in ['active', 'locked'];
+
+      allow delete: if isAdmin();
+    }
+
+    // ===== exams/{examId} (Public problem statements ONLY — NO solutions/answers) =====
+    match /exams/{examId} {
+      allow read: if isActive();
+      allow create, update, delete: if isAdmin();
+    }
+
+    // ===== exam_solutions/{examId} (Private answers, hints, solutions, rubric, pitfalls) =====
+    match /exam_solutions/{examId} {
+      allow read: if canReadExamSolutions(examId);
+      allow create, update, delete: if isAdmin();
+    }
+
+    // ===== submissions/{examId}_{uid} =====
+    match /submissions/{subId} {
+      allow read: if isAdmin() || (
+        isActive() && resource.data.uid == request.auth.uid
+      );
+
+      allow create: if isActive() &&
+        request.resource.data.uid == request.auth.uid &&
+        request.resource.data.examId is string &&
+        subId == (request.resource.data.examId + '_' + request.auth.uid);
+
+      allow update: if isAdmin() || (
+        isActive() &&
+        resource.data.uid == request.auth.uid &&
+        request.resource.data.uid == request.auth.uid &&
+        request.resource.data.examId == resource.data.examId &&
+        subId == (resource.data.examId + '_' + request.auth.uid)
+      );
+
+      allow delete: if isAdmin();
+    }
+  }
+}

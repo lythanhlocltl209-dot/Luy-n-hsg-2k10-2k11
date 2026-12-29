@@ -1,0 +1,121 @@
+{
+  "topicNumber": 8,
+  "title": "Chuyên đề 08: Hình học phẳng",
+  "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
+  "tag": "LTL",
+  "type": "essay",
+  "totalPoints": 20.0,
+  "questionCount": 10,
+  "questions": [
+    {
+      "number": 1,
+      "method": "Định lí Cosin & công thức diện tích",
+      "idea": "Dùng trực tiếp $a^{2}=b^{2}+c^{2}-2bc\\cosA$ và $S=\\frac{1}{2}bc\\sinA$.",
+      "hint": "Tam giác biết 2 cạnh và góc xen giữa",
+      "difficulty": "Dễ",
+      "points": 2.0,
+      "stem": "Cho tam giác $ABC$ có $AB=5$, $AC=8$ và $\\widehat{A}=60^\\circ$. Tính độ dài cạnh $BC$ và diện tích tam giác $ABC$.",
+      "solution": "- $BC^{2}=5^{2}+8^{2}-2\\cdot 5\\cdot 8\\cdot \\cos 60^\\circ=25+64-40=49\\Rightarrow BC=7$. (1,00đ)\n- $S=\\frac{1}{2}\\cdot 5\\cdot 8\\cdot \\sin 60^\\circ=10\\sqrt{3}$. (1,00đ)",
+      "finalAnswer": "$S=\\frac{1}{2}\\cdot 5\\cdot 8\\cdot \\sin 60^\\circ=10\\sqrt{3}$"
+    },
+    {
+      "number": 2,
+      "method": "Tích vô hướng & tính độ dài vectơ bằng bình phương",
+      "idea": "Dùng $\\mid \\vec{a}+\\vec{b}\\mid^{2}=\\mid \\vec{a}\\mid^{2}+\\mid \\vec{b}\\mid^{2}+2\\vec{a}\\cdot \\vec{b}$.",
+      "hint": "Tính góc hoặc độ dài $\\mid \\vec{a}+\\vec{b}\\mid$",
+      "difficulty": "Dễ - TB",
+      "points": 2.0,
+      "stem": "Cho hai vectơ $\\vec{a},\\vec{b}$ thỏa mãn $\\mid \\vec{a}\\mid =3$, $\\mid \\vec{b}\\mid =4$ và góc $\\left(\\vec{a},\\vec{b}\\right)=120^\\circ$. Tính $\\vec{a}\\cdot \\vec{b}$ và $\\mid \\vec{a}+\\vec{b}\\mid$.",
+      "solution": "- $\\vec{a}\\cdot \\vec{b}=3\\cdot 4\\cdot \\cos 120^\\circ=-6$. (1,00đ)\n- $\\mid \\vec{a}+\\vec{b}\\mid^{2}=9+16+2\\left(-6\\right)=13\\Rightarrow \\mid \\vec{a}+\\vec{b}\\mid =\\sqrt{13}$. (1,00đ)",
+      "finalAnswer": "$\\mid \\vec{a}+\\vec{b}\\mid^{2}=9+16+2\\left(-6\\right)=13\\Rightarrow \\mid \\vec{a}+\\vec{b}\\mid =\\sqrt{13}$"
+    },
+    {
+      "number": 3,
+      "method": "Tứ giác nội tiếp (tổng hai góc đối bằng $180^\\circ$)",
+      "idea": "Chỉ ra hai góc vuông tại chân đường cao $D$ và $F$.",
+      "hint": "Tổng hai góc đối bằng $180^\\circ$",
+      "difficulty": "TB",
+      "points": 2.0,
+      "stem": "Cho tam giác $ABC$ có trực tâm $H$, ba đường cao $AD,BE,CF$. Chứng minh rằng tứ giác $BDHF$ nội tiếp.",
+      "solution": "- Vì $AD\\perp BC$ và $CF\\perp AB$ nên $\\widehat{BDH}=90^\\circ$ và $\\widehat{BFH}=90^\\circ$. (1,00đ)\n- $\\widehat{BDH}+\\widehat{BFH}=180^\\circ\\Rightarrow$ tứ giác $BDHF$ nội tiếp đường tròn đường kính $BH$. (1,00đ)",
+      "finalAnswer": "$\\widehat{BDH}+\\widehat{BFH}=180^\\circ\\Rightarrow$ tứ giác $BDHF$ nội tiếp đường tròn đường kính $BH$"
+    },
+    {
+      "number": 4,
+      "method": "Phương trình đường thẳng vuông góc trong $Oxy$",
+      "idea": "Đường thẳng vuông góc với $3x-y+5=0$ có dạng $x+3y+c=0$.",
+      "hint": "Đổi VTPT $\\left(a;b\\right)\\to \\left(-b;a\\right)$",
+      "difficulty": "TB",
+      "points": 2.0,
+      "stem": "Trong mặt phẳng tọa độ $Oxy$, viết phương trình đường thẳng đi qua điểm $A\\left(1;2\\right)$ và vuông góc với đường thẳng $d:3x-y+5=0$.",
+      "solution": "- VTPT của $d$ là $\\left(3;-1\\right)$, nên VTPT của $\\Delta \\perp d$ là $\\left(1;3\\right)$. (1,00đ)\n- Đi qua $A\\left(1;2\\right)$: $1\\left(x-1\\right)+3\\left(y-2\\right)=0\\Leftrightarrow x+3y-7=0$. (1,00đ)",
+      "finalAnswer": "Đi qua $A\\left(1;2\\right)$: $1\\left(x-1\\right)+3\\left(y-2\\right)=0\\Leftrightarrow x+3y-7=0$"
+    },
+    {
+      "number": 5,
+      "method": "Phương trình đường tròn biết đường kính",
+      "idea": "Tâm $I$ là trung điểm $AB$, bán kính $R=IA=\\frac{1}{2}AB$.",
+      "hint": "Tâm trung điểm, $R=AB/2$",
+      "difficulty": "TB - Khá",
+      "points": 2.0,
+      "stem": "Trong mặt phẳng tọa độ $Oxy$, tìm phương trình đường tròn có đường kính $AB$ với $A\\left(1;-2\\right)$ và $B\\left(5;4\\right)$.",
+      "solution": "- Tâm $I\\left(3;1\\right)$; $R=\\sqrt{\\left(3-1\\right)^{2}+\\left(1+2\\right)^{2}}=\\sqrt{13}$. (1,00đ)\n- Phương trình: $\\left(x-3\\right)^{2}+\\left(y-1\\right)^{2}=13$. (1,00đ)",
+      "finalAnswer": "Phương trình: $\\left(x-3\\right)^{2}+\\left(y-1\\right)^{2}=13$"
+    },
+    {
+      "number": 6,
+      "method": "Tam giác đồng dạng & phương tích điểm - đường tròn",
+      "idea": "Chứng minh $\\triangle MAB∽\\triangle MCA$ (góc chung $M$ và góc tạo bởi tiếp tuyến bằng góc nội tiếp).",
+      "hint": "Chứng minh $MA^{2}=MB\\cdot MC$",
+      "difficulty": "Khá",
+      "points": 2.0,
+      "stem": "Cho đường tròn $\\left(O;R\\right)$ và điểm $M$ nằm ngoài $\\left(O\\right)$. Kẻ tiếp tuyến $MA$ và cát tuyến $MBC$ với $\\left(O\\right)$. Chứng minh rằng $MA^{2}=MB\\cdot MC$.",
+      "solution": "- Ta có $\\widehat{MAB}=\\widehat{MCA}$ (cùng chắn cung $AB$) và $\\widehat{M}$ chung. (1,00đ)\n- Suy ra $\\triangle MAB∽\\triangle MCA\\Rightarrow \\frac{MA}{MC}=\\frac{MB}{MA}\\Leftrightarrow MA^{2}=MB\\cdot MC$. (1,00đ)",
+      "finalAnswer": "Suy ra $\\triangle MAB∽\\triangle MCA\\Rightarrow \\frac{MA}{MC}=\\frac{MB}{MA}\\Leftrightarrow MA^{2}=MB\\cdot MC$"
+    },
+    {
+      "number": 7,
+      "method": "Hệ thức vectơ trực tâm $\\overrightarrow{OH}=\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC}$",
+      "idea": "Kẻ đường kính $AD$, chứng minh $BHCD$ là hình bình hành để có $\\overrightarrow{HA}+\\overrightarrow{HB}+\\overrightarrow{HC}=2\\overrightarrow{HO}$.",
+      "hint": "Chứng minh $O,G,H$ thẳng hàng",
+      "difficulty": "Khá",
+      "points": 2.0,
+      "stem": "Cho tam giác $ABC$ nội tiếp đường tròn $\\left(O\\right)$, có trực tâm $H$ và $G$ là trọng tâm. Chứng minh rằng ba điểm $O,G,H$ thẳng hàng và $\\overrightarrow{OH}=3\\overrightarrow{OG}$ (đường thẳng Euler).",
+      "solution": "- Gọi $K$ là điểm sao cho $\\overrightarrow{OK}=\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC}$. (0,50đ)\n- Khi đó $\\overrightarrow{AK}=\\overrightarrow{OB}+\\overrightarrow{OC}=2\\overrightarrow{OM}\\perp BC$ ($M$ trung điểm $BC$). Tương tự $\\overrightarrow{BK}\\perp CA$, nên $K\\equiv H$. (1,00đ)\n- Mà $\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC}=3\\overrightarrow{OG}\\Rightarrow \\overrightarrow{OH}=3\\overrightarrow{OG}$ ($O,G,H$ thẳng hàng). (0,50đ)",
+      "finalAnswer": "Mà $\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC}=3\\overrightarrow{OG}\\Rightarrow \\overrightarrow{OH}=3\\overrightarrow{OG}$ ($O,G,H$ thẳng hàng)"
+    },
+    {
+      "number": 8,
+      "method": "Đường kính đường tròn ngoại tiếp chứng minh định lí Sin",
+      "idea": "Vẽ đường kính $BD$ để tạo tam giác vuông $BCD$ có góc $\\widehat{D}=\\widehat{A}$ (hoặc bù).",
+      "hint": "Liên hệ cạnh - góc - bán kính $R$",
+      "difficulty": "Khó",
+      "points": 2.0,
+      "stem": "Cho tam giác $ABC$ có $BC=a,CA=b,AB=c$. Chứng minh định lí Sin: $\\frac{a}{\\sinA}=\\frac{b}{\\sinB}=\\frac{c}{\\sinC}=2R$ (với $R$ là bán kính đường tròn ngoại tiếp).",
+      "solution": "- Vẽ đường kính $BD=2R$. Khi $A$ nhọn: $\\widehat{D}=\\widehat{A}$, $\\triangle BCD$ vuông tại $C$. (1,00đ)\n- Do đó $\\sinA=\\sinD=\\frac{BC}{BD}=\\frac{a}{2R}\\Rightarrow \\frac{a}{\\sinA}=2R$. Chứng minh tương tự cho $b,c$. (1,00đ)",
+      "finalAnswer": "Do đó $\\sinA=\\sinD=\\frac{BC}{BD}=\\frac{a}{2R}\\Rightarrow \\frac{a}{\\sinA}=2R$. Chứng minh tương tự cho $b,c$"
+    },
+    {
+      "number": 9,
+      "method": "Trục đẳng phương của hai đường tròn",
+      "idea": "Dùng $AB$ làm cát tuyến chung đi qua $M$ cho cả hai đường tròn $\\left(O_{1}\\right)$ và $\\left(O_{2}\\right)$.",
+      "hint": "Điểm trên dây chung $AB$",
+      "difficulty": "Khó",
+      "points": 2.0,
+      "stem": "Cho hai đường tròn $\\left(O_{1}\\right)$ và $\\left(O_{2}\\right)$ cắt nhau tại $A$ và $B$. Một điểm $M$ nằm trên đường thẳng $AB$ (bên ngoài đoạn $AB$). Chứng minh rằng $M$ có cùng phương tích đối với $\\left(O_{1}\\right)$ và $\\left(O_{2}\\right)$, từ đó hai tiếp tuyến kẻ từ $M$ đến hai đường tròn có độ dài bằng nhau.",
+      "solution": "- Kẻ tiếp tuyến $MT_{1}$ tới $\\left(O_{1}\\right)$ và $MT_{2}$ tới $\\left(O_{2}\\right)$. (0,50đ)\n- Ta có $MT_{1}^{2}=\\overline{MA}\\cdot \\overline{MB}=P_{M/\\left(O_{1}\\right)}$ và $MT_{2}^{2}=\\overline{MA}\\cdot \\overline{MB}=P_{M/\\left(O_{2}\\right)}$. (1,00đ)\n- Suy ra $MT_{1}^{2}=MT_{2}^{2}\\Rightarrow MT_{1}=MT_{2}$. (0,50đ)",
+      "finalAnswer": "Suy ra $MT_{1}^{2}=MT_{2}^{2}\\Rightarrow MT_{1}=MT_{2}$"
+    },
+    {
+      "number": 10,
+      "method": "Phép đối xứng qua cạnh & góc nội tiếp cùng chắn cung",
+      "idea": "Chứng minh $\\widehat{BA_{1C}}+\\widehat{BAC}=180^\\circ$ để tứ giác $ABA_{1C}$ nội tiếp đường tròn $\\left(O\\right)$.",
+      "hint": "Chứng minh điểm đối xứng trực tâm thuộc $\\left(O\\right)$",
+      "difficulty": "VDC",
+      "points": 2.0,
+      "stem": "Cho tam giác nhọn $ABC$ nội tiếp đường tròn $\\left(O;R\\right)$ có trực tâm $H$. Gọi $A_{1}$ là điểm đối xứng của $H$ qua cạnh $BC$. Chứng minh rằng $A_{1}$ nằm trên đường tròn $\\left(O\\right)$.\n----- HẾT -----",
+      "solution": "- Do $A_{1}$ đối xứng $H$ qua $BC$, ta có $\\widehat{BA_{1C}}=\\widehat{BHC}$. (0,75đ)\n- Trong tứ giác nội tiếp $BDHF$ (hoặc tổng góc $\\triangle BHC$): $\\widehat{BHC}=180^\\circ-\\widehat{A}$. (0,75đ)\n- Vậy $\\widehat{BA_{1C}}+\\widehat{BAC}=180^\\circ$, nên $A_{1}$ thuộc đường tròn ngoại tiếp $\\left(O\\right)$ của $\\triangle ABC$. (0,50đ)",
+      "finalAnswer": "$\\widehat{BA_{1C}}+\\widehat{BAC}=180^\\circ$, nên $A_{1}$ thuộc đường tròn ngoại tiếp $\\left(O\\right)$ của $\\triangle ABC$"
+    }
+  ]
+}

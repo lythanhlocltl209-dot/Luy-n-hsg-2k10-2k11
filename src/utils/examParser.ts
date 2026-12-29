@@ -1,4 +1,11 @@
-import { DifficultyTier, ExamPaper, QuestionItem, RubricItem, UserAccount } from '../types';
+import {
+  ContentCategory,
+  DifficultyTier,
+  ExamPaper,
+  QuestionItem,
+  RubricItem,
+  UserAccount,
+} from '../types';
 
 function mapDifficulty(raw: unknown): DifficultyTier {
   const s = String(raw ?? '').toLowerCase();
@@ -6,6 +13,7 @@ function mapDifficulty(raw: unknown): DifficultyTier {
     s.includes('cao') ||
     s.includes('phân loại') ||
     s.includes('khó') ||
+    s.includes('vdc') ||
     s.includes('hard')
   ) {
     return 'Vận dụng cao / Phân loại HSG';
@@ -13,22 +21,66 @@ function mapDifficulty(raw: unknown): DifficultyTier {
   return 'Lấy điểm chắc chắn';
 }
 
-function parseRubricFromSolution(solution: string, totalPoints: number): RubricItem[] {
+function extractPrimaryTopic(title: string, explicitTopic?: unknown): string {
+  if (typeof explicitTopic === 'string' && explicitTopic.trim()) {
+    return explicitTopic.trim();
+  }
+  const parts = title.split(':');
+  if (parts.length > 1) {
+    return parts.slice(1).join(':').trim();
+  }
+  return title.trim();
+}
+
+export function parseRubricFromSolution(
+  solution: string,
+  totalPoints: number
+): RubricItem[] {
   const lines = solution
     .split('\n')
     .map((l) => l.trim())
     .filter(Boolean);
   const extracted: RubricItem[] = [];
-  const scoreRegex = /\((\d+(?:[.,]\d+)?)\s*điểm\)\s*\.?\s*$/i;
+  const scoreRegex = /\((\d+(?:[.,]\d+)?)\s*(?:điểm|đ)\)\s*[:.]?\s*$/i;
+  const partHeadingRegex = /^[a-d]\)\s+/i;
 
-  for (const line of lines) {
-    const match = line.match(scoreRegex);
-    if (match) {
-      const pts = parseFloat(match[1].replace(',', '.'));
-      const criterion = line.replace(scoreRegex, '').trim().replace(/^-\s*/, '');
-      if (!isNaN(pts) && pts > 0 && criterion) {
-        extracted.push({ criterion, points: pts });
+  // First pass: mark parent heading lines like "a) Phương án ... (0,75 điểm):"
+  // that are followed by scored sub-items before the next part heading.
+  const isPartHeading = lines.map((line) => partHeadingRegex.test(line));
+  const hasScoredChildren = new Array<boolean>(lines.length).fill(false);
+
+  for (let i = 0; i < lines.length; i++) {
+    if (!isPartHeading[i]) continue;
+    for (let j = i + 1; j < lines.length; j++) {
+      if (isPartHeading[j]) break;
+      if (scoreRegex.test(lines[j])) {
+        hasScoredChildren[i] = true;
+        break;
       }
+    }
+  }
+
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    const match = line.match(scoreRegex);
+    if (!match) continue;
+
+    // Skip section heading line if it has scored child criteria OR ends with ":"
+    const endsWithColon = /:\s*$/.test(line);
+    if (isPartHeading[i] && (hasScoredChildren[i] || endsWithColon)) {
+      continue;
+    }
+
+    const pts = parseFloat(match[1].replace(',', '.'));
+    const criterion = line
+      .replace(scoreRegex, '')
+      .trim()
+      .replace(/^[-•+]\s*/, '')
+      .replace(/[:.]\s*$/, '')
+      .trim();
+
+    if (!isNaN(pts) && pts > 0 && criterion) {
+      extracted.push({ criterion, points: pts });
     }
   }
 
@@ -38,7 +90,8 @@ function parseRubricFromSolution(solution: string, totalPoints: number): RubricI
 
   return [
     {
-      criterion: 'Trình bày chính xác lập luận, biến đổi và kết luận đúng yêu cầu bài toán.',
+      criterion:
+        'Trình bày chính xác lập luận, biến đổi và kết luận đúng yêu cầu bài toán.',
       points: totalPoints,
     },
   ];
@@ -54,7 +107,10 @@ export interface ParseError {
   errors: string[];
 }
 
-export function validateAndNormalizeExamJson(rawText: string): ParseResult<ExamPaper> | ParseError {
+export function validateAndNormalizeExamJson(
+  rawText: string,
+  targetCategory: ContentCategory = 'exam'
+): ParseResult<ExamPaper> | ParseError {
   let parsed: any;
   try {
     parsed = JSON.parse(rawText);
@@ -77,12 +133,19 @@ export function validateAndNormalizeExamJson(rawText: string): ParseResult<ExamP
   const errors: string[] = [];
 
   if (!parsed.title || typeof parsed.title !== 'string' || !parsed.title.trim()) {
-    errors.push('Thiếu trường bắt buộc "title" (tên đề thi).');
+    errors.push(
+      targetCategory === 'practice'
+        ? 'Thiếu trường bắt buộc "title" (tên bộ luyện tập).'
+        : 'Thiếu trường bắt buộc "title" (tên đề thi).'
+    );
   }
 
   if (!Array.isArray(parsed.questions) || parsed.questions.length === 0) {
     errors.push('Thiếu trường "questions" hoặc danh sách câu hỏi đang rỗng.');
   }
+
+  const titleStr = typeof parsed.title === 'string' ? parsed.title.trim() : '';
+  const primaryTopic = extractPrimaryTopic(titleStr, parsed.primaryTopic ?? parsed.topic);
 
   const durationMinutes =
     typeof parsed.durationMinutes === 'number' && parsed.durationMinutes > 0
@@ -102,17 +165,24 @@ export function validateAndNormalizeExamJson(rawText: string): ParseResult<ExamP
       const points =
         typeof q.points === 'number' && q.points > 0
           ? q.points
+          : targetCategory === 'practice'
+          ? 2.0
           : NaN;
       if (isNaN(points)) {
         errors.push(`${label}: Thiếu hoặc sai định dạng trường "points" (phải là số dương).`);
       }
 
-      const topic = typeof q.topic === 'string' && q.topic.trim() ? q.topic.trim() : '';
+      const topic =
+        typeof q.topic === 'string' && q.topic.trim()
+          ? q.topic.trim()
+          : targetCategory === 'practice'
+          ? primaryTopic || 'Chuyên đề tổng hợp'
+          : '';
       if (!topic) {
         errors.push(`${label}: Thiếu trường bắt buộc "topic" (chuyên đề).`);
       }
 
-      // Support both "content" (standard) and "stem" (de-11 format)
+      // Support both "content" (standard) and "stem" (de-11 / practice format)
       const content =
         typeof q.content === 'string' && q.content.trim()
           ? q.content.trim()
@@ -130,7 +200,7 @@ export function validateAndNormalizeExamJson(rawText: string): ParseResult<ExamP
       } else if (typeof q.solution === 'string' && q.solution.trim()) {
         solutionSteps = q.solution
           .split('\n')
-          .map((s: string) => s.trim())
+          .map((s: string) => s.replace(/^[-•]\s*/, '').trim())
           .filter(Boolean);
       } else {
         errors.push(`${label}: Thiếu trường lời giải ("solutionSteps" hoặc "solution").`);
@@ -141,12 +211,20 @@ export function validateAndNormalizeExamJson(rawText: string): ParseResult<ExamP
           ? q.finalAnswer.trim()
           : 'Xem lời giải chi tiết.';
 
-      const hint =
-        typeof q.hint === 'string' && q.hint.trim()
-          ? q.hint.trim()
-          : typeof q.skill === 'string' && q.skill.trim()
-          ? `Kỹ năng trọng tâm: ${q.skill.trim()}.`
-          : 'Đọc kỹ giả thiết, xác định điều kiện xác định (nếu có) và chọn phương pháp biến đổi phù hợp.';
+      const method = typeof q.method === 'string' && q.method.trim() ? q.method.trim() : undefined;
+      const idea = typeof q.idea === 'string' && q.idea.trim() ? q.idea.trim() : undefined;
+
+      let hint = '';
+      if (typeof q.hint === 'string' && q.hint.trim()) {
+        hint = q.hint.trim();
+      } else if (idea) {
+        hint = idea;
+      } else if (typeof q.skill === 'string' && q.skill.trim()) {
+        hint = `Kỹ năng trọng tâm: ${q.skill.trim()}.`;
+      } else {
+        hint =
+          'Đọc kỹ giả thiết, xác định điều kiện xác định (nếu có) và chọn phương pháp biến đổi phù hợp.';
+      }
 
       let rubric: RubricItem[] = [];
       if (Array.isArray(q.rubric) && q.rubric.length > 0) {
@@ -177,14 +255,34 @@ export function validateAndNormalizeExamJson(rawText: string): ParseResult<ExamP
           ? q.extensionOrPitfall.trim()
           : 'Kiểm tra kỹ điều kiện xác định, các trường hợp suy biến và đối chiếu kết luận cuối cùng.';
 
+      const rawDifficulty =
+        typeof q.difficulty === 'string' && q.difficulty.trim()
+          ? q.difficulty.trim()
+          : undefined;
+
+      const solutionImages: string[] | undefined = Array.isArray(q.solutionImages)
+        ? q.solutionImages
+            .filter(
+              (src: unknown): src is string =>
+                typeof src === 'string' &&
+                (src.startsWith('data:image/') ||
+                  src.startsWith('https://') ||
+                  src.startsWith('http://'))
+            )
+        : undefined;
+
       questions.push({
         number: num,
-        topic: topic || 'Toán tổng hợp',
+        topic: topic || primaryTopic || 'Toán tổng hợp',
         skill: typeof q.skill === 'string' ? q.skill.trim() : undefined,
+        method,
+        idea,
         difficulty: mapDifficulty(q.difficulty),
+        rawDifficulty,
         points: isNaN(points) ? 2.0 : points,
         content,
         imageUrl: typeof q.imageUrl === 'string' && q.imageUrl.trim() ? q.imageUrl.trim() : undefined,
+        solutionImages: solutionImages && solutionImages.length > 0 ? solutionImages : undefined,
         hint,
         finalAnswer,
         solutionSteps,
@@ -204,20 +302,34 @@ export function validateAndNormalizeExamJson(rawText: string): ParseResult<ExamP
   );
   const examNumber =
     typeof parsed.examNumber === 'number' ? parsed.examNumber : undefined;
-  const codeNum = examNumber ? String(examNumber).padStart(2, '0') : 'XX';
+  const topicNumber =
+    typeof parsed.topicNumber === 'number' ? parsed.topicNumber : undefined;
+  const codeNum =
+    targetCategory === 'practice'
+      ? topicNumber
+        ? String(topicNumber).padStart(2, '0')
+        : 'XX'
+      : examNumber
+      ? String(examNumber).padStart(2, '0')
+      : 'XX';
 
   const hm = parsed.headerMeta && typeof parsed.headerMeta === 'object' ? parsed.headerMeta : {};
 
-  const exam: ExamPaper = {
+  const paper: ExamPaper = {
     id:
       typeof parsed.id === 'string' && parsed.id.trim()
         ? parsed.id.trim()
-        : `exam-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+        : `${targetCategory}-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+    category: targetCategory,
     examNumber,
-    title: parsed.title.trim(),
+    topicNumber,
+    primaryTopic: targetCategory === 'practice' ? primaryTopic : undefined,
+    title: titleStr,
     subtitle:
       typeof parsed.subtitle === 'string' && parsed.subtitle.trim()
         ? parsed.subtitle.trim()
+        : targetCategory === 'practice'
+        ? `Luyện tập chuyên đề HSG Toán THPT · ${questions.length} câu tự luận · Thang điểm ${computedTotal.toFixed(1).replace('.', ',')}`
         : `Kỳ thi chọn HSG cấp THPT · Môn Toán · ${questions.length} câu tự luận · ${durationMinutes} phút`,
     durationMinutes,
     totalPoints:
@@ -226,25 +338,67 @@ export function validateAndNormalizeExamJson(rawText: string): ParseResult<ExamP
         : computedTotal,
     mode: parsed.mode === 'mock' ? 'mock' : 'practice',
     answersUnlocked: Boolean(parsed.answersUnlocked),
+    autoUnlockAfterClose: Boolean(parsed.autoUnlockAfterClose),
+    startTime:
+      typeof parsed.startTime === 'string' && !Number.isNaN(Date.parse(parsed.startTime))
+        ? new Date(parsed.startTime).toISOString()
+        : undefined,
+    endTime:
+      typeof parsed.endTime === 'string' && !Number.isNaN(Date.parse(parsed.endTime))
+        ? new Date(parsed.endTime).toISOString()
+        : undefined,
     createdAt: new Date().toISOString().slice(0, 10),
+    questionCount: questions.length,
+    isLoaded: true,
+    solutionsLoaded: true,
     headerMeta: {
       showOfficialHeader: hm.showOfficialHeader !== false,
-      departmentLine1: String(hm.departmentLine1 ?? 'SỞ GIÁO DỤC VÀ ĐÀO TẠO'),
-      departmentLine2: String(hm.departmentLine2 ?? 'AN GIANG'),
-      examCodeLabel: String(hm.examCodeLabel ?? `ĐỀ MINH HỌA SỐ ${codeNum}`),
-      pageCountLabel: String(hm.pageCountLabel ?? '(Đề thi gồm 03 trang)'),
-      contestTitle: String(hm.contestTitle ?? 'KỲ THI CHỌN HỌC SINH GIỎI CẤP THPT'),
-      examDate: String(hm.examDate ?? 'Khóa ngày .../.../2026'),
+      departmentLine1: String(
+        hm.departmentLine1 ??
+          (targetCategory === 'practice'
+            ? 'TRƯỜNG TRUNG HỌC PHỔ THÔNG'
+            : 'SỞ GIÁO DỤC VÀ ĐÀO TẠO')
+      ),
+      departmentLine2: String(
+        hm.departmentLine2 ??
+          (targetCategory === 'practice' ? 'NGUYỄN TRUNG TRỰC 1' : 'AN GIANG')
+      ),
+      examCodeLabel: String(
+        hm.examCodeLabel ??
+          (targetCategory === 'practice'
+            ? `CHUYÊN ĐỀ ${codeNum}`
+            : `ĐỀ MINH HỌA SỐ ${codeNum}`)
+      ),
+      pageCountLabel: String(
+        hm.pageCountLabel ??
+          (targetCategory === 'practice'
+            ? `(Bộ đề gồm ${questions.length} câu tự luận)`
+            : '(Đề thi gồm 03 trang)')
+      ),
+      contestTitle: String(
+        hm.contestTitle ??
+          (targetCategory === 'practice'
+            ? 'LUYỆN TẬP CHUYÊN ĐỀ HSG THPT'
+            : 'KỲ THI CHỌN HỌC SINH GIỎI CẤP THPT')
+      ),
+      examDate: String(
+        hm.examDate ??
+          (targetCategory === 'practice'
+            ? primaryTopic
+            : 'Khóa ngày .../.../2026')
+      ),
       subjectLine: String(hm.subjectLine ?? 'Môn : TOÁN'),
       durationLine: String(
         hm.durationLine ??
-          `Thời gian làm bài ${durationMinutes} phút, không kể thời gian phát đề`
+          (targetCategory === 'practice'
+            ? `Thang điểm ${computedTotal.toFixed(1).replace('.', ',')} · Bám sát cấu trúc tự luận`
+            : `Thời gian làm bài ${durationMinutes} phút, không kể thời gian phát đề`)
       ),
     },
     questions,
   };
 
-  return { ok: true, data: exam };
+  return { ok: true, data: paper };
 }
 
 export function validateUsersJson(rawText: string): ParseResult<UserAccount[]> | ParseError {
