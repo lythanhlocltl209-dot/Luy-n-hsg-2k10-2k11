@@ -1,0 +1,112 @@
+{
+  "examNumber": 11,
+  "title": "Đề minh họa số 11",
+  "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+  "tag": "LTL",
+  "type": "essay",
+  "durationMinutes": 180,
+  "totalPoints": 20.0,
+  "questionCount": 10,
+  "questions": [
+    {
+      "number": 1,
+      "topic": "Lượng giác",
+      "skill": "Phương trình lượng giác chứa mẫu, đối chiếu ĐKXĐ",
+      "difficulty": "Thông hiểu",
+      "points": 2.0,
+      "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin 3x + \\sin x - \\sin 2x}{\\cos 2x + \\cos x} = \\tan x$$",
+      "solution": "Điều kiện xác định: $\\cos 2x + \\cos x \\ne 0$ và $\\cos x \\ne 0$. Ta có $\\cos 2x + \\cos x = (2\\cos x - 1)(\\cos x + 1)$, nên điều kiện là $x \\ne \\frac{\\pi}{2} + k\\pi$, $x \\ne \\pi + k2\\pi$, $x \\ne \\pm\\frac{\\pi}{3} + k2\\pi$ ($k \\in \\mathbb{Z}$). (0,50 điểm)\nBiến đổi tử thức vế trái: $\\sin 3x + \\sin x - \\sin 2x = \\sin 2x(2\\cos x - 1)$. (0,50 điểm)\nPhương trình trở thành:\n$$\\frac{2\\sin x\\cos x}{\\cos x + 1} = \\frac{\\sin x}{\\cos x} \\Leftrightarrow \\sin x(2\\cos x + 1)(\\cos x - 1) = 0.$$ (0,50 điểm)\n$\\sin x = 0 \\Leftrightarrow x = k\\pi$. Đối chiếu điều kiện $\\cos x \\ne -1 \\Rightarrow x = k2\\pi$ ($k \\in \\mathbb{Z}$, bao gồm cả $\\cos x = 1$). (0,25 điểm)\n$2\\cos x + 1 = 0 \\Leftrightarrow \\cos x = -\\frac{1}{2} \\Leftrightarrow x = \\pm\\frac{2\\pi}{3} + k2\\pi$ ($k \\in \\mathbb{Z}$, thỏa điều kiện). (0,25 điểm)\nKết luận: $x = k2\\pi$ và $x = \\pm\\frac{2\\pi}{3} + k2\\pi$ ($k \\in \\mathbb{Z}$).",
+      "finalAnswer": "$x = k2\\pi$ và $x = \\pm\\frac{2\\pi}{3} + k2\\pi$ ($k \\in \\mathbb{Z}$)"
+    },
+    {
+      "number": 2,
+      "topic": "Lượng giác thực tế",
+      "skill": "Phương án đo đạc ngoài thực địa & tính chiều cao, góc nâng",
+      "difficulty": "Vận dụng",
+      "points": 2.0,
+      "stem": "Một tháp phát thanh $CD$ dựng thẳng đứng trên một gò đất có chân tháp $C$ không thể tiếp cận trực tiếp. Từ hai điểm quan sát $A$ và $B$ nằm trên cùng một đường thẳng ngang mặt đất hướng thẳng về chân tháp (với $A, B, C$ thẳng hàng và $B$ nằm giữa $A, C$), người ta đo được khoảng cách $AB = 60\\text{ m}$, góc nâng từ $A$ lên đỉnh $D$ là $30^\\circ$ và góc nâng từ $B$ lên đỉnh $D$ là $45^\\circ$.\na) Trình bày phương án đo đạc ngoài thực địa (dụng cụ, cách xác định ba điểm thẳng hàng $A, B, C$ và cách đo góc nâng tại $A, B$ để hạn chế sai số).\nb) Tính chiều cao $h = CD$ của tháp (giữ kết quả chính xác dưới dạng căn thức). Từ $B$, một trắc đạc viên di chuyển theo hướng hợp với tia $BC$ một góc $60^\\circ$ trên cùng mặt phẳng ngang qua $C$ đến điểm $E$ sao cho $BE = 30(\\sqrt{3} + 1)\\text{ m}$. Tính góc nâng từ $E$ lên đỉnh $D$.",
+      "solution": "a) Phương án đo đạc ngoài thực địa (0,75 điểm):\n- Dụng cụ: Giác kế đứng (hoặc máy toàn đạc có ống ngắm và dây dọi), thước dây dài $60\\text{ m}$, $2$ cọc tiêu ngắm thẳng. (0,25 điểm)\n- Xác định $A, B, C$ thẳng hàng: Đặt cọc tiêu tại $B$, ngắm từ vị trí đặt $A$ qua cọc tiêu $B$ sao cho chân tháp $C$, cọc $B$ và mắt ngắm tại $A$ cùng thuộc một mặt phẳng thẳng đứng; đo khoảng cách nằm ngang $AB = 60\\text{ m}$. (0,25 điểm)\n- Đo góc nâng: Cân bằng giác kế ngang tại $A$ và $B$, ngắm vào đỉnh $D$ để đọc các góc nâng $30^\\circ$ và $45^\\circ$; đo lặp $2$–$3$ lần lấy trung bình cộng để giảm sai số. (0,25 điểm)\nb) Tính toán (1,25 điểm):\n- Trong $\\triangle BCD$ vuông tại $C$: $BC = h\\cot 45^\\circ = h$. Trong $\\triangle ACD$ vuông tại $C$: $AC = h\\cot 30^\\circ = h\\sqrt{3}$. (0,50 điểm)\n- Do $B$ nằm giữa $A, C$: $h(\\sqrt{3} - 1) = 60 \\Rightarrow h = 30(\\sqrt{3} + 1)\\text{ m}$. (0,25 điểm)\n- Xét $\\triangle BCE$: $BC = BE = 30(\\sqrt{3} + 1)\\text{ m}$ và $\\widehat{CBE} = 60^\\circ \\Rightarrow \\triangle BCE$ đều $\\Rightarrow CE = h$. (0,25 điểm)\n- Trong $\\triangle ECD$ vuông tại $C$: $\\tan\\widehat{DEC} = \\frac{CD}{CE} = 1 \\Rightarrow \\widehat{DEC} = 45^\\circ$. (0,25 điểm)",
+      "finalAnswer": "$h = 30(\\sqrt{3} + 1)\\text{ m}$; góc nâng từ $E$ lên $D$ bằng $45^\\circ$"
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số & Giới hạn",
+      "skill": "Dãy phân thức tăng ra +∞, sai phân tìm giới hạn tổng",
+      "difficulty": "Vận dụng cao",
+      "points": 2.0,
+      "stem": "Cho dãy số $(u_n)$ xác định bởi $u_1 = 3$ và\n$$u_{n+1} = \\frac{u_n^2 + 2u_n - 1}{u_n + 1}, \\quad \\forall n \\ge 1.$$\na) Chứng minh $(u_n)$ là dãy số tăng và $\\lim u_n = +\\infty$.\nb) Đặt $S_n = \\sum_{k=1}^{n} \\frac{1}{u_k^2 + u_k - 2}$. Chứng minh dãy số $(S_n)$ có giới hạn hữu hạn và tìm $\\lim S_n$.",
+      "solution": "a) Chứng minh $(u_n)$ tăng và $\\lim u_n = +\\infty$ (1,00 điểm):\n- Quy nạp: $u_1 = 3 > 1$ và $u_{n+1} - 1 = \\frac{(u_n - 1)(u_n + 2)}{u_n + 1} > 0 \\Rightarrow u_n > 1, \\; \\forall n \\ge 1$. (0,25 điểm)\n- $u_{n+1} - u_n = \\frac{u_n - 1}{u_n + 1} > 0 \\Rightarrow (u_n)$ là dãy số tăng. (0,25 điểm)\n- Vì $u_n \\ge 3$ nên $u_{n+1} - u_n = 1 - \\frac{2}{u_n + 1} \\ge \\frac{1}{2} \\Rightarrow u_n \\ge 3 + \\frac{n - 1}{2} \\to +\\infty$. (0,50 điểm)\nb) Tìm $\\lim S_n$ (1,00 điểm):\n- Ta có $\\frac{1}{u_k - 1} - \\frac{1}{u_{k+1} - 1} = \\frac{1}{u_k - 1} - \\frac{u_k + 1}{(u_k - 1)(u_k + 2)} = \\frac{1}{u_k^2 + u_k - 2}$. (0,75 điểm)\n- Suy ra $S_n = \\frac{1}{u_1 - 1} - \\frac{1}{u_{n+1} - 1} = \\frac{1}{2} - \\frac{1}{u_{n+1} - 1} \\to \\frac{1}{2}$ khi $n \\to +\\infty$. (0,25 điểm)",
+      "finalAnswer": "$\\lim S_n = \\frac{1}{2}$"
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình",
+      "skill": "Hàm đặc trưng bậc ba và đơn điệu chứa căn thức",
+      "difficulty": "Vận dụng",
+      "points": 2.0,
+      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^3 - 3x^2 + 4x - 2 = y^3 + 3y^2 + 4y + 2 \\\\ \\sqrt{3x - 3} + \\sqrt{y + 2} = 5 \\end{cases}$$",
+      "solution": "Điều kiện xác định: $x \\ge 1, \\; y \\ge -2$. (0,25 điểm)\nPhương trình thứ nhất tương đương $(x - 1)^3 + (x - 1) = (y + 1)^3 + (y + 1)$.\nXét $f(t) = t^3 + t$ có $f'(t) = 3t^2 + 1 > 0$ trên $\\mathbb{R}$ nên $x - 1 = y + 1 \\Leftrightarrow y = x - 2$. (1,00 điểm)\nThế vào phương trình thứ hai: $\\sqrt{3x - 3} + \\sqrt{x} = 5$. Vế trái đồng biến nghiêm ngặt với mọi $x \\ge 1$ và đạt giá trị $5$ tại $x = 4$, suy ra nghiệm duy nhất $(x; y) = (4; 2)$. (0,75 điểm)",
+      "finalAnswer": "$(x; y) = (4; 2)$"
+    },
+    {
+      "number": 5,
+      "topic": "Bất đẳng thức",
+      "skill": "Thế giả thiết ab + bc + ca = 3 phân tích mẫu và AM–GM",
+      "difficulty": "Vận dụng cao",
+      "points": 1.0,
+      "stem": "Cho các số thực dương $a, b, c$ thỏa mãn $ab + bc + ca = 3$. Chứng minh rằng:\n$$\\frac{a^3}{b^2 + 3} + \\frac{b^3}{c^2 + 3} + \\frac{c^3}{a^2 + 3} \\ge \\frac{3}{4}.$$",
+      "solution": "Thay $3 = ab + bc + ca$: $b^2 + 3 = (b + a)(b + c)$, tương tự cho $c^2 + 3$ và $a^2 + 3$. (0,25 điểm)\nTheo AM–GM:\n$$\\frac{a^3}{(a + b)(b + c)} + \\frac{a + b}{8} + \\frac{b + c}{8} \\ge \\frac{3a}{4}.$$\nCộng ba bất đẳng thức tương tự được $\\sum \\frac{a^3}{b^2 + 3} \\ge \\frac{a + b + c}{4}$. (0,50 điểm)\nDo $(a + b + c)^2 \\ge 3(ab + bc + ca) = 9 \\Rightarrow a + b + c \\ge 3$, suy ra đpcm. Dấu bằng tại $a = b = c = 1$. (0,25 điểm)",
+      "finalAnswer": "Điều phải chứng minh (dấu bằng khi $a = b = c = 1$)"
+    },
+    {
+      "number": 6,
+      "topic": "Mũ & Logarit",
+      "skill": "Biến đổi logarit thương và hàm đặc trưng",
+      "difficulty": "Vận dụng",
+      "points": 2.0,
+      "stem": "Giải phương trình mũ – logarit sau trên $\\mathbb{R}$:\n$$\\log_2\\left(\\frac{x^2 - 3x + 4}{x + 1}\\right) + 2^{x^2 - 3x + 4} - 4 \\cdot 2^{x - 1} = 0.$$",
+      "solution": "Điều kiện: $x > -1$ (do $x^2 - 3x + 4 > 0, \\; \\forall x \\in \\mathbb{R}$). (0,50 điểm)\nBiến đổi phương trình thành:\n$$\\log_2(x^2 - 3x + 4) + 2^{x^2 - 3x + 4} = \\log_2(x + 1) + 2^{x + 1}.$$ (0,50 điểm)\nHàm $f(t) = \\log_2 t + 2^t$ đồng biến trên $(0; +\\infty)$ nên:\n$$x^2 - 3x + 4 = x + 1 \\Leftrightarrow x^2 - 4x + 3 = 0 \\Leftrightarrow x \\in \\{1; 3\\}$$ (thỏa điều kiện). (1,00 điểm)",
+      "finalAnswer": "$x \\in \\{1; 3\\}$"
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "skill": "Trục đẳng phương, trực tâm, hàng điểm thẳng hàng P, H, M",
+      "difficulty": "Vận dụng cao",
+      "points": 2.0,
+      "stem": "Cho tam giác nhọn $ABC$ ($AB < AC$) nội tiếp đường tròn $(O)$, các đường cao $AD, BE, CF$ cắt nhau tại trực tâm $H$. Gọi $M$ là trung điểm của cạnh $BC$, đường thẳng $EF$ cắt đường thẳng $BC$ tại $K$. Đường tròn đường kính $AH$ cắt đường tròn $(O)$ tại điểm thứ hai $P$ ($P \\ne A$).\na) Chứng minh ba điểm $P, H, M$ thẳng hàng và ba điểm $K, P, A$ thẳng hàng.\nb) Chứng minh $KH \\perp AM$ và $\\widehat{KPM} = 90^\\circ$.",
+      "solution": "a) Chứng minh $P, H, M$ thẳng hàng và $K, P, A$ thẳng hàng (1,00 điểm):\n- Gọi $A'$ đối xứng $A$ qua $O$. Tứ giác $BHCA'$ là hình bình hành nên trung điểm $M$ của $BC$ cũng là trung điểm $HA'$. Lại có $\\widehat{APH} = \\widehat{APA'} = 90^\\circ$ nên $P, H, M, A'$ thẳng hàng. (0,50 điểm)\n- Ba trục đẳng phương của ba đường tròn $(O)$, $(I)$ đường kính $AH$ và $(M)$ đường kính $BC$ lần lượt là $AP, EF, BC$ đồng quy tại tâm đẳng phương $K = EF \\cap BC$. Suy ra $K, P, A$ thẳng hàng. (0,50 điểm)\nb) Chứng minh $KH \\perp AM$ và $\\widehat{KPM} = 90^\\circ$ (1,00 điểm):\n- Do $K, P, A$ và $P, H, M$ thẳng hàng nên $KP \\perp PM \\Rightarrow \\widehat{KPM} = 90^\\circ$. (0,50 điểm)\n- Trong $\\triangle KAM$ có hai đường cao $AD \\perp KM$ và $MP \\perp KA$ cắt nhau tại $H$, nên $H$ là trực tâm $\\triangle KAM \\Rightarrow KH \\perp AM$. (0,50 điểm)",
+      "finalAnswer": "Điều phải chứng minh"
+    },
+    {
+      "number": 8,
+      "topic": "Tọa độ Oxy",
+      "skill": "Tính chất trực tâm – tâm ngoại tiếp và tham số hóa",
+      "difficulty": "Vận dụng",
+      "points": 2.0,
+      "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ nhọn có trực tâm $H(3; 3)$, trung điểm của cạnh $BC$ là $M\\left(\\frac{1}{2}; \\frac{1}{2}\\right)$ và bán kính đường tròn ngoại tiếp bằng $5$. Biết đỉnh $A$ có tọa độ nguyên và nằm trên đường thẳng $d: 2x - y - 2 = 0$. Tìm tọa độ các đỉnh $A, B, C$ của tam giác $ABC$.",
+      "solution": "Tham số hóa $A(t; 2t - 2)$ ($t \\in \\mathbb{Z}$). Từ $\\overrightarrow{AH} = 2\\overrightarrow{OM} \\Rightarrow O = M + \\frac{A - H}{2} = \\left(\\frac{t - 2}{2}; t - 2\\right)$. (0,75 điểm)\nTừ $OA^2 = 25 \\Leftrightarrow 5t^2 + 4t - 96 = 0 \\Leftrightarrow t = 4$ (nhận) hoặc $t = -\\frac{24}{5}$ (loại). Suy ra $A(4; 6), \\; O(1; 2)$. (0,75 điểm)\nĐường thẳng $BC$ qua $M\\left(\\frac{1}{2}; \\frac{1}{2}\\right)$, VTPT $\\vec{n} = (1; 3) \\Rightarrow BC: x + 3y - 2 = 0$. Giao $BC$ với đường tròn $(O; 5)$ cho $B(-4; 2), \\; C(5; -1)$ (hoặc hoán đổi). (0,50 điểm)",
+      "finalAnswer": "$A(4; 6)$, $B(-4; 2)$, $C(5; -1)$ (hoặc hoán đổi $B, C$)"
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp – Xác suất – Suy luận",
+      "skill": "Xác suất cổ điển chia hết cho 3, chẵn không kề; Dirichlet 5×5",
+      "difficulty": "Vận dụng cao",
+      "points": 3.0,
+      "stem": "a) (1,5 điểm) Gọi $S$ là tập hợp tất cả các số tự nhiên có $6$ chữ số đôi một khác nhau được lập từ tập hợp $E = \\{0, 1, 2, 3, 4, 5, 6, 7\\}$. Chọn ngẫu nhiên một số từ $S$. Tính xác suất để số được chọn chia hết cho $3$ và không có hai chữ số chẵn nào đứng cạnh nhau.\nb) (1,5 điểm) Trên một bảng vuông kích thước $5 \\times 5$ gồm $25$ ô vuông đơn vị, người ta điền vào mỗi ô một số thuộc tập $\\{-1; 0; 1\\}$. Xét $12$ tổng gồm tổng các số trên $5$ hàng, $5$ cột và $2$ đường chéo chính. Chứng minh rằng trong $12$ tổng đó luôn tồn tại ít nhất hai tổng bằng nhau.",
+      "solution": "a) Xác suất cổ điển (1,50 điểm):\n- Không gian mẫu: $n(\\Omega) = 7 \\cdot A_7^5 = 17640$. (0,25 điểm)\n- Tổng $8$ chữ số của $E$ là $28 \\equiv 1 \\pmod{3}$, nên $2$ chữ số bị loại có tổng $\\equiv 1 \\pmod{3}$. Có $10$ cặp bị loại: $9$ cặp $(a, b) \\in E_0 \\times E_1$ và cặp $(2, 5)$. (0,25 điểm)\n- Loại $(1, 3)$ hoặc $(3, 7)$: còn $4$ chẵn, $2$ lẻ $\\Rightarrow 0$ số. Loại $(0, 1)$ hoặc $(0, 7)$: $2 \\cdot 3! \\cdot A_4^3 = 288$ số. Loại $(0, 4)$: $4! \\cdot A_5^2 = 480$ số. (0,50 điểm)\n- Loại $(1, 6), (2, 5), (3, 4), (6, 7)$: $4 \\cdot 3! \\cdot (A_4^3 - A_3^2) = 432$ số. Loại $(4, 6)$: $4! \\cdot (A_5^2 - A_4^1) = 384$ số. (0,25 điểm)\n- Tổng $n(A) = 1584 \\Rightarrow P(A) = \\frac{1584}{17640} = \\frac{22}{245}$. (0,25 điểm)\nb) Toán suy luận – Nguyên lý Dirichlet (1,50 điểm):\n- Mỗi hàng, cột, đường chéo chính có $5$ ô nhận giá trị trong $\\{-1; 0; 1\\}$, nên mỗi tổng là số nguyên thuộc $[-5; 5]$. (0,75 điểm)\n- Có $11$ giá trị nguyên phân biệt từ $-5$ đến $5$ cho $12$ tổng. Theo nguyên lý Dirichlet, luôn tồn tại ít nhất hai tổng bằng nhau. (0,75 điểm)",
+      "finalAnswer": "a) $\\frac{22}{245}$; b) Điều phải chứng minh"
+    },
+    {
+      "number": 10,
+      "topic": "Số học",
+      "skill": "Phương trình nghiệm nguyên tố dùng đồng dư mod 3 và nhân tử",
+      "difficulty": "Vận dụng cao",
+      "points": 2.0,
+      "stem": "Tìm tất cả các cặp số nguyên tố $(p, q)$ thỏa mãn:\n$$p^3 - q^5 = (p + q)^2.$$",
+      "solution": "Trường hợp $p = 3$: $27 - q^5 = (3 + q)^2 \\Rightarrow q = 2$ (loại vì $27 - 32 < 0$). (0,50 điểm)\nTrường hợp $q = 3$: $p^3 - 243 = (p + 3)^2 \\Leftrightarrow (p - 7)(p^2 + 6p + 36) = 0 \\Rightarrow p = 7$ (nhận). (0,75 điểm)\nTrường hợp $p, q \\ne 3$: xét theo $\\pmod{3}$. Nếu $p \\equiv q \\pmod{3}$ thì $VT \\equiv 0, \\; VP \\equiv 1 \\pmod{3}$ (loại). Nếu $p \\not\\equiv q \\pmod{3}$ thì $VT \\not\\equiv 0, \\; VP \\equiv 0 \\pmod{3}$ (loại). (0,50 điểm)\nKết luận: Cặp số nguyên tố duy nhất là $(p; q) = (7; 3)$. (0,25 điểm)",
+      "finalAnswer": "$(p; q) = (7; 3)$"
+    }
+  ]
+}
