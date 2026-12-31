@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { onAuthStateChanged } from 'firebase/auth';
 import { AdminPanel } from './components/AdminPanel';
 import { ExamWorkspace } from './components/ExamWorkspace';
+import { KsclRoomView } from './components/KsclRoomView';
 import { LibraryHubView } from './components/LibraryHubView';
 import { LoginView } from './components/LoginView';
 import { PrintView } from './components/PrintView';
@@ -38,9 +39,24 @@ import {
   sortPapersStrict,
 } from './services/dataCatalog';
 import {
+  deleteKsclExamCloud,
+  loadAllKsclProgressLocal,
+  loadAllKsclSubmissionsLocal,
+  loadKsclExamsLocal,
+  saveKsclExamCloud,
+  saveKsclProgressLocal,
+  saveKsclSubmissionCloud,
+  sortKsclExams,
+  subscribeAllKsclSubmissionsCloud,
+  subscribeKsclExamsCloud,
+  subscribeUserKsclSubmissionsCloud,
+} from './services/ksclSync';
+import {
   AccountStatus,
   ContentCategory,
   ExamPaper,
+  KsclExam,
+  KsclSubmissionRecord,
   PrintLayoutMode,
   StudentExamProgress,
   SubmissionRecord,
@@ -78,7 +94,7 @@ import {
   saveWatermark,
 } from './utils/storage';
 
-type AppRoute = 'hub' | 'workspace' | 'bank' | 'admin' | 'print';
+type AppRoute = 'hub' | 'workspace' | 'bank' | 'admin' | 'print' | 'kscl';
 
 const DEEP_LINK_KEY = 'ltl_pending_deep_link_v1';
 
@@ -180,6 +196,17 @@ export default function App() {
   const [cloudSubmissions, setCloudSubmissions] = useState<SubmissionRecord[]>(
     []
   );
+  // Independent Room 3: Khảo sát chất lượng (KSCL) state
+  const [ksclExams, setKsclExams] = useState<KsclExam[]>(() =>
+    isFirebaseConfigured ? [] : loadKsclExamsLocal()
+  );
+  const [ksclProgressMap, setKsclProgressMap] = useState<
+    Record<string, StudentExamProgress>
+  >({});
+  const [ksclSubmissions, setKsclSubmissions] = useState<KsclSubmissionRecord[]>(
+    []
+  );
+  const [ksclPrintTarget, setKsclPrintTarget] = useState<KsclExam | null>(null);
   const deepLinkAppliedRef = useRef(false);
 
   // Capture ?exam=<id> / ?practice=<id> deep links immediately on mount
@@ -331,15 +358,27 @@ export default function App() {
             const c = cloudExamMap.get(p.id);
             if (!c) return p;
             cloudExamMap.delete(p.id);
-            return {
-              ...p,
-              mode: c.mode,
-              answersUnlocked: c.answersUnlocked,
-              autoUnlockAfterClose: c.autoUnlockAfterClose,
-              startTime: c.startTime,
-              endTime: c.endTime,
-              headerMeta: c.headerMeta ?? p.headerMeta,
-            };
+            const mergedBase =
+              !p.isStatic && p.questions.length === 0 && c.questions.length > 0
+                ? {
+                    ...c,
+                    mode: c.mode,
+                    answersUnlocked: c.answersUnlocked,
+                    autoUnlockAfterClose: c.autoUnlockAfterClose,
+                    startTime: c.startTime,
+                    endTime: c.endTime,
+                    headerMeta: c.headerMeta ?? p.headerMeta,
+                  }
+                : {
+                    ...p,
+                    mode: c.mode,
+                    answersUnlocked: c.answersUnlocked,
+                    autoUnlockAfterClose: c.autoUnlockAfterClose,
+                    startTime: c.startTime,
+                    endTime: c.endTime,
+                    headerMeta: c.headerMeta ?? p.headerMeta,
+                  };
+            return mergedBase;
           });
           return sortPapersStrict(
             [...merged, ...Array.from(cloudExamMap.values())],
@@ -378,7 +417,12 @@ export default function App() {
     if (currentUser.role === 'admin') {
       unsubs.push(subscribeUsersCloud(setUsers));
       unsubs.push(subscribeAllSubmissionsCloud(setCloudSubmissions));
+      unsubs.push(subscribeAllKsclSubmissionsCloud(setKsclSubmissions));
     }
+
+    unsubs.push(
+      subscribeKsclExamsCloud(currentUser.role === 'admin', setKsclExams)
+    );
 
     return () => {
       unsubs.forEach((fn) => fn());
@@ -388,12 +432,20 @@ export default function App() {
   // Lazy-load helper for static Drive JSON files (cached in RAM Map)
   const ensurePaperLoaded = useCallback(
     async (paper: ExamPaper): Promise<ExamPaper> => {
-      if (paper.questions.length > 0 && paper.isLoaded) {
+      if (
+        paper.questions.length > 0 &&
+        paper.isLoaded &&
+        (paper.isStatic || paper.solutionsLoaded || !isFirebaseConfigured)
+      ) {
         return paper;
       }
 
       const cached = getCachedPaper(paper.id);
-      if (cached && cached.questions.length > 0) {
+      if (
+        cached &&
+        cached.questions.length > 0 &&
+        (cached.isStatic || cached.solutionsLoaded || !isFirebaseConfigured)
+      ) {
         const synced: ExamPaper = {
           ...cached,
           mode: paper.mode,
@@ -504,6 +556,25 @@ export default function App() {
     });
   }, [currentUser?.uid, exams.length, practiceSets.length]);
 
+  // Independent KSCL progress loader (localStorage fallback + Firestore listener)
+  useEffect(() => {
+    if (!currentUser) return;
+    setKsclProgressMap(loadAllKsclProgressLocal(currentUser.username, ksclExams));
+  }, [currentUser?.username, ksclExams.length]);
+
+  useEffect(() => {
+    if (!isFirebaseConfigured || !currentUser?.uid) return;
+    const byId = new Map<string, KsclExam>();
+    ksclExams.forEach((e) => byId.set(e.id, e));
+    return subscribeUserKsclSubmissionsCloud(
+      currentUser.uid,
+      byId,
+      (cloudMap) => {
+        setKsclProgressMap((prev) => ({ ...prev, ...cloudMap }));
+      }
+    );
+  }, [currentUser?.uid, ksclExams.length]);
+
   const activeWorkspaceItems =
     workspaceCategory === 'practice' ? practiceSets : exams;
   const activeWorkspaceItem =
@@ -540,7 +611,13 @@ export default function App() {
     ) {
       return;
     }
-    if (activeWorkspaceItem.questions.length > 0 && activeWorkspaceItem.isLoaded) {
+    if (
+      activeWorkspaceItem.questions.length > 0 &&
+      activeWorkspaceItem.isLoaded &&
+      (activeWorkspaceItem.isStatic ||
+        activeWorkspaceItem.solutionsLoaded ||
+        !isFirebaseConfigured)
+    ) {
       setLoadPaperError(null);
       return;
     }
@@ -740,24 +817,28 @@ export default function App() {
   );
 
   // Exam CRUD (Kho đề) — never dump static Drive files into localStorage
-  const handleAddExam = (exam: ExamPaper) => {
+  const handleAddExam = async (exam: ExamPaper): Promise<void> => {
     const normalized: ExamPaper = {
       ...exam,
       category: 'exam',
       isStatic: false,
       isLoaded: true,
+      solutionsLoaded: true,
     };
+    if (isFirebaseConfigured) {
+      await saveExamToCloud(normalized);
+    }
     setCachedPaper(normalized);
     setExams((prev) => {
-      const next = sortPapersStrict([normalized, ...prev], 'exam');
-      saveCustomExams(next);
+      const next = sortPapersStrict(
+        [normalized, ...prev.filter((e) => e.id !== normalized.id)],
+        'exam'
+      );
+      if (!isFirebaseConfigured) {
+        saveCustomExams(next);
+      }
       return next;
     });
-    if (isFirebaseConfigured) {
-      saveExamToCloud(normalized).catch((err) =>
-        console.error('Lỗi lưu đề lên Cloud:', err)
-      );
-    }
   };
 
   const handleUpdateExam = (updated: ExamPaper) => {
@@ -915,15 +996,88 @@ export default function App() {
   };
 
   const handleOpenPrint = (mode: PrintLayoutMode) => {
+    setKsclPrintTarget(null);
     setPrintMode(mode);
     setRoute('print');
   };
+
+  const handleOpenKsclPrint = (exam: KsclExam, mode: PrintLayoutMode) => {
+    setKsclPrintTarget(exam);
+    setPrintMode(mode);
+    setRoute('print');
+  };
+
+  const handleSaveKsclExam = async (exam: KsclExam): Promise<void> => {
+    await saveKsclExamCloud(exam);
+    setKsclExams((prev) =>
+      sortKsclExams([exam, ...prev.filter((e) => e.id !== exam.id)])
+    );
+  };
+
+  const handleDeleteKsclExam = async (id: string): Promise<void> => {
+    await deleteKsclExamCloud(id);
+    setKsclExams((prev) => prev.filter((e) => e.id !== id));
+  };
+
+  const handleUpdateKsclProgress = useCallback(
+    (ksclExamId: string, next: StudentExamProgress) => {
+      setKsclProgressMap((prev) => ({ ...prev, [ksclExamId]: next }));
+      if (currentUser) {
+        saveKsclProgressLocal(currentUser.username, ksclExamId, next);
+        if (isFirebaseConfigured) {
+          const target = ksclExams.find((e) => e.id === ksclExamId);
+          if (target) {
+            saveKsclSubmissionCloud(target, currentUser, next).catch((err) =>
+              console.warn('Chưa đồng bộ được bài KSCL lên Cloud:', err)
+            );
+          }
+        }
+      }
+    },
+    [currentUser, ksclExams]
+  );
 
   const trackingSubmissions = useMemo(() => {
     if (isFirebaseConfigured) return cloudSubmissions;
     if (currentUser?.role !== 'admin') return [];
     return loadAllLocalSubmissions(users, exams, practiceSets);
   }, [cloudSubmissions, currentUser?.role, users, exams, practiceSets]);
+
+  const ksclTrackingSubmissions = useMemo(() => {
+    if (isFirebaseConfigured) return ksclSubmissions;
+    if (currentUser?.role !== 'admin') return [];
+    return loadAllKsclSubmissionsLocal(users, ksclExams);
+  }, [ksclSubmissions, currentUser?.role, users, ksclExams]);
+
+  const visibleKsclCount = useMemo(
+    () =>
+      currentUser?.role === 'admin'
+        ? ksclExams.length
+        : ksclExams.filter((e) => e.status === 'published').length,
+    [currentUser?.role, ksclExams]
+  );
+
+  // Dedicated Print view for KSCL exam
+  if (currentUser && route === 'print' && ksclPrintTarget) {
+    const sched = getExamScheduleState(ksclPrintTarget);
+    const prog = ksclProgressMap[ksclPrintTarget.id];
+    const canViewAnswers =
+      currentUser.role === 'admin' ||
+      Boolean(prog?.submitted) ||
+      (sched.phase === 'closed' && sched.autoUnlocked);
+    return (
+      <PrintView
+        exam={{ ...ksclPrintTarget, category: 'exam' }}
+        watermark={watermark}
+        initialMode={printMode}
+        canViewAnswers={canViewAnswers}
+        onClose={() => {
+          setKsclPrintTarget(null);
+          setRoute('kscl');
+        }}
+      />
+    );
+  }
 
   // Dedicated Print view (renders its own clean light A4 sheet & watermark)
   if (currentUser && route === 'print' && activeWorkspaceItem) {
@@ -1046,6 +1200,26 @@ export default function App() {
           }}
           onLogout={handleLogout}
         />
+      ) : route === 'kscl' ? (
+        <KsclRoomView
+          user={currentUser}
+          users={users}
+          ksclExams={ksclExams}
+          progressMap={ksclProgressMap}
+          submissions={ksclTrackingSubmissions}
+          theme={theme}
+          onToggleTheme={toggleTheme}
+          onNavigateLibrary={(tab) => {
+            setLibraryTab(tab);
+            setRoute('hub');
+          }}
+          onOpenAdmin={() => setRoute('admin')}
+          onLogout={handleLogout}
+          onSaveKsclExam={handleSaveKsclExam}
+          onDeleteKsclExam={handleDeleteKsclExam}
+          onUpdateProgress={handleUpdateKsclProgress}
+          onOpenPrint={handleOpenKsclPrint}
+        />
       ) : (
         <LibraryHubView
           user={currentUser}
@@ -1058,6 +1232,9 @@ export default function App() {
           theme={theme}
           onToggleTheme={toggleTheme}
           onOpenItem={handleOpenItem}
+          onUploadExamToSlot={handleAddExam}
+          ksclCount={visibleKsclCount}
+          onOpenKscl={() => setRoute('kscl')}
           onOpenTopicBank={() => setRoute('bank')}
           onOpenAdmin={() => setRoute('admin')}
           onLogout={handleLogout}

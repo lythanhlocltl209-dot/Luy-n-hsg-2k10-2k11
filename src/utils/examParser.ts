@@ -282,6 +282,7 @@ export function validateAndNormalizeExamJson(
         points: isNaN(points) ? 2.0 : points,
         content,
         imageUrl: typeof q.imageUrl === 'string' && q.imageUrl.trim() ? q.imageUrl.trim() : undefined,
+        videoUrl: typeof q.videoUrl === 'string' && q.videoUrl.trim() ? q.videoUrl.trim() : undefined,
         solutionImages: solutionImages && solutionImages.length > 0 ? solutionImages : undefined,
         hint,
         finalAnswer,
@@ -472,4 +473,82 @@ export function formatVnScore(points: number): string {
     ? `${points},0`
     : points.toFixed(2).replace(/0$/, '').replace('.', ',');
   return `(${formatted} điểm)`;
+}
+
+/** Check common LaTeX errors such as unbalanced \begin{cases}...\end{cases} or glued commands */
+export function validateExamLatex(exam: ExamPaper): string[] {
+  const warnings: string[] = [];
+
+  for (const q of exam.questions) {
+    const label = `Câu ${q.number}`;
+    const fields: Array<{ name: string; text: string }> = [
+      { name: 'đề bài', text: q.content ?? '' },
+      { name: 'đáp án cuối', text: q.finalAnswer ?? '' },
+      { name: 'lời giải', text: (q.solutionSteps ?? []).join('\n') },
+    ];
+
+    for (const field of fields) {
+      const text = field.text;
+      if (!text) continue;
+
+      const beginCases = (text.match(/\\begin\{cases\}/g) || []).length;
+      const endCases = (text.match(/\\end\{cases\}/g) || []).length;
+      if (beginCases !== endCases) {
+        warnings.push(
+          `${label} (${field.name}): Số thẻ \\begin{cases} (${beginCases}) không khớp \\end{cases} (${endCases}).`
+        );
+      }
+
+      // Check inside \begin{cases}...\end{cases} blocks for missing row breaks
+      const casesBlocks = text.match(/\\begin\{cases\}[\s\S]*?\\end\{cases\}/g) || [];
+      for (const block of casesBlocks) {
+        const inner = block
+          .replace(/\\begin\{cases\}/, '')
+          .replace(/\\end\{cases\}/, '');
+        if (/\s+và\s+/i.test(inner)) {
+          warnings.push(
+            `${label} (${field.name}): Trong \\begin{cases} còn chứa chữ "và" nối hai phương trình; hãy tách dòng bằng \\\\.`
+          );
+        }
+        if ((inner.match(/=/g) || []).length >= 2 && !inner.includes('\\\\')) {
+          warnings.push(
+            `${label} (${field.name}): Hệ phương trình \\begin{cases} thiếu dấu xuống dòng \\\\ giữa các phương trình.`
+          );
+        }
+      }
+
+      // Check Vietnamese "và" inside display math blocks (common broken system equation pattern)
+      const displayBlocks = text.match(/\$\$[\s\S]+?\$\$/g) || [];
+      for (const d of displayBlocks) {
+        if (/\s+và\s+/i.test(d)) {
+          warnings.push(
+            `${label} (${field.name}): Có chữ "và" nằm trong khối công thức $$...$$ — nên tách thành \\begin{cases} ... \\\\ ... \\end{cases}.`
+          );
+        }
+      }
+
+      // Check glued LaTeX commands without space/delimiter (e.g., \right\sqrt or } \sqrt missed newline)
+      if (/\\[a-zA-Z]+\\(sqrt|frac|log|sin|cos|tan|cot|mathbb|left|right)\b/.test(text)) {
+        const badMatch = text.match(
+          /\\(?!begin|end|left|right|not|overline|underline|vec|hat|tilde|sqrt|frac|text|mathbb|mathcal|mathbf|mathrm|displaystyle|lim|sum|prod|int)[a-zA-Z]+\\(?:sqrt|frac|log|sin|cos|tan|cot|mathbb)\b/
+        );
+        if (badMatch) {
+          warnings.push(
+            `${label} (${field.name}): Phát hiện lệnh LaTeX có thể bị dính liền: "${badMatch[0]}".`
+          );
+        }
+      }
+
+      // Check unbalanced single "$" delimiters after removing "$$" and escaped "\$"
+      const stripped = text.replace(/\\\$/g, '').replace(/\$\$/g, '');
+      const dollarCount = (stripped.match(/\$/g) || []).length;
+      if (dollarCount % 2 !== 0) {
+        warnings.push(
+          `${label} (${field.name}): Số dấu "$" không chẵn (${dollarCount}) — có công thức chưa đóng thẻ.`
+        );
+      }
+    }
+  }
+
+  return Array.from(new Set(warnings));
 }

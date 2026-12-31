@@ -142,5 +142,38 @@ service cloud.firestore {
 
       allow delete: if isAdmin();
     }
+
+    // ===== kscl_exams/{ksclExamId} (Independent Khảo sát chất lượng room) =====
+    match /kscl_exams/{ksclExamId} {
+      allow read: if isAdmin() || (
+        isActive() && resource.data.status == 'published'
+      );
+      allow create, update: if isAdmin() &&
+        request.resource.data.status in ['draft', 'published'] &&
+        request.resource.data.videoUnlockMode in ['always', 'after_submit', 'after_end'];
+      allow delete: if isAdmin();
+    }
+
+    // ===== kscl_submissions/{ksclExamId}_{uid} =====
+    match /kscl_submissions/{subId} {
+      allow read: if isAdmin() || (
+        isActive() && resource.data.uid == request.auth.uid
+      );
+
+      allow create: if isActive() &&
+        request.resource.data.uid == request.auth.uid &&
+        request.resource.data.ksclExamId is string &&
+        subId == (request.resource.data.ksclExamId + '_' + request.auth.uid);
+
+      allow update: if isAdmin() || (
+        isActive() &&
+        resource.data.uid == request.auth.uid &&
+        request.resource.data.uid == request.auth.uid &&
+        request.resource.data.ksclExamId == resource.data.ksclExamId &&
+        subId == (resource.data.ksclExamId + '_' + request.auth.uid)
+      );
+
+      allow delete: if isAdmin();
+    }
   }
 }

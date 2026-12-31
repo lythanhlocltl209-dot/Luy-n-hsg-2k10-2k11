@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "topic": "Dãy số & Giới hạn",
       "skill": "Chứng minh tăng không bị chặn; lập phương hệ thức truy hồi kết hợp định lý Stolz-Cesaro.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=1$ và\n$$u_{n+1}=u_{n}+\\frac{1}{u_{n}^{2}}, \\forall n\\in \\mathbb{N}.$$\na) (1,0 điểm) Chứng minh rằng $\\left(u_{n}\\right)$ là dãy số tăng và $\\limu_{n}=+\\infty$.\nb) (1,0 điểm) Tính giới hạn $\\lim\\frac{u_{n}^{3}}{n}$.",
       "solution": "a) Chứng minh dãy tăng và có giới hạn dương vô cực (1,0 điểm).\nTừ $u_{1}=1>0$ và $u_{n+1}=u_{n}+\\frac{1}{u_{n}^{2}}$, quy nạp suy ra $u_{n}>0$ và $u_{n+1}-u_{n}=\\frac{1}{u_{n}^{2}}>0$, nên $\\left(u_{n}\\right)$ tăng nghiêm ngặt (0,25 đ).\nGiả sử $\\left(u_{n}\\right)$ bị chặn trên, theo định lý Weierstrass tồn tại $L=\\limu_{n}\\ge 1$ (0,25 đ). Chuyển qua giới hạn được $L=L+\\frac{1}{L^{2}}\\Leftrightarrow \\frac{1}{L^{2}}=0$, vô lý (0,25 đ). Suy ra $\\limu_{n}=+\\infty$ (0,25 đ).\nb) Tính giới hạn (1,0 điểm).\nLập phương hai vế được $u_{n+1}^{3}-u_{n}^{3}=3+\\frac{3}{u_{n}^{3}}+\\frac{1}{u_{n}^{6}}$ (0,50 đ). Vì $\\limu_{n}=+\\infty$ nên $\\lim\\left(u_{n+1}^{3}-u_{n}^{3}\\right)=3$ (0,25 đ). Áp dụng định lý Stolz-Cesaro cho $\\lim\\frac{u_{n}^{3}}{n}$ thu được kết quả bằng $3$ (0,25 đ).",
       "finalAnswer": "Lập phương hai vế được $u_{n+1}^{3}-u_{n}^{3}=3+\\frac{3}{u_{n}^{3}}+\\frac{1}{u_{n}^{6}}$ (0,50 đ). Vì $\\limu_{n}=+\\infty$ nên $\\lim\\left(u_{n+1}^{3}-u_{n}^{3}\\right)=3$ (0,25 đ). Áp dụng định lý Stolz-Cesaro cho $\\lim\\frac{u_{n}^{3}}{n}$ thu được kết quả bằng $3$ (0,25 đ)"
@@ -23,7 +23,7 @@
       "topic": "Hàm số & Biện luận nghiệm",
       "skill": "Đặt u = x - 1, cô lập m = g(u), lập BBT tìm khoảng m có 3 nghiệm phân biệt.",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các giá trị thực của tham số $m$ để phương trình sau có đúng $3$ nghiệm thực phân biệt:\n$$x^{3}-3x^{2}-2x+4=m\\sqrt{x^{2}-2x+2}.$$",
       "solution": "Đặt $u=x-1$, ta có $x^{2}-2x+2=u^{2}+1$ và $x^{3}-3x^{2}-2x+4=u^{3}-5u$ (0,50 đ). Cô lập tham số $m=g\\left(u\\right)=\\frac{u^{3}-5u}{\\sqrt{u^{2}+1}}$ trên $\\mathbb{R}$ (0,25 đ). Đạo hàm (0,50 đ):\n$$g'\\left(u\\right)=\\frac{\\left(u^{2}-1\\right)\\left(2u^{2}+5\\right)}{\\left(u^{2}+1\\right)\\sqrt{u^{2}+1}}.$$\nCho $g'\\left(u\\right)=0\\Leftrightarrow u=\\pm 1$. Có khi $u\\to \\pm \\infty$ thì $g\\left(u\\right)\\to \\pm \\infty$, $g\\left(-1\\right)=2\\sqrt{2}$ (cực đại) và $g\\left(1\\right)=-2\\sqrt{2}$ (cực tiểu) (0,50 đ). Lập bảng biến thiên suy ra phương trình có đúng $3$ nghiệm thực phân biệt khi và chỉ khi $-2\\sqrt{2}<m<2\\sqrt{2}$ (0,25 đ).",
       "finalAnswer": "$-2\\sqrt{2}<m<2\\sqrt{2}$ (0,25 đ)"
@@ -33,7 +33,7 @@
       "topic": "Bất đẳng thức",
       "skill": "Kỹ thuật AM-GM ngược dấu kết hợp đánh giá a^(2/3) <= (2a+1)/3.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $a+b+c=3$. Chứng minh rằng:\n$$\\frac{a^{2}}{a+2b^{3}}+\\frac{b^{2}}{b+2c^{3}}+\\frac{c^{2}}{c+2a^{3}}\\ge 1.$$",
       "solution": "Áp dụng bất đẳng thức AM-GM cho ba số dương $a,b^{3},b^{3}$: $a+2b^{3}\\ge 3a^{1/3}b^{2}$ (0,50 đ). Dùng kỹ thuật AM-GM ngược dấu (0,50 đ):\n$$\\frac{a^{2}}{a+2b^{3}}=a-\\frac{2ab^{3}}{a+2b^{3}}\\ge a-\\frac{2}{3}a^{2/3}b.$$\nLại có $a^{2/3}\\le \\frac{2a+1}{3}\\Rightarrow a^{2/3}b\\le \\frac{2ab+b}{3}$ (0,25 đ). Cộng ba bất đẳng thức tương tự rồi dùng $ab+bc+ca\\le \\frac{\\left(a+b+c\\right)^{2}}{3}=3$ suy ra VT $\\ge 3-\\frac{2}{9}\\left(2\\cdot 3+3\\right)=1$ (0,50 đ). Đẳng thức xảy ra khi $a=b=c=1$ (0,25 đ).",
       "finalAnswer": "Lại có $a^{2/3}\\le \\frac{2a+1}{3}\\Rightarrow a^{2/3}b\\le \\frac{2ab+b}{3}$ (0,25 đ). Cộng ba bất đẳng thức tương tự rồi dùng $ab+bc+ca\\le \\frac{\\left(a+b+c\\right)^{2}}{3}=3$ suy ra VT $\\ge 3-\\frac{2}{9}\\left(2\\cdot 3+3\\right)=1$ (0,50 đ). Đẳng thức xảy ra khi $a=b=c=1$ (0,25 đ)"
@@ -43,7 +43,7 @@
       "topic": "Phương trình lượng giác",
       "skill": "Đặt ĐKXĐ sin 2x != 0, biến đổi về phương trình bậc hai theo cos 2x và loại nghiệm ngoại lai.",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\cot x-\\tan x+4\\sin2x=\\frac{2}{\\sin2x}.$$",
       "solution": "Điều kiện xác định: $\\sin2x\\ne 0\\Leftrightarrow x\\ne k\\frac{\\pi}{2}$ ($k\\in \\mathbb{Z}$) (0,25 đ). Biến đổi $\\cot x-\\tan x=\\frac{2\\cos2x}{\\sin2x}$ đưa phương trình về $2\\cos2x+4\\sin^{2}2x=2\\Leftrightarrow 2\\cos^{2}2x-\\cos2x-1=0$ (1,00 đ). Giải được $\\cos2x=1$ (loại vì $\\sin2x=0$, 0,25 đ) hoặc $\\cos2x=-\\frac{1}{2}\\Leftrightarrow x=\\pm \\frac{\\pi}{3}+k\\pi$ ($k\\in \\mathbb{Z}$, thỏa mãn, 0,50 đ).",
       "finalAnswer": "Điều kiện xác định: $\\sin2x\\ne 0\\Leftrightarrow x\\ne k\\frac{\\pi}{2}$ ($k\\in \\mathbb{Z}$) (0,25 đ). Biến đổi $\\cot x-\\tan x=\\frac{2\\cos2x}{\\sin2x}$ đưa phương trình về $2\\cos2x+4\\sin^{2}2x=2\\Leftrightarrow 2\\cos^{2}2x-\\cos2x-1=0$ (1,00 đ). Giải được $\\cos2x=1$ (loại vì $\\sin2x=0$, 0,25 đ) hoặc $\\cos2x=-\\frac{1}{2}\\Leftrightarrow x=\\pm \\frac{\\pi}{3}+k\\pi$ ($k\\in \\mathbb{Z}$, thỏa mãn, 0,50 đ)"
@@ -53,7 +53,7 @@
       "topic": "Ứng dụng thực tế tối ưu",
       "skill": "Mô hình hóa góc nhìn, biểu diễn tan(alpha) = 5x/(x^2 + 36) và tìm GTLN bằng AM-GM.",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một bảng điện tử quảng cáo có chiều cao $5$ m được gắn thẳng đứng trên mặt tiền phẳng của một tòa nhà, biết mép dưới của bảng cao hơn tầm mắt người quan sát $4$ m. Người quan sát đứng trên mặt đất nằm ngang, cách chân tường tòa nhà một khoảng $x$ (m) ($x>0$) để nhìn rõ toàn bộ chiều cao của bảng điện tử dưới góc nhìn $\\alpha$. Hỏi người quan sát phải đứng cách chân tường bao nhiêu mét để góc nhìn $\\alpha$ đạt giá trị lớn nhất, và tính giá trị lớn nhất của $\\tan\\alpha$?",
       "solution": "Gọi $O$ là tầm mắt người quan sát, $H$ là hình chiếu vuông góc lên tường chứa bảng $AB$: $OH=x>0$, $HA=4$ m, $HB=9$ m (0,25 đ). Với $\\beta$ là góc $BOH$, $\\gamma$ là góc $AOH$, ta có $\\alpha =\\beta -\\gamma$ (0,25 đ) và (0,75 đ):\n$$\\tan\\alpha =\\frac{\\frac{9}{x}-\\frac{4}{x}}{1+\\frac{36}{x^{2}}}=\\frac{5}{x+\\frac{36}{x}}.$$\nTheo AM-GM, $x+\\frac{36}{x}\\ge 12\\Rightarrow \\tan\\alpha \\le \\frac{5}{12}$ (0,50 đ). Đẳng thức xảy ra khi $x=6$ m. Vậy người quan sát đứng cách chân tường $6$ m và giá trị lớn nhất của $\\tan\\alpha$ bằng $\\frac{5}{12}$ (0,25 đ).",
       "finalAnswer": "người quan sát đứng cách chân tường $6$ m và giá trị lớn nhất của $\\tan\\alpha$ bằng $\\frac{5}{12}$ (0,25 đ)"
@@ -63,7 +63,7 @@
       "topic": "Hình học phẳng",
       "skill": "Tứ giác nội tiếp, phương tích, trục đẳng phương, tâm đẳng phương và đường kính AA'.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác nhọn không cân $ABC$ nội tiếp đường tròn $\\left(O\\right)$, các đường cao $AD,BE,CF$ đồng quy tại trực tâm $H$. Gọi $M$ là trung điểm của cạnh $BC$, đường thẳng $EF$ cắt đường thẳng $BC$ tại $K$. Chứng minh rằng:\na) (1,0 điểm) Bốn điểm $B,C,E,F$ cùng thuộc một đường tròn và $KE\\cdot KF=KB\\cdot KC$.\nb) (1,0 điểm) $KH\\perp AM$.",
       "solution": "a) Chứng minh B, C, E, F đồng viên và KE$\\cdot$KF = KB$\\cdot$KC (1,0 điểm).\nVì góc $BEC$ = góc $BFC$ = $90^\\circ$ nên $B,C,E,F$ cùng thuộc đường tròn $\\left(M\\right)$ đường kính $BC$ (0,50 đ). Xét tam giác $KEB$ và $KCF$ có góc $K$ chung và góc $KEB$ = góc $KCF$ nên hai tam giác đồng dạng, suy ra $KE\\cdot KF=KB\\cdot KC$ (0,50 đ).\nb) Chứng minh KH vuông góc AM (1,0 điểm).\nGọi $P$ là giao điểm thứ hai của đường tròn đường kính $AH$ với $\\left(O\\right)$ ($P\\ne A$). Ba đường tròn $\\left(O\\right)$, $\\left(M\\right)$, $\\left(AEHF\\right)$ có ba trục đẳng phương là $BC,EF,AP$ đồng quy tại tâm đẳng phương $K$ (0,50 đ), suy ra $K,P,A$ thẳng hàng và $HP\\perp AK$. Kẻ đường kính $AA'$ của $\\left(O\\right)$, vì $BHCA'$ là hình bình hành nên $H,M,A'$ thẳng hàng; lại có $A'P\\perp AK$ nên $H,P,M,A'$ thẳng hàng (0,25 đ). Do đó $MH\\perp AK$ và $AD\\perp KM$, suy ra $H$ là trực tâm tam giác $AKM$, vậy $KH\\perp AM$ (0,25 đ).",
       "finalAnswer": "$KH\\perp AM$ (0,25 đ)",
@@ -76,7 +76,7 @@
       "topic": "Tọa độ Oxy & Phép vị tự",
       "skill": "Phép vị tự tâm G tỉ số -1/2 và đường thẳng Euler tìm đường tròn 9 điểm (C_9) và tọa độ A, B, C.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác nhọn $ABC$ nội tiếp đường tròn $\\left(C\\right):\\left(x-1\\right)^{2}+\\left(y-2\\right)^{2}=25$ và có trực tâm $H\\left(-1;3\\right)$. Gọi $M,N,P$ lần lượt là trung điểm các cạnh $BC,CA,AB$.\na) (1,0 điểm) Bằng cách sử dụng phép vị tự thích hợp, hãy chứng minh ba điểm $M,N,P$ cùng thuộc một đường tròn cố định $\\left(C_{9}\\right)$ và viết phương trình đường tròn $\\left(C_{9}\\right)$.\nb) (1,0 điểm) Biết điểm $M$ nằm trên đường thẳng $d:x+y-2=0$, đỉnh $A$ có hoành độ âm và $x_{B}<x_{C}$. Tìm tọa độ các đỉnh $A,B,C$ của tam giác $ABC$.",
       "solution": "a) Chứng minh M, N, P thuộc (C_9) và viết phương trình (1,0 điểm).\nĐường tròn $\\left(C\\right)$ có tâm $I\\left(1;2\\right)$, $R=5$. Phép vị tự tâm $G$ tỉ số $-1/2$ biến $A,B,C$ thành $M,N,P$, nên $\\left(C_{9}\\right)$ có $R_{9}=\\frac{5}{2}$ và tâm $I_{9}$ là trung điểm $IH$ (theo đường thẳng Euler), tức $I_{9}\\left(0;\\frac{5}{2}\\right)$. Phương trình $\\left(C_{9}\\right):x^{2}+\\left(y-\\frac{5}{2}\\right)^{2}=\\frac{25}{4}$ (1,00 đ).\nb) Tìm tọa độ A, B, C (1,0 điểm).\nGiao điểm $M\\in \\left(C_{9}\\right)\\cap d$ cho $2x^{2}+x-6=0\\Rightarrow M\\left(-2;4\\right)$ hoặc $M\\left(\\frac{3}{2};\\frac{1}{2}\\right)$ (0,25 đ). Từ $A=H-2\\left(M-I\\right)$: $M\\left(-2;4\\right)\\Rightarrow A\\left(5;-1\\right)$ (loại vì $x_{A}>0$); $M\\left(\\frac{3}{2};\\frac{1}{2}\\right)\\Rightarrow A\\left(-2;6\\right)$ (nhận) (0,25 đ). Đường thẳng $BC$ qua $M$ vuông góc $IM$ là $x-3y=0$, giao với $\\left(C\\right)$ cho $B\\left(-3;-1\\right)$ và $C\\left(6;2\\right)$ (vì $x_{B}<x_{C}$, thỏa mãn tam giác nhọn) (0,50 đ).",
       "finalAnswer": "Giao điểm $M\\in \\left(C_{9}\\right)\\cap d$ cho $2x^{2}+x-6=0\\Rightarrow M\\left(-2;4\\right)$ hoặc $M\\left(\\frac{3}{2};\\frac{1}{2}\\right)$ (0,25 đ). Từ $A=H-2\\left(M-I\\right)$: $M\\left(-2;4\\right)\\Rightarrow A\\left(5;-1\\right)$ (loại vì $x_{A}>0$); $M\\left(\\frac{3}{2};\\frac{1}{2}\\right)\\Rightarrow A\\left(-2;6\\right)$ (nhận) (0,25 đ). Đường thẳng $BC$ qua $M$ vuông góc $IM$ là $x-3y=0$, giao với $\\left(C\\right)$ cho $B\\left(-3;-1\\right)$ và $C\\left(6;2\\right)$ (vì $x_{B}<x_{C}$, thỏa mãn tam giác nhọn) (0,50 đ)",
@@ -89,8 +89,8 @@
       "topic": "Hệ phương trình Mũ-Logarit",
       "skill": "Hàm đặc trưng f(t) = 3^t + t đồng biến, đưa về (x - 1)(x + 1)^2 = 0.",
       "difficulty": "Vận dụng",
-      "points": 2.0,
-      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$3^{x^{2}+1}+x^{2}+1=3^{2x+y}+2x+y và \\log_{2}\\left(x+3\\right)+\\log_{2}\\left(y+4\\right)=4.$$",
+      "points": 2,
+      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} 3^{x^{2}+1}+x^{2}+1=3^{2x+y}+2x+y \\\\ \\log_{2}\\left(x+3\\right)+\\log_{2}\\left(y+4\\right)=4 \\end{cases}$$",
       "solution": "Điều kiện: $x>-3$, $y>-4$ (0,25 đ). Hàm $f\\left(t\\right)=3^{t}+t$ đồng biến trên $\\mathbb{R}$ nên phương trình thứ nhất cho $x^{2}+1=2x+y\\Leftrightarrow y=\\left(x-1\\right)^{2}$ (0,75 đ). Thay vào phương trình thứ hai được $\\left(x+3\\right)\\left(x^{2}-2x+5\\right)=16\\Leftrightarrow \\left(x-1\\right)\\left(x+1\\right)^{2}=0$ (0,75 đ), suy ra hai nghiệm $\\left(1;0\\right)$ và $\\left(-1;4\\right)$ (thỏa mãn điều kiện, 0,25 đ).",
       "finalAnswer": "$\\left(-1;4\\right)$ (thỏa mãn điều kiện, 0,25 đ)"
     },
@@ -99,7 +99,7 @@
       "topic": "Tổ hợp & Xác suất cổ điển",
       "skill": "Song ánh kiểu Kaplansky b_k = a_k - (k - 1) kết hợp phân hoạch chẵn lẻ.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tập hợp $S={1;2;3;\\ldots;15}$. Chọn ngẫu nhiên một tập con gồm $4$ phần tử của $S$. Tính xác suất để trong $4$ số được chọn không có hai số nào là hai số tự nhiên liên tiếp và tổng của $4$ số đó là một số chẵn.",
       "solution": "Không gian mẫu $n\\left(\\Omega\\right)=C_{15}^{4}=1365$ (0,25 đ). Với bộ $1\\le a_{1}<a_{2}<a_{3}<a_{4}\\le 15$ không có hai số liên tiếp, đặt $b_{k}=a_{k}-\\left(k-1\\right)$ thu được song ánh tới $1\\le b_{1}<b_{2}<b_{3}<b_{4}\\le 12$ (0,75 đ). Vì tổng $a_{i}$ và tổng $b_{i}$ cùng tính chẵn lẻ, chọn từ $6$ số chẵn và $6$ số lẻ trong ${1;\\ldots;12}$ để tổng chẵn có $n\\left(A\\right)=C_{6}^{4}+C_{6}^{2}\\cdot C_{6}^{2}+C_{6}^{4}=255$ cách (0,75 đ). Vậy xác suất $P\\left(A\\right)=\\frac{255}{1365}=\\frac{17}{91}$ (0,25 đ).",
       "finalAnswer": "xác suất $P\\left(A\\right)=\\frac{255}{1365}=\\frac{17}{91}$ (0,25 đ)"
@@ -109,7 +109,7 @@
       "topic": "Số học (PT nghiệm nguyên)",
       "skill": "Biến đổi (x + y)^2 = xy(xy + 1) và tính chất hai số liên tiếp đều là số chính phương.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$x^{2}+xy+y^{2}=x^{2}y^{2}.$$\n-------------------- HẾT --------------------\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.",
       "solution": "Cộng hai vế với $xy$ được $\\left(x+y\\right)^{2}=xy\\left(xy+1\\right)$ (0,50 đ). Đặt $k=xy\\in \\mathbb{Z}$, cần $k\\left(k+1\\right)$ là số chính phương (0,25 đ). Nếu $k=0\\Rightarrow \\left(0;0\\right)$; nếu $k=-1\\Rightarrow \\left(1;-1\\right),\\left(-1;1\\right)$ (0,50 đ). Nếu $k\\ge 1$ hoặc $k\\le -2$, hai số nguyên dương liên tiếp nguyên tố cùng nhau đều phải là số chính phương, vô nghiệm (0,50 đ). Vậy có $3$ nghiệm $\\left(0;0\\right)$, $\\left(1;-1\\right)$, $\\left(-1;1\\right)$ (0,25 đ).",
       "finalAnswer": "có $3$ nghiệm $\\left(0;0\\right)$, $\\left(1;-1\\right)$, $\\left(-1;1\\right)$ (0,25 đ)"

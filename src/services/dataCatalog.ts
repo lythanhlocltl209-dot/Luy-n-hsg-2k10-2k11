@@ -75,6 +75,82 @@ function parseLeadingNumber(title: string): number {
   return m ? Number(m[0]) : 999;
 }
 
+export const TOTAL_EXAM_SLOTS = 40;
+
+export interface ExamCatalogSlot {
+  slotNumber: number;
+  slotId: string;
+  padded: string;
+  title: string;
+  codeLabel: string;
+  exam: ExamPaper | null;
+}
+
+export function formatExamSlotId(slotNumber: number): string {
+  return `exam-de-${String(slotNumber).padStart(2, '0')}`;
+}
+
+export function extractExamNumber(paper: ExamPaper): number | null {
+  if (typeof paper.examNumber === 'number' && paper.examNumber > 0) {
+    return paper.examNumber;
+  }
+  const fromId = paper.id.match(/de-(\d+)/i);
+  if (fromId) return Number(fromId[1]);
+  if (paper.file) {
+    const fromFile = paper.file.match(/de-(\d+)/i);
+    if (fromFile) return Number(fromFile[1]);
+  }
+  const fromTitle = paper.title.match(/\b(\d{1,2})\b/);
+  if (fromTitle) return Number(fromTitle[1]);
+  return null;
+}
+
+export function buildExamCatalogSlots(
+  exams: ExamPaper[],
+  totalSlots: number = TOTAL_EXAM_SLOTS
+): ExamCatalogSlot[] {
+  const byNumber = new Map<number, ExamPaper>();
+  const extras: ExamPaper[] = [];
+
+  for (const ex of exams) {
+    const num = extractExamNumber(ex);
+    if (num !== null && num >= 1 && num <= totalSlots && !byNumber.has(num)) {
+      byNumber.set(num, ex);
+    } else {
+      extras.push(ex);
+    }
+  }
+
+  const slots: ExamCatalogSlot[] = [];
+  for (let n = 1; n <= totalSlots; n++) {
+    const padded = String(n).padStart(2, '0');
+    const found = byNumber.get(n) ?? null;
+    slots.push({
+      slotNumber: n,
+      slotId: formatExamSlotId(n),
+      padded,
+      title: found?.title || `Đề minh họa số ${padded}`,
+      codeLabel: found?.headerMeta.examCodeLabel || `ĐỀ MINH HỌA SỐ ${padded}`,
+      exam: found,
+    });
+  }
+
+  extras.forEach((ex, idx) => {
+    const num = extractExamNumber(ex) ?? totalSlots + idx + 1;
+    const padded = String(num).padStart(2, '0');
+    slots.push({
+      slotNumber: num,
+      slotId: ex.id,
+      padded,
+      title: ex.title,
+      codeLabel: ex.headerMeta.examCodeLabel || `ĐỀ THI HSG`,
+      exam: ex,
+    });
+  });
+
+  return slots;
+}
+
 export async function fetchManifest(): Promise<ManifestEntry[]> {
   if (manifestCache) return manifestCache;
   const res = await fetch(resolvePublicAsset('data/manifest.json'), {

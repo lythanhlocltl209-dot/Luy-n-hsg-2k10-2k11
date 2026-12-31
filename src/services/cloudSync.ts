@@ -252,6 +252,9 @@ export function stripFirestoreToExam(raw: Record<string, unknown>): ExamPaper {
       durationLine: `Thời gian làm bài ${durationMinutes} phút, không kể thời gian phát đề`,
     },
     questions,
+    questionCount: questions.length,
+    isLoaded: questions.length > 0,
+    isStatic: false,
     createdAt: String(raw.createdAt ?? new Date().toISOString().slice(0, 10)),
     solutionsLoaded: false,
   };

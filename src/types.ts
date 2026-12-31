@@ -42,6 +42,7 @@ export interface QuestionItem {
   points: number;
   content: string;
   imageUrl?: string;
+  videoUrl?: string;
   solutionImages?: string[];
   hint: string;
   finalAnswer: string;
@@ -191,4 +192,35 @@ export function computeExamSelfScore(
 export function computeQuestionRubricMax(question: QuestionItem): number {
   const sum = question.rubric.reduce((s, r) => s + r.points, 0);
   return Number(Math.min(sum > 0 ? sum : question.points, question.points).toFixed(2));
+}
+
+// ===== Independent Room 3: Khảo sát chất lượng (KSCL) =====
+export type KsclStatus = 'draft' | 'published';
+
+export type KsclVideoUnlockMode = 'always' | 'after_submit' | 'after_end';
+
+export interface KsclVideoItem {
+  id: string;
+  title: string;
+  url: string;
+  description?: string;
+}
+
+export interface KsclExam extends Omit<ExamPaper, 'category'> {
+  status: KsclStatus;
+  videoUnlockMode: KsclVideoUnlockMode;
+  videos: KsclVideoItem[];
+  updatedAt?: string;
+}
+
+export interface KsclSubmissionRecord {
+  key: string;
+  ksclExamId: string;
+  uid: string;
+  username: string;
+  fullName: string;
+  progress: StudentExamProgress;
+  selfScore: number;
+  totalPoints: number;
+  updatedAt?: string;
 }

@@ -4,6 +4,7 @@ import {
   BookOpen,
   BookOpenCheck,
   CheckCircle2,
+  ClipboardCheck,
   Clock,
   FileText,
   Filter,
@@ -14,7 +15,13 @@ import {
   Settings,
   Sun,
   Unlock,
+  Upload,
 } from 'lucide-react';
+import {
+  buildExamCatalogSlots,
+  ExamCatalogSlot,
+  TOTAL_EXAM_SLOTS,
+} from '../services/dataCatalog';
 import {
   BRAND_NAME,
   computeExamSelfScore,
@@ -26,6 +33,7 @@ import {
 } from '../types';
 import { formatScheduleVi, getExamScheduleState } from '../utils/schedule';
 import { BrandMark } from './BrandMark';
+import { ExamSlotUploadModal } from './ExamSlotUploadModal';
 
 interface LibraryHubViewProps {
   user: UserAccount;
@@ -38,12 +46,16 @@ interface LibraryHubViewProps {
   theme: ThemeMode;
   onToggleTheme: () => void;
   onOpenItem: (category: ContentCategory, id: string) => void;
+  onUploadExamToSlot: (exam: ExamPaper) => Promise<void>;
+  ksclCount: number;
+  onOpenKscl: () => void;
   onOpenTopicBank: () => void;
   onOpenAdmin: () => void;
   onLogout: () => void;
 }
 
 type PracticeStatusFilter = 'all' | 'not-started' | 'in-progress' | 'completed';
+type ExamAvailabilityFilter = 'all' | 'published' | 'unreleased';
 
 export const LibraryHubView: React.FC<LibraryHubViewProps> = ({
   user,
@@ -56,6 +68,9 @@ export const LibraryHubView: React.FC<LibraryHubViewProps> = ({
   theme,
   onToggleTheme,
   onOpenItem,
+  onUploadExamToSlot,
+  ksclCount,
+  onOpenKscl,
   onOpenTopicBank,
   onOpenAdmin,
   onLogout,
@@ -63,7 +78,9 @@ export const LibraryHubView: React.FC<LibraryHubViewProps> = ({
   const [practiceTopic, setPracticeTopic] = useState<string>('ALL');
   const [practiceStatus, setPracticeStatus] =
     useState<PracticeStatusFilter>('all');
+  const [examFilter, setExamFilter] = useState<ExamAvailabilityFilter>('all');
   const [searchTerm, setSearchTerm] = useState<string>('');
+  const [uploadSlot, setUploadSlot] = useState<ExamCatalogSlot | null>(null);
 
   const isAdmin = user.role === 'admin';
 
@@ -78,15 +95,27 @@ export const LibraryHubView: React.FC<LibraryHubViewProps> = ({
     return Array.from(set).sort((a, b) => a.localeCompare(b, 'vi'));
   }, [practiceSets]);
 
-  const filteredExams = useMemo(() => {
+  const examSlots = useMemo(
+    () => buildExamCatalogSlots(exams, TOTAL_EXAM_SLOTS),
+    [exams]
+  );
+
+  const publishedExamCount = useMemo(
+    () => examSlots.filter((s) => s.exam !== null).length,
+    [examSlots]
+  );
+  const unreleasedExamCount = examSlots.length - publishedExamCount;
+
+  const filteredExamSlots = useMemo(() => {
     const q = searchTerm.trim().toLowerCase();
-    if (!q) return exams;
-    return exams.filter((ex) =>
-      `${ex.title} ${ex.subtitle ?? ''} ${ex.headerMeta.examCodeLabel}`
-        .toLowerCase()
-        .includes(q)
-    );
-  }, [exams, searchTerm]);
+    return examSlots.filter((slot) => {
+      if (examFilter === 'published' && !slot.exam) return false;
+      if (examFilter === 'unreleased' && slot.exam) return false;
+      if (!q) return true;
+      const hay = `${slot.title} ${slot.codeLabel} ${slot.padded} đề ${slot.padded} ${slot.exam?.subtitle ?? ''}`.toLowerCase();
+      return hay.includes(q);
+    });
+  }, [examSlots, examFilter, searchTerm]);
 
   const filteredPractice = useMemo(() => {
     const q = searchTerm.trim().toLowerCase();
@@ -163,7 +192,7 @@ export const LibraryHubView: React.FC<LibraryHubViewProps> = ({
               }`}
             >
               <FileText className="w-4 h-4" />
-              <span>Kho đề ({exams.length})</span>
+              <span>Kho đề ({publishedExamCount}/{examSlots.length})</span>
             </button>
 
             <button
@@ -177,6 +206,15 @@ export const LibraryHubView: React.FC<LibraryHubViewProps> = ({
             >
               <BookOpen className="w-4 h-4" />
               <span>Kho luyện tập ({practiceSets.length})</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={onOpenKscl}
+              className="inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold border-b-2 border-transparent text-[#334155] dark:text-slate-400 hover:text-[#003D8E] dark:hover:text-slate-200 transition-colors cursor-pointer whitespace-nowrap"
+            >
+              <ClipboardCheck className="w-4 h-4" />
+              <span>Khảo sát chất lượng ({ksclCount})</span>
             </button>
 
             {isAdmin && (
@@ -292,14 +330,16 @@ export const LibraryHubView: React.FC<LibraryHubViewProps> = ({
             </div>
             <div className="text-xs font-semibold text-[#0079BC] dark:text-[#38BDF8] tabular-nums whitespace-nowrap">
               {activeTab === 'exam'
-                ? `${filteredExams.length} đề thi`
+                ? `${publishedExamCount}/${examSlots.length} đề đã mở · ${filteredExamSlots.length} hiển thị`
                 : `${filteredPractice.length} bộ luyện tập`}
             </div>
           </div>
 
           <div
             className={`grid grid-cols-1 gap-3 ${
-              activeTab === 'practice' ? 'sm:grid-cols-3' : 'sm:max-w-md'
+              activeTab === 'practice'
+                ? 'sm:grid-cols-3'
+                : 'lg:grid-cols-[minmax(0,22rem)_auto] lg:items-center lg:justify-between'
             }`}
           >
             <div className="relative">
@@ -310,12 +350,49 @@ export const LibraryHubView: React.FC<LibraryHubViewProps> = ({
                 onChange={(e) => setSearchTerm(e.target.value)}
                 placeholder={
                   activeTab === 'exam'
-                    ? 'Tìm tên đề thi, mã đề...'
+                    ? 'Tìm tên đề thi, số đề (VD: 01, 14)...'
                     : 'Tìm tên bộ bài, chuyên đề...'
                 }
                 className="w-full pl-9 pr-3 py-2 text-xs sm:text-[13px] rounded-md border border-[#A0E9F8] dark:border-sky-400/25 bg-white/85 dark:bg-slate-800/80 text-[#0F172A] dark:text-slate-100 placeholder:text-[#334155]/50 dark:placeholder:text-slate-500"
               />
             </div>
+
+            {activeTab === 'exam' && (
+              <div
+                className="inline-flex flex-wrap items-center gap-1 p-1 rounded-md border border-[#A0E9F8] dark:border-sky-400/25 bg-white/70 dark:bg-slate-800/70 w-fit"
+                role="tablist"
+                aria-label="Lọc trạng thái đề thi"
+              >
+                {(
+                  [
+                    { id: 'all', label: `Tất cả (${examSlots.length})` },
+                    { id: 'published', label: `Đã mở (${publishedExamCount})` },
+                    {
+                      id: 'unreleased',
+                      label: `Chưa phát hành (${unreleasedExamCount})`,
+                    },
+                  ] as const
+                ).map((tab) => {
+                  const active = examFilter === tab.id;
+                  return (
+                    <button
+                      key={tab.id}
+                      type="button"
+                      role="tab"
+                      aria-selected={active}
+                      onClick={() => setExamFilter(tab.id)}
+                      className={`px-3 py-1.5 rounded text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap tabular-nums ${
+                        active
+                          ? 'bg-[#003D8E] dark:bg-[#0284C7] text-white'
+                          : 'text-[#334155] dark:text-slate-300 hover:bg-[#E0F8FA] dark:hover:bg-slate-700 hover:text-[#003D8E] dark:hover:text-[#7DD3FC]'
+                      }`}
+                    >
+                      {tab.label}
+                    </button>
+                  );
+                })}
+              </div>
+            )}
 
             {activeTab === 'practice' && (
               <>
@@ -352,15 +429,83 @@ export const LibraryHubView: React.FC<LibraryHubViewProps> = ({
           </div>
         </section>
 
-        {/* Card Grid — KHO ĐỀ */}
+        {/* Card Grid — KHO ĐỀ (40-exam roadmap) */}
         {activeTab === 'exam' &&
-          (filteredExams.length === 0 ? (
+          (filteredExamSlots.length === 0 ? (
             <div className="ltl-card rounded-lg p-10 text-center text-sm text-[#334155] dark:text-slate-300">
               Không tìm thấy đề thi nào phù hợp.
             </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-              {filteredExams.map((ex) => {
+              {filteredExamSlots.map((slot) => {
+                if (!slot.exam) {
+                  return (
+                    <article
+                      key={slot.slotId}
+                      className={`rounded-lg p-5 flex flex-col justify-between gap-4 border border-dashed border-[#A0E9F8] dark:border-sky-400/25 bg-white/55 dark:bg-slate-900/45 ${
+                        isAdmin ? 'hover:border-[#0079BC] dark:hover:border-[#38BDF8] transition-colors' : 'opacity-75'
+                      }`}
+                    >
+                      <div className="space-y-3">
+                        <div className="flex items-center justify-between gap-2 text-xs">
+                          <span className="font-bold text-[#334155]/80 dark:text-slate-400">
+                            {slot.codeLabel}
+                          </span>
+                          <span className="inline-flex items-center gap-1 font-medium text-slate-500 dark:text-slate-400">
+                            <Lock className="w-3 h-3" />
+                            <span>Chưa phát hành</span>
+                          </span>
+                        </div>
+
+                        <h2 className="font-serif text-lg font-bold text-[#334155] dark:text-slate-300 leading-snug">
+                          {slot.title}
+                        </h2>
+
+                        <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
+                          Chưa có dữ liệu
+                        </p>
+
+                        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-400 dark:text-slate-500 tabular-nums">
+                          <span>10 câu tự luận</span>
+                          <span aria-hidden="true">·</span>
+                          <span className="inline-flex items-center gap-1">
+                            <Clock className="w-3 h-3" />
+                            180 phút
+                          </span>
+                          <span aria-hidden="true">·</span>
+                          <span className="italic">20,0 điểm</span>
+                        </div>
+                      </div>
+
+                      <div className="pt-3 border-t border-dashed border-[#A0E9F8]/60 dark:border-sky-400/20 flex items-center justify-between gap-2">
+                        <span className="text-xs text-slate-500 dark:text-slate-400">
+                          Chưa có dữ liệu
+                        </span>
+
+                        {isAdmin ? (
+                          <button
+                            type="button"
+                            onClick={() => setUploadSlot(slot)}
+                            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md border border-[#0079BC] dark:border-[#38BDF8] bg-[#E0F8FA]/60 dark:bg-sky-950/50 hover:bg-[#0079BC] dark:hover:bg-sky-600 text-[#003D8E] dark:text-[#7DD3FC] hover:text-white text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap"
+                          >
+                            <Upload className="w-3.5 h-3.5" />
+                            <span>Nạp file JSON</span>
+                          </button>
+                        ) : (
+                          <button
+                            type="button"
+                            disabled
+                            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md bg-slate-200/80 dark:bg-slate-800 text-slate-500 dark:text-slate-400 text-xs font-semibold cursor-not-allowed whitespace-nowrap"
+                          >
+                            <span>Chưa có dữ liệu</span>
+                          </button>
+                        )}
+                      </div>
+                    </article>
+                  );
+                }
+
+                const ex = slot.exam;
                 const prog = examProgressMap[ex.id];
                 const doneCount = prog?.done.length ?? 0;
                 const totalQ = ex.questionCount ?? (ex.questions.length || 10);
@@ -668,14 +813,23 @@ export const LibraryHubView: React.FC<LibraryHubViewProps> = ({
         <button
           type="button"
           onClick={() => handleTabSwitch('practice')}
-          className={`flex-1 flex flex-col items-center justify-center gap-0.5 text-[11px] font-semibold cursor-pointer ${
+          className={`flex-1 flex flex-col items-center justify-center gap-0.5 text-[10px] font-semibold cursor-pointer ${
             activeTab === 'practice'
               ? 'text-[#003D8E] dark:text-[#7DD3FC]'
               : 'text-[#334155]/75 dark:text-slate-400'
           }`}
         >
-          <BookOpen className="w-5 h-5" />
-          <span>Kho luyện tập</span>
+          <BookOpen className="w-4 h-4" />
+          <span>Luyện tập</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={onOpenKscl}
+          className="flex-1 flex flex-col items-center justify-center gap-0.5 text-[10px] font-semibold text-[#334155]/75 dark:text-slate-400 cursor-pointer"
+        >
+          <ClipboardCheck className="w-4 h-4" />
+          <span>KSCL</span>
         </button>
 
         {isAdmin && (
@@ -689,6 +843,16 @@ export const LibraryHubView: React.FC<LibraryHubViewProps> = ({
           </button>
         )}
       </nav>
+
+      {uploadSlot && isAdmin && (
+        <ExamSlotUploadModal
+          slotNumber={uploadSlot.slotNumber}
+          padded={uploadSlot.padded}
+          slotId={uploadSlot.slotId}
+          onClose={() => setUploadSlot(null)}
+          onSaveExam={onUploadExamToSlot}
+        />
+      )}
     </div>
   );
 };
