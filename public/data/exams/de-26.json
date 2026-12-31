@@ -15,8 +15,8 @@
       "difficulty": "Vận dụng",
       "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\cos4x+2\\sin^{2}x-\\cos2x}{2\\sin x-\\sqrt{2}}=0.$$",
-      "solution": "Điều kiện: $\\sin x\\ne \\frac{\\sqrt{2}}{2}\\Leftrightarrow x\\ne \\frac{\\pi}{4}+k2\\pi,x\\ne \\frac{3\\pi}{4}+k2\\pi$. (0,50 điểm)\nRút gọn tử số thành $2\\cos2x\\left(\\cos2x-1\\right)=0$. (0,50 điểm)\nGiải và đối chiếu điều kiện được $S={k\\pi;-\\frac{\\pi}{4}+k2\\pi;-\\frac{3\\pi}{4}+k2\\pi |k\\in \\mathbb{Z}}$. (1,00 điểm)",
-      "finalAnswer": "Giải và đối chiếu điều kiện được $S={k\\pi;-\\frac{\\pi}{4}+k2\\pi;-\\frac{3\\pi}{4}+k2\\pi |k\\in \\mathbb{Z}}$. (1,00 điểm)"
+      "solution": "Điều kiện: $\\sin x\\ne \\frac{\\sqrt{2}}{2}\\Leftrightarrow x\\ne \\frac{\\pi}{4}+k2\\pi,x\\ne \\frac{3\\pi}{4}+k2\\pi$. (0,50 điểm)\nRút gọn tử số thành $2\\cos2x\\left(\\cos2x-1\\right)=0$. (0,50 điểm)\nGiải và đối chiếu điều kiện được $S=\\left\\{k\\pi;-\\frac{\\pi}{4}+k2\\pi;-\\frac{3\\pi}{4}+k2\\pi |k\\in \\mathbb{Z}\\right\\}$. (1,00 điểm)",
+      "finalAnswer": "Giải và đối chiếu điều kiện được $S=\\left\\{k\\pi;-\\frac{\\pi}{4}+k2\\pi;-\\frac{3\\pi}{4}+k2\\pi |k\\in \\mathbb{Z}\\right\\}$."
     },
     {
       "number": 2,
@@ -26,7 +26,7 @@
       "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$4^{x}-\\left(x+2\\right)2^{x}+2x=0.$$",
       "solution": "Đặt $t=2^{x}>0$, phương trình thành $\\left(t-2\\right)\\left(t-x\\right)=0$. (0,75 điểm)\n$2^{x}=2\\Leftrightarrow x=1$; hàm $g\\left(x\\right)=2^{x}-x$ đạt cực tiểu tại $x_{0}=\\log_{2}\\left(\\frac{1}{\\ln 2}\\right)\\in \\left(0;1\\right)$ có $g\\left(x_{0}\\right)>0$, nên $2^{x}=x$ vô nghiệm. Kết luận $S={1}$. (1,25 điểm)",
-      "finalAnswer": "$S={1}$. (1,25 điểm)"
+      "finalAnswer": "$S={1}$."
     },
     {
       "number": 3,

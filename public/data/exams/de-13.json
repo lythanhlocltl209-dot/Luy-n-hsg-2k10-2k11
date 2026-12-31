@@ -16,7 +16,7 @@
       "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$\\frac{2\\sin2x-2\\sin x-2\\cos x+1}{\\cos2x-\\sin x}=0.$",
       "solution": "Điều kiện: $\\cos2x-\\sin x\\ne 0\\Leftrightarrow -\\left(2\\sin x-1\\right)\\left(\\sin x+1\\right)\\ne 0\\Leftrightarrow \\sin x\\ne \\frac{1}{2}$ và $\\sin x\\ne -1$. (0,50 điểm)\nPhân tích tử thức: $\\left(2\\sin x-1\\right)\\left(2\\cos x-1\\right)=0$. Đối chiếu điều kiện, ta được $2\\cos x-1=0\\Leftrightarrow x=\\pm \\frac{\\pi}{3}+k2\\pi$ ($k\\in \\mathbb{Z}$, thỏa mãn). (1,50 điểm)",
-      "finalAnswer": "Phân tích tử thức: $\\left(2\\sin x-1\\right)\\left(2\\cos x-1\\right)=0$. Đối chiếu điều kiện, ta được $2\\cos x-1=0\\Leftrightarrow x=\\pm \\frac{\\pi}{3}+k2\\pi$ ($k\\in \\mathbb{Z}$, thỏa mãn). (1,50 điểm)"
+      "finalAnswer": "Phân tích tử thức: $\\left(2\\sin x-1\\right)\\left(2\\cos x-1\\right)=0$. Đối chiếu điều kiện, ta được $2\\cos x-1=0\\Leftrightarrow x=\\pm \\frac{\\pi}{3}+k2\\pi$ ($k\\in \\mathbb{Z}$, thỏa mãn)."
     },
     {
       "number": 2,
@@ -49,7 +49,7 @@
       "points": 2,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+y=\\sqrt{5y+1}+8 \\\\ y^{2}+x=\\sqrt{5x+1}+8 \\end{cases}$$",
       "solution": "Điều kiện: $x,y\\ge -\\frac{1}{5}$. Từ $x^{2}+y\\ge 8$ và $y^{2}+x\\ge 8$, suy ra $x+y\\ge 2$ (nếu $x<1$ thì $y\\ge 8-x^{2}>7\\Rightarrow x+y>2$). (0,75 điểm)\nTrừ hai phương trình: $\\left(x-y\\right)\\left(x+y-1+\\frac{5}{\\sqrt{5x+1}+\\sqrt{5y+1}}\\right)=0\\Rightarrow x=y$. Thế vào $x^{2}+x-8=\\sqrt{5x+1}$ ($x>2$) $\\Rightarrow \\left(x-3\\right)\\left(x^{3}+5x^{2}-21\\right)=0\\Rightarrow x=3$. Vậy $\\left(x;y\\right)=\\left(3;3\\right)$. (1,25 điểm)",
-      "finalAnswer": "$\\left(x;y\\right)=\\left(3;3\\right)$. (1,25 điểm)"
+      "finalAnswer": "$\\left(x;y\\right)=\\left(3;3\\right)$."
     },
     {
       "number": 5,

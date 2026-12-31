@@ -15,8 +15,8 @@
       "difficulty": "Thông hiểu",
       "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin4x+\\sin2x-2\\cos x}{2\\sin x-1}=0.$$",
-      "solution": "Điều kiện: $2\\sin x-1\\ne 0\\Leftrightarrow \\sin x\\ne \\frac{1}{2}$. (0,50 điểm)\nTử thức thành $2\\cos x\\left(\\sin3x-1\\right)=0$. Với $\\cos x=0\\Rightarrow x=\\frac{\\pi}{2}+k\\pi$ (nhận). Với $\\sin3x=1\\Rightarrow x=\\frac{\\pi}{6}+\\frac{k2\\pi}{3}$, xét $k=3m,3m+1$ bị loại do $\\sin x=\\frac{1}{2}$, còn $k=3m+2$ trùng với họ $x=\\frac{\\pi}{2}+k\\pi$. Vậy $S={\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}}$. (1,50 điểm)",
-      "finalAnswer": "$S={\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}}$. (1,50 điểm)"
+      "solution": "Điều kiện: $2\\sin x-1\\ne 0\\Leftrightarrow \\sin x\\ne \\frac{1}{2}$. (0,50 điểm)\nTử thức thành $2\\cos x\\left(\\sin3x-1\\right)=0$. Với $\\cos x=0\\Rightarrow x=\\frac{\\pi}{2}+k\\pi$ (nhận). Với $\\sin3x=1\\Rightarrow x=\\frac{\\pi}{6}+\\frac{k2\\pi}{3}$, xét $k=3m,3m+1$ bị loại do $\\sin x=\\frac{1}{2}$, còn $k=3m+2$ trùng với họ $x=\\frac{\\pi}{2}+k\\pi$. Vậy $S=\\left\\{\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}\\right\\}$. (1,50 điểm)",
+      "finalAnswer": "$S=\\left\\{\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}\\right\\}$."
     },
     {
       "number": 2,

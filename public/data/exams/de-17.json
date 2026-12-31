@@ -16,7 +16,7 @@
       "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin3x-\\sin x+\\cos2x-1}{2\\cos2x-1}=0.$$",
       "solution": "Điều kiện xác định: $2\\cos2x-1\\ne 0\\Leftrightarrow \\sin x\\ne \\pm \\frac{1}{2}$. (0,50 điểm)\nTử thức phân tích thành $-2\\sin x\\left(2\\sin x-1\\right)\\left(\\sin x+1\\right)=0$. Đối chiếu điều kiện: loại $\\sin x=\\frac{1}{2}$, nhận $x=k\\pi$ và $x=-\\frac{\\pi}{2}+k2\\pi$ ($k\\in \\mathbb{Z}$). (1,50 điểm)",
-      "finalAnswer": "Tử thức phân tích thành $-2\\sin x\\left(2\\sin x-1\\right)\\left(\\sin x+1\\right)=0$. Đối chiếu điều kiện: loại $\\sin x=\\frac{1}{2}$, nhận $x=k\\pi$ và $x=-\\frac{\\pi}{2}+k2\\pi$ ($k\\in \\mathbb{Z}$). (1,50 điểm)"
+      "finalAnswer": "Tử thức phân tích thành $-2\\sin x\\left(2\\sin x-1\\right)\\left(\\sin x+1\\right)=0$. Đối chiếu điều kiện: loại $\\sin x=\\frac{1}{2}$, nhận $x=k\\pi$ và $x=-\\frac{\\pi}{2}+k2\\pi$ ($k\\in \\mathbb{Z}$)."
     },
     {
       "number": 2,

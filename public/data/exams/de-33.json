@@ -15,8 +15,8 @@
       "difficulty": "TH - VD",
       "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\cos2x+3\\sin x-2}{2\\cos x-\\sqrt{3}}=0.$$",
-      "solution": "ĐKXĐ: $2\\cos x-\\sqrt{3}\\ne 0\\Leftrightarrow x\\ne \\pm \\frac{\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nBiến đổi tử số: $\\cos2x+3\\sin x-2=0\\Leftrightarrow 2\\sin^{2}x-3\\sin x+1=0$. (0,50 điểm)\nNhân tử: $\\left(2\\sin x-1\\right)\\left(\\sin x-1\\right)=0\\Leftrightarrow \\sin x=\\frac{1}{2}$ hoặc $\\sin x=1$. (0,50 điểm)\nLoại $x=\\frac{\\pi}{6}+k2\\pi$. Kết luận $S={\\frac{\\pi}{2}+k2\\pi;\\frac{5\\pi}{6}+k2\\pi |k\\in \\mathbb{Z}}$. (0,50 điểm)",
-      "finalAnswer": "$S={\\frac{\\pi}{2}+k2\\pi;\\frac{5\\pi}{6}+k2\\pi |k\\in \\mathbb{Z}}$. (0,50 điểm)"
+      "solution": "ĐKXĐ: $2\\cos x-\\sqrt{3}\\ne 0\\Leftrightarrow x\\ne \\pm \\frac{\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nBiến đổi tử số: $\\cos2x+3\\sin x-2=0\\Leftrightarrow 2\\sin^{2}x-3\\sin x+1=0$. (0,50 điểm)\nNhân tử: $\\left(2\\sin x-1\\right)\\left(\\sin x-1\\right)=0\\Leftrightarrow \\sin x=\\frac{1}{2}$ hoặc $\\sin x=1$. (0,50 điểm)\nLoại $x=\\frac{\\pi}{6}+k2\\pi$. Kết luận $S=\\left\\{\\frac{\\pi}{2}+k2\\pi;\\frac{5\\pi}{6}+k2\\pi |k\\in \\mathbb{Z}\\right\\}$. (0,50 điểm)",
+      "finalAnswer": "$S=\\left\\{\\frac{\\pi}{2}+k2\\pi;\\frac{5\\pi}{6}+k2\\pi |k\\in \\mathbb{Z}\\right\\}$."
     },
     {
       "number": 2,
@@ -26,7 +26,7 @@
       "points": 2,
       "stem": "Giải phương trình mũ - logarit sau trên tập xác định:\n$$9^{\\log_{2}x}-10x^{\\log_{2}3}+9=0.$$",
       "solution": "ĐKXĐ: $x>0$. (0,25 điểm)\nChứng minh $x^{\\log_{2}3}=3^{\\log_{2}x}$ và $9^{\\log_{2}x}=\\left(3^{\\log_{2}x}\\right)^{2}$. (0,50 điểm)\nĐặt $t=3^{\\log_{2}x}>0$, thu được $t^{2}-10t+9=0\\Leftrightarrow t=1$ hoặc $t=9$. (0,75 điểm)\nTrả lại ẩn: $\\log_{2}x=0\\Rightarrow x=1$; $\\log_{2}x=2\\Rightarrow x=4$. Vậy $S={1;4}$. (0,50 điểm)",
-      "finalAnswer": "$S={1;4}$. (0,50 điểm)"
+      "finalAnswer": "$S={1;4}$."
     },
     {
       "number": 3,
@@ -36,7 +36,7 @@
       "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=2$ và:\n$$u_{n+1}=\\frac{3u_{n}+1}{u_{n}+3}, \\forall n\\in \\mathbb{N}^*.$$\na) (1,0 điểm) Chứng minh $u_{n}>1$ với mọi $n\\in \\mathbb{N}^*$ và tìm công thức số hạng tổng quát của dãy số $\\left(u_{n}\\right)$.\nb) (1,0 điểm) Tính giới hạn $\\lim_{n\\to +\\infty}2^{n}\\left(u_{n}-1\\right)$.",
       "solution": "a) Quy nạp $u_{n}>1$ nhờ $u_{k+1}-1=\\frac{2\\left(u_{k}-1\\right)}{u_{k}+3}>0$. (0,25 điểm)\nLập tỉ số: $\\frac{u_{n+1}-1}{u_{n+1}+1}=\\frac{1}{2}\\cdot \\frac{u_{n}-1}{u_{n}+1}$. (0,25 điểm)\nĐặt $v_{n}=\\frac{u_{n}-1}{u_{n}+1}$, được CSN công bội $q=\\frac{1}{2}$, $v_{1}=\\frac{1}{3}\\Rightarrow v_{n}=\\frac{1}{3\\cdot 2^{n-1}}$. (0,25 điểm)\nKết quả: $u_{n}=\\frac{3\\cdot 2^{n-1}+1}{3\\cdot 2^{n-1}-1}$. (0,25 điểm)\nb) Có $u_{n}-1=\\frac{2}{3\\cdot 2^{n-1}-1}$ (0,50 điểm) $\\Rightarrow \\lim_{n\\to +\\infty}2^{n}\\left(u_{n}-1\\right)=\\frac{4}{3}$. (0,50 điểm)",
-      "finalAnswer": "b) Có $u_{n}-1=\\frac{2}{3\\cdot 2^{n-1}-1}$ (0,50 điểm) $\\Rightarrow \\lim_{n\\to +\\infty}2^{n}\\left(u_{n}-1\\right)=\\frac{4}{3}$. (0,50 điểm)"
+      "finalAnswer": "b) Có $u_{n}-1=\\frac{2}{3\\cdot 2^{n-1}-1}$ (0,50 điểm) $\\Rightarrow \\lim_{n\\to +\\infty}2^{n}\\left(u_{n}-1\\right)=\\frac{4}{3}$."
     },
     {
       "number": 4,
@@ -46,7 +46,7 @@
       "points": 2,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{3}-y^{3}=7\\left(x-y\\right) \\\\ x^{2}+y^{2}=5 \\end{cases}$$",
       "solution": "Phương trình (1) $\\Leftrightarrow \\left(x-y\\right)\\left(x^{2}+xy+y^{2}-7\\right)=0$. (0,50 điểm)\nTH1: $x=y\\Rightarrow 2x^{2}=5\\Rightarrow \\left(\\frac{\\sqrt{10}}{2};\\frac{\\sqrt{10}}{2}\\right)$ và $\\left(-\\frac{\\sqrt{10}}{2};-\\frac{\\sqrt{10}}{2}\\right)$. (0,50 điểm)\nTH2: $x^{2}+xy+y^{2}=7$ kết hợp $x^{2}+y^{2}=5\\Rightarrow xy=2$. (0,25 điểm)\nSuy ra $\\left(x+y\\right)^{2}=9\\Rightarrow x+y=\\pm 3$, thu được $\\left(1;2\\right),\\left(2;1\\right),\\left(-1;-2\\right),\\left(-2;-1\\right)$. (0,50 điểm)\nKết luận đầy đủ 6 cặp nghiệm thực của hệ. (0,25 điểm)",
-      "finalAnswer": "đầy đủ 6 cặp nghiệm thực của hệ. (0,25 điểm)"
+      "finalAnswer": "đầy đủ 6 cặp nghiệm thực của hệ."
     },
     {
       "number": 5,
@@ -56,7 +56,7 @@
       "points": 2,
       "stem": "Một xưởng sản xuất cần làm các hộp hình trụ kín hai đáy có thể tích đúng bằng $256\\pi$ cm$^3$. Biết chi phí vật liệu làm hai đáy (nắp và đáy) là 2 nghìn đồng/cm$^2$, còn chi phí vật liệu làm mặt xung quanh là 1 nghìn đồng/cm$^2$.\na) (1,0 điểm) Gọi $r$ (cm, $r>0$) là bán kính đáy của hình trụ. Lập hàm số biểu thị tổng chi phí vật liệu $C\\left(r\\right)$ (nghìn đồng) để làm một hộp theo $r$.\nb) (1,0 điểm) Tìm bán kính đáy $r$ và chiều cao $h$ của hình trụ sao cho chi phí vật liệu là nhỏ nhất, và tính chi phí nhỏ nhất đó.",
       "solution": "a) Từ $V=\\pi r^{2}h=256\\pi \\Rightarrow h=\\frac{256}{r^{2}}$ (cm). (0,25 điểm)\n$S_{đáy}=2\\pi r^{2}$; $S_{xq}=2\\pi rh=\\frac{512\\pi}{r}$. (0,25 điểm)\nHàm chi phí: $C\\left(r\\right)=4\\pi r^{2}+\\frac{512\\pi}{r}$ (nghìn đồng, $r>0$). (0,50 điểm)\nb) Đạo hàm $C'\\left(r\\right)=8\\pi r-\\frac{512\\pi}{r^{2}}=0\\Leftrightarrow r=4$ cm. (0,50 điểm)\nBảng biến thiên khẳng định cực tiểu tại $r=4$ cm, $h=16$ cm, $C_{\\min}=192\\pi$ nghìn đồng. (0,50 điểm)",
-      "finalAnswer": "Bảng biến thiên khẳng định cực tiểu tại $r=4$ cm, $h=16$ cm, $C_{\\min}=192\\pi$ nghìn đồng. (0,50 điểm)"
+      "finalAnswer": "Bảng biến thiên khẳng định cực tiểu tại $r=4$ cm, $h=16$ cm, $C_{\\min}=192\\pi$ nghìn đồng."
     },
     {
       "number": 6,
@@ -66,7 +66,7 @@
       "points": 2,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $a+b+c=3$. Chứng minh rằng:\n$$\\frac{a^{2}}{a+2b^{2}}+\\frac{b^{2}}{b+2c^{2}}+\\frac{c^{2}}{c+2a^{2}}\\ge 1.$$",
       "solution": "Cauchy ngược dấu: $\\frac{a^{2}}{a+2b^{2}}=a-\\frac{2ab^{2}}{a+2b^{2}}$. (0,50 điểm)\nAM-GM cho $a+b^{2}+b^{2}\\ge 3\\left(ab^{4}\\right)^{1/3}\\Rightarrow \\frac{2ab^{2}}{a+2b^{2}}\\le \\frac{2}{3}\\left(a^{2}b^{2}\\right)^{1/3}$. (0,50 điểm)\nAM-GM lần hai: $\\left(a\\cdot b\\cdot ab\\right)^{1/3}\\le \\frac{a+b+ab}{3}\\Rightarrow \\frac{a^{2}}{a+2b^{2}}\\ge a-\\frac{2}{9}\\left(a+b+ab\\right)$. (0,50 điểm)\nCộng vòng hoán vị, dùng $a+b+c=3$ và $ab+bc+ca\\le 3$ được $VT\\ge 1$. Dấu bằng khi $a=b=c=1$. (0,50 điểm)",
-      "finalAnswer": "Cộng vòng hoán vị, dùng $a+b+c=3$ và $ab+bc+ca\\le 3$ được $VT\\ge 1$. Dấu bằng khi $a=b=c=1$. (0,50 điểm)"
+      "finalAnswer": "Cộng vòng hoán vị, dùng $a+b+c=3$ và $ab+bc+ca\\le 3$ được $VT\\ge 1$. Dấu bằng khi $a=b=c=1$."
     },
     {
       "number": 7,
@@ -75,8 +75,8 @@
       "difficulty": "Vận dụng",
       "points": 2,
       "stem": "Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$. Hai đường cao $BE$ và $CF$ cắt nhau tại $H$ ($E\\in AC$, $F\\in AB$).\na) (1,0 điểm) Chứng minh rằng tứ giác $BCEF$ nội tiếp đường tròn và $AE\\cdot AC=AF\\cdot AB$.\nb) (1,0 điểm) Gọi $M$ là giao điểm của tia $EF$ và tia $CB$. Chứng minh rằng $MB\\cdot MC=ME\\cdot MF$ và $OA\\perp EF$.",
-      "solution": "a) Có $\\angleBEC=\\angleBFC=90^\\circ$ nên $BCEF$ nội tiếp đường tròn đường kính $BC$. (0,50 điểm)\n$\\triangle ABE∽\\triangle ACF$ (g.g) $\\Rightarrow AE\\cdot AC=AF\\cdot AB$. (0,50 điểm)\nb) $\\triangle MFB∽\\triangle MCE$ (g.g) $\\Rightarrow MB\\cdot MC=ME\\cdot MF$. (0,50 điểm)\nKẻ tiếp tuyến $Ax$ của $\\left(O\\right)$: $\\anglexAB=\\angleACB=\\angleAFE\\Rightarrow Ax\\parallel EF\\Rightarrow OA\\perp EF$. (0,50 điểm)",
-      "finalAnswer": "Kẻ tiếp tuyến $Ax$ của $\\left(O\\right)$: $\\anglexAB=\\angleACB=\\angleAFE\\Rightarrow Ax\\parallel EF\\Rightarrow OA\\perp EF$. (0,50 điểm)"
+      "solution": "a) Có $\\angle BEC=\\angle BFC=90^\\circ$ nên $BCEF$ nội tiếp đường tròn đường kính $BC$. (0,50 điểm)\n$\\triangle ABE∽\\triangle ACF$ (g.g) $\\Rightarrow AE\\cdot AC=AF\\cdot AB$. (0,50 điểm)\nb) $\\triangle MFB∽\\triangle MCE$ (g.g) $\\Rightarrow MB\\cdot MC=ME\\cdot MF$. (0,50 điểm)\nKẻ tiếp tuyến $Ax$ của $\\left(O\\right)$: $\\angle xAB=\\angle ACB=\\angle AFE\\Rightarrow Ax\\parallel EF\\Rightarrow OA\\perp EF$. (0,50 điểm)",
+      "finalAnswer": "Kẻ tiếp tuyến $Ax$ của $\\left(O\\right)$: $\\angle xAB=\\angle ACB=\\angle AFE\\Rightarrow Ax\\parallel EF\\Rightarrow OA\\perp EF$."
     },
     {
       "number": 8,
@@ -85,8 +85,8 @@
       "difficulty": "TH - VD",
       "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có $A\\left(1;2\\right)$, $B\\left(-1;0\\right)$ và $C\\left(5;0\\right)$.\na) (1,0 điểm) Tìm tọa độ tâm $I$, bán kính $R$ và viết phương trình đường tròn $\\left(C\\right)$ ngoại tiếp tam giác $ABC$.\nb) (1,0 điểm) Viết phương trình tiếp tuyến $\\Delta$ của đường tròn $\\left(C\\right)$ tại điểm $A$.",
-      "solution": "a) Thay tọa độ $A\\left(1;2\\right),B\\left(-1;0\\right),C\\left(5;0\\right)$ vào $x^{2}+y^{2}-2ax-2by+c=0$. (0,25 điểm)\nGiải hệ tìm được $a=2,b=-1,c=-5$. (0,50 điểm)\nTâm $I\\left(2;-1\\right)$, $R=\\sqrt{10}$, phương trình $\\left(x-2\\right)^{2}+\\left(y+1\\right)^{2}=10$. (0,25 điểm)\nb) Vectơ pháp tuyến của $\\Delta$ là $\\vecIA=\\left(-1;3\\right)$. (0,50 điểm)\nPhương trình tiếp tuyến $\\Delta:x-3y+5=0$. (0,50 điểm)",
-      "finalAnswer": "Phương trình tiếp tuyến $\\Delta:x-3y+5=0$. (0,50 điểm)"
+      "solution": "a) Thay tọa độ $A\\left(1;2\\right),B\\left(-1;0\\right),C\\left(5;0\\right)$ vào $x^{2}+y^{2}-2ax-2by+c=0$. (0,25 điểm)\nGiải hệ tìm được $a=2,b=-1,c=-5$. (0,50 điểm)\nTâm $I\\left(2;-1\\right)$, $R=\\sqrt{10}$, phương trình $\\left(x-2\\right)^{2}+\\left(y+1\\right)^{2}=10$. (0,25 điểm)\nb) Vectơ pháp tuyến của $\\Delta$ là $\\vec{IA}=\\left(-1;3\\right)$. (0,50 điểm)\nPhương trình tiếp tuyến $\\Delta:x-3y+5=0$. (0,50 điểm)",
+      "finalAnswer": "Phương trình tiếp tuyến $\\Delta:x-3y+5=0$."
     },
     {
       "number": 9,
@@ -96,7 +96,7 @@
       "points": 2,
       "stem": "a) (1,0 điểm) Có 6 bạn nam và 4 bạn nữ xếp ngẫu nhiên thành một hàng ngang. Tính xác suất để giữa hai bạn nữ bất kì luôn có ít nhất một bạn nam (không có hai bạn nữ nào đứng cạnh nhau).\nb) (1,0 điểm) Có 5 món quà khác nhau. Hỏi có bao nhiêu cách chia 5 món quà đó thành 3 phần không rỗng (ba nhóm không phân biệt thứ tự, mỗi nhóm có ít nhất 1 món quà)?",
       "solution": "a) (CĐ 04) $n\\left(\\Omega\\right)=10!$. (0,25 điểm) Xếp 6 nam: $6!$ cách, tạo 7 khoảng trống. (0,25 điểm)\nXếp 4 nữ vào 7 khoảng trống: $A_{7}^{4}$ cách. (0,25 điểm) Xác suất $P=\\frac{6!\\cdot A_{7}^{4}}{10!}=\\frac{1}{6}$. (0,25 điểm)\nb) (CĐ 12) Chia 5 quà khác nhau thành 3 nhóm không rỗng có hai dạng: $\\left(3;1;1\\right)$ và $\\left(2;2;1\\right)$. (0,25 điểm)\nDạng $\\left(3;1;1\\right)$: $C_{5}^{3}=10$ cách. (0,25 điểm) Dạng $\\left(2;2;1\\right)$: $C_{5}^{1}\\cdot C_{4}^{2}/2!=15$ cách. (0,25 điểm)\nTổng cộng: $10+15=25$ cách (số Stirling $S\\left(5,3\\right)=25$). (0,25 điểm)",
-      "finalAnswer": "$10+15=25$ cách (số Stirling $S\\left(5,3\\right)=25$). (0,25 điểm)"
+      "finalAnswer": "$10+15=25$ cách (số Stirling $S\\left(5,3\\right)=25$)."
     },
     {
       "number": 10,
@@ -106,7 +106,7 @@
       "points": 2,
       "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình: $x^{2}-y^{2}+2x-4y=8$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên $n$, biểu thức $n^{2}+3n+5$ không chia hết cho 121.",
       "solution": "a) Biến đổi $\\left(x+1\\right)^{2}-\\left(y+2\\right)^{2}=5\\Leftrightarrow \\left(x-y-1\\right)\\left(x+y+3\\right)=5$. (0,50 điểm)\nXét 4 cặp ước nguyên của 5, thu được $\\left(-4;-4\\right),\\left(-4;0\\right),\\left(2;-4\\right),\\left(2;0\\right)$. (0,50 điểm)\nb) Biến đổi $n^{2}+3n+5=\\left(n+7\\right)^{2}-11\\left(n+4\\right)$. (0,25 điểm)\nGiả sử chia hết cho 121 $\\Rightarrow \\left(n+7\\right)^{2}\\vdots 11\\Rightarrow n+7=11k$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nThay vào: $121k\\left(k-1\\right)+33$ không chia hết cho 121 (mâu thuẫn). ĐPCM. (0,25 điểm)",
-      "finalAnswer": "Thay vào: $121k\\left(k-1\\right)+33$ không chia hết cho 121 (mâu thuẫn). ĐPCM. (0,25 điểm)"
+      "finalAnswer": "Thay vào: $121k\\left(k-1\\right)+33$ không chia hết cho 121 (mâu thuẫn). ĐPCM."
     }
   ]
 }

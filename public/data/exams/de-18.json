@@ -16,7 +16,7 @@
       "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\cos3x+\\sin2x-\\cos x}{2\\cos x-\\sqrt{3}}=0.$$",
       "solution": "Điều kiện: $2\\cos x-\\sqrt{3}\\ne 0\\Leftrightarrow x\\ne \\pm \\frac{\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nTử thức rút gọn thành $\\sin2x\\left(1-2\\sin x\\right)=0$. Đối chiếu điều kiện: nhận $x=\\frac{k\\pi}{2}$ và $x=\\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$), loại $x=\\frac{\\pi}{6}+k2\\pi$. (1,50 điểm)",
-      "finalAnswer": "Tử thức rút gọn thành $\\sin2x\\left(1-2\\sin x\\right)=0$. Đối chiếu điều kiện: nhận $x=\\frac{k\\pi}{2}$ và $x=\\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$), loại $x=\\frac{\\pi}{6}+k2\\pi$. (1,50 điểm)"
+      "finalAnswer": "Tử thức rút gọn thành $\\sin2x\\left(1-2\\sin x\\right)=0$. Đối chiếu điều kiện: nhận $x=\\frac{k\\pi}{2}$ và $x=\\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$), loại $x=\\frac{\\pi}{6}+k2\\pi$."
     },
     {
       "number": 2,

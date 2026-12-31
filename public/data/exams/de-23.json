@@ -15,8 +15,8 @@
       "difficulty": "",
       "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin4x+\\sin2x-2\\cos x}{2\\sin x-1}=0.$$",
-      "solution": "Điều kiện xác định: $\\sin x\\ne \\frac{1}{2}\\Leftrightarrow x\\ne \\frac{\\pi}{6}+k2\\pi$ và $x\\ne \\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nPhương trình tương đương $2\\cos x\\left(\\sin3x-1\\right)=0$. (0,50 điểm)\n$\\cos x=0\\Leftrightarrow x=\\frac{\\pi}{2}+k\\pi$ (thỏa mãn $\\sin x=\\pm 1\\ne \\frac{1}{2}$). (0,50 điểm)\n$\\sin3x=1\\Leftrightarrow x=\\frac{\\pi}{6}+\\frac{k2\\pi}{3}$: loại $k=3m,3m+1$ (vì $\\sin x=\\frac{1}{2}$), còn $k=3m+2$ trùng họ $\\cos x=0$. Kết luận $S={\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}}$. (0,50 điểm)",
-      "finalAnswer": "$S={\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}}$. (0,50 điểm)"
+      "solution": "Điều kiện xác định: $\\sin x\\ne \\frac{1}{2}\\Leftrightarrow x\\ne \\frac{\\pi}{6}+k2\\pi$ và $x\\ne \\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nPhương trình tương đương $2\\cos x\\left(\\sin3x-1\\right)=0$. (0,50 điểm)\n$\\cos x=0\\Leftrightarrow x=\\frac{\\pi}{2}+k\\pi$ (thỏa mãn $\\sin x=\\pm 1\\ne \\frac{1}{2}$). (0,50 điểm)\n$\\sin3x=1\\Leftrightarrow x=\\frac{\\pi}{6}+\\frac{k2\\pi}{3}$: loại $k=3m,3m+1$ (vì $\\sin x=\\frac{1}{2}$), còn $k=3m+2$ trùng họ $\\cos x=0$. Kết luận $S=\\left\\{\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}\\right\\}$. (0,50 điểm)",
+      "finalAnswer": "$S=\\left\\{\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}\\right\\}$."
     },
     {
       "number": 2,
@@ -26,7 +26,7 @@
       "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$\\log_{5}\\left(\\frac{x^{2}+4x+5}{3x+7}\\right)=5^{3x+7}-5^{x^{2}+4x+5}.$$",
       "solution": "Điều kiện xác định: $3x+7>0\\Leftrightarrow x>-\\frac{7}{3}$. (0,50 điểm)\nĐưa phương trình về $\\log_{5}\\left(x^{2}+4x+5\\right)+5^{x^{2}+4x+5}=\\log_{5}\\left(3x+7\\right)+5^{3x+7}$. (0,50 điểm)\nHàm $f\\left(t\\right)=\\log_{5}t+5^{t}$ đồng biến trên $\\left(0;+\\infty\\right)$, suy ra $x^{2}+4x+5=3x+7\\Leftrightarrow x^{2}+x-2=0\\Leftrightarrow x=1$ hoặc $x=-2$ (đều thỏa mãn). (1,00 điểm)",
-      "finalAnswer": "Hàm $f\\left(t\\right)=\\log_{5}t+5^{t}$ đồng biến trên $\\left(0;+\\infty\\right)$, suy ra $x^{2}+4x+5=3x+7\\Leftrightarrow x^{2}+x-2=0\\Leftrightarrow x=1$ hoặc $x=-2$ (đều thỏa mãn). (1,00 điểm)"
+      "finalAnswer": "Hàm $f\\left(t\\right)=\\log_{5}t+5^{t}$ đồng biến trên $\\left(0;+\\infty\\right)$, suy ra $x^{2}+4x+5=3x+7\\Leftrightarrow x^{2}+x-2=0\\Leftrightarrow x=1$ hoặc $x=-2$ (đều thỏa mãn)."
     },
     {
       "number": 3,
@@ -46,7 +46,7 @@
       "points": 2,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} 2x^{2}+y^{2}-3xy+3x-2y+1=0 \\\\ \\sqrt{x+2}+\\sqrt{y+4}=5 \\end{cases}$$",
       "solution": "Điều kiện: $x\\ge -2,y\\ge -4$. (0,25 điểm) Phương trình đầu phân tích thành $\\left(2x-y+1\\right)\\left(x-y+1\\right)=0$. (0,50 điểm)\nVới $y=2x+1$: $\\sqrt{x+2}+\\sqrt{2x+5}=5\\Rightarrow x=2,y=5$. (0,50 điểm)\nVới $y=x+1$: $\\sqrt{x+2}+\\sqrt{x+5}=5\\Rightarrow \\sqrt{\\left(x+2\\right)\\left(x+5\\right)}=9-x\\Rightarrow x=\\frac{71}{25},y=\\frac{96}{25}$. (0,75 điểm)",
-      "finalAnswer": "Với $y=x+1$: $\\sqrt{x+2}+\\sqrt{x+5}=5\\Rightarrow \\sqrt{\\left(x+2\\right)\\left(x+5\\right)}=9-x\\Rightarrow x=\\frac{71}{25},y=\\frac{96}{25}$. (0,75 điểm)"
+      "finalAnswer": "Với $y=x+1$: $\\sqrt{x+2}+\\sqrt{x+5}=5\\Rightarrow \\sqrt{\\left(x+2\\right)\\left(x+5\\right)}=9-x\\Rightarrow x=\\frac{71}{25},y=\\frac{96}{25}$."
     },
     {
       "number": 5,
@@ -76,7 +76,7 @@
       "points": 2,
       "stem": "Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$ có đường kính $AD$. Tiếp tuyến của đường tròn $\\left(O\\right)$ tại $D$ cắt đường thẳng $BC$ tại điểm $E$. Đường thẳng $EO$ cắt các đường thẳng $AB$ và $AC$ lần lượt tại $M$ và $N$. Chứng minh rằng $OM=ON$.",
       "solution": "Gọi $H$ là trung điểm $BC$, ta có $OH\\perp BC$ và $OD\\perp DE$, nên $O,H,D,E$ đồng viên trên đường tròn đường kính $OE$, và $OH=R\\cos A$. (1,00 điểm) Áp dụng định lý Sin trong $\\triangle OAM,\\triangle OAN$ và liên hệ góc từ đường tròn $\\left(OHDE\\right)$ chứng minh được $OM=ON$. (1,00 điểm)",
-      "finalAnswer": "Gọi $H$ là trung điểm $BC$, ta có $OH\\perp BC$ và $OD\\perp DE$, nên $O,H,D,E$ đồng viên trên đường tròn đường kính $OE$, và $OH=R\\cos A$. (1,00 điểm) Áp dụng định lý Sin trong $\\triangle OAM,\\triangle OAN$ và liên hệ góc từ đường tròn $\\left(OHDE\\right)$ chứng minh được $OM=ON$. (1,00 điểm)"
+      "finalAnswer": "Gọi $H$ là trung điểm $BC$, ta có $OH\\perp BC$ và $OD\\perp DE$, nên $O,H,D,E$ đồng viên trên đường tròn đường kính $OE$, và $OH=R\\cos A$. (1,00 điểm) Áp dụng định lý Sin trong $\\triangle OAM,\\triangle OAN$ và liên hệ góc từ đường tròn $\\left(OHDE\\right)$ chứng minh được $OM=ON$."
     },
     {
       "number": 8,
@@ -86,7 +86,7 @@
       "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có phương trình cạnh $AB:x-1=0$, phương trình cạnh $BC:x-2y+3=0$ và đường cao kẻ từ đỉnh $B$ có phương trình $4x-3y+2=0$. Biết diện tích tam giác $ABC$ bằng $10$ và đỉnh $C$ có hoành độ lớn hơn $1$. Tìm tọa độ các đỉnh $A,B,C$ của tam giác $ABC$.",
       "solution": "Giao điểm của $AB$ và $BC$ là $B\\left(1;2\\right)$. (0,50 điểm) Đặt $A\\left(1;a\\right)$ và $C\\left(2t-3;t\\right)$ với $t>2$. Do $AC\\perp d_{B}$ nên $a=\\frac{5t-6}{2}$. (0,75 điểm) Từ $S_{\\triangle ABC}=|\\left(t-2\\right)\\left(a-2\\right)|=10$ giải được $t=4$ (nhận), suy ra $A\\left(1;7\\right),B\\left(1;2\\right),C\\left(5;4\\right)$. (0,75 điểm)",
-      "finalAnswer": "Giao điểm của $AB$ và $BC$ là $B\\left(1;2\\right)$. (0,50 điểm) Đặt $A\\left(1;a\\right)$ và $C\\left(2t-3;t\\right)$ với $t>2$. Do $AC\\perp d_{B}$ nên $a=\\frac{5t-6}{2}$. (0,75 điểm) Từ $S_{\\triangle ABC}=|\\left(t-2\\right)\\left(a-2\\right)|=10$ giải được $t=4$ (nhận), suy ra $A\\left(1;7\\right),B\\left(1;2\\right),C\\left(5;4\\right)$. (0,75 điểm)"
+      "finalAnswer": "Giao điểm của $AB$ và $BC$ là $B\\left(1;2\\right)$. (0,50 điểm) Đặt $A\\left(1;a\\right)$ và $C\\left(2t-3;t\\right)$ với $t>2$. Do $AC\\perp d_{B}$ nên $a=\\frac{5t-6}{2}$. (0,75 điểm) Từ $S_{\\triangle ABC}=|\\left(t-2\\right)\\left(a-2\\right)|=10$ giải được $t=4$ (nhận), suy ra $A\\left(1;7\\right),B\\left(1;2\\right),C\\left(5;4\\right)$."
     },
     {
       "number": 9,

@@ -16,7 +16,7 @@
       "points": 2,
       "stem": "Giải phương trình lượng giác trên tập số thực:\n$$2\\sin^{3}x-\\sin^{2}x\\cos x-2\\sin x\\cos^{2}x+\\cos^{3}x=0.$$",
       "solution": "Lượng giác - Đẳng cấp bậc ba\n• Xét $\\cos x=0\\Rightarrow 2\\sin^{3}x=0$ (loại). Chia $\\cos^{3}x$: $2\\tan^{3}x-\\tan^{2}x-2\\tan x+1=0$. (1,00đ)\n• $\\left(2\\tan x-1\\right)\\left(\\tan x-1\\right)\\left(\\tan x+1\\right)=0\\Rightarrow x=\\pm \\frac{\\pi}{4}+k\\pi$ hoặc $x=\\arctan\\frac{1}{2}+k\\pi$ ($k\\in \\mathbb{Z}$). (1,00đ)",
-      "finalAnswer": "• $\\left(2\\tan x-1\\right)\\left(\\tan x-1\\right)\\left(\\tan x+1\\right)=0\\Rightarrow x=\\pm \\frac{\\pi}{4}+k\\pi$ hoặc $x=\\arctan\\frac{1}{2}+k\\pi$ ($k\\in \\mathbb{Z}$). (1,00đ)"
+      "finalAnswer": "• $\\left(2\\tan x-1\\right)\\left(\\tan x-1\\right)\\left(\\tan x+1\\right)=0\\Rightarrow x=\\pm \\frac{\\pi}{4}+k\\pi$ hoặc $x=\\arctan\\frac{1}{2}+k\\pi$ ($k\\in \\mathbb{Z}$)."
     },
     {
       "number": 2,
@@ -26,7 +26,7 @@
       "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$\\left(\\sqrt{5}-2\\right)^{x^{2}-1}+\\left(\\sqrt{5}+2\\right)^{x^{2}-1}=18.$$",
       "solution": "Mũ - Logarit - Cơ số liên hợp\n• Đặt $t=\\left(\\sqrt{5}+2\\right)^{x^{2}-1}>0\\Rightarrow t+\\frac{1}{t}=18\\Leftrightarrow t=9\\pm 4\\sqrt{5}=\\left(\\sqrt{5}+2\\right)^{\\pm 2}$. (1,25đ)\n• $x^{2}-1=\\pm 2\\Rightarrow x^{2}=3$ (loại $x^{2}=-1$) $\\Rightarrow x=\\pm \\sqrt{3}$. (0,75đ)",
-      "finalAnswer": "• $x^{2}-1=\\pm 2\\Rightarrow x^{2}=3$ (loại $x^{2}=-1$) $\\Rightarrow x=\\pm \\sqrt{3}$. (0,75đ)"
+      "finalAnswer": "• $x^{2}-1=\\pm 2\\Rightarrow x^{2}=3$ (loại $x^{2}=-1$) $\\Rightarrow x=\\pm \\sqrt{3}$."
     },
     {
       "number": 3,
@@ -36,7 +36,7 @@
       "points": 2,
       "stem": "Xét các xâu nhị phân độ dài 10 (mỗi ký tự là 0 hoặc 1) không có hai chữ số 1 nào đứng liền nhau.\na) Có tất cả bao nhiêu xâu như vậy?\nb) Nếu xếp 10 chữ số đó thành một vòng tròn (chữ số đầu và cuối kề nhau), có bao nhiêu cách xếp thỏa mãn?",
       "solution": "Tổ hợp - Truy hồi Fibonacci & Lucas\n• a) $a_{1}=2,a_{2}=3,a_{n}=a_{n-1}+a_{n-2}\\Rightarrow a_{10}=144$. (1,00đ)\n• b) Vòng tròn: $x_{1}=0$ có $a_{9}=89$; $x_{1}=1$ ($x_{2}=x_{10}=0$) có $a_{7}=34$. Tổng: $89+34=123$. (1,00đ)",
-      "finalAnswer": "$89+34=123$. (1,00đ)"
+      "finalAnswer": "$89+34=123$."
     },
     {
       "number": 4,
@@ -46,7 +46,7 @@
       "points": 2,
       "stem": "Thực hiện các yêu cầu sau:\na) Tính giới hạn: $L=\\lim_{x\\to 0}\\left(\\frac{1+3x}{1+x}\\right)^{1/\\sin x}$.\nb) Cho hàm số $f:[0;1]\\to [0;1]$ liên tục trên $[0;1]$. Chứng minh tồn tại $c\\in [0;1]$ sao cho $f\\left(c\\right)=c$.",
       "solution": "Giới hạn $1^{\\infty}$ & Điểm bất động\n• a) $\\left(1+\\frac{2x}{1+x}\\right)^{\\frac{1+x}{2x}\\cdot \\frac{2}{1+x}\\cdot \\frac{x}{\\sin x}}\\to e^{2}$. (1,00đ)\n• b) Đặt $g\\left(x\\right)=f\\left(x\\right)-x$: $g\\left(0\\right)\\ge 0\\ge g\\left(1\\right)\\Rightarrow$ tồn tại $c\\in [0;1]$ để $g\\left(c\\right)=0\\Leftrightarrow f\\left(c\\right)=c$. (1,00đ)",
-      "finalAnswer": "• b) Đặt $g\\left(x\\right)=f\\left(x\\right)-x$: $g\\left(0\\right)\\ge 0\\ge g\\left(1\\right)\\Rightarrow$ tồn tại $c\\in [0;1]$ để $g\\left(c\\right)=0\\Leftrightarrow f\\left(c\\right)=c$. (1,00đ)"
+      "finalAnswer": "• b) Đặt $g\\left(x\\right)=f\\left(x\\right)-x$: $g\\left(0\\right)\\ge 0\\ge g\\left(1\\right)\\Rightarrow$ tồn tại $c\\in [0;1]$ để $g\\left(c\\right)=0\\Leftrightarrow f\\left(c\\right)=c$."
     },
     {
       "number": 5,
@@ -56,7 +56,7 @@
       "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=\\frac{1}{2}$ và $u_{n+1}=2u_{n}^{2}-1$ ($\\forall n\\ge 1$). Tìm công thức số hạng tổng quát $u_{n}$ theo $n$ và tính $u_{2026}$.",
       "solution": "Dãy số - Lượng giác hóa\n• Quy nạp $u_{n}=\\cos\\left(\\frac{2^{n-1}\\pi}{3}\\right)$ nhờ $2\\cos^{2}\\alpha -1=\\cos 2\\alpha$. (1,50đ)\n• Vì $2^{2025}\\equiv 2$ (mod 3), $u_{2026}=\\cos\\frac{2\\pi}{3}=-\\frac{1}{2}$. (0,50đ)",
-      "finalAnswer": "• Vì $2^{2025}\\equiv 2$ (mod 3), $u_{2026}=\\cos\\frac{2\\pi}{3}=-\\frac{1}{2}$. (0,50đ)"
+      "finalAnswer": "• Vì $2^{2025}\\equiv 2$ (mod 3), $u_{2026}=\\cos\\frac{2\\pi}{3}=-\\frac{1}{2}$."
     },
     {
       "number": 6,
@@ -66,7 +66,7 @@
       "points": 2,
       "stem": "Một nhà máy cần thiết kế một lon nước giải khát hình trụ tròn xoay có nắp kín với thể tích cố định $V=54\\pi$ dm$^3$. Bỏ qua độ dày vật liệu, hãy tìm bán kính đáy $r$ và chiều cao $h$ của lon sao cho tổng diện tích vật liệu dùng để làm lon là nhỏ nhất.",
       "solution": "Đạo hàm - Tối ưu lon trụ kín\n• $h=\\frac{54}{r^{2}}\\Rightarrow S\\left(r\\right)=2\\pi r^{2}+\\frac{108\\pi}{r}$, $S'\\left(r\\right)=4\\pi r-\\frac{108\\pi}{r^{2}}=0\\Leftrightarrow r=3$ dm. (1,50đ)\n• Kết luận: $r=3$ dm, $h=6$ dm ($S_{\\min}=54\\pi$ dm$^2$). (0,50đ)",
-      "finalAnswer": "$r=3$ dm, $h=6$ dm ($S_{\\min}=54\\pi$ dm$^2$). (0,50đ)"
+      "finalAnswer": "$r=3$ dm, $h=6$ dm ($S_{\\min}=54\\pi$ dm$^2$)."
     },
     {
       "number": 7,
@@ -76,7 +76,7 @@
       "points": 2,
       "stem": "Hai bạn An và Bình hẹn gặp nhau tại thư viện trong khoảng thời gian từ 12h00 đến 13h00. Mỗi bạn đến ngẫu nhiên độc lập trong khoảng này và chờ tối đa 15 phút. Tính xác suất để hai bạn gặp được nhau.",
       "solution": "Xác suất hình học\n• Miền $\\mid x-y\\mid \\le \\frac{1}{4}$ trong $[0;1]^{2}$; phần bù gồm 2 tam giác vuông cân cạnh $\\frac{3}{4}$. (1,50đ)\n• $P=1-\\left(\\frac{3}{4}\\right)^{2}=\\frac{7}{16}$. (0,50đ)",
-      "finalAnswer": "• $P=1-\\left(\\frac{3}{4}\\right)^{2}=\\frac{7}{16}$. (0,50đ)"
+      "finalAnswer": "• $P=1-\\left(\\frac{3}{4}\\right)^{2}=\\frac{7}{16}$."
     },
     {
       "number": 8,
@@ -86,7 +86,7 @@
       "points": 2,
       "stem": "Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp $\\left(O\\right)$, ba đường cao $AD,BE,CF$ cắt nhau tại trực tâm $H$. Gọi $M=EF\\cap BC$.\na) Chứng minh $M$ có cùng phương tích đối với $\\left(O\\right)$, $\\left(O_{1}\\right)$ đường kính $BC$, và $\\left(O_{2}\\right)$ đường kính $AH$.\nb) Gọi $K\\ne A$ là giao điểm thứ hai của $AM$ và $\\left(O\\right)$. Chứng minh $K\\in \\left(O_{2}\\right)$ và $\\widehat{HKA}=90^\\circ$.",
       "solution": "Hình học phẳng - Tâm đẳng phương\n• a) $BFEC$ nội tiếp $\\left(O_{1}\\right)$, $AEHF$ nội tiếp $\\left(O_{2}\\right)$. $BC=\\left(O\\right)\\cap \\left(O_{1}\\right)$, $EF=\\left(O_{1}\\right)\\cap \\left(O_{2}\\right)\\Rightarrow M$ là tâm đẳng phương. (1,25đ)\n• b) $AM$ là trục đẳng phương của $\\left(O\\right)$ và $\\left(O_{2}\\right)$, nên $K\\in \\left(O_{2}\\right)\\Rightarrow \\widehat{HKA}=90^\\circ$. (0,75đ)",
-      "finalAnswer": "• b) $AM$ là trục đẳng phương của $\\left(O\\right)$ và $\\left(O_{2}\\right)$, nên $K\\in \\left(O_{2}\\right)\\Rightarrow \\widehat{HKA}=90^\\circ$. (0,75đ)"
+      "finalAnswer": "• b) $AM$ là trục đẳng phương của $\\left(O\\right)$ và $\\left(O_{2}\\right)$, nên $K\\in \\left(O_{2}\\right)\\Rightarrow \\widehat{HKA}=90^\\circ$."
     },
     {
       "number": 9,
@@ -96,7 +96,7 @@
       "points": 2,
       "stem": "Cho ba số thực không âm $a,b,c$ thỏa mãn $a+b+c=1$. Chứng minh rằng:\n$$4\\left(ab+bc+ca\\right)-9abc\\le 1.$$",
       "solution": "Bất đẳng thức - Schur bậc ba\n• Schur: $a\\left(a-b\\right)\\left(a-c\\right)+b\\left(b-c\\right)\\left(b-a\\right)+c\\left(c-a\\right)\\left(c-b\\right)\\ge 0$. (1,00đ)\n• Khai triển: $p^{3}-4pq+9r\\ge 0$; thay $p=1\\Rightarrow 4q-9r\\le 1$. (1,00đ)",
-      "finalAnswer": "• Khai triển: $p^{3}-4pq+9r\\ge 0$; thay $p=1\\Rightarrow 4q-9r\\le 1$. (1,00đ)"
+      "finalAnswer": "• Khai triển: $p^{3}-4pq+9r\\ge 0$; thay $p=1\\Rightarrow 4q-9r\\le 1$."
     },
     {
       "number": 10,
@@ -106,7 +106,7 @@
       "points": 2,
       "stem": "Thực hiện các yêu cầu sau:\na) Chứng minh phương trình $x^{3}+2y^{3}+4z^{3}=0$ chỉ có nghiệm nguyên duy nhất $\\left(0;0;0\\right)$.\nb) Bàn cờ vua $8\\times 8$ bị khoét bỏ 2 ô ở hai góc đối diện. Có thể lát kín 62 ô còn lại bằng 31 quân domino $1\\times 2$ không? Giải thích.",
       "solution": "Số học - Lùi vô hạn & Tô màu bàn cờ\n• a) Lùi vô hạn mod 2: $x,y,z$ đều chẵn, lặp vô hạn $\\Rightarrow \\left(0;0;0\\right)$ duy nhất. (1,00đ)\n• b) Không lát được: bỏ 2 góc đối diện cùng màu còn 30 vs 32 ô; 31 domino luôn che 31 vs 31. (1,00đ)",
-      "finalAnswer": "• b) Không lát được: bỏ 2 góc đối diện cùng màu còn 30 vs 32 ô; 31 domino luôn che 31 vs 31. (1,00đ)"
+      "finalAnswer": "• b) Không lát được: bỏ 2 góc đối diện cùng màu còn 30 vs 32 ô; 31 domino luôn che 31 vs 31."
     }
   ]
 }

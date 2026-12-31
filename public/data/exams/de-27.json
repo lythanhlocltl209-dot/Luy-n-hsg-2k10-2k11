@@ -15,8 +15,8 @@
       "difficulty": "TH - VD",
       "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin2x+2\\sin x-\\cos x-1}{2\\cos x-\\sqrt{3}}=0.$$",
-      "solution": "Điều kiện xác định (0,25 điểm): $2\\cos x-\\sqrt{3}\\ne 0\\Leftrightarrow x\\ne \\pm \\frac{\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$).\nBiến đổi (0,75 điểm): $\\sin2x+2\\sin x-\\cos x-1=0\\Leftrightarrow \\left(2\\sin x-1\\right)\\left(\\cos x+1\\right)=0$.\nGiải cơ bản (0,50 điểm): $\\sin x=\\frac{1}{2}\\Leftrightarrow x=\\frac{\\pi}{6}+k2\\pi$ hoặc $x=\\frac{5\\pi}{6}+k2\\pi$; $\\cos x=-1\\Leftrightarrow x=\\pi +k2\\pi$.\nKết luận (0,50 điểm): Loại $x=\\frac{\\pi}{6}+k2\\pi$. Vậy $S={\\frac{5\\pi}{6}+k2\\pi;\\pi +k2\\pi |k\\in \\mathbb{Z}}$.",
-      "finalAnswer": "(0,50 điểm): Loại $x=\\frac{\\pi}{6}+k2\\pi$. Vậy $S={\\frac{5\\pi}{6}+k2\\pi;\\pi +k2\\pi |k\\in \\mathbb{Z}}$"
+      "solution": "Điều kiện xác định (0,25 điểm): $2\\cos x-\\sqrt{3}\\ne 0\\Leftrightarrow x\\ne \\pm \\frac{\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$).\nBiến đổi (0,75 điểm): $\\sin2x+2\\sin x-\\cos x-1=0\\Leftrightarrow \\left(2\\sin x-1\\right)\\left(\\cos x+1\\right)=0$.\nGiải cơ bản (0,50 điểm): $\\sin x=\\frac{1}{2}\\Leftrightarrow x=\\frac{\\pi}{6}+k2\\pi$ hoặc $x=\\frac{5\\pi}{6}+k2\\pi$; $\\cos x=-1\\Leftrightarrow x=\\pi +k2\\pi$.\nKết luận (0,50 điểm): Loại $x=\\frac{\\pi}{6}+k2\\pi$. Vậy $S=\\left\\{\\frac{5\\pi}{6}+k2\\pi;\\pi +k2\\pi |k\\in \\mathbb{Z}\\right\\}$.",
+      "finalAnswer": "(0,50 điểm): Loại $x=\\frac{\\pi}{6}+k2\\pi$. Vậy $S=\\left\\{\\frac{5\\pi}{6}+k2\\pi;\\pi +k2\\pi |k\\in \\mathbb{Z}\\right\\}$"
     },
     {
       "number": 2,
@@ -46,7 +46,7 @@
       "points": 2,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+y^{2}+xy=7 \\\\ x+y+xy=5. \\end{cases}$$",
       "solution": "Đặt $S=x+y$, $P=xy$ ($S^{2}\\ge 4P$). Hệ trở thành $S^{2}-P=7$ và $S+P=5$. (0,50 điểm)\nCộng vế: $S^{2}+S-12=0\\Leftrightarrow S=3$ hoặc $S=-4$. Với $S=-4\\Rightarrow P=9$, loại vì $S^{2}-4P=-20<0$. (0,75 điểm)\nVới $S=3,P=2$: $x,y$ là nghiệm của $t^{2}-3t+2=0$. Vậy $\\left(x;y\\right)\\in {\\left(1;2\\right);\\left(2;1\\right)}$. (0,75 điểm)",
-      "finalAnswer": "$\\left(x;y\\right)\\in {\\left(1;2\\right);\\left(2;1\\right)}$. (0,75 điểm)"
+      "finalAnswer": "$\\left(x;y\\right)\\in {\\left(1;2\\right);\\left(2;1\\right)}$."
     },
     {
       "number": 5,
@@ -66,7 +66,7 @@
       "points": 2,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $a+b+c=3$. Chứng minh rằng:\n$$\\frac{a}{a+2bc}+\\frac{b}{b+2ca}+\\frac{c}{c+2ab}\\ge 1.$$",
       "solution": "Áp dụng Cauchy-Schwarz Engel: $VT=\\sum \\frac{a^{2}}{a^{2}+2abc}\\ge \\frac{\\left(a+b+c\\right)^{2}}{a^{2}+b^{2}+c^{2}+6abc}$. (0,75 điểm)\nTheo AM-GM: $\\left(a+b+c\\right)\\left(ab+bc+ca\\right)\\ge 9abc$. Do $a+b+c=3\\Rightarrow ab+bc+ca\\ge 3abc$. (0,75 điểm)\nSuy ra $a^{2}+b^{2}+c^{2}+6abc\\le \\left(a+b+c\\right)^{2}=9\\Rightarrow VT\\ge 1$. Dấu bằng khi $a=b=c=1$. (0,50 điểm)",
-      "finalAnswer": "Suy ra $a^{2}+b^{2}+c^{2}+6abc\\le \\left(a+b+c\\right)^{2}=9\\Rightarrow VT\\ge 1$. Dấu bằng khi $a=b=c=1$. (0,50 điểm)"
+      "finalAnswer": "Suy ra $a^{2}+b^{2}+c^{2}+6abc\\le \\left(a+b+c\\right)^{2}=9\\Rightarrow VT\\ge 1$. Dấu bằng khi $a=b=c=1$."
     },
     {
       "number": 7,

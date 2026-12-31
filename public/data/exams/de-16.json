@@ -15,8 +15,8 @@
       "difficulty": "Thông hiểu",
       "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{2\\cos^{2}x+\\cos x-1}{\\sin2x-\\sqrt{3}\\cos x}=0.$$",
-      "solution": "Điều kiện xác định: $\\cos x\\left(2\\sin x-\\sqrt{3}\\right)\\ne 0\\Leftrightarrow \\cos x\\ne 0$ và $\\sin x\\ne \\frac{\\sqrt{3}}{2}$. (0,50 điểm)\nPhương trình tương đương $\\left(2\\cos x-1\\right)\\left(\\cos x+1\\right)=0\\Leftrightarrow \\cos x=\\frac{1}{2}$ hoặc $\\cos x=-1$. (0,50 điểm)\nVới $\\cos x=\\frac{1}{2}\\Leftrightarrow x=\\pm \\frac{\\pi}{3}+k2\\pi$: loại $x=\\frac{\\pi}{3}+k2\\pi$ (do $\\sin x=\\frac{\\sqrt{3}}{2}$), nhận $x=-\\frac{\\pi}{3}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nVới $\\cos x=-1\\Leftrightarrow x=\\pi +k2\\pi$ ($k\\in \\mathbb{Z}$), thỏa mãn điều kiện. (0,25 điểm)\nKết luận: $S={-\\frac{\\pi}{3}+k2\\pi;\\pi +k2\\pi |k\\in \\mathbb{Z}}$. (0,25 điểm)",
-      "finalAnswer": "$S={-\\frac{\\pi}{3}+k2\\pi;\\pi +k2\\pi |k\\in \\mathbb{Z}}$. (0,25 điểm)"
+      "solution": "Điều kiện xác định: $\\cos x\\left(2\\sin x-\\sqrt{3}\\right)\\ne 0\\Leftrightarrow \\cos x\\ne 0$ và $\\sin x\\ne \\frac{\\sqrt{3}}{2}$. (0,50 điểm)\nPhương trình tương đương $\\left(2\\cos x-1\\right)\\left(\\cos x+1\\right)=0\\Leftrightarrow \\cos x=\\frac{1}{2}$ hoặc $\\cos x=-1$. (0,50 điểm)\nVới $\\cos x=\\frac{1}{2}\\Leftrightarrow x=\\pm \\frac{\\pi}{3}+k2\\pi$: loại $x=\\frac{\\pi}{3}+k2\\pi$ (do $\\sin x=\\frac{\\sqrt{3}}{2}$), nhận $x=-\\frac{\\pi}{3}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nVới $\\cos x=-1\\Leftrightarrow x=\\pi +k2\\pi$ ($k\\in \\mathbb{Z}$), thỏa mãn điều kiện. (0,25 điểm)\nKết luận: $S=\\left\\{-\\frac{\\pi}{3}+k2\\pi;\\pi +k2\\pi |k\\in \\mathbb{Z}\\right\\}$. (0,25 điểm)",
+      "finalAnswer": "$S=\\left\\{-\\frac{\\pi}{3}+k2\\pi;\\pi +k2\\pi |k\\in \\mathbb{Z}\\right\\}$."
     },
     {
       "number": 2,
@@ -39,7 +39,7 @@
       "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=2$ và $u_{n+1}=\\frac{u_{n}^{3}+3u_{n}}{3u_{n}^{2}+1}$ ($\\forall n\\ge 1$). Tìm số hạng tổng quát $u_{n}$ theo $n$ và tính $\\lim u_{n}$.",
       "solution": "Quy nạp $u_{n}>1$ với mọi $n\\ge 1$. Ta có $\\frac{u_{n+1}-1}{u_{n+1}+1}=\\left(\\frac{u_{n}-1}{u_{n}+1}\\right)^{3}$ ($\\forall n\\ge 1$). (1,00 điểm)\nĐặt $v_{n}=\\frac{u_{n}-1}{u_{n}+1}$, có $v_{1}=\\frac{1}{3}$ và $v_{n}=\\left(\\frac{1}{3}\\right)^{3^{n-1}}$. Suy ra $u_{n}=\\frac{3^{3^{n-1}}+1}{3^{3^{n-1}}-1}$ và $\\lim u_{n}=1$. (1,00 điểm)",
-      "finalAnswer": "Đặt $v_{n}=\\frac{u_{n}-1}{u_{n}+1}$, có $v_{1}=\\frac{1}{3}$ và $v_{n}=\\left(\\frac{1}{3}\\right)^{3^{n-1}}$. Suy ra $u_{n}=\\frac{3^{3^{n-1}}+1}{3^{3^{n-1}}-1}$ và $\\lim u_{n}=1$. (1,00 điểm)"
+      "finalAnswer": "Đặt $v_{n}=\\frac{u_{n}-1}{u_{n}+1}$, có $v_{1}=\\frac{1}{3}$ và $v_{n}=\\left(\\frac{1}{3}\\right)^{3^{n-1}}$. Suy ra $u_{n}=\\frac{3^{3^{n-1}}+1}{3^{3^{n-1}}-1}$ và $\\lim u_{n}=1$."
     },
     {
       "number": 4,
@@ -49,7 +49,7 @@
       "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$\\sqrt{3x+1}-\\sqrt{6-x}+3x^{2}-14x-8=0.$$",
       "solution": "Điều kiện: $-\\frac{1}{3}\\le x\\le 6$. (0,25 điểm) Nhóm và nhân lượng liên hợp quanh $x=5$:\n$$\\left(x-5\\right)\\left(\\frac{3}{\\sqrt{3x+1}+4}+\\frac{1}{1+\\sqrt{6-x}}+3x+1\\right)=0.$$\nVới mọi $x\\in [-\\frac{1}{3};6]$, $3x+1\\ge 0$ nên biểu thức trong ngoặc luôn dương. Vậy phương trình có nghiệm duy nhất $x=5$. (1,75 điểm)",
-      "finalAnswer": "phương trình có nghiệm duy nhất $x=5$. (1,75 điểm)"
+      "finalAnswer": "phương trình có nghiệm duy nhất $x=5$."
     },
     {
       "number": 5,
@@ -69,7 +69,7 @@
       "points": 2,
       "stem": "Giải bất phương trình sau trên $\\mathbb{R}$:\n$$\\log_{3}\\left(x^{2}+4x+5\\right)+\\log_{\\frac{1}{3}}\\left(x+3\\right)\\ge 3^{x+3}-3^{x^{2}+4x+5}.$$",
       "solution": "Điều kiện: $x>-3$. (0,25 điểm) Đưa bất phương trình về dạng $\\log_{3}\\left(x^{2}+4x+5\\right)+3^{x^{2}+4x+5}\\ge \\log_{3}\\left(x+3\\right)+3^{x+3}$. Xét hàm số $f\\left(t\\right)=\\log_{3}t+3^{t}$ đồng biến trên $\\left(0;+\\infty\\right)$, suy ra $x^{2}+4x+5\\ge x+3\\Leftrightarrow \\left(x+1\\right)\\left(x+2\\right)\\ge 0$. Kết hợp điều kiện được $S$ = (-3; -2] $\\cup$ [-1; +$\\infty$). (1,75 điểm)",
-      "finalAnswer": "Điều kiện: $x>-3$. (0,25 điểm) Đưa bất phương trình về dạng $\\log_{3}\\left(x^{2}+4x+5\\right)+3^{x^{2}+4x+5}\\ge \\log_{3}\\left(x+3\\right)+3^{x+3}$. Xét hàm số $f\\left(t\\right)=\\log_{3}t+3^{t}$ đồng biến trên $\\left(0;+\\infty\\right)$, suy ra $x^{2}+4x+5\\ge x+3\\Leftrightarrow \\left(x+1\\right)\\left(x+2\\right)\\ge 0$. Kết hợp điều kiện được $S$ = (-3; -2] $\\cup$ [-1; +$\\infty$). (1,75 điểm)"
+      "finalAnswer": "Điều kiện: $x>-3$. (0,25 điểm) Đưa bất phương trình về dạng $\\log_{3}\\left(x^{2}+4x+5\\right)+3^{x^{2}+4x+5}\\ge \\log_{3}\\left(x+3\\right)+3^{x+3}$. Xét hàm số $f\\left(t\\right)=\\log_{3}t+3^{t}$ đồng biến trên $\\left(0;+\\infty\\right)$, suy ra $x^{2}+4x+5\\ge x+3\\Leftrightarrow \\left(x+1\\right)\\left(x+2\\right)\\ge 0$. Kết hợp điều kiện được $S$ = (-3; -2] $\\cup$ [-1; +$\\infty$)."
     },
     {
       "number": 7,

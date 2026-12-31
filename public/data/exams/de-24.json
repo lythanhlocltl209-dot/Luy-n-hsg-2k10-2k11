@@ -15,8 +15,8 @@
       "difficulty": "Vận dụng",
       "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\cos3x-\\cos2x+\\cos x-1}{\\sin2x-\\sqrt{3}\\cos x}=0.$$",
-      "solution": "Điều kiện xác định: $\\cos x\\ne 0$ và $\\sin x\\ne \\frac{\\sqrt{3}}{2}$. (0,50 điểm)\nPhương trình tương đương $2\\cos x\\left(\\cos2x-\\cos x\\right)=0\\Rightarrow \\cos2x=\\cos x\\Leftrightarrow x=\\frac{k2\\pi}{3}$ ($k\\in \\mathbb{Z}$). (1,00 điểm)\nĐối chiếu điều kiện $\\sin x\\ne \\frac{\\sqrt{3}}{2}$: loại $k=3m+1$ ($x=\\frac{2\\pi}{3}+m2\\pi$), nhận $k=3m$ và $k=3m+2$. Kết luận $S={m2\\pi;\\frac{4\\pi}{3}+m2\\pi |m\\in \\mathbb{Z}}$. (0,50 điểm)",
-      "finalAnswer": "$S={m2\\pi;\\frac{4\\pi}{3}+m2\\pi |m\\in \\mathbb{Z}}$. (0,50 điểm)"
+      "solution": "Điều kiện xác định: $\\cos x\\ne 0$ và $\\sin x\\ne \\frac{\\sqrt{3}}{2}$. (0,50 điểm)\nPhương trình tương đương $2\\cos x\\left(\\cos2x-\\cos x\\right)=0\\Rightarrow \\cos2x=\\cos x\\Leftrightarrow x=\\frac{k2\\pi}{3}$ ($k\\in \\mathbb{Z}$). (1,00 điểm)\nĐối chiếu điều kiện $\\sin x\\ne \\frac{\\sqrt{3}}{2}$: loại $k=3m+1$ ($x=\\frac{2\\pi}{3}+m2\\pi$), nhận $k=3m$ và $k=3m+2$. Kết luận $S=\\left\\{m2\\pi;\\frac{4\\pi}{3}+m2\\pi |m\\in \\mathbb{Z}\\right\\}$. (0,50 điểm)",
+      "finalAnswer": "$S=\\left\\{m2\\pi;\\frac{4\\pi}{3}+m2\\pi |m\\in \\mathbb{Z}\\right\\}$."
     },
     {
       "number": 2,
@@ -26,7 +26,7 @@
       "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$9^{x}-2\\left(x+1\\right)3^{x}+6x-3=0.$$",
       "solution": "Đặt $t=3^{x}>0$, phương trình thành $t^{2}-2\\left(x+1\\right)t+6x-3=0$, có $\\Delta '=\\left(x-2\\right)^{2}$, phân tích thành $\\left(t-3\\right)\\left(t-2x+1\\right)=0$. (1,00 điểm)\n$3^{x}=3\\Leftrightarrow x=1$. (0,25 điểm)\nXét $g\\left(x\\right)=3^{x}-2x+1$ có $g'\\left(x\\right)=3^{x}\\ln 3-2=0\\Leftrightarrow x_{0}=\\log_{3}\\left(\\frac{2}{\\ln 3}\\right)\\in \\left(0;1\\right)$, nên $\\min g=g\\left(x_{0}\\right)>0$, suy ra $3^{x}=2x-1$ vô nghiệm. Kết luận $S={1}$. (0,75 điểm)",
-      "finalAnswer": "$S={1}$. (0,75 điểm)"
+      "finalAnswer": "$S={1}$."
     },
     {
       "number": 3,
@@ -46,7 +46,7 @@
       "points": 2,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{3}-y^{3}+3\\left(x^{2}-y^{2}\\right)+4\\left(x-y\\right)=0 \\\\ \\sqrt{x+3}+\\sqrt{5-y}=\\sqrt{14} \\end{cases}$$",
       "solution": "Điều kiện: $x\\ge -3,y\\le 5$. (0,25 điểm) Hàm $f\\left(t\\right)=t^{3}+3t^{2}+4t$ có $f'\\left(t\\right)=3\\left(t+1\\right)^{2}+1>0$, đồng biến trên $\\mathbb{R}$, nên $x=y$. (0,75 điểm)\nThế vào phương trình hai: $\\sqrt{x+3}+\\sqrt{5-x}=\\sqrt{14}\\Leftrightarrow \\sqrt{\\left(x+3\\right)\\left(5-x\\right)}=3\\Leftrightarrow x^{2}-2x-6=0\\Leftrightarrow x=1\\pm \\sqrt{7}$ (thỏa mãn). Nghiệm $\\left(1+\\sqrt{7};1+\\sqrt{7}\\right)$ và $\\left(1-\\sqrt{7};1-\\sqrt{7}\\right)$. (1,00 điểm)",
-      "finalAnswer": "$\\left(1-\\sqrt{7};1-\\sqrt{7}\\right)$. (1,00 điểm)"
+      "finalAnswer": "$\\left(1-\\sqrt{7};1-\\sqrt{7}\\right)$."
     },
     {
       "number": 5,
@@ -66,7 +66,7 @@
       "points": 1,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $a+b+c=3$. Chứng minh rằng:\n$$\\frac{a}{1+b^{2}}+\\frac{b}{1+c^{2}}+\\frac{c}{1+a^{2}}\\ge \\frac{3}{2}.$$",
       "solution": "Dùng Cauchy ngược dấu: $\\frac{a}{1+b^{2}}=a-\\frac{ab^{2}}{1+b^{2}}\\ge a-\\frac{ab}{2}$. (0,50 điểm) Cộng lại và dùng $ab+bc+ca\\le \\frac{\\left(a+b+c\\right)^{2}}{3}=3$ suy ra $VT\\ge 3-\\frac{3}{2}=\\frac{3}{2}$. Dấu bằng tại $a=b=c=1$. (0,50 điểm)",
-      "finalAnswer": "Dùng Cauchy ngược dấu: $\\frac{a}{1+b^{2}}=a-\\frac{ab^{2}}{1+b^{2}}\\ge a-\\frac{ab}{2}$. (0,50 điểm) Cộng lại và dùng $ab+bc+ca\\le \\frac{\\left(a+b+c\\right)^{2}}{3}=3$ suy ra $VT\\ge 3-\\frac{3}{2}=\\frac{3}{2}$. Dấu bằng tại $a=b=c=1$. (0,50 điểm)"
+      "finalAnswer": "Dùng Cauchy ngược dấu: $\\frac{a}{1+b^{2}}=a-\\frac{ab^{2}}{1+b^{2}}\\ge a-\\frac{ab}{2}$. (0,50 điểm) Cộng lại và dùng $ab+bc+ca\\le \\frac{\\left(a+b+c\\right)^{2}}{3}=3$ suy ra $VT\\ge 3-\\frac{3}{2}=\\frac{3}{2}$. Dấu bằng tại $a=b=c=1$."
     },
     {
       "number": 7,
@@ -76,7 +76,7 @@
       "points": 2,
       "stem": "Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$, các đường cao $AD,BE,CF$ cắt nhau tại trực tâm $H$. Gọi $M$ là trung điểm của cạnh $BC$. Đường thẳng qua $H$ và vuông góc với $HM$ cắt các đường thẳng $AB,AC$ lần lượt tại $P$ và $Q$. Chứng minh rằng $HP=HQ$.",
       "solution": "Ta có $HE=AH\\cos C$, $HF=AH\\cos B$ và $ME=MF=\\frac{BC}{2}$, $\\sin\\widehat{HEM}=\\cos C$, $\\sin\\widehat{HFM}=\\cos B$. (1,00 điểm) Theo định lý Sin trong $\\triangle HME,\\triangle HMF$ suy ra $\\frac{\\sin\\widehat{EHM}}{\\sin\\widehat{FHM}}=\\frac{HE}{HF}$. Vì $PQ\\perp HM$, $\\cos\\widehat{FHP}=\\sin\\widehat{FHM}$ và $\\cos\\widehat{EHQ}=\\sin\\widehat{EHM}$, nên $HP=\\frac{HF}{\\sin\\widehat{FHM}}=\\frac{HE}{\\sin\\widehat{EHM}}=HQ$. (1,00 điểm)",
-      "finalAnswer": "Ta có $HE=AH\\cos C$, $HF=AH\\cos B$ và $ME=MF=\\frac{BC}{2}$, $\\sin\\widehat{HEM}=\\cos C$, $\\sin\\widehat{HFM}=\\cos B$. (1,00 điểm) Theo định lý Sin trong $\\triangle HME,\\triangle HMF$ suy ra $\\frac{\\sin\\widehat{EHM}}{\\sin\\widehat{FHM}}=\\frac{HE}{HF}$. Vì $PQ\\perp HM$, $\\cos\\widehat{FHP}=\\sin\\widehat{FHM}$ và $\\cos\\widehat{EHQ}=\\sin\\widehat{EHM}$, nên $HP=\\frac{HF}{\\sin\\widehat{FHM}}=\\frac{HE}{\\sin\\widehat{EHM}}=HQ$. (1,00 điểm)"
+      "finalAnswer": "Ta có $HE=AH\\cos C$, $HF=AH\\cos B$ và $ME=MF=\\frac{BC}{2}$, $\\sin\\widehat{HEM}=\\cos C$, $\\sin\\widehat{HFM}=\\cos B$. (1,00 điểm) Theo định lý Sin trong $\\triangle HME,\\triangle HMF$ suy ra $\\frac{\\sin\\widehat{EHM}}{\\sin\\widehat{FHM}}=\\frac{HE}{HF}$. Vì $PQ\\perp HM$, $\\cos\\widehat{FHP}=\\sin\\widehat{FHM}$ và $\\cos\\widehat{EHQ}=\\sin\\widehat{EHM}$, nên $HP=\\frac{HF}{\\sin\\widehat{FHM}}=\\frac{HE}{\\sin\\widehat{EHM}}=HQ$."
     },
     {
       "number": 8,
@@ -86,7 +86,7 @@
       "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho hình chữ nhật $ABCD$ có diện tích bằng $40$ và tâm $I$ nằm trên đường thẳng $d:2x-y+3=0$. Biết đường thẳng $AB$ có phương trình $x-2y-1=0$, đường thẳng $BC$ đi qua điểm $N\\left(3;6\\right)$ và tâm $I$ có hoành độ là một số nguyên dương. Tìm tọa độ các đỉnh $A,B,C,D$ của hình chữ nhật $ABCD$.",
       "solution": "Đường thẳng $BC\\perp AB$ và qua $N\\left(3;6\\right)$ nên $BC:2x+y-12=0$, suy ra $B\\left(5;2\\right)$. (0,75 điểm)\nĐặt $I\\left(t;2t+3\\right)$ ($t\\in \\mathbb{Z}^+$). Từ $4\\cdot d\\left(I,AB\\right)\\cdot d\\left(I,BC\\right)=40\\Leftrightarrow |3t+7||4t-9|=50$, chọn nghiệm nguyên dương $t=1\\Rightarrow I\\left(1;5\\right)$. Suy ra $A\\left(1;0\\right),B\\left(5;2\\right),C\\left(1;10\\right),D\\left(-3;8\\right)$. (1,25 điểm)",
-      "finalAnswer": "Đặt $I\\left(t;2t+3\\right)$ ($t\\in \\mathbb{Z}^+$). Từ $4\\cdot d\\left(I,AB\\right)\\cdot d\\left(I,BC\\right)=40\\Leftrightarrow |3t+7||4t-9|=50$, chọn nghiệm nguyên dương $t=1\\Rightarrow I\\left(1;5\\right)$. Suy ra $A\\left(1;0\\right),B\\left(5;2\\right),C\\left(1;10\\right),D\\left(-3;8\\right)$. (1,25 điểm)"
+      "finalAnswer": "Đặt $I\\left(t;2t+3\\right)$ ($t\\in \\mathbb{Z}^+$). Từ $4\\cdot d\\left(I,AB\\right)\\cdot d\\left(I,BC\\right)=40\\Leftrightarrow |3t+7||4t-9|=50$, chọn nghiệm nguyên dương $t=1\\Rightarrow I\\left(1;5\\right)$. Suy ra $A\\left(1;0\\right),B\\left(5;2\\right),C\\left(1;10\\right),D\\left(-3;8\\right)$."
     },
     {
       "number": 9,
@@ -106,7 +106,7 @@
       "points": 2,
       "stem": "Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$x^{3}-y^{3}=xy+61.$$",
       "solution": "Đặt $x=y+k$ ($k\\in \\mathbb{Z}^+$), thu được $\\left(3k-1\\right)y^{2}+k\\left(3k-1\\right)y+k^{3}-61=0$. (1,00 điểm) Do $\\left(3k-1\\right)\\left(y^{2}+ky\\right)>0\\Rightarrow k^{3}<61\\Rightarrow k\\in {1;2;3}$. Thử lần lượt chỉ có $k=1$ cho nghiệm nguyên dương $y=5\\Rightarrow x=6$. Kết luận $\\left(x;y\\right)=\\left(6;5\\right)$. (1,00 điểm)",
-      "finalAnswer": "$\\left(x;y\\right)=\\left(6;5\\right)$. (1,00 điểm)"
+      "finalAnswer": "$\\left(x;y\\right)=\\left(6;5\\right)$."
     }
   ]
 }
