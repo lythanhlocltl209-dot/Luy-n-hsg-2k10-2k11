@@ -6,7 +6,7 @@ interface BrandMarkProps {
   size?: 'sm' | 'md';
 }
 
-/** Compact header brand mark pairing ltl-logo.webp (24px-28px) with "Lý Vân Phong – LTL" */
+/** Compact header brand mark pairing ltl-logo.webp (24px-28px) with "Lý Thành Lộc – LTL" */
 export const BrandMark: React.FC<BrandMarkProps> = ({
   className = '',
   size = 'sm',

@@ -3,7 +3,7 @@ import {
   ExamHeaderMeta,
   ExamPaper,
   ManifestEntry,
-  resolvePublicAsset,
+  resolveVersionedDataAsset,
 } from '../types';
 import { validateAndNormalizeExamJson } from '../utils/examParser';
 
@@ -153,8 +153,8 @@ export function buildExamCatalogSlots(
 
 export async function fetchManifest(): Promise<ManifestEntry[]> {
   if (manifestCache) return manifestCache;
-  const res = await fetch(resolvePublicAsset('data/manifest.json'), {
-    cache: 'no-cache',
+  const res = await fetch(resolveVersionedDataAsset('data/manifest.json'), {
+    cache: 'no-store',
   });
   if (!res.ok) {
     throw new Error(`Không tải được manifest.json (HTTP ${res.status}).`);
@@ -225,7 +225,9 @@ export async function loadStaticPaper(stub: ExamPaper): Promise<ExamPaper> {
     throw new Error(`Không tìm thấy đường dẫn dữ liệu cho "${stub.title}".`);
   }
 
-  const res = await fetch(resolvePublicAsset(stub.file));
+  const res = await fetch(resolveVersionedDataAsset(stub.file), {
+    cache: 'no-store',
+  });
   if (!res.ok) {
     throw new Error(`Không tải được "${stub.title}" (HTTP ${res.status}).`);
   }

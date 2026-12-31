@@ -5,7 +5,7 @@ export const DEFAULT_USERS: UserAccount[] = [
     id: 'u-admin',
     username: 'admin',
     password: 'admin123',
-    fullName: 'Lý Vân Phong – Giáo viên',
+    fullName: 'Lý Thành Lộc – Giáo viên',
     role: 'admin',
     status: 'active',
     createdAt: '2026-01-01',

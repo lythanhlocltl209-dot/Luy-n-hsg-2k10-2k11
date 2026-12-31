@@ -1628,7 +1628,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
                       LTL
                     </span>
                     <span className="font-serif italic text-xs tracking-widest text-[#0079BC] mt-1">
-                      Lý Vân Phong
+                      Lý Thành Lộc
                     </span>
                   </div>
                 ) : (

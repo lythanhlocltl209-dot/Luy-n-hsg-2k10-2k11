@@ -158,7 +158,18 @@ export function loadUsers(): UserAccount[] {
     safeWrite(KEYS.USERS, DEFAULT_USERS);
     return DEFAULT_USERS;
   }
-  return stored;
+  let migrated = false;
+  const updated = stored.map((user) => {
+    if (user && typeof user.fullName === 'string' && user.fullName.includes('Lý Vân Phong')) {
+      migrated = true;
+      return { ...user, fullName: user.fullName.replace(/Lý Vân Phong/g, 'Lý Thành Lộc') };
+    }
+    return user;
+  });
+  if (migrated) {
+    safeWrite(KEYS.USERS, updated);
+  }
+  return updated;
 }
 
 export function saveUsers(users: UserAccount[]): void {

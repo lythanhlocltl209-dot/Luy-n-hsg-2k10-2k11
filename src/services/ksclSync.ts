@@ -19,7 +19,7 @@ import {
   KsclVideoItem,
   KsclVideoUnlockMode,
   QuestionItem,
-  resolvePublicAsset,
+  resolveVersionedDataAsset,
   StudentExamProgress,
   UserAccount,
 } from '../types';
@@ -802,7 +802,7 @@ export function parseAndValidateKsclJson(
 /** Auto-load bundled KSCL exams from public/data/kscl/manifest.json */
 export async function fetchStaticKsclExams(): Promise<KsclExam[]> {
   try {
-    const manifestUrl = resolvePublicAsset('data/kscl/manifest.json');
+    const manifestUrl = resolveVersionedDataAsset('data/kscl/manifest.json');
     const res = await fetch(manifestUrl, { cache: 'no-store' });
     if (!res.ok) return [];
     const entries = (await res.json()) as KsclManifestEntry[];
@@ -812,7 +812,7 @@ export async function fetchStaticKsclExams(): Promise<KsclExam[]> {
       entries.map(async (entry): Promise<KsclExam | null> => {
         if (!entry?.file) return null;
         try {
-          const dataRes = await fetch(resolvePublicAsset(entry.file), {
+          const dataRes = await fetch(resolveVersionedDataAsset(entry.file), {
             cache: 'no-store',
           });
           if (!dataRes.ok) return null;

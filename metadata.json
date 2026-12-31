@@ -1,6 +1,6 @@
 {
-  "name": "Lý Vân Phong – LTL | Đề thi HSG Toán tự luận",
-  "description": "Hệ thống luyện thi và quản lý đề thi Học sinh giỏi môn Toán tự luận 10 câu theo chuẩn nhận diện Lý Vân Phong – LTL.",
+  "name": "Lý Thành Lộc – LTL | Đề thi HSG Toán tự luận",
+  "description": "Hệ thống luyện thi và quản lý đề thi Học sinh giỏi môn Toán tự luận 10 câu theo chuẩn nhận diện Lý Thành Lộc – LTL.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

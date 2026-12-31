@@ -1,4 +1,4 @@
-# LTL · HSG Toán — Lý Vân Phong – LTL
+# LTL · HSG Toán — Lý Thành Lộc – LTL
 
 Ứng dụng web luyện thi và quản lý đề thi Học sinh giỏi môn Toán tự luận 10 câu (thang điểm 20,0), hỗ trợ **Kho đề** và **Kho luyện tập** tách biệt, tự chấm biểu điểm 0,25đ, in A4 / cách dòng, mã QR, lịch mở–đóng đề và đồng bộ **Firebase Cloud**.
 
@@ -29,7 +29,7 @@ VITE_FIREBASE_APP_ID=...
    - Sao chép `User UID` vừa tạo.
    - Trong **Firestore Database**, tạo collection `users` với document ID là chính `UID` đó và các trường:
      - `username`: `"admin"` (string)
-     - `fullName`: `"Lý Vân Phong"` (string)
+     - `fullName`: `"Lý Thành Lộc"` (string)
      - `role`: `"admin"` (string)
      - `status`: `"active"` (string)
      - `createdAt`: `"2026-03-01"` (string)

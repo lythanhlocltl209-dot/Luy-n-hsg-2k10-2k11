@@ -12,8 +12,12 @@ function normalizeBase(raw?: string): string {
 }
 
 export default defineConfig(() => {
+  const buildId = process.env.VITE_BUILD_ID?.trim() || Date.now().toString(36);
   return {
     base: normalizeBase(process.env.VITE_BASE_PATH),
+    define: {
+      __APP_BUILD_ID__: JSON.stringify(buildId),
+    },
     plugins: [
       react(),
       tailwindcss(),

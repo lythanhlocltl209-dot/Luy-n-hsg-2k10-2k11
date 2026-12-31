@@ -261,21 +261,21 @@ export default function App() {
           .filter((e) => e.category === 'practice' && !deleted.has(e.id))
           .map((e) => applyOverrides(entryToStubPaper(e), overrides));
 
-        // Deduplicate by id (custom edits override static stubs)
-        const customExamIds = new Set(customExams.map((e) => e.id));
-        const customPracticeIds = new Set(customPractice.map((p) => p.id));
+        // Prefer fresh static manifest files over stale localStorage copies sharing the same id
+        const staticExamIds = new Set(staticExamStubs.map((s) => s.id));
+        const staticPracticeIds = new Set(staticPracticeStubs.map((s) => s.id));
 
         const mergedExams = sortPapersStrict(
           [
-            ...customExams,
-            ...staticExamStubs.filter((s) => !customExamIds.has(s.id)),
+            ...staticExamStubs,
+            ...customExams.filter((e) => !staticExamIds.has(e.id)),
           ],
           'exam'
         );
         const mergedPractice = sortPapersStrict(
           [
-            ...customPractice,
-            ...staticPracticeStubs.filter((s) => !customPracticeIds.has(s.id)),
+            ...staticPracticeStubs,
+            ...customPractice.filter((p) => !staticPracticeIds.has(p.id)),
           ],
           'practice'
         );

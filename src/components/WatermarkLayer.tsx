@@ -48,7 +48,7 @@ export const WatermarkLayer: React.FC<WatermarkLayerProps> = ({
             LTL
           </span>
           <span className="font-serif italic text-sm tracking-widest text-[#0079BC] dark:text-[#38BDF8] mt-2">
-            Lý Vân Phong
+            Lý Thành Lộc
           </span>
         </div>
       )}

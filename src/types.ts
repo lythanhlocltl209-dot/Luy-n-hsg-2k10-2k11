@@ -161,9 +161,18 @@ export function resolvePublicAsset(relativePath: string): string {
   return `${base}${cleanPath}`;
 }
 
+export const APP_BUILD_ID =
+  typeof __APP_BUILD_ID__ !== 'undefined' ? __APP_BUILD_ID__ : 'dev';
+
+export function resolveVersionedDataAsset(relativePath: string): string {
+  const url = resolvePublicAsset(relativePath);
+  const sep = url.includes('?') ? '&' : '?';
+  return `${url}${sep}v=${encodeURIComponent(APP_BUILD_ID)}`;
+}
+
 export const DEFAULT_LOGO_PATH = resolvePublicAsset('ltl-logo.webp');
 export const DEFAULT_WATERMARK_PATH = resolvePublicAsset('ltl-watermark.webp');
-export const BRAND_NAME = 'Lý Vân Phong – LTL';
+export const BRAND_NAME = 'Lý Thành Lộc – LTL';
 
 export function computeQuestionSelfScore(
   question: QuestionItem,

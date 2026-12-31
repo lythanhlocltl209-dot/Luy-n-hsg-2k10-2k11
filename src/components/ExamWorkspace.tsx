@@ -468,7 +468,7 @@ export const ExamWorkspace: React.FC<ExamWorkspaceProps> = ({
     <div className="min-h-screen flex flex-col relative z-10">
       {/* Running fixed top header:
           Left: "▸ " + dynamic title (#003D8E bold)
-          Right: BrandMark ("Lý Vân Phong – LTL")
+          Right: BrandMark ("Lý Thành Lộc – LTL")
           EXACTLY ONE single horizontal rule 1pt #003D8E below. */}
       <header className="sticky top-0 z-30 bg-white/95 dark:bg-[#0B1220]/95 backdrop-blur-sm ltl-header-rule">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-12 sm:h-13 flex items-center justify-between gap-4">
