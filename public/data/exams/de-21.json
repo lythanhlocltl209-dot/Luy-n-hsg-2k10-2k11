@@ -113,7 +113,7 @@
       "skill": "Xét đồng dư modulo 3 và phân tích nhân tử (p - 7)(p^2 + 6p + 36) = 0.",
       "difficulty": "Vận dụng cao",
       "points": 2,
-      "stem": "Tìm tất cả các cặp số nguyên tố $\\left(p;q\\right)$ thỏa mãn phương trình:\n$$p^{3}-q^{5}=\\left(p+q\\right)^{2}.$$\n-------------------- HẾT --------------------\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.",
+      "stem": "Tìm tất cả các cặp số nguyên tố $\\left(p;q\\right)$ thỏa mãn phương trình:\n$$p^{3}-q^{5}=\\left(p+q\\right)^{2}.$$",
       "solution": "Xét modulo $3$: thử cả $4$ cặp số dư $\\left(p\\mod3;q\\mod3\\right)\\in {1;2}^{2}$ đều không thỏa mãn $p^{3}-q^{5}\\equiv \\left(p+q\\right)^{2}$ (mod $3$), nên $p=3$ hoặc $q=3$ (0,75 đ). Nếu $p=3\\Rightarrow q^{5}+\\left(3+q\\right)^{2}=27$, vô nghiệm với $q\\ge 2$ (0,50 đ). Nếu $q=3\\Rightarrow \\left(p-7\\right)\\left(p^{2}+6p+36\\right)=0\\Rightarrow p=7$ (0,50 đ). Thử lại đúng, duy nhất $\\left(p;q\\right)=\\left(7;3\\right)$ (0,25 đ).",
       "finalAnswer": "đ). Nếu $q=3\\Rightarrow \\left(p-7\\right)\\left(p^{2}+6p+36\\right)=0\\Rightarrow p=7$ (0,50 đ). Thử lại đúng, duy nhất $\\left(p;q\\right)=\\left(7;3\\right)$ (0,25 đ)"
     }

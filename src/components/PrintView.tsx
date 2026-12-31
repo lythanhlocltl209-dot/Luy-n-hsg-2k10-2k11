@@ -353,8 +353,15 @@ export const PrintView: React.FC<PrintViewProps> = ({
         </div>
 
         {/* End of paper marker */}
-        <div className="mt-8 pt-3 text-center font-serif italic text-xs text-[#334155]">
-          ——— HẾT ———
+        <div className="mt-8 pt-3 text-center font-serif italic text-xs text-[#334155] space-y-1">
+          <div className="font-semibold not-italic tracking-wide text-[#003D8E]">
+            ——— HẾT ———
+          </div>
+          {exam.category === 'exam' && (
+            <p>
+              Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.
+            </p>
+          )}
         </div>
 
         {/* Screen preview footer */}

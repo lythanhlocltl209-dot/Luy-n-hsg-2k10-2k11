@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "topic": "Lượng giác: Phương trình phân thức, nhân tử hóa",
       "skill": "Lượng giác: Phương trình phân thức, nhân tử hóa",
       "difficulty": "TH - VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\cos2x+\\sqrt{3}\\sin2x+1}{\\sin x}=0.$$",
       "solution": "ĐK (0,25 điểm): $\\sin x\\ne 0\\Leftrightarrow x\\ne k\\pi$ ($k\\in \\mathbb{Z}$).\nBiến đổi (0,75 điểm): $2\\cos x\\left(\\cos x+\\sqrt{3}\\sin x\\right)=0$.\nKết luận (1,00 điểm): $x=\\frac{\\pi}{2}+k\\pi$ hoặc $x=-\\frac{\\pi}{6}+k\\pi$ ($k\\in \\mathbb{Z}$). Cả hai đều nhận.",
       "finalAnswer": "(1,00 điểm): $x=\\frac{\\pi}{2}+k\\pi$ hoặc $x=-\\frac{\\pi}{6}+k\\pi$ ($k\\in \\mathbb{Z}$). Cả hai đều nhận"
@@ -23,7 +23,7 @@
       "topic": "Mũ - Logarit: Phương trình mũ tham số, hàm lồi",
       "skill": "Mũ - Logarit: Phương trình mũ tham số, hàm lồi",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$9^{x}-2\\left(x+1\\right)3^{x}+2x+1=0.$$",
       "solution": "Đặt $t=3^{x}>0$: $\\left(t-1\\right)\\left(t-2x-1\\right)=0$. (0,75 điểm)\n$t=1\\Rightarrow x=0$. (0,25 điểm)\n$3^{x}=2x+1$: $f\\left(x\\right)=3^{x}-2x-1$ có $f''\\left(x\\right)=3^{x}\\left(\\ln 3\\right)^{2}>0$ nên có tối đa 2 nghiệm. Thử được $x=0,x=1$. Vậy $S={0;1}$. (1,00 điểm)",
       "finalAnswer": "$S={0;1}$. (1,00 điểm)"
@@ -33,7 +33,7 @@
       "topic": "Dãy số & Giới hạn: Truy hồi phân thức, AM-GM & Weierstrass",
       "skill": "Dãy số & Giới hạn: Truy hồi phân thức, AM-GM & Weierstrass",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=3$ và\n$$u_{n+1}=\\frac{1}{2}\\left(u_{n}+\\frac{4}{u_{n}}\\right), \\forall n\\in \\mathbb{N}^*.$$\na) (1,0 điểm) Chứng minh rằng $u_{n}>2$ với mọi $n\\ge 1$ và dãy số $\\left(u_{n}\\right)$ là dãy số giảm.\nb) (1,0 điểm) Chứng minh dãy số $\\left(u_{n}\\right)$ có giới hạn hữu hạn và tìm $\\lim_{n\\to +\\infty}u_{n}$.",
       "solution": "a) (1,0 điểm): Quy nạp & AM-GM cho $u_{n}>2$. Xét $u_{n+1}-u_{n}=\\frac{4-u_{n}^{2}}{2u_{n}}<0$ suy ra $\\left(u_{n}\\right)$ giảm.\nb) (1,0 điểm): Giảm và bị chặn dưới bởi $2\\Rightarrow$ tồn tại $L\\ge 2$ thỏa $L=\\frac{1}{2}\\left(L+\\frac{4}{L}\\right)\\Rightarrow L=2$.",
       "finalAnswer": "b) (1,0 điểm): Giảm và bị chặn dưới bởi $2\\Rightarrow$ tồn tại $L\\ge 2$ thỏa $L=\\frac{1}{2}\\left(L+\\frac{4}{L}\\right)\\Rightarrow L=2$"
@@ -43,7 +43,7 @@
       "topic": "Hệ phương trình: Đẳng cấp bậc 4 đưa về (x$^2$+y$^2$; xy)",
       "skill": "Hệ phương trình: Đẳng cấp bậc 4 đưa về (x$^2$+y$^2$; xy)",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+y^{2}+xy=7 \\\\ x^{4}+y^{4}+x^{2}=21. \\end{cases}$$",
       "solution": "Phân tích $x^{4}+y^{4}+x^{2}=\\left(x^{2}+y^{2}+xy\\right)\\left(x^{2}+y^{2}-xy\\right)=21\\Rightarrow x^{2}+y^{2}-xy=3$. (1,00 điểm)\nGiải được $x^{2}+y^{2}=5,xy=2\\Rightarrow x+y=\\pm 3$. Nghiệm: $\\left(-2;-1\\right),\\left(-1;-2\\right),\\left(1;2\\right),\\left(2;1\\right)$. (1,00 điểm)",
       "finalAnswer": "$\\left(-2;-1\\right),\\left(-1;-2\\right),\\left(1;2\\right),\\left(2;1\\right)$. (1,00 điểm)"
@@ -53,7 +53,7 @@
       "topic": "Toán thực tế: Tối ưu lợi nhuận sản xuất (đạo hàm)",
       "skill": "Toán thực tế: Tối ưu lợi nhuận sản xuất (đạo hàm)",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một xưởng sản xuất mỗi ngày $x$ sản phẩm ($10\\le x\\le 100$) với tổng chi phí là $C\\left(x\\right)=x^{2}+20x+400$ (nghìn đồng). Giá bán mỗi sản phẩm khi sản xuất $x$ sản phẩm là $p\\left(x\\right)=140-x$ (nghìn đồng).\na) (1,0 điểm) Lập hàm số biểu thị tổng lợi nhuận $L\\left(x\\right)$ (nghìn đồng) của xưởng mỗi ngày theo $x$.\nb) (1,0 điểm) Xác định số sản phẩm $x$ cần sản xuất mỗi ngày để lợi nhuận đạt giá trị lớn nhất và tính lợi nhuận lớn nhất đó.",
       "solution": "a) (1,0 điểm): $L\\left(x\\right)=x\\left(140-x\\right)-\\left(x^{2}+20x+400\\right)=-2x^{2}+120x-400$, $x\\in [10;100]$.\nb) (1,0 điểm): $L'\\left(x\\right)=-4x+120=0\\Leftrightarrow x=30$. Lợi nhuận lớn nhất $L\\left(30\\right)=1400$ nghìn đồng.",
       "finalAnswer": "b) (1,0 điểm): $L'\\left(x\\right)=-4x+120=0\\Leftrightarrow x=30$. Lợi nhuận lớn nhất $L\\left(30\\right)=1400$ nghìn đồng"
@@ -63,7 +63,7 @@
       "topic": "Bất đẳng thức: Đổi biến x=1/a & Cauchy-Schwarz (IMO 1995)",
       "skill": "Bất đẳng thức: Đổi biến x=1/a & Cauchy-Schwarz (IMO 1995)",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $abc=1$. Chứng minh rằng:\n$$\\frac{1}{a^{3}\\left(b+c\\right)}+\\frac{1}{b^{3}\\left(c+a\\right)}+\\frac{1}{c^{3}\\left(a+b\\right)}\\ge \\frac{3}{2}.$$",
       "solution": "Đặt $x=1/a,y=1/b,z=1/c$ ($xyz=1$). Vế trái thành $\\sum \\frac{x^{2}}{y+z}$. (1,00 điểm)\nÁp dụng Cauchy-Schwarz Engel và AM-GM: $\\sum \\frac{x^{2}}{y+z}\\ge \\frac{x+y+z}{2}\\ge \\frac{3}{2}$. Dấu bằng khi $a=b=c=1$. (1,00 điểm)",
       "finalAnswer": "Áp dụng Cauchy-Schwarz Engel và AM-GM: $\\sum \\frac{x^{2}}{y+z}\\ge \\frac{x+y+z}{2}\\ge \\frac{3}{2}$. Dấu bằng khi $a=b=c=1$. (1,00 điểm)"
@@ -73,7 +73,7 @@
       "topic": "Hình học phẳng: Tiếp tuyến, tứ giác nội tiếp & phân giác",
       "skill": "Hình học phẳng: Tiếp tuyến, tứ giác nội tiếp & phân giác",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Từ một điểm $A$ nằm ngoài đường tròn $\\left(O;R\\right)$, kẻ hai tiếp tuyến $AB,AC$ tới $\\left(O\\right)$ ($B,C$ là các tiếp điểm). Gọi $H$ là giao điểm của $AO$ và $BC$. Một đường thẳng đi qua $A$ (không đi qua $O$) cắt $\\left(O\\right)$ tại hai điểm phân biệt $D$ và $E$ ($D$ nằm giữa $A$ và $E$).\na) (1,0 điểm) Chứng minh rằng tứ giác $ABOC$ nội tiếp và $AD\\cdot AE=AH\\cdot AO$.\nb) (1,0 điểm) Chứng minh rằng tứ giác $DHOE$ nội tiếp đường tròn và $HA$ là tia phân giác của góc $\\widehat{DHE}$.",
       "solution": "a) (1,0 điểm): $\\widehat{ABO}=\\widehat{ACO}=90^\\circ\\Rightarrow ABOC$ nội tiếp. $AD\\cdot AE=AB^{2}=AH\\cdot AO$.\nb) (1,0 điểm): $\\triangle ADH∽\\triangle AOE\\Rightarrow DHOE$ nội tiếp. Do $OD=OE$ nên $\\widehat{DHO}=\\widehat{EHO}$, suy ra $HA$ là phân giác $\\widehat{DHE}$.",
       "finalAnswer": "b) (1,0 điểm): $\\triangle ADH∽\\triangle AOE\\Rightarrow DHOE$ nội tiếp. Do $OD=OE$ nên $\\widehat{DHO}=\\widehat{EHO}$, suy ra $HA$ là phân giác $\\widehat{DHE}$"
@@ -83,7 +83,7 @@
       "topic": "Tọa độ Oxy: Tiếp tuyến & cực trị diện tích tam giác",
       "skill": "Tọa độ Oxy: Tiếp tuyến & cực trị diện tích tam giác",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho đường tròn $\\left(C\\right):\\left(x-1\\right)^{2}+\\left(y-2\\right)^{2}=25$ có tâm $I$ và điểm $M\\left(4;6\\right)$.\na) (1,0 điểm) Chứng minh điểm $M$ nằm trên đường tròn $\\left(C\\right)$ và viết phương trình tiếp tuyến của $\\left(C\\right)$ tại $M$.\nb) (1,0 điểm) Tìm tọa độ các điểm $N$ thuộc đường tròn $\\left(C\\right)$ sao cho diện tích tam giác $IMN$ đạt giá trị lớn nhất.",
       "solution": "a) (1,0 điểm): $I\\left(1;2\\right),R=5,IM^{2}=25\\Rightarrow M\\in \\left(C\\right)$. Tiếp tuyến: $3x+4y-36=0$.\nb) (1,0 điểm): $S_{\\triangle IMN}$ max $\\Leftrightarrow \\overrightarrow{IN}\\perp \\overrightarrow{IM}$. Tìm được $N_{1}\\left(-3;5\\right)$ và $N_{2}\\left(5;-1\\right)$.",
       "finalAnswer": "b) (1,0 điểm): $S_{\\triangle IMN}$ max $\\Leftrightarrow \\overrightarrow{IN}\\perp \\overrightarrow{IM}$. Tìm được $N_{1}\\left(-3;5\\right)$ và $N_{2}\\left(5;-1\\right)$"
@@ -93,7 +93,7 @@
       "topic": "Tổ hợp - Xác suất (TDM CĐ 14 & 18): Tam giác vuông & tô màu",
       "skill": "Tổ hợp - Xác suất (TDM CĐ 14 & 18): Tam giác vuông & tô màu",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "a) (1,0 điểm) Cho đa giác đều $12$ đỉnh $A_{2}\\ldots A_{12}$ nội tiếp đường tròn $\\left(O\\right)$. Chọn ngẫu nhiên $3$ đỉnh từ $12$ đỉnh để tạo thành một tam giác. Tính xác suất để tam giác chọn được là tam giác vuông.\nb) (1,0 điểm) Có $4$ màu khác nhau dùng để tô màu $4$ ô vuông xếp thành một vòng tròn khép kín sao cho hai ô kề nhau bất kì có màu khác nhau. Hỏi có tất cả bao nhiêu cách tô màu thỏa mãn?",
       "solution": "a) (1,0 điểm): $n\\left(\\Omega\\right)=C_{12}^{3}=220$. Có $6$ đường kính, mỗi đường kính tạo $10$ tam giác vuông $\\Rightarrow 60$ tam giác vuông. Xác suất $P=\\frac{60}{220}=\\frac{3}{11}$.\nb) (1,0 điểm): Công thức tô màu vòng tròn TDM: $u_{n}=\\left(p-1\\right)\\left(-1\\right)^{n}+\\left(p-1\\right)^{n}$. Với $p=4,n=4$: $u_{4}=3+81=84$ cách.",
       "finalAnswer": "b) (1,0 điểm): Công thức tô màu vòng tròn TDM: $u_{n}=\\left(p-1\\right)\\left(-1\\right)^{n}+\\left(p-1\\right)^{n}$. Với $p=4,n=4$: $u_{4}=3+81=84$ cách"
@@ -103,8 +103,8 @@
       "topic": "Số học: Phương trình ước số & chia hết 30",
       "skill": "Số học: Phương trình ước số & chia hết 30",
       "difficulty": "VDC",
-      "points": 2.0,
-      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình $xy-2x-3y+1=0$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên $n$, biểu thức $A=n^{5}-n$ luôn chia hết cho $30$.\n--- HẾT ---\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Cán bộ coi thi không giải thích gì thêm.",
+      "points": 2,
+      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình $xy-2x-3y+1=0$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên $n$, biểu thức $A=n^{5}-n$ luôn chia hết cho $30$.",
       "solution": "a) (1,0 điểm): $\\left(x-3\\right)\\left(y-2\\right)=5\\Rightarrow \\left(x;y\\right)\\in {\\left(-2;1\\right),\\left(2;-3\\right),\\left(4;7\\right),\\left(8;3\\right)}$.\nb) (1,0 điểm): $n^{5}-n=\\left(n-2\\right)\\left(n-1\\right)n\\left(n+1\\right)\\left(n+2\\right)+5\\left(n-1\\right)n\\left(n+1\\right)$ chia hết cho $5$ và $6$, nên chia hết cho $30$.",
       "finalAnswer": "b) (1,0 điểm): $n^{5}-n=\\left(n-2\\right)\\left(n-1\\right)n\\left(n+1\\right)\\left(n+2\\right)+5\\left(n-1\\right)n\\left(n+1\\right)$ chia hết cho $5$ và $6$, nên chia hết cho $30$"
     }

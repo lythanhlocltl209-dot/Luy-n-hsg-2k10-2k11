@@ -113,7 +113,7 @@
       "skill": "Phương trình p^2 - 2q^2 = 1 chia hết cho 8",
       "difficulty": "Vận dụng cao",
       "points": 2,
-      "stem": "Tìm tất cả các cặp số nguyên tố $\\left(p;q\\right)$ thỏa mãn phương trình $p^{2}-2q^{2}=1$.\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
+      "stem": "Tìm tất cả các cặp số nguyên tố $\\left(p;q\\right)$ thỏa mãn phương trình $p^{2}-2q^{2}=1$.",
       "solution": "$\\left(p-1\\right)\\left(p+1\\right)=2q^{2}$. Do $p$ nguyên tố lẻ nên $\\left(p-1\\right)\\left(p+1\\right)\\vdots 8\\Rightarrow q^{2}\\vdots 4\\Rightarrow q=2\\Rightarrow p=3$. Vậy $\\left(p;q\\right)=\\left(3;2\\right)$.",
       "finalAnswer": "$\\left(p;q\\right)=\\left(3;2\\right)$"
     }

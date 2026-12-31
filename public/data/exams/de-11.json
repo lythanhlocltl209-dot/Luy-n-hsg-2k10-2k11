@@ -113,7 +113,7 @@
       "skill": "Phương trình nghiệm nguyên tố dùng đồng dư mod 3 và nhân tử",
       "difficulty": "Vận dụng cao",
       "points": 2,
-      "stem": "Tìm tất cả các cặp số nguyên tố $\\left(p,q\\right)$ thỏa mãn:\n$p^{3}-q^{5}=\\left(p+q\\right)^{2}.$\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
+      "stem": "Tìm tất cả các cặp số nguyên tố $\\left(p,q\\right)$ thỏa mãn:\n$p^{3}-q^{5}=\\left(p+q\\right)^{2}.$",
       "solution": "$p=3\\Rightarrow 27-q^{5}=\\left(3+q\\right)^{2}\\Rightarrow q=2$ (loại vì $27-32<0$). (0,50 điểm)\n$q=3\\Rightarrow p^{3}-243=\\left(p+3\\right)^{2}\\Leftrightarrow \\left(p-7\\right)\\left(p^{2}+6p+36\\right)=0\\Rightarrow p=7$ (nhận). (0,75 điểm)\n$p,q\\ne 3$: xét mod $3$. Nếu $p\\equiv q (\\mod 3)$ thì $VT\\equiv 0$, $VP\\equiv 1 (\\mod 3)$ (loại). Nếu $p\\not\\equiv q (\\mod 3)$ thì $VT\\not\\equiv 0$, $VP\\equiv 0 (\\mod 3)$ (loại). (0,50 điểm)\nKết luận: Cặp số nguyên tố duy nhất là $\\left(p;q\\right)=\\left(7;3\\right)$. (0,25 điểm)",
       "finalAnswer": "Cặp số nguyên tố duy nhất là $\\left(p;q\\right)=\\left(7;3\\right)$. (0,25 điểm)"
     }

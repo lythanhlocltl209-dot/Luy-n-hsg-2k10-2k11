@@ -104,7 +104,7 @@
       "skill": "PT nghiệm nguyên bậc ba bằng đánh giá sai phân",
       "difficulty": "Vận dụng cao",
       "points": 2,
-      "stem": "Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$x^{3}-y^{3}=xy+61.$$\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
+      "stem": "Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$x^{3}-y^{3}=xy+61.$$",
       "solution": "Đặt $x=y+k$ ($k\\in \\mathbb{Z}^+$), thu được $\\left(3k-1\\right)y^{2}+k\\left(3k-1\\right)y+k^{3}-61=0$. (1,00 điểm) Do $\\left(3k-1\\right)\\left(y^{2}+ky\\right)>0\\Rightarrow k^{3}<61\\Rightarrow k\\in {1;2;3}$. Thử lần lượt chỉ có $k=1$ cho nghiệm nguyên dương $y=5\\Rightarrow x=6$. Kết luận $\\left(x;y\\right)=\\left(6;5\\right)$. (1,00 điểm)",
       "finalAnswer": "$\\left(x;y\\right)=\\left(6;5\\right)$. (1,00 điểm)"
     }

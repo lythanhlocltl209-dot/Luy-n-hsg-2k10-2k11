@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "topic": "Lượng giác: Phương trình đa biến nhân tử hóa",
       "skill": "Lượng giác: Phương trình đa biến nhân tử hóa",
       "difficulty": "TH - VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin2x-\\cos2x+3\\sin x-\\cos x-1}{2\\cos x-1}=0.$$",
       "solution": "ĐK: $\\cos x\\ne \\frac{1}{2}$. Tử số: $\\left(2\\sin x-1\\right)\\left(\\cos x+\\sin x+2\\right)=0\\Rightarrow \\sin x=\\frac{1}{2}$. Nghiệm: $x=\\frac{\\pi}{6}+k2\\pi$ hoặc $x=\\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$).",
       "finalAnswer": "$x=\\frac{\\pi}{6}+k2\\pi$ hoặc $x=\\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$)"
@@ -23,7 +23,7 @@
       "topic": "Mũ - Logarit: Phân tích nhân tử phương trình mũ",
       "skill": "Mũ - Logarit: Phân tích nhân tử phương trình mũ",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình mũ sau trên $\\mathbb{R}$:\n$$5^{x^{2}-3x}+5^{x+3}=5^{x^{2}-2x+3}+1.$$",
       "solution": "Phân tích nhân tử: $\\left(5^{x^{2}-3x}-1\\right)\\left(1-5^{x+3}\\right)=0\\Rightarrow x\\in {-3;0;3}$.",
       "finalAnswer": "Phân tích nhân tử: $\\left(5^{x^{2}-3x}-1\\right)\\left(1-5^{x+3}\\right)=0\\Rightarrow x\\in {-3;0;3}$"
@@ -33,7 +33,7 @@
       "topic": "Dãy số & Giới hạn: Sai phân cấp 2 & giới hạn phân thức",
       "skill": "Dãy số & Giới hạn: Sai phân cấp 2 & giới hạn phân thức",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=2$, $u_{2}=5$ và $u_{n+2}=5u_{n+1}-6u_{n}$, $\\forall n\\in \\mathbb{N}^*$.\na) (1,0 điểm) Tìm công thức số hạng tổng quát của dãy số $\\left(u_{n}\\right)$.\nb) (1,0 điểm) Tính giới hạn $\\lim_{n\\to +\\infty}\\frac{u_{n+1}+u_{n}}{3^{n}}$.",
       "solution": "a) $r^{2}-5r+6=0\\Rightarrow u_{n}=2^{n-1}+3^{n-1}$.\nb) $\\frac{u_{n+1}+u_{n}}{3^{n}}=\\frac{3}{2}\\left(\\frac{2}{3}\\right)^{n}+\\frac{4}{3}\\to \\frac{4}{3}$.",
       "finalAnswer": "b) $\\frac{u_{n+1}+u_{n}}{3^{n}}=\\frac{3}{2}\\left(\\frac{2}{3}\\right)^{n}+\\frac{4}{3}\\to \\frac{4}{3}$"
@@ -43,7 +43,7 @@
       "topic": "Hệ phương trình: Đối xứng loại 1, ẩn phụ (S; P)",
       "skill": "Hệ phương trình: Đối xứng loại 1, ẩn phụ (S; P)",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+y^{2}+x+y=8 \\\\ xy+x+y=5. \\end{cases}$$",
       "solution": "Đặt $S=x+y,P=xy$: $S^{2}+3S-18=0\\Rightarrow S=3,P=2$ (nhận) hoặc $S=-6,P=11$ (loại). Nghiệm: $\\left(1;2\\right),\\left(2;1\\right)$.",
       "finalAnswer": "$\\left(1;2\\right),\\left(2;1\\right)$"
@@ -53,7 +53,7 @@
       "topic": "Toán thực tế: Tối ưu doanh thu bán vé (đạo hàm)",
       "skill": "Toán thực tế: Tối ưu doanh thu bán vé (đạo hàm)",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một nhà hát có $500$ chỗ ngồi. Hiện tại với giá vé $80$ nghìn đồng/vé, mỗi buổi diễn bán hết $500$ vé. Cứ tăng giá thêm $10$ nghìn đồng thì số vé bán ra giảm $25$ vé.\na) (1,0 điểm) Gọi $x$ (nghìn đồng) là mức tăng giá vé ($x\\ge 0$). Lập hàm số doanh thu $R\\left(x\\right)$ theo $x$.\nb) (1,0 điểm) Xác định giá vé mới để doanh thu lớn nhất và tính doanh thu lớn nhất đó.",
       "solution": "a) $R\\left(x\\right)=\\left(80+x\\right)\\left(500-2,5x\\right)=-2,5x^{2}+300x+40000$ ($0\\le x\\le 200$).\nb) Max tại $x=60$: giá vé mới $140$ nghìn đồng/vé, doanh thu $49$ triệu đồng.",
       "finalAnswer": "b) Max tại $x=60$: giá vé mới $140$ nghìn đồng/vé, doanh thu $49$ triệu đồng"
@@ -63,7 +63,7 @@
       "topic": "Bất đẳng thức: AM-GM & đẳng thức phụ abc = 1",
       "skill": "Bất đẳng thức: AM-GM & đẳng thức phụ abc = 1",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $abc=1$. Chứng minh rằng:\n$$\\frac{1}{a^{2}+2b^{2}+3}+\\frac{1}{b^{2}+2c^{2}+3}+\\frac{1}{c^{2}+2a^{2}+3}\\le \\frac{1}{2}.$$",
       "solution": "AM-GM: $a^{2}+2b^{2}+3\\ge 2\\left(ab+b+1\\right)$. Với $abc=1$, $\\sum \\frac{1}{ab+b+1}=1\\Rightarrow VT\\le \\frac{1}{2}$. Dấu bằng khi $a=b=c=1$.",
       "finalAnswer": "AM-GM: $a^{2}+2b^{2}+3\\ge 2\\left(ab+b+1\\right)$. Với $abc=1$, $\\sum \\frac{1}{ab+b+1}=1\\Rightarrow VT\\le \\frac{1}{2}$. Dấu bằng khi $a=b=c=1$"
@@ -73,7 +73,7 @@
       "topic": "Hình học phẳng: Hệ thức lượng & tứ giác nội tiếp BDEC",
       "skill": "Hình học phẳng: Hệ thức lượng & tứ giác nội tiếp BDEC",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác $ABC$ vuông tại $A$ ($AB<AC$), đường cao $AH$. Kẻ $HD\\perp AB$ tại $D$, $HE\\perp AC$ tại $E$.\na) (1,0 điểm) Chứng minh tứ giác $ADHE$ là hình chữ nhật và $AD\\cdot AB=AE\\cdot AC$.\nb) (1,0 điểm) Chứng minh tứ giác $BDEC$ nội tiếp và nếu tia $DE$ cắt tia $CB$ tại $M$ thì $MD\\cdot ME=MB\\cdot MC$.",
       "solution": "a) $ADHE$ có 3 góc vuông nên là hình chữ nhật; $AD\\cdot AB=AH^{2}=AE\\cdot AC$.\nb) $\\triangle ADE∽\\triangle ACB\\Rightarrow BDEC$ nội tiếp. $\\triangle MDB∽\\triangle MCE\\Rightarrow MD\\cdot ME=MB\\cdot MC$.",
       "finalAnswer": "b) $\\triangle ADE∽\\triangle ACB\\Rightarrow BDEC$ nội tiếp. $\\triangle MDB∽\\triangle MCE\\Rightarrow MD\\cdot ME=MB\\cdot MC$"
@@ -83,7 +83,7 @@
       "topic": "Tọa độ Oxy: Hình chiếu vuông góc, khoảng cách & đối xứng",
       "skill": "Tọa độ Oxy: Hình chiếu vuông góc, khoảng cách & đối xứng",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho điểm $A\\left(2;1\\right)$ và đường thẳng $d:x-2y+5=0$.\na) (1,0 điểm) Tìm tọa độ hình chiếu vuông góc $H$ của $A$ trên $d$ và tính khoảng cách từ $A$ đến $d$.\nb) (1,0 điểm) Tìm tọa độ điểm $A'$ đối xứng với $A$ qua $d$.",
       "solution": "a) $AH:2x+y-5=0$. Giao $d$ được $H\\left(1;3\\right)$, $d\\left(A;d\\right)=\\sqrt{5}$.\nb) $H$ là trung điểm $AA'\\Rightarrow A'\\left(0;5\\right)$.",
       "finalAnswer": "b) $H$ là trung điểm $AA'\\Rightarrow A'\\left(0;5\\right)$"
@@ -93,7 +93,7 @@
       "topic": "Tổ hợp - Xác suất (TDM CĐ 07 & 11): Tập bù & chia quà",
       "skill": "Tổ hợp - Xác suất (TDM CĐ 07 & 11): Tập bù & chia quà",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "a) (1,0 điểm) Một hộp chứa $12$ viên bi khác nhau gồm $5$ xanh, $4$ đỏ, $3$ vàng. Lấy ngẫu nhiên $4$ viên. Tính xác suất có ít nhất $1$ viên bi xanh.\nb) (1,0 điểm) Chia $4$ phần quà khác nhau cho $3$ bạn học sinh sao cho bạn nào cũng nhận ít nhất $1$ phần quà. Có bao nhiêu cách chia?",
       "solution": "a) Tập bù: $P=1-\\frac{C_{7}^{4}}{C_{12}^{4}}=1-\\frac{35}{495}=\\frac{92}{99}$.\nb) Chia đồ vật khác nhau cho người khác nhau: $3\\cdot C_{4}^{2}\\cdot 2!=36$ cách.",
       "finalAnswer": "b) Chia đồ vật khác nhau cho người khác nhau: $3\\cdot C_{4}^{2}\\cdot 2!=36$ cách"
@@ -103,8 +103,8 @@
       "topic": "Số học: Phương trình ước số & đồng dư modulo 5",
       "skill": "Số học: Phương trình ước số & đồng dư modulo 5",
       "difficulty": "VD",
-      "points": 2.0,
-      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn $2xy+x-2y=5$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên $n$, biểu thức $B=n^{2}+n+1$ không chia hết cho $5$.\n--- HẾT ---\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Cán bộ coi thi không giải thích gì thêm.",
+      "points": 2,
+      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn $2xy+x-2y=5$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên $n$, biểu thức $B=n^{2}+n+1$ không chia hết cho $5$.",
       "solution": "a) $\\left(x-1\\right)\\left(2y+1\\right)=4$. Do $2y+1$ lẻ: $\\left(x;y\\right)\\in {\\left(-3;-1\\right);\\left(5;0\\right)}$.\nb) Xét modulo 5: $n^{2}+n+1\\equiv 1;2;3\\not\\equiv 0 (\\mod 5)$.",
       "finalAnswer": "b) Xét modulo 5: $n^{2}+n+1\\equiv 1;2;3\\not\\equiv 0 (\\mod 5)$"
     }

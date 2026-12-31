@@ -1079,6 +1079,23 @@ export const ExamWorkspace: React.FC<ExamWorkspaceProps> = ({
               ))}
             </div>
           )}
+
+          {!isLoading &&
+            !loadError &&
+            !isBlockedUpcoming &&
+            totalQuestions > 0 &&
+            (viewMode === 'all' || safeIdx === totalQuestions - 1) && (
+              <div className="pt-4 pb-2 text-center font-serif text-xs sm:text-[13px] text-[#334155] dark:text-slate-400 space-y-1 border-t border-[#A0E9F8]/60 dark:border-sky-400/20">
+                <div className="font-bold tracking-wider text-[#003D8E] dark:text-[#7DD3FC]">
+                  ——— HẾT ———
+                </div>
+                {activeItem.category === 'exam' && (
+                  <p className="italic">
+                    Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.
+                  </p>
+                )}
+              </div>
+            )}
         </section>
       </main>
 

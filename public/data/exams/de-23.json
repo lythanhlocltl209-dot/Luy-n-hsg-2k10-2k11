@@ -104,7 +104,7 @@
       "skill": "Phương trình nghiệm nguyên kẹp số chính phương",
       "difficulty": "",
       "points": 2,
-      "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$x^{2}+xy+y^{2}=x^{2}y^{2}.$$\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
+      "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$x^{2}+xy+y^{2}=x^{2}y^{2}.$$",
       "solution": "Với $xy=0$ được $\\left(0;0\\right)$. Với $xy\\ne 0$, viết lại thành $\\left(x+y\\right)^{2}=xy\\left(xy+1\\right)$. Đặt $t=xy$: với $t\\ge 1$ hoặc $t\\le -2$, tích $t\\left(t+1\\right)$ nằm kẹp giữa hai số chính phương liên tiếp nên loại; với $t=-1$ được $\\left(1;-1\\right)$ và $\\left(-1;1\\right)$.",
       "finalAnswer": "Với $xy=0$ được $\\left(0;0\\right)$. Với $xy\\ne 0$, viết lại thành $\\left(x+y\\right)^{2}=xy\\left(xy+1\\right)$. Đặt $t=xy$: với $t\\ge 1$ hoặc $t\\le -2$, tích $t\\left(t+1\\right)$ nằm kẹp giữa hai số chính phương liên tiếp nên loại; với $t=-1$ được $\\left(1;-1\\right)$ và $\\left(-1;1\\right)$"
     }

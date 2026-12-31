@@ -113,7 +113,7 @@
       "hint": "Chứng minh điểm đối xứng trực tâm thuộc $\\left(O\\right)$",
       "difficulty": "VDC",
       "points": 2,
-      "stem": "Cho tam giác nhọn $ABC$ nội tiếp đường tròn $\\left(O;R\\right)$ có trực tâm $H$. Gọi $A_{1}$ là điểm đối xứng của $H$ qua cạnh $BC$. Chứng minh rằng $A_{1}$ nằm trên đường tròn $\\left(O\\right)$.\n----- HẾT -----",
+      "stem": "Cho tam giác nhọn $ABC$ nội tiếp đường tròn $\\left(O;R\\right)$ có trực tâm $H$. Gọi $A_{1}$ là điểm đối xứng của $H$ qua cạnh $BC$. Chứng minh rằng $A_{1}$ nằm trên đường tròn $\\left(O\\right)$.",
       "solution": "- Do $A_{1}$ đối xứng $H$ qua $BC$, ta có $\\widehat{BA_{1C}}=\\widehat{BHC}$. (0,75đ)\n- Trong tứ giác nội tiếp $BDHF$ (hoặc tổng góc $\\triangle BHC$): $\\widehat{BHC}=180^\\circ-\\widehat{A}$. (0,75đ)\n- Vậy $\\widehat{BA_{1C}}+\\widehat{BAC}=180^\\circ$, nên $A_{1}$ thuộc đường tròn ngoại tiếp $\\left(O\\right)$ của $\\triangle ABC$. (0,50đ)",
       "finalAnswer": "$\\widehat{BA_{1C}}+\\widehat{BAC}=180^\\circ$, nên $A_{1}$ thuộc đường tròn ngoại tiếp $\\left(O\\right)$ của $\\triangle ABC$"
     }

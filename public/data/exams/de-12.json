@@ -113,7 +113,7 @@
       "skill": "Phương trình mũ 2^x + 57 = y^2 dùng đồng dư mod 3",
       "difficulty": "Vận dụng cao",
       "points": 2,
-      "stem": "Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình $2^{x}+57=y^{2}$.\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
+      "stem": "Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình $2^{x}+57=y^{2}$.",
       "solution": "Xét mod $3$: $57\\equiv 0 (\\mod 3)$, $y^{2}\\equiv 0,1 (\\mod 3)$, nên $x$ không thể lẻ (vì $2^{x}\\equiv 2 (\\mod 3)$). Đặt $x=2k$ ($k\\in \\mathbb{N}^*$). (1,00 điểm)\nTa có $\\left(y-2^{k}\\right)\\left(y+2^{k}\\right)=57$. Xét ước của $57$: chỉ có $y-2^{k}=3,y+2^{k}=19\\Rightarrow 2^{k}=8\\Rightarrow k=3\\Rightarrow \\left(x;y\\right)=\\left(6;11\\right)$. (1,00 điểm)",
       "finalAnswer": "Ta có $\\left(y-2^{k}\\right)\\left(y+2^{k}\\right)=57$. Xét ước của $57$: chỉ có $y-2^{k}=3,y+2^{k}=19\\Rightarrow 2^{k}=8\\Rightarrow k=3\\Rightarrow \\left(x;y\\right)=\\left(6;11\\right)$. (1,00 điểm)"
     }

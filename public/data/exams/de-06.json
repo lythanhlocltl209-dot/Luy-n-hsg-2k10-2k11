@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "topic": "Lượng giác (Lớp 11)",
       "skill": "Hạ bậc + tổng thành tích  tích  thừa số",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$\\cos^{2}x+\\cos^{2}2x+\\cos^{2}3x=1.$$",
       "solution": "Áp dụng công thức hạ bậc $\\cos^{2}\\alpha =\\frac{1+\\cos 2\\alpha}{2}$ cho $\\cos^{2}x$ và $\\cos^{2}3x$:\n$\\frac{1+\\cos2x}{2}+\\cos^{2}2x+\\frac{1+\\cos6x}{2}=1\\Leftrightarrow \\cos^{2}2x+\\frac{\\cos2x+\\cos6x}{2}=0.$ (0,50 điểm)\nÁp dụng công thức biến đổi tổng thành tích: $\\cos6x+\\cos2x=2\\cos4x\\cos2x$.\nPhương trình trở thành:\n$\\cos^{2}2x+\\cos4x\\cos2x=0\\Leftrightarrow \\cos2x\\left(\\cos4x+\\cos2x\\right)=0.$ (0,50 điểm)\nTiếp tục biến đổi $\\cos4x+\\cos2x=2\\cos3x\\cos x$, ta được:\n$\\cos x=0$\n$\\cos2x=0$\n$\\cos3x=0$ (0,75 điểm)\nChú ý họ nghiệm $x=\\frac{\\pi}{2}+k\\pi$ là tập con của họ $x=\\frac{\\pi}{6}+\\frac{k\\pi}{3}$ (ứng với $k=3m+1$).\nVậy tập nghiệm của phương trình là $S={\\frac{\\pi}{4}+\\frac{k\\pi}{2};\\frac{\\pi}{6}+\\frac{k\\pi}{3}|k\\in \\mathbb{Z}}$. (0,25 điểm)",
       "finalAnswer": "tập nghiệm của phương trình là $S={\\frac{\\pi}{4}+\\frac{k\\pi}{2};\\frac{\\pi}{6}+\\frac{k\\pi}{3}|k\\in \\mathbb{Z}}$. (0,25 điểm)"
@@ -23,17 +23,17 @@
       "topic": "Dãy số - Giới hạn",
       "skill": "Dãy tuyến tính bậc  có , tính",
       "difficulty": "",
-      "points": 2.0,
-      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi:\n$u_{1}=1,u_{2}=5$\n$u_{n+2}=5u_{n+1}-6u_{n}+4^{n},\\forall n\\in \\mathbb{N}*.$\nTìm công thức số hạng tổng quát $u_{n}$ theo $n$ và tính giới hạn $\\lim_{n\\to +\\infty}\\frac{u_{n}}{4^{n}}$.",
-      "solution": "Phương trình đặc trưng của phần thuần nhất $u_{n+2}-5u_{n+1}+6u_{n}=0$ là $r^{2}-5r+6=0\\Leftrightarrow r=2$ hoặc $r=3$.\nTìm nghiệm riêng dạng $u_{n}^{*}=C\\cdot 4^{n}$: thay vào hệ thức truy hồi ta được:\n$C\\cdot 4^{n+2}-5C\\cdot 4^{n+1}+6C\\cdot 4^{n}=4^{n}\\Leftrightarrow 4^{n}\\left(16C-20C+6C\\right)=4^{n}$\n$\\Leftrightarrow 2C=1\\Leftrightarrow C=\\frac{1}{2}.$ (0,75 điểm)\nNghiệm tổng quát của dãy có dạng $u_{n}=A\\cdot 2^{n}+B\\cdot 3^{n}+\\frac{1}{2}\\cdot 4^{n}$.\nThay $u_{1}=1$ và $u_{2}=5$, ta có hệ:\n$2A+3B+2=1$\n$4A+9B+8=5\\Leftrightarrow \\left(2A+3B=-1;4A+9B=-3\\right)\\Leftrightarrow \\left(A=0;B=-\\frac{1}{3}.\\right)$ (0,75 điểm)\nVậy số hạng tổng quát là $u_{n}=\\frac{1}{2}\\cdot 4^{n}-\\frac{1}{3}\\cdot 3^{n}=2^{2n-1}-3^{n-1}$, $\\forall n\\in \\mathbb{N}*$.\nTa có:\n$\\lim_{n\\to +\\infty}\\frac{u_{n}}{4^{n}}=\\lim_{n\\to +\\infty}[\\frac{1}{2}-\\frac{1}{3}\\left(\\frac{3}{4}\\right)^{n}]=\\frac{1}{2}-0=\\frac{1}{2}.$ (0,50 điểm)",
-      "finalAnswer": "số hạng tổng quát là $u_{n}=\\frac{1}{2}\\cdot 4^{n}-\\frac{1}{3}\\cdot 3^{n}=2^{2n-1}-3^{n-1}$, $\\forall n\\in \\mathbb{N}*$"
+      "points": 2,
+      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi:\n$$\\begin{cases} u_{1}=1,u_{2}=5 \\\\ u_{n+2}=5u_{n+1}-6u_{n}+4^{n},\\forall n\\in \\mathbb{N}^* \\end{cases}$$\nTìm công thức số hạng tổng quát $u_{n}$ theo $n$ và tính giới hạn $\\lim_{n\\to +\\infty}\\frac{u_{n}}{4^{n}}$.",
+      "solution": "Phương trình đặc trưng của phần thuần nhất $u_{n+2}-5u_{n+1}+6u_{n}=0$ là $r^{2}-5r+6=0\\Leftrightarrow r=2$ hoặc $r=3$.\nTìm nghiệm riêng dạng $u_{n}^{*}=C\\cdot 4^{n}$: thay vào hệ thức truy hồi ta được:\n$C\\cdot 4^{n+2}-5C\\cdot 4^{n+1}+6C\\cdot 4^{n}=4^{n}\\Leftrightarrow 4^{n}\\left(16C-20C+6C\\right)=4^{n}$\n$\\Leftrightarrow 2C=1\\Leftrightarrow C=\\frac{1}{2}.$ (0,75 điểm)\nNghiệm tổng quát của dãy có dạng $u_{n}=A\\cdot 2^{n}+B\\cdot 3^{n}+\\frac{1}{2}\\cdot 4^{n}$.\nThay $u_{1}=1$ và $u_{2}=5$, ta có hệ:\n$2A+3B+2=1$\n$4A+9B+8=5\\Leftrightarrow \\left(2A+3B=-1;4A+9B=-3\\right)\\Leftrightarrow \\left(A=0;B=-\\frac{1}{3}.\\right)$ (0,75 điểm)\nVậy số hạng tổng quát là $u_{n}=\\frac{1}{2}\\cdot 4^{n}-\\frac{1}{3}\\cdot 3^{n}=2^{2n-1}-3^{n-1}$, $\\forall n\\in \\mathbb{N}^*$.\nTa có:\n$\\lim_{n\\to +\\infty}\\frac{u_{n}}{4^{n}}=\\lim_{n\\to +\\infty}[\\frac{1}{2}-\\frac{1}{3}\\left(\\frac{3}{4}\\right)^{n}]=\\frac{1}{2}-0=\\frac{1}{2}.$ (0,50 điểm)",
+      "finalAnswer": "số hạng tổng quát là $u_{n}=\\frac{1}{2}\\cdot 4^{n}-\\frac{1}{3}\\cdot 3^{n}=2^{2n-1}-3^{n-1}$, $\\forall n\\in \\mathbb{N}^*$"
     },
     {
       "number": 3,
       "topic": "BấtPT vô tỉ tham số",
       "skill": "Ẩn phụ , đơn điệu",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các giá trị thực của tham số $m$ để bất phương trình sau nghiệm đúng với mọi $x\\in [1;5]$:\n$$\\sqrt{x-1}+\\sqrt{5-x}\\le \\sqrt{-x^{2}+6x-5}+m.$$",
       "solution": "Với mọi $x\\in [1;5]$, các căn thức đều xác định và $-x^{2}+6x-5=\\left(x-1\\right)\\left(5-x\\right)\\ge 0$.\nĐặt $t=\\sqrt{-x^{2}+6x-5}=\\sqrt{\\left(x-1\\right)\\left(5-x\\right)}\\ge 0$.\nTa có $t^{2}=\\left(x-1\\right)\\left(5-x\\right)\\le \\left(\\frac{\\left(x-1\\right)+\\left(5-x\\right)}{2}\\right)^{2}=4\\Rightarrow 0\\le t\\le 2$. (0,50 điểm)\nBình phương $\\sqrt{x-1}+\\sqrt{5-x}>0$, ta được:\n$\\left(\\sqrt{x-1}+\\sqrt{5-x}\\right)^{2}=\\left(x-1\\right)+\\left(5-x\\right)+2\\sqrt{\\left(x-1\\right)\\left(5-x\\right)}=4+2t$\n$\\Rightarrow \\sqrt{x-1}+\\sqrt{5-x}=\\sqrt{4+2t}.$ (0,50 điểm)\nBất phương trình nghiệm đúng với mọi $x\\in [1;5]$ khi và chỉ khi:\n$m\\ge \\sqrt{4+2t}-t,\\forall t\\in [0;2]\\Leftrightarrow m\\ge \\max_{t\\in [0;2]}g\\left(t\\right),vớig\\left(t\\right)=\\sqrt{4+2t}-t.$ (0,50 điểm)\nXét đạo hàm $g'\\left(t\\right)=\\frac{1}{\\sqrt{4+2t}}-1$. Vì $\\sqrt{4+2t}\\ge 2>1$ với mọi $t\\in [0;2]$ nên $g'\\left(t\\right)<0$, $\\forall t\\in [0;2]$.\nDo đó hàm số $g\\left(t\\right)$ nghịch biến trên $[0;2]$, suy ra $\\max_{[0;2]}g\\left(t\\right)=g\\left(0\\right)=\\sqrt{4}-0=2$.\nVậy tất cả các giá trị cần tìm là $m\\ge 2$. (0,50 điểm)",
       "finalAnswer": "tất cả các giá trị cần tìm là $m\\ge 2$. (0,50 điểm)"
@@ -43,7 +43,7 @@
       "topic": "Tọa độ",
       "skill": "Đối xứng qua phân giác trong, đường cao",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có đỉnh $A\\left(2;5\\right)$, đường phân giác trong của góc $A$ có phương trình $x-y+3=0$, đường cao kẻ từ đỉnh $B$ có phương trình $3x+y+1=0$. Biết đỉnh $C$ nằm trên đường thẳng $d:y=2$. Tìm tọa độ các đỉnh $B$ và $C$.",
       "solution": "Vì đường cao $BH:3x+y+1=0$ vuông góc với cạnh $AC$ nên đường thẳng $AC$ nhận $\\vec{n}_AC=\\left(1;-3\\right)$ làm vectơ pháp tuyến.\nLại có $A\\left(2;5\\right)\\in AC$ nên phương trình đường thẳng $AC$ là:\n$1\\left(x-2\\right)-3\\left(y-5\\right)=0\\Leftrightarrow x-3y+13=0.$ (0,50 điểm)\nTọa độ đỉnh $C=AC\\cap d$ là nghiệm hệ $\\left(x-3y+13=0;y=2\\right)\\Leftrightarrow \\left(x=-7;y=2\\right)\\Rightarrow C\\left(-7;2\\right)$. (0,25 điểm)\nGọi $C'\\left(x_{0};y_{0}\\right)$ là điểm đối xứng của $C\\left(-7;2\\right)$ qua đường phân giác trong $AD:x-y+3=0$.\nKhi đó $C'\\in AB$. Đường thẳng $CC'$ đi qua $C\\left(-7;2\\right)$ và vuông góc với $AD$ có phương trình $x+y+5=0$.\nTrung điểm $I$ của $CC'$ là giao điểm của $CC'$ và $AD$: $\\left(x+y=-5;x-y=-3\\right)\\Leftrightarrow I\\left(-4;-1\\right)$.\nSuy ra $C'=2I-C=\\left(-1;-4\\right)$. (0,50 điểm)\nĐường thẳng $AB$ đi qua $A\\left(2;5\\right)$ và $C'\\left(-1;-4\\right)$ có vectơ chỉ phương $\\overrightarrow{C'A}=\\left(3;9\\right)=3\\left(1;3\\right)$, nên có phương trình:\n$3\\left(x-2\\right)-\\left(y-5\\right)=0\\Leftrightarrow 3x-y-1=0.$\nTọa độ đỉnh $B=AB\\cap BH$ là nghiệm hệ $\\left(3x-y=1;3x+y=-1\\right)\\Leftrightarrow \\left(x=0;y=-1\\right)\\Rightarrow B\\left(0;-1\\right)$.\nVậy $B\\left(0;-1\\right)$ và $C\\left(-7;2\\right)$. (0,75 điểm)",
       "finalAnswer": "$B\\left(0;-1\\right)$ và $C\\left(-7;2\\right)$. (0,75 điểm)"
@@ -53,7 +53,7 @@
       "topic": "Hình không gian (11)",
       "skill": "Tứ diện đều , đoạn vuông góc chung",
       "difficulty": "",
-      "points": 1.0,
+      "points": 1,
       "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thoi cạnh $a$, $\\widehat{BAD}=60^\\circ$ và $SA=SB=SD=a$. Tính khoảng cách giữa hai đường thẳng $SA$ và $BD$ theo $a$.",
       "solution": "Vì $ABCD$ là hình thoi cạnh $a$ và $\\widehat{BAD}=60^\\circ$ nên $\\triangle ABD$ là tam giác đều cạnh $a$.\nKết hợp giả thiết $SA=SB=SD=a$, suy ra $S.ABD$ là tứ diện đều cạnh $a$. (0,25 điểm)\nGọi $M$ là trung điểm của $BD$. Vì $\\triangle ABD$ và $\\triangle SBD$ đều cạnh $a$ nên $AM\\perp BD$ và $SM\\perp BD$, suy ra $BD\\perp \\left(SAM\\right)$.\nTrong mặt phẳng $\\left(SAM\\right)$, kẻ $MK\\perp SA$ ($K\\in SA$). Vì $BD\\perp \\left(SAM\\right)$ nên $BD\\perp MK$.\nDo đó $MK$ là đoạn vuông góc chung của $SA$ và $BD$, tức $d\\left(SA,BD\\right)=MK$. (0,50 điểm)\nGọi $H$ là tâm $\\triangle ABD$, ta có $SH\\perp \\left(ABCD\\right)$, $AH=\\frac{a\\sqrt{3}}{3}$ và $SH=\\sqrt{SA^{2}-AH^{2}}=\\frac{a\\sqrt{6}}{3}$.\nDiện tích $\\triangle SAM$ là $S_{\\triangle SAM}=\\frac{1}{2}AM\\cdot SH=\\frac{1}{2}\\cdot \\frac{a\\sqrt{3}}{2}\\cdot \\frac{a\\sqrt{6}}{3}=\\frac{a^{2}\\sqrt{2}}{4}$.\nSuy ra $d\\left(SA,BD\\right)=MK=\\frac{2S_{\\triangle SAM}}{SA}=\\frac{a\\sqrt{2}}{2}$. (0,25 điểm)",
       "finalAnswer": "Suy ra $d\\left(SA,BD\\right)=MK=\\frac{2S_{\\triangle SAM}}{SA}=\\frac{a\\sqrt{2}}{2}$. (0,25 điểm)",
@@ -66,7 +66,7 @@
       "topic": "Lượng giác thực tế",
       "skill": "Đo đạc tháp bên kia sông ()",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trên bãi đất bằng phẳng dọc bờ sông Cái Lớn (tỉnh Kiên Giang), nhóm học sinh chọn hai điểm $A$ và $B$ cách nhau một khoảng $AB=50m$ để đo chiều cao $h=SH$ của một tháp quan sát đặt ngay sát mép bờ bên kia (với $H$ là chân tháp trên mặt phẳng nằm ngang chứa $A,B$, như hình vẽ). Dùng giác kế đo góc (bỏ qua chiều cao giác kế), nhóm học sinh đo được các góc trên mặt phẳng ngang là $\\widehat{HAB}=60^\\circ$, $\\widehat{HBA}=75^\\circ$ và góc nâng từ vị trí $A$ nhìn lên đỉnh tháp $S$ là $\\widehat{SAH}=30^\\circ$. Không sử dụng máy tính cầm tay, hãy tính chính xác khoảng cách $AH$ và chiều cao $h$ của tháp quan sát.",
       "solution": "Xét $\\triangle HAB$ trên mặt phẳng nằm ngang, ta có:\n$\\widehat{AHB}=180^\\circ-\\left(\\widehat{HAB}+\\widehat{HBA}\\right)=180^\\circ-\\left(60^\\circ+75^\\circ\\right)=45^\\circ.$ (0,50 điểm)\nTính chính xác $\\sin 75^\\circ$ không dùng máy tính cầm tay:\n$\\sin 75^\\circ=\\sin\\left(45^\\circ+30^\\circ\\right)$\n$=\\sin 45^\\circ\\cos 30^\\circ+\\cos 45^\\circ\\sin 30^\\circ=\\frac{\\sqrt{6}+\\sqrt{2}}{4}.$ (0,50 điểm)\nÁp dụng Định lý Sin trong $\\triangle HAB$:\n$\\frac{AH}{\\sin\\widehat{HBA}}=\\frac{AB}{\\sin\\widehat{AHB}}\\Rightarrow AH=\\frac{50\\cdot \\sin 75^\\circ}{\\sin 45^\\circ}=\\frac{50\\cdot \\frac{\\sqrt{6}+\\sqrt{2}}{4}}{\\frac{\\sqrt{2}}{2}}=25\\left(\\sqrt{3}+1\\right)( m ).$ (0,50 điểm)\nXét $\\triangle SAH$ vuông tại $H$ có $\\widehat{SAH}=30^\\circ$, chiều cao của tháp là:\n$h=SH=AH\\cdot \\tan 30^\\circ=25\\left(\\sqrt{3}+1\\right)\\cdot \\frac{1}{\\sqrt{3}}=\\frac{25\\left(3+\\sqrt{3}\\right)}{3}( m ).$\nVậy $AH=25\\left(\\sqrt{3}+1\\right)m$ và $h=\\frac{25\\left(3+\\sqrt{3}\\right)}{3}m$. (0,50 điểm)",
       "finalAnswer": "$AH=25\\left(\\sqrt{3}+1\\right)m$ và $h=\\frac{25\\left(3+\\sqrt{3}\\right)}{3}m$. (0,50 điểm)",
@@ -79,7 +79,7 @@
       "topic": "Hình học phẳng",
       "skill": "Tiếp tuyến đường tròn ngoại tiếp",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác $ABC$ nhọn ($AB<AC$) có các đường cao $BE$ và $CF$ ($E\\in AC,F\\in AB$). Gọi $M$ là trung điểm của cạnh $BC$. Chứng minh rằng $ME$ và $MF$ là hai tiếp tuyến của đường tròn ngoại tiếp tam giác $AEF$.",
       "solution": "Gọi $H$ là giao điểm của $BE$ và $CF$ (trực tâm $\\triangle ABC$), $I$ là trung điểm của đoạn $AH$.\nVì $\\widehat{AEH}=\\widehat{AFH}=90^\\circ$ nên đường tròn ngoại tiếp $\\triangle AEF$ chính là đường tròn tâm $I$, đường kính $AH$. (0,50 điểm)\nXét $\\triangle IAE$ cân tại $I$ (do $IA=IE$), ta có $\\widehat{IEA}=\\widehat{IAE}$.\nXét $\\triangle BEC$ vuông tại $E$ có $EM$ là đường trung tuyến ứng với cạnh huyền $BC$, suy ra $ME=MC=\\frac{1}{2}BC$, do đó $\\triangle MEC$ cân tại $M$ và $\\widehat{MEC}=\\widehat{MCE}$. (0,50 điểm)\nGọi $D$ là chân đường cao kẻ từ $A$ xuống $BC$. Trong $\\triangle ADC$ vuông tại $D$, ta có $\\widehat{DAC}+\\widehat{DCA}=90^\\circ$, tức là $\\widehat{IAE}+\\widehat{MCE}=90^\\circ$.\nSuy ra $\\widehat{IEA}+\\widehat{MEC}=90^\\circ$, kéo theo $\\widehat{IEM}=180^\\circ-\\left(\\widehat{IEA}+\\widehat{MEC}\\right)=90^\\circ$.\nVậy $ME\\perp IE$ tại $E\\in \\left(I\\right)$, nên $ME$ là tiếp tuyến của đường tròn $\\left(I\\right)$ ngoại tiếp $\\triangle AEF$. (0,75 điểm)\nChứng minh hoàn toàn tương tự với $\\triangle BFC$ vuông tại $F$ và $\\triangle IAF$ cân tại $I$, ta thu được $MF\\perp IF$, do đó $MF$ cũng là tiếp tuyến của đường tròn ngoại tiếp $\\triangle AEF$. (0,25 điểm)",
       "finalAnswer": "$ME\\perp IE$ tại $E\\in \\left(I\\right)$, nên $ME$ là tiếp tuyến của đường tròn $\\left(I\\right)$ ngoại tiếp $\\triangle AEF$. (0,75 điểm)",
@@ -92,7 +92,7 @@
       "topic": "Bất đẳng thức",
       "skill": "Cauchy ngược dấu + AM-GM +",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho $a,b,c$ là các số thực dương thỏa mãn $a+b+c=3$. Chứng minh rằng:\n$$\\frac{a}{1+b^{2}}+\\frac{b}{1+c^{2}}+\\frac{c}{1+a^{2}}\\ge \\frac{3}{2}.$$",
       "solution": "Áp dụng kỹ thuật Cauchy ngược dấu:\n$\\frac{a}{1+b^{2}}=a-\\frac{ab^{2}}{1+b^{2}}.$\nTheo bất đẳng thức AM-GM, ta có $1+b^{2}\\ge 2b>0$, suy ra:\n$\\frac{ab^{2}}{1+b^{2}}\\le \\frac{ab^{2}}{2b}=\\frac{ab}{2}\\Rightarrow \\frac{a}{1+b^{2}}\\ge a-\\frac{ab}{2}.$ (0,75 điểm)\nThiết lập hai bất đẳng thức tương tự cho hai số hạng còn lại:\n$\\frac{b}{1+c^{2}}\\ge b-\\frac{bc}{2},\\frac{c}{1+a^{2}}\\ge c-\\frac{ca}{2}.$\nCộng vế theo vế ba bất đẳng thức trên, ta được:\n$\\frac{a}{1+b^{2}}+\\frac{b}{1+c^{2}}+\\frac{c}{1+a^{2}}\\ge \\left(a+b+c\\right)-\\frac{ab+bc+ca}{2}.$ (0,50 điểm)\nMặt khác, ta có bất đẳng thức quen thuộc $ab+bc+ca\\le \\frac{\\left(a+b+c\\right)^{2}}{3}=\\frac{3^{2}}{3}=3$.\nDo đó:\n$\\frac{a}{1+b^{2}}+\\frac{b}{1+c^{2}}+\\frac{c}{1+a^{2}}\\ge 3-\\frac{3}{2}=\\frac{3}{2}.$\nDấu \"$=$\" xảy ra khi và chỉ khi $a=b=c=1$. (0,75 điểm)",
       "finalAnswer": "Dấu \"$=$\" xảy ra khi và chỉ khi $a=b=c=1$. (0,75 điểm)"
@@ -102,7 +102,7 @@
       "topic": "Tổ hợp - Xác suất",
       "skill": "Chia hết cho  có số  (a) & Bi  màu (b)",
       "difficulty": "",
-      "points": 3.0,
+      "points": 3,
       "stem": "1) [a)] (1,5 điểm) Từ tập hợp $X={0;1;2;3;4;5;6}$, có thể lập được bao nhiêu số tự nhiên gồm $5$ chữ số đôi một khác nhau và chia hết cho $3$?\n2) [b)] (1,5 điểm) Một hộp chứa $6$ viên bi đỏ, $5$ viên bi xanh và $4$ viên bi vàng có kích thước và khối lượng như nhau. Chọn ngẫu nhiên đồng thời $4$ viên bi từ hộp. Tính xác suất để trong $4$ viên bi được chọn có đủ cả ba màu và số bi đỏ không ít hơn số bi xanh.",
       "solution": "a) (1,5 điểm)\nTổng tất cả các chữ số của tập $X={0;1;2;3;4;5;6}$ là $21\\vdots 3$.\nMột số có $5$ chữ số đôi một khác nhau lập từ $X$ chia hết cho $3$ khi và chỉ khi tổng $2$ chữ số bị loại chia hết cho $3$.\nPhân hoạch $X$ theo số dư khi chia cho $3$: $R_{0}={0;3;6}$, $R_{1}={1;4}$, $R_{2}={2;5}$. (0,50 điểm)\nĐể tổng $2$ chữ số bị loại chia hết cho $3$, ta có hai trường hợp:\n• TH1: Loại $2$ chữ số thuộc $R_{0}$ (có $C_{3}^{2}=3$ bộ):\nNếu loại ${0;3}$ hoặc ${0;6}$ ($2$ bộ) thì $5$ chữ số còn lại đều khác $0$, lập được $2\\cdot 5!=240$ số.\nNếu loại ${3;6}$ ($1$ bộ) thì $5$ chữ số còn lại chứa số $0$, lập được $1\\cdot 4\\cdot 4!=96$ số.\n• TH2: Loại $1$ chữ số thuộc $R_{1}$ và $1$ chữ số thuộc $R_{2}$ (có $2\\cdot 2=4$ bộ): cả $4$ bộ đều giữ lại chữ số $0$, nên mỗi bộ lập được $4\\cdot 4!=96$ số, tổng cộng $4\\cdot 96=384$ số. (0,75 điểm)\nVậy có tất cả $240+96+384=720$ số tự nhiên thỏa mãn yêu cầu. (0,25 điểm)\nb) (1,5 điểm)\nSố cách chọn ngẫu nhiên $4$ viên bi từ $15$ viên bi là $n\\left(\\Omega\\right)=C_{15}^{4}=1365$. (0,25 điểm)\nGọi $A$ là biến cố \"$4$ bi được chọn có đủ $3$ màu và số bi đỏ không ít hơn số bi xanh\".\nGọi số bi đỏ, xanh, vàng lần lượt là $d,x,v$ ($d,x,v\\ge 1$, $d+x+v=4$ và $d\\ge x$).\nNếu $x\\ge 2$ thì $d\\ge 2$ và $v\\ge 1\\Rightarrow d+x+v\\ge 5$ (vô lý). Do đó bắt buộc $x=1$, kéo theo hai trường hợp xung khắc:\n• $\\left(d;x;v\\right)=\\left(2;1;1\\right)$: có $C_{6}^{2}\\cdot C_{5}^{1}\\cdot C_{4}^{1}=15\\cdot 5\\cdot 4=300$ cách.\n• $\\left(d;x;v\\right)=\\left(1;1;2\\right)$: có $C_{6}^{1}\\cdot C_{5}^{1}\\cdot C_{4}^{2}=6\\cdot 5\\cdot 6=180$ cách. (1,00 điểm)\nSuy ra $n\\left(A\\right)=300+180=480$. Xác suất cần tìm là $P\\left(A\\right)=\\frac{480}{1365}=\\frac{32}{91}$. (0,25 điểm)",
       "finalAnswer": "Suy ra $n\\left(A\\right)=300+180=480$. Xác suất cần tìm là $P\\left(A\\right)=\\frac{480}{1365}=\\frac{32}{91}$. (0,25 điểm)"
@@ -112,9 +112,9 @@
       "topic": "Số học",
       "skill": "Phương trình mũ  xét",
       "difficulty": "",
-      "points": 2.0,
-      "stem": "Tìm tất cả các cặp số nguyên không âm $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$3^{x}+1=2^{y}.$$\n------- HẾT -------\nGhi chú:\n• *Thí sinh KHÔNG được sử dụng tài liệu và máy tính cầm tay.*\n• *Giám thị KHÔNG giải thích gì thêm.*\n----- HẾT -----",
-      "solution": "Xét$x=0$:} Phương trình trở thành $1+1=2^{y}\\Leftrightarrow 2^{y}=2\\Leftrightarrow y=1$, nhận nghiệm $\\left(0;1\\right)$.\nXét$x=1$:} Phương trình trở thành $3+1=2^{y}\\Leftrightarrow 2^{y}=4\\Leftrightarrow y=2$, nhận nghiệm $\\left(1;2\\right)$. (0,50 điểm)\nXét$x\\ge 2$:} Khi đó $2^{y}=3^{x}+1\\ge 10\\Rightarrow y\\ge 4$, suy ra $2^{y}\\equiv 0 (\\mod 8)$. (0,25 điểm)\nMặt khác, xét $3^{x}$ theo modulo $8$:\n• Nếu $x=2k$ ($k\\in \\mathbb{N}*$): $3^{x}=9^{k}\\equiv 1^{k}=1 (\\mod 8)\\Rightarrow 3^{x}+1\\equiv 2 (\\mod 8)$.\n• Nếu $x=2k+1$ ($k\\in \\mathbb{N}*$): $3^{x}=3\\cdot 9^{k}\\equiv 3 (\\mod 8)\\Rightarrow 3^{x}+1\\equiv 4 (\\mod 8)$. (0,75 điểm)\nTrong cả hai trường hợp, $3^{x}+1\\not\\equiv 0 (\\mod 8)$, mâu thuẫn với $2^{y}\\equiv 0 (\\mod 8)$. Do đó không có nghiệm khi $x\\ge 2$.\nVậy phương trình có đúng $2$ cặp nghiệm nguyên không âm là $\\left(0;1\\right)$ và $\\left(1;2\\right)$. (0,50 điểm)",
+      "points": 2,
+      "stem": "Tìm tất cả các cặp số nguyên không âm $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$3^{x}+1=2^{y}.$$",
+      "solution": "Xét$x=0$:} Phương trình trở thành $1+1=2^{y}\\Leftrightarrow 2^{y}=2\\Leftrightarrow y=1$, nhận nghiệm $\\left(0;1\\right)$.\nXét$x=1$:} Phương trình trở thành $3+1=2^{y}\\Leftrightarrow 2^{y}=4\\Leftrightarrow y=2$, nhận nghiệm $\\left(1;2\\right)$. (0,50 điểm)\nXét$x\\ge 2$:} Khi đó $2^{y}=3^{x}+1\\ge 10\\Rightarrow y\\ge 4$, suy ra $2^{y}\\equiv 0 (\\mod 8)$. (0,25 điểm)\nMặt khác, xét $3^{x}$ theo modulo $8$:\n• Nếu $x=2k$ ($k\\in \\mathbb{N}^*$): $3^{x}=9^{k}\\equiv 1^{k}=1 (\\mod 8)\\Rightarrow 3^{x}+1\\equiv 2 (\\mod 8)$.\n• Nếu $x=2k+1$ ($k\\in \\mathbb{N}^*$): $3^{x}=3\\cdot 9^{k}\\equiv 3 (\\mod 8)\\Rightarrow 3^{x}+1\\equiv 4 (\\mod 8)$. (0,75 điểm)\nTrong cả hai trường hợp, $3^{x}+1\\not\\equiv 0 (\\mod 8)$, mâu thuẫn với $2^{y}\\equiv 0 (\\mod 8)$. Do đó không có nghiệm khi $x\\ge 2$.\nVậy phương trình có đúng $2$ cặp nghiệm nguyên không âm là $\\left(0;1\\right)$ và $\\left(1;2\\right)$. (0,50 điểm)",
       "finalAnswer": "phương trình có đúng $2$ cặp nghiệm nguyên không âm là $\\left(0;1\\right)$ và $\\left(1;2\\right)$. (0,50 điểm)"
     }
   ]

@@ -113,7 +113,7 @@
       "hint": "Khẳng định $f\\left(c+d\\right)=f\\left(c\\right)$ trên $[a;b]$",
       "difficulty": "VDC",
       "points": 2,
-      "stem": "Cho hàm số $f\\left(x\\right)$ liên tục trên đoạn $[0;1]$ thỏa mãn $f\\left(0\\right)=f\\left(1\\right)$. Chứng minh rằng tồn tại $c\\in [0;\\frac{1}{2}]$ sao cho $f\\left(c+\\frac{1}{2}\\right)=f\\left(c\\right)$.\n----- HẾT -----",
+      "stem": "Cho hàm số $f\\left(x\\right)$ liên tục trên đoạn $[0;1]$ thỏa mãn $f\\left(0\\right)=f\\left(1\\right)$. Chứng minh rằng tồn tại $c\\in [0;\\frac{1}{2}]$ sao cho $f\\left(c+\\frac{1}{2}\\right)=f\\left(c\\right)$.",
       "solution": "- Đặt $g\\left(x\\right)=f\\left(x+\\frac{1}{2}\\right)-f\\left(x\\right)$, liên tục trên $[0;\\frac{1}{2}]$. (0,50đ)\n- Ta có $g\\left(0\\right)=f\\left(\\frac{1}{2}\\right)-f\\left(0\\right)$ và $g\\left(\\frac{1}{2}\\right)=f\\left(1\\right)-f\\left(\\frac{1}{2}\\right)$. (0,50đ)\n- Do $f\\left(0\\right)=f\\left(1\\right)$ nên $g\\left(0\\right)+g\\left(\\frac{1}{2}\\right)=0\\Rightarrow g\\left(0\\right)\\cdot g\\left(\\frac{1}{2}\\right)\\le 0$. (0,50đ)\n- Theo định lí giá trị trung gian, tồn tại $c\\in [0;\\frac{1}{2}]$ sao cho $g\\left(c\\right)=0\\Leftrightarrow f\\left(c+\\frac{1}{2}\\right)=f\\left(c\\right)$. (0,50đ)",
       "finalAnswer": "Theo định lí giá trị trung gian, tồn tại $c\\in [0;\\frac{1}{2}]$ sao cho $g\\left(c\\right)=0\\Leftrightarrow f\\left(c+\\frac{1}{2}\\right)=f\\left(c\\right)$"
     }

@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "topic": "Lượng giác (Lớp 11)",
       "skill": "Quy đồng, nhân tử chung, ĐKXĐ",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$\\frac{1}{\\sin x}+\\frac{1}{\\cos x}=2\\left(\\sin x+\\cos x\\right).$$",
       "solution": "Điều kiện xác định: $\\sin x\\ne 0$ và $\\cos x\\ne 0\\Leftrightarrow \\sin2x\\ne 0\\Leftrightarrow x\\ne \\frac{k\\pi}{2}$ ($k\\in \\mathbb{Z}$). (0,25 điểm)\nQuy đồng vế trái, phương trình đã cho tương đương với:\n$\\frac{\\sin x+\\cos x}{\\sin x\\cos x}=2\\left(\\sin x+\\cos x\\right)\\Leftrightarrow \\left(\\sin x+\\cos x\\right)\\left(\\frac{1}{\\sin x\\cos x}-2\\right)=0.$ (0,50 điểm)\nVì $2\\sin x\\cos x=\\sin2x$, nên:\n$\\sin x+\\cos x=0$\n$\\sin2x=1.$ (0,50 điểm)\nGiải hai phương trình cơ bản:\n• $\\sin x+\\cos x=0\\Leftrightarrow \\tan x=-1\\Leftrightarrow x=-\\frac{\\pi}{4}+k\\pi$ ($k\\in \\mathbb{Z}$).\n• $\\sin2x=1\\Leftrightarrow 2x=\\frac{\\pi}{2}+k2\\pi \\Leftrightarrow x=\\frac{\\pi}{4}+k\\pi$ ($k\\in \\mathbb{Z}$).\nCả hai họ nghiệm đều thỏa mãn $\\sin2x\\ne 0$. Hợp hai họ nghiệm lại ta được $S={\\frac{\\pi}{4}+\\frac{k\\pi}{2}|k\\in \\mathbb{Z}}$. (0,75 điểm)",
       "finalAnswer": "Cả hai họ nghiệm đều thỏa mãn $\\sin2x\\ne 0$. Hợp hai họ nghiệm lại ta được $S={\\frac{\\pi}{4}+\\frac{k\\pi}{2}|k\\in \\mathbb{Z}}$. (0,75 điểm)"
@@ -23,17 +23,17 @@
       "topic": "Dãy số - Giới hạn",
       "skill": "PT đặc trưng nghiệm kép ,",
       "difficulty": "",
-      "points": 2.0,
-      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi:\n$u_{1}=1,u_{2}=5$\n$u_{n+2}=4u_{n+1}-4u_{n}+2^{n},\\forall n\\in \\mathbb{N}*.$\nTìm công thức số hạng tổng quát $u_{n}$ theo $n$ và tính giới hạn $\\lim_{n\\to +\\infty}\\frac{u_{n}}{n^{2}\\cdot 2^{n}}$.",
-      "solution": "Phương trình đặc trưng của phần thuần nhất $u_{n+2}-4u_{n+1}+4u_{n}=0$ là $r^{2}-4r+4=0\\Leftrightarrow r=2$ (nghiệm kép).\nDo đó nghiệm tổng quát của phần thuần nhất có dạng $\\left(A+Bn\\right)\\cdot 2^{n}$. (0,50 điểm)\nVì $r=2$ là nghiệm kép và vế phải là $2^{n}$, ta tìm nghiệm riêng có dạng $u_{n}^{*}=Cn^{2}\\cdot 2^{n}$.\nThay vào hệ thức truy hồi:\n$C\\left(n+2\\right)^{2}2^{n+2}-4C\\left(n+1\\right)^{2}2^{n+1}+4Cn^{2}2^{n}=2^{n}$\n$\\Leftrightarrow 2^{n}C[4\\left(n^{2}+4n+4\\right)-8\\left(n^{2}+2n+1\\right)+4n^{2}]=2^{n}\\Leftrightarrow 8C=1\\Leftrightarrow C=\\frac{1}{8}.$ (0,75 điểm)\nVậy $u_{n}=\\left(A+Bn+\\frac{1}{8}n^{2}\\right)2^{n}$. Thay $u_{1}=1$ và $u_{2}=5$:\n$2\\left(A+B+\\frac{1}{8}\\right)=1$\n$4\\left(A+2B+\\frac{4}{8}\\right)=5\\Leftrightarrow \\left(A+B=\\frac{3}{8};A+2B=\\frac{3}{4}\\right)\\Leftrightarrow \\left(A=0;B=\\frac{3}{8}.\\right)$ (0,50 điểm)\nVậy $u_{n}=\\frac{n\\left(n+3\\right)}{8}\\cdot 2^{n}=n\\left(n+3\\right)\\cdot 2^{n-3}$ ($\\forall n\\in \\mathbb{N}*$), và $\\lim_{n\\to +\\infty}\\frac{u_{n}}{n^{2}\\cdot 2^{n}}=\\lim_{n\\to +\\infty}\\frac{n^{2}+3n}{8n^{2}}=\\frac{1}{8}$. (0,25 điểm)",
-      "finalAnswer": "$u_{n}=\\frac{n\\left(n+3\\right)}{8}\\cdot 2^{n}=n\\left(n+3\\right)\\cdot 2^{n-3}$ ($\\forall n\\in \\mathbb{N}*$), và $\\lim_{n\\to +\\infty}\\frac{u_{n}}{n^{2}\\cdot 2^{n}}=\\lim_{n\\to +\\infty}\\frac{n^{2}+3n}{8n^{2}}=\\frac{1}{8}$. (0,25 điểm)"
+      "points": 2,
+      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi:\n$$\\begin{cases} u_{1}=1,u_{2}=5 \\\\ u_{n+2}=4u_{n+1}-4u_{n}+2^{n},\\forall n\\in \\mathbb{N}^* \\end{cases}$$\nTìm công thức số hạng tổng quát $u_{n}$ theo $n$ và tính giới hạn $\\lim_{n\\to +\\infty}\\frac{u_{n}}{n^{2}\\cdot 2^{n}}$.",
+      "solution": "Phương trình đặc trưng của phần thuần nhất $u_{n+2}-4u_{n+1}+4u_{n}=0$ là $r^{2}-4r+4=0\\Leftrightarrow r=2$ (nghiệm kép).\nDo đó nghiệm tổng quát của phần thuần nhất có dạng $\\left(A+Bn\\right)\\cdot 2^{n}$. (0,50 điểm)\nVì $r=2$ là nghiệm kép và vế phải là $2^{n}$, ta tìm nghiệm riêng có dạng $u_{n}^{*}=Cn^{2}\\cdot 2^{n}$.\nThay vào hệ thức truy hồi:\n$C\\left(n+2\\right)^{2}2^{n+2}-4C\\left(n+1\\right)^{2}2^{n+1}+4Cn^{2}2^{n}=2^{n}$\n$\\Leftrightarrow 2^{n}C[4\\left(n^{2}+4n+4\\right)-8\\left(n^{2}+2n+1\\right)+4n^{2}]=2^{n}\\Leftrightarrow 8C=1\\Leftrightarrow C=\\frac{1}{8}.$ (0,75 điểm)\nVậy $u_{n}=\\left(A+Bn+\\frac{1}{8}n^{2}\\right)2^{n}$. Thay $u_{1}=1$ và $u_{2}=5$:\n$2\\left(A+B+\\frac{1}{8}\\right)=1$\n$4\\left(A+2B+\\frac{4}{8}\\right)=5\\Leftrightarrow \\left(A+B=\\frac{3}{8};A+2B=\\frac{3}{4}\\right)\\Leftrightarrow \\left(A=0;B=\\frac{3}{8}.\\right)$ (0,50 điểm)\nVậy $u_{n}=\\frac{n\\left(n+3\\right)}{8}\\cdot 2^{n}=n\\left(n+3\\right)\\cdot 2^{n-3}$ ($\\forall n\\in \\mathbb{N}^*$), và $\\lim_{n\\to +\\infty}\\frac{u_{n}}{n^{2}\\cdot 2^{n}}=\\lim_{n\\to +\\infty}\\frac{n^{2}+3n}{8n^{2}}=\\frac{1}{8}$. (0,25 điểm)",
+      "finalAnswer": "$u_{n}=\\frac{n\\left(n+3\\right)}{8}\\cdot 2^{n}=n\\left(n+3\\right)\\cdot 2^{n-3}$ ($\\forall n\\in \\mathbb{N}^*$), và $\\lim_{n\\to +\\infty}\\frac{u_{n}}{n^{2}\\cdot 2^{n}}=\\lim_{n\\to +\\infty}\\frac{n^{2}+3n}{8n^{2}}=\\frac{1}{8}$. (0,25 điểm)"
     },
     {
       "number": 3,
       "topic": "Mũ - Logarit",
       "skill": "Biến đổi cơ số , hàm đặc trưng",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$\\log_{2}\\left(x^{2}-2x+5\\right)+x^{2}+2=\\log_{2}\\left(x+1\\right)+4x.$$",
       "solution": "Điều kiện xác định: $x+1>0\\Leftrightarrow x>-1$ (do $x^{2}-2x+5=\\left(x-1\\right)^{2}+4>0$, $\\forall x\\in \\mathbb{R}$). (0,25 điểm)\nBiến đổi phương trình về dạng hàm đặc trưng:\n$\\log_{2}\\left(x^{2}-2x+5\\right)+x^{2}-2x+5=\\log_{2}\\left(x+1\\right)+1+2x+2$\n$\\Leftrightarrow \\log_{2}\\left(x^{2}-2x+5\\right)+\\left(x^{2}-2x+5\\right)=\\log_{2}\\left(2x+2\\right)+\\left(2x+2\\right).$ (0,75 điểm)\nXét hàm số $f\\left(t\\right)=\\log_{2}t+t$ trên khoảng $\\left(0;+\\infty\\right)$.\nVì $t↦\\log_{2}t$ và $t↦t$ đều đồng biến trên $\\left(0;+\\infty\\right)$ nên $f\\left(t\\right)$ đồng biến trên $\\left(0;+\\infty\\right)$. (0,50 điểm)\nPhương trình trở thành $f\\left(x^{2}-2x+5\\right)=f\\left(2x+2\\right)\\Leftrightarrow x^{2}-2x+5=2x+2\\Leftrightarrow x^{2}-4x+3=0\\Leftrightarrow x=1$ hoặc $x=3$ (cả hai đều thỏa mãn $x>-1$).\nVậy tập nghiệm của phương trình là $S={1;3}$. (0,50 điểm)",
       "finalAnswer": "tập nghiệm của phương trình là $S={1;3}$. (0,50 điểm)"
@@ -43,7 +43,7 @@
       "topic": "Tọa độ",
       "skill": "Hình thoi , hệ thức đường cao",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho hình thoi $ABCD$ có tâm $I\\left(1;1\\right)$ và thỏa mãn $AC=2BD$. Biết phương trình đường thẳng $AB$ là $x-y+4=0$ và đỉnh $A$ có hoành độ dương. Tìm tọa độ các đỉnh $A,B,C,D$ của hình thoi.",
       "solution": "Đặt $IB=x$ ($x>0$). Vì $AC=2BD$ nên $IA=2IB=2x$.\nKẻ $IH\\perp AB$ ($H\\in AB$). Ta có $IH=d\\left(I,AB\\right)=\\frac{|1-1+4|}{\\sqrt{1^{2}+\\left(-1\\right)^{2}}}=2\\sqrt{2}$.\nTrong $\\triangle IAB$ vuông tại $I$ có đường cao $IH$:\n$\\frac{1}{IH^{2}}=\\frac{1}{IA^{2}}+\\frac{1}{IB^{2}}\\Leftrightarrow \\frac{1}{8}=\\frac{1}{4x^{2}}+\\frac{1}{x^{2}}=\\frac{5}{4x^{2}}\\Leftrightarrow x^{2}=10\\Rightarrow IB=\\sqrt{10},IA=2\\sqrt{10}.$ (0,75 điểm)\nVì $A\\in AB:x-y+4=0$ nên $A\\left(t;t+4\\right)$ với $t>0$.\nTừ $IA^{2}=40\\Leftrightarrow \\left(t-1\\right)^{2}+\\left(t+3\\right)^{2}=40\\Leftrightarrow t^{2}+2t-15=0\\Leftrightarrow t=3$ (nhận) hoặc $t=-5$ (loại).\nSuy ra $A\\left(3;7\\right)$. Vì $I\\left(1;1\\right)$ là trung điểm $AC$ nên $C\\left(2\\cdot 1-3;2\\cdot 1-7\\right)=\\left(-1;-5\\right)$. (0,75 điểm)\nVì $B\\in AB$ nên $B\\left(m;m+4\\right)$, đồng thời $IB^{2}=10$ và $\\overrightarrow{IA}\\cdot \\overrightarrow{IB}=0$.\nTa có $\\overrightarrow{IA}=\\left(2;6\\right)$, $\\overrightarrow{IB}=\\left(m-1;m+3\\right)$.\nĐiều kiện vuông góc: $2\\left(m-1\\right)+6\\left(m+3\\right)=0\\Leftrightarrow 8m+16=0\\Leftrightarrow m=-2\\Rightarrow B\\left(-2;2\\right)$ (kiểm tra $IB^{2}=\\left(-3\\right)^{2}+1^{2}=10$, thỏa mãn).\nVì $I\\left(1;1\\right)$ là trung điểm $BD$ nên $D\\left(4;0\\right)$.\nVậy $A\\left(3;7\\right)$, $B\\left(-2;2\\right)$, $C\\left(-1;-5\\right)$ và $D\\left(4;0\\right)$. (0,50 điểm)",
       "finalAnswer": "$A\\left(3;7\\right)$, $B\\left(-2;2\\right)$, $C\\left(-1;-5\\right)$ và $D\\left(4;0\\right)$. (0,50 điểm)"
@@ -53,7 +53,7 @@
       "topic": "Hình không gian (11)",
       "skill": "Khoảng cách  và  (kẻ song song)",
       "difficulty": "",
-      "points": 1.0,
+      "points": 1,
       "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật với $AB=a$, $AD=a\\sqrt{2}$, cạnh bên $SA$ vuông góc với mặt phẳng đáy $\\left(ABCD\\right)$ và $SA=a$. Tính khoảng cách giữa hai đường thẳng chéo nhau $AC$ và $SB$ theo $a$.",
       "solution": "Trong mặt phẳng đáy $\\left(ABCD\\right)$, lấy điểm $E$ sao cho $ABEC$ là hình bình hành (tức $E$ đối xứng với $D$ qua $A$).\nKhi đó $BE\\parallel AC\\Rightarrow AC\\parallel \\left(SBE\\right)$, suy ra $d\\left(AC,SB\\right)=d\\left(AC,\\left(SBE\\right)\\right)=d\\left(A,\\left(SBE\\right)\\right)$. (0,25 điểm)\nTrong $\\left(ABCD\\right)$, kẻ $AK\\perp BE$ ($K\\in BE$). Vì $SA\\perp \\left(ABCD\\right)$ nên $SA\\perp BE$, suy ra $BE\\perp \\left(SAK\\right)$.\nTrong $\\left(SAK\\right)$, kẻ $AH\\perp SK$ ($H\\in SK$). Do $BE\\perp \\left(SAK\\right)$ nên $BE\\perp AH$, suy ra $AH\\perp \\left(SBE\\right)$, hay $d\\left(A,\\left(SBE\\right)\\right)=AH$. (0,50 điểm)\nTrong $\\triangle ABE$ vuông tại $A$ có $AB=a$, $AE=AD=a\\sqrt{2}$:\n$\\frac{1}{AK^{2}}=\\frac{1}{AB^{2}}+\\frac{1}{AE^{2}}=\\frac{1}{a^{2}}+\\frac{1}{2a^{2}}=\\frac{3}{2a^{2}}.$\nTrong $\\triangle SAK$ vuông tại $A$:\n$\\frac{1}{AH^{2}}=\\frac{1}{SA^{2}}+\\frac{1}{AK^{2}}=\\frac{1}{a^{2}}+\\frac{3}{2a^{2}}=\\frac{5}{2a^{2}}\\Rightarrow AH=\\frac{a\\sqrt{10}}{5}.$\nVậy $d\\left(AC,SB\\right)=\\frac{a\\sqrt{10}}{5}$. (0,25 điểm)",
       "finalAnswer": "$d\\left(AC,SB\\right)=\\frac{a\\sqrt{10}}{5}$. (0,25 điểm)",
@@ -66,7 +66,7 @@
       "topic": "Lượng giác thực tế",
       "skill": "Đo chiều cao tháp trên sườn đồi nghiêng",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tại khu vực núi Tô (Tri Tôn, tỉnh An Giang), người ta dựng một cột tháp truyền tin $AB$ thẳng đứng trên một sườn đồi phẳng nghiêng góc $15^\\circ$ so với phương nằm ngang (chân cột là $B$). Từ vị trí $C$ nằm trên sườn đồi thấp hơn $B$ và cách chân cột một khoảng $BC=40m$, một kỹ sư dùng giác kế (bỏ qua chiều cao giác kế) đo được góc nâng nhìn lên đỉnh cột $A$ là $45^\\circ$ so với phương nằm ngang (như hình vẽ). Không sử dụng máy tính cầm tay, hãy tính chính xác chiều cao $AB$ của cột tháp.",
       "solution": "Kẻ tia nằm ngang $Cx$ đi qua $C$ trong mặt phẳng thẳng đứng chứa $A,B,C$.\nVì sườn đồi nghiêng góc $15^\\circ$ và $B$ cao hơn $C$ nên $\\widehat{BCx}=15^\\circ$.\nVì tia ngắm $CA$ hợp với phương nằm ngang $Cx$ góc $45^\\circ$ nên:\n$\\widehat{ACB}=\\widehat{ACx}-\\widehat{BCx}=45^\\circ-15^\\circ=30^\\circ.$ (0,75 điểm)\nVì cột $AB$ dựng thẳng đứng (hợp với phương ngang góc $90^\\circ$) nên góc hợp bởi cột $AB$ và sườn đồi $BC$ là:\n$\\widehat{ABC}=90^\\circ+15^\\circ=105^\\circ.$\nTừ đó tính được góc thứ ba của $\\triangle ABC$:\n$\\widehat{BAC}=180^\\circ-\\left(\\widehat{ACB}+\\widehat{ABC}\\right)=180^\\circ-\\left(30^\\circ+105^\\circ\\right)=45^\\circ.$ (0,75 điểm)\nÁp dụng Định lý Sin trong $\\triangle ABC$:\n$\\frac{AB}{\\sin\\widehat{ACB}}=\\frac{BC}{\\sin\\widehat{BAC}}\\Rightarrow AB=\\frac{40\\cdot \\sin 30^\\circ}{\\sin 45^\\circ}=\\frac{40\\cdot \\frac{1}{2}}{\\frac{\\sqrt{2}}{2}}=20\\sqrt{2}( m ).$\nVậy chiều cao chính xác của cột tháp là $20\\sqrt{2}m$. (0,50 điểm)",
       "finalAnswer": "chiều cao chính xác của cột tháp là $20\\sqrt{2}m$. (0,50 điểm)",
@@ -79,7 +79,7 @@
       "topic": "Hình học phẳng",
       "skill": "Đường kính , tiếp tuyến ,",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$, kẻ đường kính $AD$. Tiếp tuyến tại $D$ của đường tròn $\\left(O\\right)$ cắt đường thẳng $BC$ tại điểm $P$. Đường thẳng $PO$ cắt các đường thẳng $AB$ và $AC$ lần lượt tại $M$ và $N$. Chứng minh rằng $O$ là trung điểm của đoạn thẳng $MN$.",
       "solution": "Đặt $\\alpha =\\widehat{BAD}$ và $\\beta =\\widehat{CAD}$. Vì $\\triangle ABC$ nhọn có $AB<AC$ và $AB=2R\\cos\\alpha$, $AC=2R\\cos\\beta$ nên $0^\\circ<\\beta <\\alpha <90^\\circ$.\nTrên $\\left(O\\right)$, góc nội tiếp $\\widehat{BCD}$ và $\\widehat{BAD}$ cùng chắn cung nhỏ $BD$ nên $\\widehat{BCD}=\\alpha$, suy ra góc kề bù $\\widehat{DCP}=180^\\circ-\\alpha$.\nMặt khác, $\\widehat{CDP}=\\widehat{DAC}=\\beta$ (góc tạo bởi tiếp tuyến $DP$ và dây $DC$ cùng chắn cung nhỏ $DC$).\nDo đó trong $\\triangle PDC$, ta có $\\widehat{CPD}=180^\\circ-\\beta -\\left(180^\\circ-\\alpha\\right)=\\alpha -\\beta$. (0,50 điểm)\nÁp dụng Định lý Sin trong $\\triangle PDC$ (với $DC=2R\\sin\\beta$):\n$\\frac{PD}{\\sin\\left(180^\\circ-\\alpha\\right)}=\\frac{DC}{\\sin\\left(\\alpha -\\beta\\right)}\\Rightarrow PD=\\frac{2R\\sin\\alpha \\sin\\beta}{\\sin\\left(\\alpha -\\beta\\right)}.$\nĐặt $\\theta =\\widehat{DOP}$ ($0^\\circ<\\theta <90^\\circ$). Trong $\\triangle ODP$ vuông tại $D$:\n$\\tan\\theta =\\frac{PD}{OD}=\\frac{PD}{R}=\\frac{2\\sin\\alpha \\sin\\beta}{\\sin\\left(\\alpha -\\beta\\right)}.$ (0,75 điểm)\nVì $A,O,D$ thẳng hàng và $M,O,N,P$ thẳng hàng nên $\\widehat{AOM}=\\theta$ và $\\widehat{AON}=180^\\circ-\\theta$.\nSuy ra $\\widehat{AMO}=180^\\circ-\\left(\\alpha +\\theta\\right)$ và $\\widehat{ANO}=\\theta -\\beta$.\nÁp dụng Định lý Sin trong $\\triangle OAM$ và $\\triangle OAN$ (với $OA=R$):\n$OM=\\frac{R\\sin\\alpha}{\\sin\\left(\\alpha +\\theta\\right)},ON=\\frac{R\\sin\\beta}{\\sin\\left(\\theta -\\beta\\right)}.$ (0,50 điểm)\nXét hiệu nghịch đảo:\n$\\frac{R}{OM}-\\frac{R}{ON}=\\frac{\\sin\\left(\\alpha +\\theta\\right)}{\\sin\\alpha}-\\frac{\\sin\\left(\\theta -\\beta\\right)}{\\sin\\beta}$\n$=\\left(\\cos\\theta +\\cot\\alpha \\sin\\theta\\right)-\\left(\\cot\\beta \\sin\\theta -\\cos\\theta\\right)$\n$=2\\cos\\theta -\\left(\\cot\\beta -\\cot\\alpha\\right)\\sin\\theta$\n$=\\cos\\theta [2-\\frac{\\sin\\left(\\alpha -\\beta\\right)}{\\sin\\alpha \\sin\\beta}\\tan\\theta ]=0.$\nSuy ra $OM=ON$, hay $O$ là trung điểm của đoạn thẳng $MN$ (điều phải chứng minh). (0,25 điểm)",
       "finalAnswer": "Suy ra $OM=ON$, hay $O$ là trung điểm của đoạn thẳng $MN$ (điều phải chứng minh). (0,25 điểm)",
@@ -92,7 +92,7 @@
       "topic": "Bất đẳng thức",
       "skill": "Cauchy ngược dấu + AM-GM  số",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho $a,b,c$ là các số thực dương thỏa mãn $a+b+c=3$. Chứng minh rằng:\n$$\\frac{a^{2}}{a+2b^{2}}+\\frac{b^{2}}{b+2c^{2}}+\\frac{c^{2}}{c+2a^{2}}\\ge 1.$$",
       "solution": "Áp dụng kỹ thuật Cauchy ngược dấu:\n$\\frac{a^{2}}{a+2b^{2}}=a-\\frac{2ab^{2}}{a+2b^{2}}.$\nÁp dụng bất đẳng thức AM-GM cho $3$ số dương $a,b^{2},b^{2}$:\n$a+2b^{2}=a+b^{2}+b^{2}\\ge 3\\sqrt[3]{a\\cdot b^{2}\\cdot b^{2}}=3\\sqrt[3]{ab^{4}}.$ (0,75 điểm)\nTừ đó suy ra:\n$\\frac{2ab^{2}}{a+2b^{2}}\\le \\frac{2ab^{2}}{3\\sqrt[3]{ab^{4}}}=\\frac{2}{3}\\sqrt[3]{a^{2}}.$\nLại áp dụng bất đẳng thức AM-GM cho $3$ số dương $ab,ab,1$:\n$\\sqrt[3]{a^{2}}=\\sqrt[3]{ab\\cdot ab\\cdot 1}\\le \\frac{2ab+1}{3}\\Rightarrow \\frac{2ab^{2}}{a+2b^{2}}\\le \\frac{2\\left(2ab+1\\right)}{9}.$ (0,75 điểm)\nThiết lập hai bất đẳng thức tương tự rồi cộng vế theo vế:\n$\\sum_{cyc}\\frac{a^{2}}{a+2b^{2}}\\ge \\left(a+b+c\\right)-\\frac{2}{9}[2\\left(ab+bc+ca\\right)+3]$\n$=3-\\frac{2}{9}[2\\left(ab+bc+ca\\right)+3].$\nVì $ab+bc+ca\\le \\frac{\\left(a+b+c\\right)^{2}}{3}=3$, nên $VT\\ge 3-\\frac{2}{9}\\left(2\\cdot 3+3\\right)=3-2=1$.\nDấu \"$=$\" xảy ra khi và chỉ khi $a=b=c=1$. (0,50 điểm)",
       "finalAnswer": "Dấu \"$=$\" xảy ra khi và chỉ khi $a=b=c=1$. (0,50 điểm)"
@@ -102,7 +102,7 @@
       "topic": "Tổ hợp - Xác suất",
       "skill": "Đếm lặp có số  (a) & Toàn phần - Bayes (b)",
       "difficulty": "",
-      "points": 3.0,
+      "points": 3,
       "stem": "1) [a)] (1,5 điểm) Có bao nhiêu số tự nhiên gồm $6$ chữ số được lập từ tập hợp $X={0;1;2;3;4;5}$ sao cho chữ số $1$ xuất hiện đúng $2$ lần và các chữ số khác xuất hiện nhiều nhất $1$ lần?\n2) [b)] (1,5 điểm) Một nhà máy có hai dây chuyền sản xuất cùng một loại linh kiện điện tử: dây chuyền I sản xuất $60%$ tổng sản lượng với tỷ lệ phế phẩm là $2%$; dây chuyền II sản xuất $40%$ tổng sản lượng với tỷ lệ phế phẩm là $3%$. Chọn ngẫu nhiên $1$ sản phẩm từ kho của nhà máy. Tính xác suất để sản phẩm đó là chính phẩm; biết rằng nếu sản phẩm lấy ra là phế phẩm, tính xác suất để nó do dây chuyền II sản xuất.",
       "solution": "a) (1,5 điểm)\nMỗi số thỏa mãn có $6$ chữ số gồm hai chữ số $1$ và $4$ chữ số phân biệt chọn từ ${0;2;3;4;5}$.\nChia hai trường hợp:\n• TH1: Không có chữ số $0$ (tức chọn bộ ${2;3;4;5}$). Khi đó $6$ chữ số là ${1;1;2;3;4;5}$, số các số lập được là $\\frac{6!}{2!}=360$ số.\n• TH2: Có chữ số $0$ (chọn $3$ chữ số từ ${2;3;4;5}$ có $C_{4}^{3}=4$ cách). Với mỗi bộ $6$ chữ số gồm ${1;1;0;x;y;z}$, số cách xếp kể cả chữ số $0$ đứng đầu là $\\frac{6!}{2!}=360$; số cách xếp có chữ số $0$ đứng đầu là $\\frac{5!}{2!}=60$. Suy ra mỗi bộ lập được $360-60=300$ số. Tổng TH2 có $4\\cdot 300=1200$ số. (1,25 điểm)\nVậy có tất cả $360+1200=1560$ số tự nhiên thỏa mãn yêu cầu. (0,25 điểm)\nb) (1,5 điểm)\nGọi $A_{1},A_{2}$ lần lượt là các biến cố \"sản phẩm do dây chuyền I, II sản xuất\", và $D$ là biến cố \"sản phẩm là phế phẩm\".\nTa có $P\\left(A_{1}\\right)=0,6$, $P\\left(A_{2}\\right)=0,4$, $P\\left(D|A_{1}\\right)=0,02$, $P\\left(D|A_{2}\\right)=0,03$. (0,25 điểm)\nÁp dụng công thức xác suất toàn phần để tính xác suất lấy được phế phẩm:\n$P\\left(D\\right)=P\\left(A_{1}\\right)P\\left(D|A_{1}\\right)+P\\left(A_{2}\\right)P\\left(D|A_{2}\\right)$\n$=0,6\\cdot 0,02+0,4\\cdot 0,03=0,024=\\frac{3}{125}.$\nDo đó xác suất lấy được chính phẩm là $P\\left(\\overline{D}\\right)=1-0,024=0,976=\\frac{122}{125}$. (0,75 điểm)\nNếu sản phẩm lấy ra là phế phẩm, áp dụng công thức Bayes để tính xác suất do dây chuyền II sản xuất:\n$P\\left(A_{2}|D\\right)=\\frac{P\\left(A_{2}\\right)P\\left(D|A_{2}\\right)}{P\\left(D\\right)}=\\frac{0,012}{0,024}=0,5=\\frac{1}{2}.$ (0,50 điểm)",
       "finalAnswer": "$P\\left(A_{2}|D\\right)=\\frac{P\\left(A_{2}\\right)P\\left(D|A_{2}\\right)}{P\\left(D\\right)}=\\frac{0,012}{0,024}=0,5=\\frac{1}{2}.$ (0,50 điểm)"
@@ -112,8 +112,8 @@
       "topic": "Số học",
       "skill": "Số nguyên tố  xét",
       "difficulty": "",
-      "points": 2.0,
-      "stem": "Tìm tất cả các số nguyên tố $p$ sao cho $2^{p}+p^{2}$ cũng là một số nguyên tố.\n------- HẾT -------\nGhi chú:\n• *Thí sinh KHÔNG được sử dụng tài liệu và máy tính cầm tay.*\n• *Giám thị KHÔNG giải thích gì thêm.*\n----- HẾT -----",
+      "points": 2,
+      "stem": "Tìm tất cả các số nguyên tố $p$ sao cho $2^{p}+p^{2}$ cũng là một số nguyên tố.",
       "solution": "Xét$p=2$:} $2^{2}+2^{2}=8$ là hợp số (loại).\nXét$p=3$:} $2^{3}+3^{2}=8+9=17$ là số nguyên tố (nhận $p=3$). (0,50 điểm)\nXét$p>3$:} Vì $p$ là số nguyên tố lớn hơn $3$ nên $p$ lẻ và $p$ không chia hết cho $3$.\n• Vì $p$ lẻ nên $2^{p}=2\\cdot 4^{\\frac{p-1}{2}}\\equiv 2\\cdot 1^{\\frac{p-1}{2}}\\equiv 2 (\\mod 3)$.\n• Vì $p∤3$ nên $p^{2}\\equiv 1 (\\mod 3)$. (1,00 điểm)\nCộng lại ta có $2^{p}+p^{2}\\equiv 2+1\\equiv 0 (\\mod 3)$, tức $\\left(2^{p}+p^{2}\\right)\\vdots 3$.\nMà $2^{p}+p^{2}>3$ nên $2^{p}+p^{2}$ là hợp số (loại).\nVậy số nguyên tố duy nhất thỏa mãn đề bài là $p=3$. (0,50 điểm)",
       "finalAnswer": "số nguyên tố duy nhất thỏa mãn đề bài là $p=3$. (0,50 điểm)"
     }

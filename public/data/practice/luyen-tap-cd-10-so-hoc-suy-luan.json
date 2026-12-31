@@ -4,7 +4,7 @@
   "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
   "tag": "LTL",
   "type": "essay",
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "idea": "Hai số nguyên liên tiếp luôn có đúng một số chẵn.",
       "hint": "Chia hết cho 2",
       "difficulty": "Dễ",
-      "points": 2.0,
+      "points": 2,
       "stem": "Chứng minh rằng với mọi số nguyên $n$, biểu thức $A=n\\left(n+1\\right)$ luôn chia hết cho $2$.",
       "solution": "- Nếu $n$ chẵn thì $n\\left(n+1\\right)$ chia hết cho $2$; nếu $n$ lẻ thì $n+1$ chẵn nên $n\\left(n+1\\right)$ chia hết cho $2$. (2,00đ)",
       "finalAnswer": "Nếu $n$ chẵn thì $n\\left(n+1\\right)$ chia hết cho $2$; nếu $n$ lẻ thì $n+1$ chẵn nên $n\\left(n+1\\right)$ chia hết cho $2$"
@@ -24,7 +24,7 @@
       "idea": "Cộng $1$ vào hai vế để phân tích $\\left(x+1\\right)\\left(y+1\\right)=6$.",
       "hint": "Có dạng $xy+ax+by=c$",
       "difficulty": "Dễ - TB",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$xy+x+y=5.$$",
       "solution": "- $xy+x+y+1=6\\Leftrightarrow \\left(x+1\\right)\\left(y+1\\right)=6$. (0,75đ)\n- Các ước của $6$: $\\left(\\pm 1;\\pm 6\\right),\\left(\\pm 6;\\pm 1\\right),\\left(\\pm 2;\\pm 3\\right),\\left(\\pm 3;\\pm 2\\right)$. (0,75đ)\n- Tìm được 8 cặp $\\left(x;y\\right)$: $\\left(0;5\\right),\\left(5;0\\right),\\left(-2;-7\\right),\\left(-7;-2\\right),\\left(1;2\\right),\\left(2;1\\right),\\left(-3;-4\\right),\\left(-4;-3\\right)$. (0,50đ)",
       "finalAnswer": "Tìm được 8 cặp $\\left(x;y\\right)$: $\\left(0;5\\right),\\left(5;0\\right),\\left(-2;-7\\right),\\left(-7;-2\\right),\\left(1;2\\right),\\left(2;1\\right),\\left(-3;-4\\right),\\left(-4;-3\\right)$"
@@ -35,7 +35,7 @@
       "idea": "$n^{3}-n=\\left(n-1\\right)n\\left(n+1\\right)$ là tích của $3$ số nguyên liên tiếp.",
       "hint": "Chia hết cho $6,24,\\ldots$",
       "difficulty": "TB",
-      "points": 2.0,
+      "points": 2,
       "stem": "Chứng minh rằng với mọi số nguyên $n$, biểu thức $B=n^{3}-n$ luôn chia hết cho $6$.",
       "solution": "- Tích 3 số nguyên liên tiếp chia hết cho cả $2$ và $3$. (1,25đ)\n- Vì $\\gcd\\left(2;3\\right)=1$, nên $B$ luôn chia hết cho $2\\cdot 3=6$. (0,75đ)",
       "finalAnswer": "Vì $\\gcd\\left(2;3\\right)=1$, nên $B$ luôn chia hết cho $2\\cdot 3=6$"
@@ -46,7 +46,7 @@
       "idea": "Nhận xét $7^{4}=2401\\equiv 1 (\\mod 10)$ để hạ số mũ $2026=4\\cdot 506+2$.",
       "hint": "Tìm chữ số tận cùng $a^{n}$",
       "difficulty": "TB",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm chữ số tận cùng của số $A=7^{2026}$.",
       "solution": "- $7^{4}\\equiv 1 (\\mod 10)\\Rightarrow 7^{2026}=\\left(7^{4}\\right)^{506}\\cdot 7^{2}\\equiv 1\\cdot 49\\equiv 9 (\\mod 10)$. (1,50đ)\n- Vậy chữ số tận cùng của $7^{2026}$ là $9$. (0,50đ)",
       "finalAnswer": "chữ số tận cùng của $7^{2026}$ là $9$"
@@ -57,7 +57,7 @@
       "idea": "Giả sử $\\sqrt{2}=\\frac{p}{q}$ tối giản rồi suy ra cả $p$ và $q$ đều chẵn (mâu thuẫn).",
       "hint": "Chứng minh $\\sqrt{2}$ vô tỉ",
       "difficulty": "TB - Khá",
-      "points": 2.0,
+      "points": 2,
       "stem": "Chứng minh rằng $\\sqrt{2}$ là một số vô tỉ.",
       "solution": "- Giả sử $\\sqrt{2}=\\frac{p}{q}$ với $p,q\\in \\mathbb{Z}^{+}$, $\\gcd\\left(p,q\\right)=1$. (0,50đ)\n- $p^{2}=2q^{2}\\Rightarrow p$ chẵn ($p=2k$). Thay lại: $4k^{2}=2q^{2}\\Rightarrow q^{2}=2k^{2}\\Rightarrow q$ chẵn. (1,00đ)\n- Mâu thuẫn với $\\gcd\\left(p,q\\right)=1$. Vậy $\\sqrt{2}$ là số vô tỉ. (0,50đ)",
       "finalAnswer": "$\\sqrt{2}$ là số vô tỉ"
@@ -68,7 +68,7 @@
       "idea": "Phân tích $\\left(x-y\\right)\\left(x+y\\right)=15$ và chú ý $x-y,x+y$ cùng tính chẵn lẻ.",
       "hint": "PT $x^{2}-y^{2}=n$ trong $\\mathbb{Z}$",
       "difficulty": "Khá",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$x^{2}-y^{2}=15.$$",
       "solution": "- Các cặp ước của $15$: $\\left(\\pm 1;\\pm 15\\right),\\left(\\pm 15;\\pm 1\\right),\\left(\\pm 3;\\pm 5\\right),\\left(\\pm 5;\\pm 3\\right)$. (1,00đ)\n- Giải ra 8 cặp $\\left(x;y\\right)$: $\\left(\\pm 8;\\pm 7\\right)$ và $\\left(\\pm 4;\\pm 1\\right)$. (1,00đ)",
       "finalAnswer": "Giải ra 8 cặp $\\left(x;y\\right)$: $\\left(\\pm 8;\\pm 7\\right)$ và $\\left(\\pm 4;\\pm 1\\right)$"
@@ -79,7 +79,7 @@
       "idea": "Bình phương của mọi số nguyên chia $3$ chỉ có thể dư $0$ hoặc $1$.",
       "hint": "Chỉ ra hai vế không cùng số dư",
       "difficulty": "Khá",
-      "points": 2.0,
+      "points": 2,
       "stem": "Chứng minh rằng phương trình $x^{2}-3y=2$ không có nghiệm nguyên $\\left(x;y\\right)$.",
       "solution": "- Với mọi $x\\in \\mathbb{Z}$, $x^{2}\\equiv 0$ hoặc $1 (\\mod 3)$. (1,00đ)\n- Trong khi vế phải $3y+2\\equiv 2 (\\mod 3)$ (mâu thuẫn). Phương trình vô nghiệm nguyên. (1,00đ)",
       "finalAnswer": "Trong khi vế phải $3y+2\\equiv 2 (\\mod 3)$ (mâu thuẫn). Phương trình vô nghiệm nguyên"
@@ -90,7 +90,7 @@
       "idea": "Xếp 13 người (bồ câu) vào 12 tháng sinh (lồng).",
       "hint": "Chứng minh 'tồn tại ít nhất 2...'",
       "difficulty": "Khó",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong $13$ người bất kỳ, chứng minh rằng luôn tồn tại ít nhất $2$ người sinh cùng một tháng trong năm.",
       "solution": "- Có $12$ tháng trong năm (12 chuồng) và $13$ người (13 con thỏ). (1,00đ)\n- Vì $13>12$, theo nguyên lí Dirichlet luôn có ít nhất 1 tháng có từ $2$ người sinh trở lên. (1,00đ)",
       "finalAnswer": "Vì $13>12$, theo nguyên lí Dirichlet luôn có ít nhất 1 tháng có từ $2$ người sinh trở lên"
@@ -101,7 +101,7 @@
       "idea": "Giả sử chỉ có hữu hạn số nguyên tố $p_{1},\\ldots,p_{k}$, xét $N=p_{1}p_{2}\\cdots p_{k}+1$.",
       "hint": "Chứng minh có vô số số nguyên tố",
       "difficulty": "Khó",
-      "points": 2.0,
+      "points": 2,
       "stem": "Chứng minh rằng có vô số số nguyên tố.",
       "solution": "- Giả sử tập các số nguyên tố là hữu hạn: ${p_{1},p_{2},\\ldots,p_{k}}$. (0,50đ)\n- Xét $N=p_{1}p_{2}\\cdots p_{k}+1>1$. Số $N$ chia cho mỗi $p_{i}$ đều dư $1$, nên không chia hết cho bất kỳ $p_{i}$ nào. (1,00đ)\n- Do đó $N$ có ước nguyên tố mới khác tất cả $p_{i}$ (mâu thuẫn). Vậy có vô số số nguyên tố. (0,50đ)",
       "finalAnswer": "có vô số số nguyên tố"
@@ -112,8 +112,8 @@
       "idea": "Vì $\\left(a+b+ab\\right)+1=\\left(a+1\\right)\\left(b+1\\right)$, tích tất cả các số $\\left(x_{i}+1\\right)$ trên bảng luôn không đổi!",
       "hint": "Thao tác xóa/thay số lặp đi lặp lại",
       "difficulty": "VDC",
-      "points": 2.0,
-      "stem": "Trên bảng ban đầu viết các số $1,2,3,\\ldots,10$. Mỗi bước, ta xóa hai số bất kỳ $a,b$ và thay bằng số $a+b+ab$. Sau $9$ bước, trên bảng còn lại duy nhất một số. Hỏi số cuối cùng đó là số nào?\n----- HẾT -----",
+      "points": 2,
+      "stem": "Trên bảng ban đầu viết các số $1,2,3,\\ldots,10$. Mỗi bước, ta xóa hai số bất kỳ $a,b$ và thay bằng số $a+b+ab$. Sau $9$ bước, trên bảng còn lại duy nhất một số. Hỏi số cuối cùng đó là số nào?",
       "solution": "- Xét đại lượng $P=\\prod \\left(x_{i}+1\\right)$ cho mọi số $x_{i}$ hiện có trên bảng. (0,50đ)\n- Khi thay $a,b$ bằng $c=a+b+ab$, ta có $c+1=\\left(a+1\\right)\\left(b+1\\right)$, nên $P$ không đổi sau mọi bước. (0,75đ)\n- Ban đầu $P=\\left(1+1\\right)\\left(2+1\\right)\\cdots \\left(10+1\\right)=11!=39916800$. (0,50đ)\n- Gọi số cuối cùng là $S$: $S+1=11!\\Rightarrow S=11!-1=39916799$. (0,25đ)",
       "finalAnswer": "Gọi số cuối cùng là $S$: $S+1=11!\\Rightarrow S=11!-1=39916799$"
     }

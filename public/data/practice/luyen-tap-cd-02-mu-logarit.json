@@ -4,7 +4,7 @@
   "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
   "tag": "LTL",
   "type": "essay",
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "idea": "Nhận thấy $4^{x}=\\left(2^{x}\\right)^{2}$, đặt $t=2^{x}>0$ để đưa về phương trình bậc hai.",
       "hint": "Chứa $a^{2x},a^{x}$ và hằng số",
       "difficulty": "Dễ",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$4^{x}-5\\cdot 2^{x}+4=0.$$",
       "solution": "- Đặt $t=2^{x}>0$, phương trình thành $t^{2}-5t+4=0\\Leftrightarrow t=1$ hoặc $t=4$ (đều nhận). (1,00đ)\n- $2^{x}=1\\Leftrightarrow x=0$; $2^{x}=4\\Leftrightarrow x=2$. Kết luận $S={0;2}$. (1,00đ)",
       "finalAnswer": "$S={0;2}$"
@@ -24,7 +24,7 @@
       "idea": "Dùng $\\log_{a}A+\\log_{a}B=\\log_{a}\\left(AB\\right)$, chú ý đặt điều kiện trước khi gộp logarit.",
       "hint": "Tổng/hiệu logarit cùng cơ số",
       "difficulty": "Dễ - TB",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$\\log_{2}\\left(x-1\\right)+\\log_{2}\\left(x+1\\right)=3.$$",
       "solution": "- ĐKXĐ: $x-1>0$ và $x+1>0\\Leftrightarrow x>1$. (0,50đ)\n- Phương trình $\\Leftrightarrow \\log_{2}[\\left(x-1\\right)\\left(x+1\\right)]=3\\Leftrightarrow x^{2}-1=8\\Leftrightarrow x^{2}=9\\Leftrightarrow x=\\pm 3$. (1,00đ)\n- Đối chiếu ĐKXĐ $x>1$, nhận nghiệm duy nhất $x=3$. (0,50đ)",
       "finalAnswer": "Đối chiếu ĐKXĐ $x>1$, nhận nghiệm duy nhất $x=3$"
@@ -35,7 +35,7 @@
       "idea": "Các cơ số $2,4,8$ đều là lũy thừa của $2$; dùng $\\log_{a^{k}}x=\\frac{1}{k}\\log_{a}x$.",
       "hint": "Các cơ số $2,4,8$ hoặc $3,9,27$",
       "difficulty": "TB",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$\\log_{2}x+\\log_{4}x+\\log_{8}x=\\frac{11}{3}.$$",
       "solution": "- ĐKXĐ: $x>0$. Biến đổi $\\log_{4}x=\\frac{1}{2}\\log_{2}x$ và $\\log_{8}x=\\frac{1}{3}\\log_{2}x$. (0,75đ)\n- Phương trình $\\Leftrightarrow \\left(1+\\frac{1}{2}+\\frac{1}{3}\\right)\\log_{2}x=\\frac{11}{3}\\Leftrightarrow \\frac{11}{6}\\log_{2}x=\\frac{11}{3}\\Leftrightarrow \\log_{2}x=2$. (0,75đ)\n- Suy ra $x=2^{2}=4$ (thỏa mãn ĐKXĐ). (0,50đ)",
       "finalAnswer": "Suy ra $x=2^{2}=4$ (thỏa mãn ĐKXĐ)"
@@ -46,7 +46,7 @@
       "idea": "Hai vế đều dương và có cơ số khác nhau ($2$ và $3$); lấy $\\log_{2}$ (hoặc $\\ln$) hai vế để hạ mũ.",
       "hint": "Hai vế dạng $a^{f\\left(x\\right)}=b^{g\\left(x\\right)}$",
       "difficulty": "TB",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$2^{x+1}=3^{x^{2}-1}.$$",
       "solution": "- Lấy $\\log_{2}$ hai vế: $x+1=\\left(x^{2}-1\\right)\\log_{2}3\\Leftrightarrow \\left(x+1\\right)[\\left(x-1\\right)\\log_{2}3-1]=0$. (1,00đ)\n- Giải từng nhân tử: $x=-1$ hoặc $x=1+\\frac{1}{\\log_{2}3}=1+\\log_{3}2$. (1,00đ)",
       "finalAnswer": "Giải từng nhân tử: $x=-1$ hoặc $x=1+\\frac{1}{\\log_{2}3}=1+\\log_{3}2$"
@@ -57,7 +57,7 @@
       "idea": "Nhận thấy $6^{x}=2^{x}\\cdot 3^{x}$ nằm giữa $4^{x}=\\left(2^{x}\\right)^{2}$ và $9^{x}=\\left(3^{x}\\right)^{2}$; chia hai vế cho $9^{x}>0$.",
       "hint": "Có $a^{2x},\\left(ab\\right)^{x},b^{2x}$",
       "difficulty": "TB - Khá",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$4^{x}-6^{x}-2\\cdot 9^{x}=0.$$",
       "solution": "- Chia hai vế cho $9^{x}>0$: $\\left(\\frac{2}{3}\\right)^{2x}-\\left(\\frac{2}{3}\\right)^{x}-2=0$. (0,75đ)\n- Đặt $t=\\left(\\frac{2}{3}\\right)^{x}>0$: $t^{2}-t-2=0\\Leftrightarrow t=2$ (nhận) hoặc $t=-1$ (loại). (0,75đ)\n- $\\left(\\frac{2}{3}\\right)^{x}=2\\Leftrightarrow x=\\log_{2/3}2$. (0,50đ)",
       "finalAnswer": "$\\left(\\frac{2}{3}\\right)^{x}=2\\Leftrightarrow x=\\log_{2/3}2$"
@@ -68,7 +68,7 @@
       "idea": "Sau khi chia hai vế cho $5^{x}$, vế trái trở thành hàm nghịch biến nghiêm ngặt nên có tối đa 1 nghiệm.",
       "hint": "Phương trình $a^{x}+b^{x}=c^{x}$",
       "difficulty": "Khá",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$3^{x}+4^{x}=5^{x}.$$",
       "solution": "- Chia hai vế cho $5^{x}>0$: $\\left(\\frac{3}{5}\\right)^{x}+\\left(\\frac{4}{5}\\right)^{x}=1$. (0,50đ)\n- Nhận xét $x=2$ là nghiệm vì $\\frac{9}{25}+\\frac{16}{25}=1$. (0,50đ)\n- Hàm $f\\left(x\\right)=\\left(\\frac{3}{5}\\right)^{x}+\\left(\\frac{4}{5}\\right)^{x}$ nghịch biến trên $\\mathbb{R}$ (tổng hai hàm cơ số trong $\\left(0;1\\right)$), nên $x=2$ là nghiệm duy nhất. (1,00đ)",
       "finalAnswer": "Hàm $f\\left(x\\right)=\\left(\\frac{3}{5}\\right)^{x}+\\left(\\frac{4}{5}\\right)^{x}$ nghịch biến trên $\\mathbb{R}$ (tổng hai hàm cơ số trong $\\left(0;1\\right)$), nên $x=2$ là nghiệm duy nhất"
@@ -79,7 +79,7 @@
       "idea": "Kiểm tra tích hai cơ số: $\\sqrt{2-\\sqrt{3}}\\cdot \\sqrt{2+\\sqrt{3}}=\\sqrt{4-3}=1$, nên đặt $t$ và $\\frac{1}{t}$.",
       "hint": "Tích hai cơ số đúng bằng $1$",
       "difficulty": "Khá",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$\\left(\\sqrt{2-\\sqrt{3}}\\right)^{x}+\\left(\\sqrt{2+\\sqrt{3}}\\right)^{x}=4.$$",
       "solution": "- Đặt $t=\\left(\\sqrt{2+\\sqrt{3}}\\right)^{x}>0$, suy ra $\\left(\\sqrt{2-\\sqrt{3}}\\right)^{x}=\\frac{1}{t}$. (0,50đ)\n- Phương trình: $t+\\frac{1}{t}=4\\Leftrightarrow t^{2}-4t+1=0\\Leftrightarrow t=2\\pm \\sqrt{3}$ (đều nhận). (0,75đ)\n- Vì $2+\\sqrt{3}=\\left(\\sqrt{2+\\sqrt{3}}\\right)^{2}$ và $2-\\sqrt{3}=\\left(\\sqrt{2+\\sqrt{3}}\\right)^{-2}$, suy ra $x=\\pm 2$. (0,75đ)",
       "finalAnswer": "Vì $2+\\sqrt{3}=\\left(\\sqrt{2+\\sqrt{3}}\\right)^{2}$ và $2-\\sqrt{3}=\\left(\\sqrt{2+\\sqrt{3}}\\right)^{-2}$, suy ra $x=\\pm 2$"
@@ -90,7 +90,7 @@
       "idea": "Đặt $t=2^{x}>0$, quy đồng khử mẫu (vì $t>0$) đưa về tam thức bậc hai.",
       "hint": "Có $a^{x}$ và $a^{-x}$ trong BPT",
       "difficulty": "Khá",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải bất phương trình trên tập số thực:\n$$2^{x}+2^{1-x}\\le 3.$$",
       "solution": "- Đặt $t=2^{x}>0$, bất phương trình thành $t+\\frac{2}{t}\\le 3\\Leftrightarrow t^{2}-3t+2\\le 0$. (1,00đ)\n- Giải ra $1\\le t\\le 2\\Leftrightarrow 1\\le 2^{x}\\le 2\\Leftrightarrow 0\\le x\\le 1$. (1,00đ)",
       "finalAnswer": "Giải ra $1\\le t\\le 2\\Leftrightarrow 1\\le 2^{x}\\le 2\\Leftrightarrow 0\\le x\\le 1$"
@@ -101,7 +101,7 @@
       "idea": "Tách riêng biến $x+3$ và $2^{x}$ về hai vế để lộ cùng dạng hàm đồng biến $f\\left(t\\right)=2^{t}+t$.",
       "hint": "Trộn lẫn biểu thức logarit và mũ",
       "difficulty": "Khó",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$\\log_{2}\\left(x+3\\right)+x=2^{x}-3.$$",
       "solution": "- ĐKXĐ: $x>-3$. Đặt $u=\\log_{2}\\left(x+3\\right)\\Rightarrow x+3=2^{u}$. (0,50đ)\n- Phương trình viết lại: $\\log_{2}\\left(x+3\\right)+\\left(x+3\\right)=2^{x}+x\\Leftrightarrow u+2^{u}=x+2^{x}$. (0,50đ)\n- Hàm $f\\left(t\\right)=2^{t}+t$ đồng biến trên $\\mathbb{R}$ ($f'\\left(t\\right)=2^{t}\\ln 2+1>0$), nên $u=x\\Leftrightarrow 2^{x}=x+3$. (0,50đ)\n- Nhận xét: $g\\left(x\\right)=2^{x}-x-3$ có $g''\\left(x\\right)=2^{x}\\left(\\ln 2\\right)^{2}>0$, $g\\left(2\\right)=-1<0,g\\left(3\\right)=2>0$ và $g\\left(-3\\right)=2^{-3}>0,g\\left(0\\right)=-2<0$ - bài này có 2 nghiệm thực phân biệt (một nghiệm âm gần $-2,86$ và một nghiệm dương gần $2,44$). Để bài tường minh hơn: viết lại nghiệm là giao điểm duy nhất trên mỗi khoảng $\\left(-3;0\\right)$ và $\\left(2;3\\right)$ (ghi rõ khi chốt). (0,50đ)",
       "finalAnswer": "Nhận xét: $g\\left(x\\right)=2^{x}-x-3$ có $g''\\left(x\\right)=2^{x}\\left(\\ln 2\\right)^{2}>0$, $g\\left(2\\right)=-1<0,g\\left(3\\right)=2>0$ và $g\\left(-3\\right)=2^{-3}>0,g\\left(0\\right)=-2<0$ - bài này có 2 nghiệm thực phân biệt (một nghiệm âm gần $-2,86$ và một nghiệm dương gần $2,44$). Để bài tường minh hơn: viết lại nghiệm là giao điểm duy nhất trên mỗi khoảng $\\left(-3;0\\right)$ và $\\left(2;3\\right)$ (ghi rõ khi chốt)"
@@ -112,8 +112,8 @@
       "idea": "Mỗi nghiệm $t>0$ tương ứng đúng 1 nghiệm $x=\\log_{3}t$; PT có 2 nghiệm thực phân biệt $\\Leftrightarrow$ PT bậc hai theo $t$ có 2 nghiệm dương phân biệt.",
       "hint": "Tìm $m$ để PT mũ có $k$ nghiệm",
       "difficulty": "VDC",
-      "points": 2.0,
-      "stem": "Tìm tất cả các giá trị thực của tham số $m$ để phương trình sau có đúng 2 nghiệm thực phân biệt:\n$$9^{x}-2\\left(m+1\\right)\\cdot 3^{x}+2m+1=0.$$\n----- HẾT -----",
+      "points": 2,
+      "stem": "Tìm tất cả các giá trị thực của tham số $m$ để phương trình sau có đúng 2 nghiệm thực phân biệt:\n$$9^{x}-2\\left(m+1\\right)\\cdot 3^{x}+2m+1=0.$$",
       "solution": "- Đặt $t=3^{x}>0$: $t^{2}-2\\left(m+1\\right)t+2m+1=0$. (0,50đ)\n- Điều kiện có 2 nghiệm dương phân biệt: $\\Delta '>0$, $S>0$, $P>0$. (0,50đ)\n- $\\Delta '=\\left(m+1\\right)^{2}-\\left(2m+1\\right)=m^{2}>0\\Leftrightarrow m\\ne 0$; $S=2\\left(m+1\\right)>0\\Leftrightarrow m>-1$; $P=2m+1>0\\Leftrightarrow m>-\\frac{1}{2}$. (0,75đ)\n- Kết hợp điều kiện: $m>-\\frac{1}{2}$ và $m\\ne 0$. (0,25đ)",
       "finalAnswer": "Kết hợp điều kiện: $m>-\\frac{1}{2}$ và $m\\ne 0$"
     }

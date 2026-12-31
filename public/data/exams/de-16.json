@@ -113,7 +113,7 @@
       "skill": "Phương trình nghiệm nguyên 3^x + 7 = 2^y (mod 8, mod 3)",
       "difficulty": "Vận dụng cao",
       "points": 2,
-      "stem": "Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình $3^{x}+7=2^{y}$.\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
+      "stem": "Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình $3^{x}+7=2^{y}$.",
       "solution": "Thử $y=1,2$ vô nghiệm. Với $y\\ge 3$: $3^{x}\\equiv -7\\equiv 1 (\\mod 8)\\Rightarrow x=2k$; đồng thời $2^{y}\\equiv 1 (\\mod 3)\\Rightarrow y=2m$. Khi đó $\\left(2^{m}-3^{k}\\right)\\left(2^{m}+3^{k}\\right)=7\\Rightarrow 2^{m}-3^{k}=1,2^{m}+3^{k}=7\\Rightarrow m=2,k=1\\Rightarrow \\left(x;y\\right)=\\left(2;4\\right)$.",
       "finalAnswer": "Thử $y=1,2$ vô nghiệm. Với $y\\ge 3$: $3^{x}\\equiv -7\\equiv 1 (\\mod 8)\\Rightarrow x=2k$; đồng thời $2^{y}\\equiv 1 (\\mod 3)\\Rightarrow y=2m$. Khi đó $\\left(2^{m}-3^{k}\\right)\\left(2^{m}+3^{k}\\right)=7\\Rightarrow 2^{m}-3^{k}=1,2^{m}+3^{k}=7\\Rightarrow m=2,k=1\\Rightarrow \\left(x;y\\right)=\\left(2;4\\right)$"
     }

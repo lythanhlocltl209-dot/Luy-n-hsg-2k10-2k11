@@ -110,7 +110,7 @@
       "skill": "Biến đổi (x + y)^2 = xy(xy + 1) và tính chất hai số liên tiếp đều là số chính phương.",
       "difficulty": "Vận dụng cao",
       "points": 2,
-      "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$x^{2}+xy+y^{2}=x^{2}y^{2}.$$\n-------------------- HẾT --------------------\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.",
+      "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$x^{2}+xy+y^{2}=x^{2}y^{2}.$$",
       "solution": "Cộng hai vế với $xy$ được $\\left(x+y\\right)^{2}=xy\\left(xy+1\\right)$ (0,50 đ). Đặt $k=xy\\in \\mathbb{Z}$, cần $k\\left(k+1\\right)$ là số chính phương (0,25 đ). Nếu $k=0\\Rightarrow \\left(0;0\\right)$; nếu $k=-1\\Rightarrow \\left(1;-1\\right),\\left(-1;1\\right)$ (0,50 đ). Nếu $k\\ge 1$ hoặc $k\\le -2$, hai số nguyên dương liên tiếp nguyên tố cùng nhau đều phải là số chính phương, vô nghiệm (0,50 đ). Vậy có $3$ nghiệm $\\left(0;0\\right)$, $\\left(1;-1\\right)$, $\\left(-1;1\\right)$ (0,25 đ).",
       "finalAnswer": "có $3$ nghiệm $\\left(0;0\\right)$, $\\left(1;-1\\right)$, $\\left(-1;1\\right)$ (0,25 đ)"
     }

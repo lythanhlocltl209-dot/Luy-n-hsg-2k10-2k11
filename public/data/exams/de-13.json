@@ -113,7 +113,7 @@
       "skill": "Tính chia hết cho 121 dùng biến đổi (2n+3)^2 + 11",
       "difficulty": "Vận dụng cao",
       "points": 2,
-      "stem": "Tìm tất cả các số nguyên dương $n$ sao cho $n^{2}+3n+5$ chia hết cho $121$.\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
+      "stem": "Tìm tất cả các số nguyên dương $n$ sao cho $n^{2}+3n+5$ chia hết cho $121$.",
       "solution": "Nếu $n^{2}+3n+5\\vdots121$ thì $4\\left(n^{2}+3n+5\\right)=\\left(2n+3\\right)^{2}+11\\vdots11\\Rightarrow 2n+3=11k\\Rightarrow 4\\left(n^{2}+3n+5\\right)=121k^{2}+11\\not\\vdots121$ (vô lý). Vậy không tồn tại số nguyên dương $n$ nào.",
       "finalAnswer": "không tồn tại số nguyên dương $n$ nào"
     }

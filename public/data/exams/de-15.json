@@ -113,7 +113,7 @@
       "skill": "Phương trình nguyên tố p^q + q^p = r dùng tính chẵn lẻ & mod 3",
       "difficulty": "Vận dụng cao",
       "points": 2,
-      "stem": "Tìm tất cả các bộ ba số nguyên tố $\\left(p;q;r\\right)$ thỏa mãn $p^{q}+q^{p}=r$.\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
+      "stem": "Tìm tất cả các bộ ba số nguyên tố $\\left(p;q;r\\right)$ thỏa mãn $p^{q}+q^{p}=r$.",
       "solution": "Vì $r>2$ lẻ nên một trong hai số $p,q$ bằng $2$, giả sử $p=2$: $2^{q}+q^{2}=r$. Với $q=3\\Rightarrow r=17$ (nhận). Với $q>3$: $2^{q}+q^{2}\\equiv 2+1\\equiv 0 (\\mod 3)$ là hợp số (loại). Vậy $\\left(p;q;r\\right)\\in {\\left(2;3;17\\right),\\left(3;2;17\\right)}$.",
       "finalAnswer": "$\\left(p;q;r\\right)\\in {\\left(2;3;17\\right),\\left(3;2;17\\right)}$"
     }

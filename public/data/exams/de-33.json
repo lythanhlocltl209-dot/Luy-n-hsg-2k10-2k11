@@ -104,7 +104,7 @@
       "skill": "Hiệu BP & mod 121",
       "difficulty": "VDC",
       "points": 2,
-      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình: $x^{2}-y^{2}+2x-4y=8$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên $n$, biểu thức $n^{2}+3n+5$ không chia hết cho 121.\n--- HẾT ---\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Cán bộ coi thi không giải thích gì thêm.",
+      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình: $x^{2}-y^{2}+2x-4y=8$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên $n$, biểu thức $n^{2}+3n+5$ không chia hết cho 121.",
       "solution": "a) Biến đổi $\\left(x+1\\right)^{2}-\\left(y+2\\right)^{2}=5\\Leftrightarrow \\left(x-y-1\\right)\\left(x+y+3\\right)=5$. (0,50 điểm)\nXét 4 cặp ước nguyên của 5, thu được $\\left(-4;-4\\right),\\left(-4;0\\right),\\left(2;-4\\right),\\left(2;0\\right)$. (0,50 điểm)\nb) Biến đổi $n^{2}+3n+5=\\left(n+7\\right)^{2}-11\\left(n+4\\right)$. (0,25 điểm)\nGiả sử chia hết cho 121 $\\Rightarrow \\left(n+7\\right)^{2}\\vdots 11\\Rightarrow n+7=11k$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nThay vào: $121k\\left(k-1\\right)+33$ không chia hết cho 121 (mâu thuẫn). ĐPCM. (0,25 điểm)",
       "finalAnswer": "Thay vào: $121k\\left(k-1\\right)+33$ không chia hết cho 121 (mâu thuẫn). ĐPCM. (0,25 điểm)"
     }

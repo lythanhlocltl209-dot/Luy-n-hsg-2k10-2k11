@@ -104,7 +104,7 @@
       "skill": "",
       "difficulty": "Vận dụng cao",
       "points": 2,
-      "stem": "Tìm tất cả các cặp số nguyên tố $\\left(p;q\\right)$ thỏa mãn phương trình:\n$$p^{2}-2q^{2}=1.$$\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
+      "stem": "Tìm tất cả các cặp số nguyên tố $\\left(p;q\\right)$ thỏa mãn phương trình:\n$$p^{2}-2q^{2}=1.$$",
       "solution": "Xét $\\bmod3$: $q=3\\Rightarrow p^{2}=19$ (loại); $q\\ne 3\\Rightarrow q^{2}\\equiv 1\\Rightarrow 3|p\\Rightarrow p=3\\Rightarrow q=2$. Nghiệm duy nhất $\\left(p;q\\right)=\\left(3;2\\right)$.",
       "finalAnswer": "$\\left(p;q\\right)=\\left(3;2\\right)$"
     }

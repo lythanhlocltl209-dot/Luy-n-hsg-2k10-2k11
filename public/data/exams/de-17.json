@@ -113,7 +113,7 @@
       "skill": "Phương trình x^3 + y^3 = (x + y)^2",
       "difficulty": "Vận dụng cao",
       "points": 2,
-      "stem": "Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình $x^{3}+y^{3}=\\left(x+y\\right)^{2}$.\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
+      "stem": "Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình $x^{3}+y^{3}=\\left(x+y\\right)^{2}$.",
       "solution": "Chia cho $x+y>0$ được $x^{2}-xy+y^{2}=x+y\\Leftrightarrow \\left(x-y\\right)^{2}+\\left(x-1\\right)^{2}+\\left(y-1\\right)^{2}=2$. Suy ra các nghiệm nguyên dương là $\\left(1;2\\right),\\left(2;1\\right),\\left(2;2\\right)$.",
       "finalAnswer": "$\\left(1;2\\right),\\left(2;1\\right),\\left(2;2\\right)$"
     }

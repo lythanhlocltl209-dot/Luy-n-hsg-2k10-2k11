@@ -113,7 +113,7 @@
       "hint": "Dạng $\\frac{a^{2}}{b+c}$ cộng $\\frac{b+c}{4}$",
       "difficulty": "VDC",
       "points": 2,
-      "stem": "Cho $a,b,c>0$. Chứng minh rằng:\n$$\\frac{a^{2}}{b+c}+\\frac{b^{2}}{c+a}+\\frac{c^{2}}{a+b}\\ge \\frac{a+b+c}{2}.$$\n----- HẾT -----",
+      "stem": "Cho $a,b,c>0$. Chứng minh rằng:\n$$\\frac{a^{2}}{b+c}+\\frac{b^{2}}{c+a}+\\frac{c^{2}}{a+b}\\ge \\frac{a+b+c}{2}.$$",
       "solution": "- Theo AM-GM: $\\frac{a^{2}}{b+c}+\\frac{b+c}{4}\\ge 2\\sqrt{\\frac{a^{2}}{4}}=a$. (1,00đ)\n- Cộng 3 BĐT tương tự: $VT+\\frac{a+b+c}{2}\\ge a+b+c$. (0,75đ)\n- Trừ hai vế cho $\\frac{a+b+c}{2}$, được đpcm. Dấu '=' khi $a=b=c$. (0,25đ)",
       "finalAnswer": "Trừ hai vế cho $\\frac{a+b+c}{2}$, được đpcm. Dấu '=' khi $a=b=c$"
     }
