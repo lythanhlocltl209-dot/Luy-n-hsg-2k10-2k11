@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "topic": "Lượng giác (Lớp 11)",
       "skill": "Cung phụ nhau, , ĐKXĐ",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$\\sin^{4}x+\\cos^{4}x=\\frac{7}{8}\\cot\\left(x+\\frac{\\pi}{3}\\right)\\cot\\left(\\frac{\\pi}{6}-x\\right).$$",
       "solution": "Điều kiện xác định: $\\sin\\left(x+\\frac{\\pi}{3}\\right)\\ne 0$ và $\\sin\\left(\\frac{\\pi}{6}-x\\right)\\ne 0$, tức là $x\\ne -\\frac{\\pi}{3}+\\frac{k\\pi}{2}$ ($k\\in \\mathbb{Z}$). (0,25 điểm)\nNhận xét $\\left(x+\\frac{\\pi}{3}\\right)+\\left(\\frac{\\pi}{6}-x\\right)=\\frac{\\pi}{2}$ (hai góc phụ nhau), suy ra:\n$\\cot\\left(\\frac{\\pi}{6}-x\\right)=\\tan\\left(x+\\frac{\\pi}{3}\\right)\\Rightarrow \\cot\\left(x+\\frac{\\pi}{3}\\right)\\cot\\left(\\frac{\\pi}{6}-x\\right)=1.$ (0,50 điểm)\nBiến đổi vế trái: $\\sin^{4}x+\\cos^{4}x=\\left(\\sin^{2}x+\\cos^{2}x\\right)^{2}-2\\sin^{2}x\\cos^{2}x=1-\\frac{1}{2}\\sin^{2}2x$.\nPhương trình trở thành:\n$1-\\frac{1}{2}\\sin^{2}2x=\\frac{7}{8}\\Leftrightarrow \\sin^{2}2x=\\frac{1}{4}\\Leftrightarrow \\frac{1-\\cos4x}{2}=\\frac{1}{4}\\Leftrightarrow \\cos4x=\\frac{1}{2}.$ (0,75 điểm)\nGiải ra $4x=\\pm \\frac{\\pi}{3}+k2\\pi \\Leftrightarrow x=\\pm \\frac{\\pi}{12}+\\frac{k\\pi}{2}$ ($k\\in \\mathbb{Z}$).\nĐối chiếu điều kiện $x\\ne -\\frac{\\pi}{3}+\\frac{k\\pi}{2}$, cả hai họ nghiệm đều thỏa mãn.\nVậy $S={\\pm \\frac{\\pi}{12}+\\frac{k\\pi}{2}|k\\in \\mathbb{Z}}$. (0,50 điểm)",
       "finalAnswer": "$S={\\pm \\frac{\\pi}{12}+\\frac{k\\pi}{2}|k\\in \\mathbb{Z}}$. (0,50 điểm)"
@@ -23,7 +23,7 @@
       "topic": "Dãy số - Giới hạn",
       "skill": "Dãy Newton tìm , dãy phụ",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi:\n$u_{1}=3$\n$u_{n+1}=\\frac{u_{n}^{2}+3}{2u_{n}},\\forall n\\in \\mathbb{N}*.$\nChứng minh rằng $u_{n}>\\sqrt{3}$ với mọi $n\\in \\mathbb{N}*$, dãy $\\left(u_{n}\\right)$ giảm và có giới hạn hữu hạn. Đặt $v_{n}=\\frac{u_{n}-\\sqrt{3}}{u_{n}+\\sqrt{3}}$, tìm công thức số hạng tổng quát $u_{n}$ theo $n$ và tính $\\lim_{n\\to +\\infty}u_{n}$.",
       "solution": "Dễ thấy $u_{n}>0$ với mọi $n\\in \\mathbb{N}*$. Áp dụng bất đẳng thức AM-GM cho $u_{n}$ và $\\frac{3}{u_{n}}$:\n$u_{n+1}=\\frac{1}{2}\\left(u_{n}+\\frac{3}{u_{n}}\\right)\\ge \\sqrt{u_{n}\\cdot \\frac{3}{u_{n}}}=\\sqrt{3}.$\nDấu \"$=$\" không xảy ra vì $u_{1}=3\\ne \\sqrt{3}$ và nếu $u_{k}>\\sqrt{3}$ thì $u_{k+1}-\\sqrt{3}=\\frac{\\left(u_{k}-\\sqrt{3}\\right)^{2}}{2u_{k}}>0$. Vậy $u_{n}>\\sqrt{3}$ ($\\forall n\\ge 1$). (0,50 điểm)\nXét hiệu $u_{n+1}-u_{n}=\\frac{3-u_{n}^{2}}{2u_{n}}<0$ (do $u_{n}>\\sqrt{3}$), suy ra $\\left(u_{n}\\right)$ là dãy giảm và bị chặn dưới bởi $\\sqrt{3}$, nên $\\left(u_{n}\\right)$ hội tụ về giới hạn hữu hạn $L\\ge \\sqrt{3}$. (0,50 điểm)\nTa có:\n$v_{n+1}=\\frac{u_{n+1}-\\sqrt{3}}{u_{n+1}+\\sqrt{3}}=\\frac{\\frac{u_{n}^{2}-2\\sqrt{3}u_{n}+3}{2u_{n}}}{\\frac{u_{n}^{2}+2\\sqrt{3}u_{n}+3}{2u_{n}}}$\n$=\\left(\\frac{u_{n}-\\sqrt{3}}{u_{n}+\\sqrt{3}}\\right)^{2}=v_{n}^{2}.$\nSuy ra $v_{n}=v_{1}^{2^{n-1}}$ với $v_{1}=\\frac{3-\\sqrt{3}}{3+\\sqrt{3}}=2-\\sqrt{3}\\in \\left(0;1\\right)$. (0,50 điểm)\nTừ $v_{n}=\\frac{u_{n}-\\sqrt{3}}{u_{n}+\\sqrt{3}}$ rút ra $u_{n}=\\sqrt{3}\\cdot \\frac{1+v_{n}}{1-v_{n}}=\\sqrt{3}\\cdot \\frac{1+\\left(2-\\sqrt{3}\\right)^{2^{n-1}}}{1-\\left(2-\\sqrt{3}\\right)^{2^{n-1}}}$.\nVì $0<2-\\sqrt{3}<1$ nên $\\lim_{n\\to +\\infty}v_{n}=0$, suy ra $\\lim_{n\\to +\\infty}u_{n}=\\sqrt{3}$. (0,50 điểm)",
       "finalAnswer": "Vì $0<2-\\sqrt{3}<1$ nên $\\lim_{n\\to +\\infty}v_{n}=0$, suy ra $\\lim_{n\\to +\\infty}u_{n}=\\sqrt{3}$. (0,50 điểm)"
@@ -33,8 +33,8 @@
       "topic": "Hệ phương trình",
       "skill": "Phân tích nhân tử, đánh giá",
       "difficulty": "",
-      "points": 2.0,
-      "stem": "Giải hệ phương trình trên tập số thực:\n$x^{2}+y^{2}+\\frac{2xy}{x+y}=1$\n$\\sqrt{x+y}=x^{2}-y.$",
+      "points": 2,
+      "stem": "Giải hệ phương trình trên tập số thực:\n$$\\begin{cases} x^{2}+y^{2}+\\frac{2xy}{x+y}=1 \\\\ \\sqrt{x+y}=x^{2}-y \\end{cases}$$",
       "solution": "Điều kiện xác định: $x+y>0$.\nBiến đổi phương trình thứ nhất:\n$\\left(x+y\\right)^{2}-2xy+\\frac{2xy}{x+y}-1=0\\Leftrightarrow [\\left(x+y\\right)^{2}-1]-2xy\\left(\\frac{x+y-1}{x+y}\\right)=0$\n$\\Leftrightarrow \\left(x+y-1\\right)\\left(x+y+1-\\frac{2xy}{x+y}\\right)=0.$ (0,75 điểm)\nXét nhân tử thứ hai:\n$x+y+1-\\frac{2xy}{x+y}=\\frac{\\left(x+y\\right)^{2}-2xy+\\left(x+y\\right)}{x+y}=\\frac{x^{2}+y^{2}+\\left(x+y\\right)}{x+y}>0\\left(dox+y>0\\right).$\nSuy ra $x+y-1=0\\Leftrightarrow y=1-x$. (0,50 điểm)\nThay $x+y=1$ và $y=1-x$ vào phương trình thứ hai:\n$\\sqrt{1}=x^{2}-\\left(1-x\\right)\\Leftrightarrow x^{2}+x-2=0\\Leftrightarrow x=1hoặcx=-2.$ (0,50 điểm)\nVới $x=1\\Rightarrow y=0$; với $x=-2\\Rightarrow y=3$ (cả hai đều thỏa mãn $x+y=1>0$).\nVậy hệ có hai nghiệm $\\left(1;0\\right)$ và $\\left(-2;3\\right)$. (0,25 điểm)",
       "finalAnswer": "hệ có hai nghiệm $\\left(1;0\\right)$ và $\\left(-2;3\\right)$. (0,25 điểm)"
     },
@@ -43,7 +43,7 @@
       "topic": "Tọa độ",
       "skill": "Tam giác cân nội tiếp , diện tích",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ cân tại $A$ nội tiếp đường tròn $\\left(C\\right):\\left(x-2\\right)^{2}+\\left(y-1\\right)^{2}=50$. Biết đường thẳng $BC$ đi qua điểm $M\\left(0;-3\\right)$, diện tích tam giác $ABC$ bằng $64$ và đỉnh $A$ có hoành độ dương. Tìm tọa độ các đỉnh $A,B,C$.",
       "solution": "Đường tròn $\\left(C\\right)$ có tâm $I\\left(2;1\\right)$ và bán kính $R=\\sqrt{50}=5\\sqrt{2}$.\nGọi $H$ là trung điểm $BC$. Vì $\\triangle ABC$ cân tại $A$ nên đường thẳng $AH$ đi qua tâm $I$ và vuông góc với $BC$ tại $H$.\nĐặt $IH=d$ ($0\\le d<R$). Khi đó $HB=HC=\\sqrt{R^{2}-d^{2}}=\\sqrt{50-d^{2}}$ và $AH=R+d$ (hoặc $|R-d|$ nếu $H$ nằm cùng phía $A$ so với $I$, khi đó $AH<R$). (0,50 điểm)\nTheo giả thiết $S_{\\triangle ABC}=\\frac{1}{2}AH\\cdot BC=64\\Leftrightarrow \\left(5\\sqrt{2}\\pm d\\right)\\sqrt{50-d^{2}}=64$.\nĐặt $d=5\\sqrt{2}t$ ($t\\in [0;1)$): $50\\left(1\\pm t\\right)\\sqrt{1-t^{2}}=64\\Leftrightarrow \\left(1\\pm t\\right)\\sqrt{1-t^{2}}=\\frac{32}{25}$.\nThử nhận thấy nếu $AH=R+d$ ($+$): bình phương $\\left(1+t\\right)^{3}\\left(1-t\\right)=\\frac{1024}{625}$, tại $t=\\frac{3}{5}$: $\\left(\\frac{8}{5}\\right)^{3}\\cdot \\frac{2}{5}=\\frac{1024}{625}$ (thỏa mãn!).\n(Nếu xét dấu$-$ thì $\\left(1-t\\right)^{3}\\left(1+t\\right)<1<\\frac{1024}{625}$ nên vô nghiệm.)}\nHàm $f\\left(t\\right)=\\left(1+t\\right)^{3}\\left(1-t\\right)$ có $f'\\left(t\\right)=2\\left(1+t\\right)^{2}\\left(1-2t\\right)$ đạt cực đại tại $t=\\frac{1}{2}$ với $f\\left(\\frac{1}{2}\\right)=\\frac{27}{16}$; vì $t=\\frac{3}{5}>\\frac{1}{2}$ là nghiệm duy nhất trên $[\\frac{1}{2};1)$ và trên $[0;\\frac{1}{2}]$ có $f\\left(t\\right)\\ge f\\left(0\\right)=1$ - kiểm tra $f\\left(\\frac{1}{5}\\right)=\\frac{1728}{625}>\\frac{1024}{625}$, nên trên $[0;\\frac{1}{2}]$ có $f\\left(t\\right)\\ge 1$? Tại $t=0$: $f\\left(0\\right)=1<\\frac{1024}{625}$! Hãy chú ý có thể có nghiệm thứ 2 trên $\\left(0;\\frac{1}{2}\\right)$!\n(Kiểm tra bằng cách viết lại:$\\left(1+t\\right)^{3}\\left(1-t\\right)=\\frac{1024}{625}$ với $t=\\frac{d}{5\\sqrt{2}}$.)} (0,50 điểm)\nVới $t=\\frac{3}{5}\\Rightarrow d=IH=3\\sqrt{2}$ (khoảng cách từ $I\\left(2;1\\right)$ đến $BC$ là $3\\sqrt{2}$).\nĐường thẳng $BC$ đi qua $M\\left(0;-3\\right)$ nên có dạng $ax+b\\left(y+3\\right)=0$ ($a^{2}+b^{2}>0$).\nTa có $d\\left(I,BC\\right)=\\frac{|2a+4b|}{\\sqrt{a^{2}+b^{2}}}=3\\sqrt{2}\\Leftrightarrow \\left(2a+4b\\right)^{2}=18\\left(a^{2}+b^{2}\\right)\\Leftrightarrow 7a^{2}-8ab+b^{2}=0\\Leftrightarrow a=b$ hoặc $7a=b$. (0,50 điểm)\n• Với $a=b$: $BC:x+y+3=0$. Giao của $BC$ và $\\left(C\\right)$ cho $B\\left(-5;2\\right)$, $C\\left(3;-6\\right)$. Đường thẳng $IA$ vuông $BC$ qua $I\\left(2;1\\right)$ là $x-y-1=0$, cắt $\\left(C\\right)$ tại $A\\left(7;6\\right)$ ($x_{A}>0$, thỏa mãn).\n• Với $b=7a$: $BC:x+7y+21=0$. Đường thẳng $IA$ đi qua $I\\left(2;1\\right)$ và vuông góc $BC$ là $7x-y-13=0$, cắt $\\left(C\\right)$ tại $A\\left(3;8\\right)$ (nhận vì $x_{A}>0$) hoặc $A\\left(1;-6\\right)$ (nhận vì $x_{A}>0$, nhưng khi đó $H$ nằm cùng phía $A$ nên $AH=R-d<R$, diện tích nhỏ hơn $64$ - loại). Giao của $BC$ và $\\left(C\\right)$ cho $B\\left(-\\frac{21}{5};-\\frac{12}{5}\\right)$ và $C\\left(7;-4\\right)$ (hoặc hoán đổi vai trò $B,C$). (0,50 điểm)",
       "finalAnswer": "• Với $b=7a$: $BC:x+7y+21=0$. Đường thẳng $IA$ đi qua $I\\left(2;1\\right)$ và vuông góc $BC$ là $7x-y-13=0$, cắt $\\left(C\\right)$ tại $A\\left(3;8\\right)$ (nhận vì $x_{A}>0$) hoặc $A\\left(1;-6\\right)$ (nhận vì $x_{A}>0$, nhưng khi đó $H$ nằm cùng phía $A$ nên $AH=R-d<R$, diện tích nhỏ hơn $64$ - loại). Giao của $BC$ và $\\left(C\\right)$ cho $B\\left(-\\frac{21}{5};-\\frac{12}{5}\\right)$ và $C\\left(7;-4\\right)$ (hoặc hoán đổi vai trò $B,C$). (0,50 điểm)"
@@ -53,7 +53,7 @@
       "topic": "Vectơ (Lớp 10)",
       "skill": "Biểu diễn vectơ, tích vô hướng vuông góc",
       "difficulty": "",
-      "points": 1.0,
+      "points": 1,
       "stem": "Cho tam giác $ABC$ có $AB=2$, $AC=3$ và $\\widehat{BAC}=60^\\circ$. Gọi $N$ là trung điểm của cạnh $AC$, lấy điểm $M$ trên đoạn thẳng $BC$ sao cho $BM=k\\cdot BC$ ($0<k<1$). Tìm giá trị của $k$ để $AM\\perp BN$.",
       "solution": "Ta có $\\overrightarrow{AB}\\cdot \\overrightarrow{AC}=AB\\cdot AC\\cdot \\cos 60^\\circ=2\\cdot 3\\cdot \\frac{1}{2}=3$. (0,25 điểm)\nBiểu diễn $\\overrightarrow{AM}$ và $\\overrightarrow{BN}$ theo $\\overrightarrow{AB},\\overrightarrow{AC}$:\n$\\overrightarrow{AM}=\\overrightarrow{AB}+k\\overrightarrow{BC}=\\left(1-k\\right)\\overrightarrow{AB}+k\\overrightarrow{AC},\\overrightarrow{BN}=\\frac{1}{2}\\overrightarrow{AC}-\\overrightarrow{AB}.$ (0,25 điểm)\nĐiều kiện $AM\\perp BN\\Leftrightarrow \\overrightarrow{AM}\\cdot \\overrightarrow{BN}=0$:\n$[\\left(1-k\\right)\\overrightarrow{AB}+k\\overrightarrow{AC}]\\cdot \\left(\\frac{1}{2}\\overrightarrow{AC}-\\overrightarrow{AB}\\right)=0$\n$\\Leftrightarrow \\frac{1-k}{2}\\overrightarrow{AB}\\cdot \\overrightarrow{AC}-\\left(1-k\\right)AB^{2}+\\frac{k}{2}AC^{2}-k\\overrightarrow{AB}\\cdot \\overrightarrow{AC}=0.$ (0,25 điểm)\nThay số $AB^{2}=4$, $AC^{2}=9$, $\\overrightarrow{AB}\\cdot \\overrightarrow{AC}=3$:\n$\\frac{3\\left(1-k\\right)}{2}-4\\left(1-k\\right)+\\frac{9k}{2}-3k=0\\Leftrightarrow -\\frac{5}{2}\\left(1-k\\right)+\\frac{3}{2}k=0\\Leftrightarrow 4k=\\frac{5}{2}\\Leftrightarrow k=\\frac{5}{8}.$\nGiá trị $k=\\frac{5}{8}\\in \\left(0;1\\right)$ thỏa mãn yêu cầu bài toán. (0,25 điểm)",
       "finalAnswer": "Giá trị $k=\\frac{5}{8}\\in \\left(0;1\\right)$ thỏa mãn yêu cầu bài toán. (0,25 điểm)"
@@ -63,7 +63,7 @@
       "topic": "Lượng giác thực tế",
       "skill": "Đo chiều cao cột ăng-ten trên nóc tòa nhà",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Để đo chiều cao của một cột ăng-ten $AB$ dựng trên nóc một tòa nhà $OB$ tại thành phố Long Xuyên (tỉnh An Giang), một nhóm học sinh chọn điểm $C$ trên mặt đất bằng phẳng (thẳng hàng với chân tòa nhà $O$). Từ $C$, dùng giác kế (bỏ qua chiều cao giác kế) đo được góc nâng lên chân cột $B$ là $45^\\circ$ và góc nâng lên đỉnh cột $A$ là $60^\\circ$. Tiếp tục đi lùi ra xa dọc theo đường thẳng $OC$ đến vị trí $D$ sao cho $CD=30m$ ($C$ nằm giữa $O$ và $D$), nhóm học sinh đo được góc nâng từ $D$ lên đỉnh cột $A$ là $30^\\circ$ (như hình vẽ). Không sử dụng máy tính cầm tay, hãy tính chính xác chiều cao $OB$ của tòa nhà và chiều cao $AB$ của cột ăng-ten.",
       "solution": "Đặt chiều cao tòa nhà $OB=h_{1}( m )$ và chiều cao từ mặt đất đến đỉnh ăng-ten là $OA=h_{2}( m )$ ($h_{2}>h_{1}>0$). (0,25 điểm)\nXét $\\triangle BOC$ vuông tại $O$ có $\\widehat{BCO}=45^\\circ\\Rightarrow OC=OB\\cot 45^\\circ=h_{1}$.\nXét $\\triangle AOC$ vuông tại $O$ có $\\widehat{ACO}=60^\\circ\\Rightarrow OA=OC\\tan 60^\\circ=h_{1}\\sqrt{3}\\Rightarrow h_{2}=h_{1}\\sqrt{3}$. (0,75 điểm)\nXét $\\triangle AOD$ vuông tại $O$ có $\\widehat{ADO}=30^\\circ$:\n$OD=OA\\cot 30^\\circ=h_{2}\\sqrt{3}=\\left(h_{1}\\sqrt{3}\\right)\\sqrt{3}=3h_{1}.$ (0,50 điểm)\nVì $C$ nằm giữa $O$ và $D$ nên $CD=OD-OC=3h_{1}-h_{1}=2h_{1}$.\nTheo giả thiết $CD=30m\\Rightarrow 2h_{1}=30\\Leftrightarrow h_{1}=15( m )$.\nSuy ra chiều cao tòa nhà $OB=15m$ và chiều cao cột ăng-ten $AB=h_{2}-h_{1}=15\\left(\\sqrt{3}-1\\right)m$. (0,50 điểm)",
       "finalAnswer": "Suy ra chiều cao tòa nhà $OB=15m$ và chiều cao cột ăng-ten $AB=h_{2}-h_{1}=15\\left(\\sqrt{3}-1\\right)m$. (0,50 điểm)",
@@ -76,7 +76,7 @@
       "topic": "Hình học phẳng",
       "skill": "Trực tâm, đường kính ,  thẳng hàng",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$, có ba đường cao $AD,BE,CF$ cắt nhau tại trực tâm $H$. Gọi $M$ là trung điểm của cạnh $BC$. Đường tròn đường kính $AH$ cắt đường tròn $\\left(O\\right)$ tại điểm thứ hai $K$ ($K\\ne A$). Chứng minh rằng ba điểm $K,H,M$ thẳng hàng.",
       "solution": "Kẻ đường kính $AQ$ của đường tròn $\\left(O\\right)$.\nVì $AQ$ là đường kính của $\\left(O\\right)$ nên $\\widehat{ABQ}=\\widehat{ACQ}=90^\\circ\\Rightarrow BQ\\perp AB$ và $CQ\\perp AC$. (0,50 điểm)\nMặt khác $H$ là trực tâm $\\triangle ABC$ nên $CH\\perp AB$ và $BH\\perp AC$.\nSuy ra $BQ\\parallel CH$ và $CQ\\parallel BH$, nên tứ giác $BHCQ$ là hình bình hành.\nVì $M$ là trung điểm đường chéo $BC$ nên $M$ cũng là trung điểm đường chéo $HQ$, tức ba điểm $H,M,Q$ thẳng hàng. (0,75 điểm)\nVì $K$ thuộc đường tròn đường kính $AH$ nên $\\widehat{AKH}=90^\\circ\\Rightarrow KH\\perp AK$.\nVì $K$ thuộc đường tròn $\\left(O\\right)$ đường kính $AQ$ nên $\\widehat{AKQ}=90^\\circ\\Rightarrow KQ\\perp AK$.\nTừ $KH\\perp AK$ và $KQ\\perp AK$ suy ra ba điểm $K,H,Q$ thẳng hàng.\nKết hợp với $H,M,Q$ thẳng hàng, suy ra $K,H,M$ thẳng hàng (điều phải chứng minh). (0,75 điểm)",
       "finalAnswer": "Kết hợp với $H,M,Q$ thẳng hàng, suy ra $K,H,M$ thẳng hàng (điều phải chứng minh). (0,75 điểm)",
@@ -89,7 +89,7 @@
       "topic": "Bất đẳng thức",
       "skill": "Đổi biến , Engel + AM-GM",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho $a,b,c$ là các số thực dương thỏa mãn $abc=1$. Chứng minh rằng:\n$$\\frac{1}{a^{3}\\left(b+c\\right)}+\\frac{1}{b^{3}\\left(c+a\\right)}+\\frac{1}{c^{3}\\left(a+b\\right)}\\ge \\frac{3}{2}.$$",
       "solution": "Đặt $x=\\frac{1}{a},y=\\frac{1}{b},z=\\frac{1}{c}$ ($x,y,z>0$). Từ giả thiết $abc=1$ suy ra $xyz=1$.\nBiến đổi vế trái theo $x,y,z$:\n$\\frac{1}{a^{3}\\left(b+c\\right)}=\\frac{x^{3}}{\\frac{1}{y}+\\frac{1}{z}}=\\frac{x^{3}yz}{y+z}=\\frac{x^{2}\\left(xyz\\right)}{y+z}=\\frac{x^{2}}{y+z}.$ (0,75 điểm)\nBất đẳng thức cần chứng minh trở thành:\n$\\frac{x^{2}}{y+z}+\\frac{y^{2}}{z+x}+\\frac{z^{2}}{x+y}\\ge \\frac{3}{2}.$\nÁp dụng bất đẳng thức Cauchy-Schwarz dạng Engel:\n$\\frac{x^{2}}{y+z}+\\frac{y^{2}}{z+x}+\\frac{z^{2}}{x+y}\\ge \\frac{\\left(x+y+z\\right)^{2}}{2\\left(x+y+z\\right)}=\\frac{x+y+z}{2}.$ (0,75 điểm)\nÁp dụng bất đẳng thức AM-GM cho $3$ số dương $x,y,z$:\n$x+y+z\\ge 3\\sqrt[3]{xyz}=3\\Rightarrow \\frac{x+y+z}{2}\\ge \\frac{3}{2}.$\nDấu \"$=$\" xảy ra khi và chỉ khi $x=y=z=1\\Leftrightarrow a=b=c=1$. (0,50 điểm)",
       "finalAnswer": "Dấu \"$=$\" xảy ra khi và chỉ khi $x=y=z=1\\Leftrightarrow a=b=c=1$. (0,50 điểm)"
@@ -99,7 +99,7 @@
       "topic": "Tổ hợp - Xác suất",
       "skill": "Đếm tam giác đa giác (a) & Công thức Bayes (b)",
       "difficulty": "",
-      "points": 3.0,
+      "points": 3,
       "stem": "1) [a)] (1,5 điểm) Cho đa giác lồi có $20$ đỉnh. Có bao nhiêu tam giác có ba đỉnh là ba đỉnh của đa giác đã cho sao cho không có cạnh nào của tam giác là cạnh của đa giác?\n2) [b)] (1,5 điểm) Có hai hộp bi: hộp I chứa $4$ bi đỏ và $6$ bi trắng; hộp II chứa $5$ bi đỏ và $3$ bi trắng (các viên bi có cùng kích thước và khối lượng). Lấy ngẫu nhiên $1$ viên bi từ hộp I bỏ sang hộp II, sau đó lấy ngẫu nhiên $1$ viên bi từ hộp II. Tính xác suất để viên bi lấy ra ở lần thứ hai là bi đỏ; biết viên bi lấy ra lần thứ hai là bi đỏ, tính xác suất để viên bi chuyển từ hộp I sang cũng là bi đỏ.",
       "solution": "a) (1,5 điểm)\nTổng số tam giác tạo từ $20$ đỉnh của đa giác là $C_{20}^{3}=1140$.\nChia các tam giác không thỏa mãn yêu cầu thành $2$ loại rời nhau:\n• Loại 1: Tam giác có đúng $2$ cạnh là cạnh của đa giác (tạo từ $3$ đỉnh liên tiếp của đa giác). Có đúng $20$ tam giác loại này.\n• Loại 2: Tam giác có đúng $1$ cạnh là cạnh của đa giác. Chọn $1$ cạnh của đa giác có $20$ cách; đỉnh thứ $3$ không được là $2$ đầu mút của cạnh đó và cũng không được kề với $2$ đầu mút ấy (tránh tạo thành Loại 1), nên có $20-4=16$ cách chọn đỉnh thứ $3$. Có $20\\cdot 16=320$ tam giác loại này. (1,00 điểm)\nSố tam giác thỏa mãn yêu cầu là $1140-20-320=800$ tam giác. (0,50 điểm)\nb) (1,5 điểm)\nGọi $A_{1}$ là biến cố \"bi chuyển từ hộp I sang hộp II là bi đỏ\", $A_{2}$ là biến cố \"bi chuyển sang là bi trắng\", và $B$ là biến cố \"bi lấy ra lần thứ hai từ hộp II là bi đỏ\".\nTa có $P\\left(A_{1}\\right)=\\frac{4}{10}=\\frac{2}{5}$ và $P\\left(A_{2}\\right)=\\frac{6}{10}=\\frac{3}{5}$. (0,25 điểm)\nKhi hộp II nhận thêm $1$ bi từ hộp I thì hộp II có $9$ bi:\n$P\\left(B|A_{1}\\right)=\\frac{6}{9}=\\frac{2}{3}$ và $P\\left(B|A_{2}\\right)=\\frac{5}{9}$.\nÁp dụng công thức xác suất toàn phần:\n$P\\left(B\\right)=P\\left(A_{1}\\right)P\\left(B|A_{1}\\right)+P\\left(A_{2}\\right)P\\left(B|A_{2}\\right)$\n$=\\frac{2}{5}\\cdot \\frac{2}{3}+\\frac{3}{5}\\cdot \\frac{5}{9}=\\frac{4}{15}+\\frac{1}{3}=\\frac{3}{5}.$ (0,75 điểm)\nÁp dụng công thức Bayes để tính xác suất cần tìm:\n$P\\left(A_{1}|B\\right)=\\frac{P\\left(A_{1}\\right)P\\left(B|A_{1}\\right)}{P\\left(B\\right)}=\\frac{\\frac{4}{15}}{\\frac{3}{5}}=\\frac{4}{9}.$ (0,50 điểm)",
       "finalAnswer": "$P\\left(A_{1}|B\\right)=\\frac{P\\left(A_{1}\\right)P\\left(B|A_{1}\\right)}{P\\left(B\\right)}=\\frac{\\frac{4}{15}}{\\frac{3}{5}}=\\frac{4}{9}.$ (0,50 điểm)"
@@ -109,7 +109,7 @@
       "topic": "Số học",
       "skill": "Phương trình ước số",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các số nguyên dương $n$ sao cho $n^{2}+3n+19$ là một số chính phương.\n------- HẾT -------\nGhi chú:\n• *Thí sinh KHÔNG được sử dụng tài liệu và máy tính cầm tay.*\n• *Giám thị KHÔNG giải thích gì thêm.*\n----- HẾT -----",
       "solution": "Giả sử $n^{2}+3n+19=k^{2}$ với $k\\in \\mathbb{N}*$.\nNhân hai vế với $4$:\n$4n^{2}+12n+76=4k^{2}\\Leftrightarrow \\left(2n+3\\right)^{2}+67=\\left(2k\\right)^{2}\\Leftrightarrow \\left(2k-2n-3\\right)\\left(2k+2n+3\\right)=67.$ (0,75 điểm)\nVì $n\\ge 1$ và $k\\ge 1$ nên $2k+2n+3>0$ và $2k+2n+3>2k-2n-3$, suy ra $2k-2n-3>0$.\nMặt khác $67$ là số nguyên tố nên chỉ có một phân tích duy nhất:\n$2k-2n-3=1$\n$2k+2n+3=67.$ (0,75 điểm)\nTrừ hai phương trình vế theo vế: $4n+6=66\\Leftrightarrow 4n=60\\Leftrightarrow n=15$.\nThử lại: $15^{2}+3\\cdot 15+19=225+45+19=289=17^{2}$ (thỏa mãn).\nVậy số nguyên dương duy nhất cần tìm là $n=15$. (0,50 điểm)",
       "finalAnswer": "số nguyên dương duy nhất cần tìm là $n=15$. (0,50 điểm)"

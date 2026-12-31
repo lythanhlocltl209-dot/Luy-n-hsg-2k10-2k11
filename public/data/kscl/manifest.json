@@ -1,0 +1,12 @@
+[
+  {
+    "id": "kscl-01",
+    "examNumber": 1,
+    "title": "Đề khảo sát chất lượng HSG Toán lần 1 – THPT Nguyễn Trung Trực 1",
+    "subtitle": "Kỳ thi khảo sát đội tuyển HSG THPT · Môn Toán · 8 câu tự luận · 180 phút",
+    "questionCount": 8,
+    "totalPoints": 20.0,
+    "durationMinutes": 180,
+    "file": "data/kscl/kscl-01.json"
+  }
+]

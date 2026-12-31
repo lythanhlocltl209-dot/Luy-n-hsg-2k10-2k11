@@ -25,7 +25,7 @@
       "difficulty": "Vận dụng",
       "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$9^{x}-2\\left(x+1\\right)3^{x}+6x-3=0.$$",
-      "solution": "Đặt $t=3^{x}>0$, phương trình thành $t^{2}-2\\left(x+1\\right)t+6x-3=0$, có $\\Delta '=\\left(x-2\\right)^{2}$, phân tích thành $\\left(t-3\\right)\\left(t-2x+1\\right)=0$. (1,00 điểm)\n$3^{x}=3\\Leftrightarrow x=1$. (0,25 điểm)\nXét $g\\left(x\\right)=3^{x}-2x+1$ có $g'\\left(x\\right)=3^{x}\\ln 3-2=0\\Leftrightarrow x_{0}=\\log_{3}\\left(\\frac{2}{\\ln 3}\\right)\\in \\left(0;1\\right)$, nên $\\ming=g\\left(x_{0}\\right)>0$, suy ra $3^{x}=2x-1$ vô nghiệm. Kết luận $S={1}$. (0,75 điểm)",
+      "solution": "Đặt $t=3^{x}>0$, phương trình thành $t^{2}-2\\left(x+1\\right)t+6x-3=0$, có $\\Delta '=\\left(x-2\\right)^{2}$, phân tích thành $\\left(t-3\\right)\\left(t-2x+1\\right)=0$. (1,00 điểm)\n$3^{x}=3\\Leftrightarrow x=1$. (0,25 điểm)\nXét $g\\left(x\\right)=3^{x}-2x+1$ có $g'\\left(x\\right)=3^{x}\\ln 3-2=0\\Leftrightarrow x_{0}=\\log_{3}\\left(\\frac{2}{\\ln 3}\\right)\\in \\left(0;1\\right)$, nên $\\min g=g\\left(x_{0}\\right)>0$, suy ra $3^{x}=2x-1$ vô nghiệm. Kết luận $S={1}$. (0,75 điểm)",
       "finalAnswer": "$S={1}$. (0,75 điểm)"
     },
     {
@@ -55,8 +55,8 @@
       "difficulty": "Vận dụng",
       "points": 2,
       "stem": "Một hành lang chữ $L$ có hai nhánh vuông góc nhau với bề rộng lần lượt là $8m$ và $1m$. Người ta cần di chuyển một thanh thép thẳng có độ dài $L$ (coi bề dày thanh không đáng kể, luôn nằm ngang sát mặt sàn) qua góc cua của hành lang đó. Xét một đoạn thẳng đi qua góc trong và tựa lên hai bức tường ngoài, hợp với bức tường ngoài của nhánh rộng $8m$ một góc $\\alpha \\in \\left(0;\\frac{\\pi}{2}\\right)$.\na) (1,0 điểm) Biểu diễn độ dài $l\\left(\\alpha\\right)$ của đoạn thẳng nói trên theo $\\alpha$.\nb) (1,0 điểm) Tìm độ dài lớn nhất $L_{\\max}$ của thanh thép có thể di chuyển qua góc cua của hành lang đó.",
-      "solution": "a) (1,00 điểm): $l\\left(\\alpha\\right)=\\frac{8}{\\sin\\alpha}+\\frac{1}{\\cos\\alpha}$ với $\\alpha \\in \\left(0;\\frac{\\pi}{2}\\right)$.\nb) (1,00 điểm): $l'\\left(\\alpha\\right)=\\frac{\\sin^{3}\\alpha -8\\cos^{3}\\alpha}{\\sin^{2}\\alpha \\cos^{2}\\alpha}=0\\Leftrightarrow \\tan\\alpha =2$. Khi đó $L_{\\max}=\\minl\\left(\\alpha\\right)=5\\sqrt{5}m$.",
-      "finalAnswer": "b) (1,00 điểm): $l'\\left(\\alpha\\right)=\\frac{\\sin^{3}\\alpha -8\\cos^{3}\\alpha}{\\sin^{2}\\alpha \\cos^{2}\\alpha}=0\\Leftrightarrow \\tan\\alpha =2$. Khi đó $L_{\\max}=\\minl\\left(\\alpha\\right)=5\\sqrt{5}m$"
+      "solution": "a) (1,00 điểm): $l\\left(\\alpha\\right)=\\frac{8}{\\sin\\alpha}+\\frac{1}{\\cos\\alpha}$ với $\\alpha \\in \\left(0;\\frac{\\pi}{2}\\right)$.\nb) (1,00 điểm): $l'\\left(\\alpha\\right)=\\frac{\\sin^{3}\\alpha -8\\cos^{3}\\alpha}{\\sin^{2}\\alpha \\cos^{2}\\alpha}=0\\Leftrightarrow \\tan\\alpha =2$. Khi đó $L_{\\max}=\\min l\\left(\\alpha\\right)=5\\sqrt{5}m$.",
+      "finalAnswer": "b) (1,00 điểm): $l'\\left(\\alpha\\right)=\\frac{\\sin^{3}\\alpha -8\\cos^{3}\\alpha}{\\sin^{2}\\alpha \\cos^{2}\\alpha}=0\\Leftrightarrow \\tan\\alpha =2$. Khi đó $L_{\\max}=\\min l\\left(\\alpha\\right)=5\\sqrt{5}m$"
     },
     {
       "number": 6,
@@ -75,8 +75,8 @@
       "difficulty": "Vận dụng cao",
       "points": 2,
       "stem": "Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$, các đường cao $AD,BE,CF$ cắt nhau tại trực tâm $H$. Gọi $M$ là trung điểm của cạnh $BC$. Đường thẳng qua $H$ và vuông góc với $HM$ cắt các đường thẳng $AB,AC$ lần lượt tại $P$ và $Q$. Chứng minh rằng $HP=HQ$.",
-      "solution": "Ta có $HE=AH\\cosC$, $HF=AH\\cosB$ và $ME=MF=\\frac{BC}{2}$, $\\sin\\widehat{HEM}=\\cosC$, $\\sin\\widehat{HFM}=\\cosB$. (1,00 điểm) Theo định lý Sin trong $\\triangle HME,\\triangle HMF$ suy ra $\\frac{\\sin\\widehat{EHM}}{\\sin\\widehat{FHM}}=\\frac{HE}{HF}$. Vì $PQ\\perp HM$, $\\cos\\widehat{FHP}=\\sin\\widehat{FHM}$ và $\\cos\\widehat{EHQ}=\\sin\\widehat{EHM}$, nên $HP=\\frac{HF}{\\sin\\widehat{FHM}}=\\frac{HE}{\\sin\\widehat{EHM}}=HQ$. (1,00 điểm)",
-      "finalAnswer": "Ta có $HE=AH\\cosC$, $HF=AH\\cosB$ và $ME=MF=\\frac{BC}{2}$, $\\sin\\widehat{HEM}=\\cosC$, $\\sin\\widehat{HFM}=\\cosB$. (1,00 điểm) Theo định lý Sin trong $\\triangle HME,\\triangle HMF$ suy ra $\\frac{\\sin\\widehat{EHM}}{\\sin\\widehat{FHM}}=\\frac{HE}{HF}$. Vì $PQ\\perp HM$, $\\cos\\widehat{FHP}=\\sin\\widehat{FHM}$ và $\\cos\\widehat{EHQ}=\\sin\\widehat{EHM}$, nên $HP=\\frac{HF}{\\sin\\widehat{FHM}}=\\frac{HE}{\\sin\\widehat{EHM}}=HQ$. (1,00 điểm)"
+      "solution": "Ta có $HE=AH\\cos C$, $HF=AH\\cos B$ và $ME=MF=\\frac{BC}{2}$, $\\sin\\widehat{HEM}=\\cos C$, $\\sin\\widehat{HFM}=\\cos B$. (1,00 điểm) Theo định lý Sin trong $\\triangle HME,\\triangle HMF$ suy ra $\\frac{\\sin\\widehat{EHM}}{\\sin\\widehat{FHM}}=\\frac{HE}{HF}$. Vì $PQ\\perp HM$, $\\cos\\widehat{FHP}=\\sin\\widehat{FHM}$ và $\\cos\\widehat{EHQ}=\\sin\\widehat{EHM}$, nên $HP=\\frac{HF}{\\sin\\widehat{FHM}}=\\frac{HE}{\\sin\\widehat{EHM}}=HQ$. (1,00 điểm)",
+      "finalAnswer": "Ta có $HE=AH\\cos C$, $HF=AH\\cos B$ và $ME=MF=\\frac{BC}{2}$, $\\sin\\widehat{HEM}=\\cos C$, $\\sin\\widehat{HFM}=\\cos B$. (1,00 điểm) Theo định lý Sin trong $\\triangle HME,\\triangle HMF$ suy ra $\\frac{\\sin\\widehat{EHM}}{\\sin\\widehat{FHM}}=\\frac{HE}{HF}$. Vì $PQ\\perp HM$, $\\cos\\widehat{FHP}=\\sin\\widehat{FHM}$ và $\\cos\\widehat{EHQ}=\\sin\\widehat{EHM}$, nên $HP=\\frac{HF}{\\sin\\widehat{FHM}}=\\frac{HE}{\\sin\\widehat{EHM}}=HQ$. (1,00 điểm)"
     },
     {
       "number": 8,

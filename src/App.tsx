@@ -40,9 +40,11 @@ import {
 } from './services/dataCatalog';
 import {
   deleteKsclExamCloud,
+  fetchStaticKsclExams,
   loadAllKsclProgressLocal,
   loadAllKsclSubmissionsLocal,
   loadKsclExamsLocal,
+  mergeKsclExams,
   saveKsclExamCloud,
   saveKsclProgressLocal,
   saveKsclSubmissionCloud,
@@ -197,8 +199,13 @@ export default function App() {
     []
   );
   // Independent Room 3: Khảo sát chất lượng (KSCL) state
-  const [ksclExams, setKsclExams] = useState<KsclExam[]>(() =>
+  const [staticKsclExams, setStaticKsclExams] = useState<KsclExam[]>([]);
+  const [customKsclExams, setCustomKsclExams] = useState<KsclExam[]>(() =>
     isFirebaseConfigured ? [] : loadKsclExamsLocal()
+  );
+  const ksclExams = useMemo(
+    () => mergeKsclExams(staticKsclExams, customKsclExams),
+    [staticKsclExams, customKsclExams]
   );
   const [ksclProgressMap, setKsclProgressMap] = useState<
     Record<string, StudentExamProgress>
@@ -284,6 +291,21 @@ export default function App() {
         setCatalogLoaded(true);
       });
 
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  // Auto-load bundled KSCL exams from public/data/kscl/manifest.json (isolated from Kho đề & Kho luyện tập)
+  useEffect(() => {
+    let cancelled = false;
+    fetchStaticKsclExams()
+      .then((items) => {
+        if (!cancelled) setStaticKsclExams(items);
+      })
+      .catch(() => {
+        if (!cancelled) setStaticKsclExams([]);
+      });
     return () => {
       cancelled = true;
     };
@@ -421,7 +443,7 @@ export default function App() {
     }
 
     unsubs.push(
-      subscribeKsclExamsCloud(currentUser.role === 'admin', setKsclExams)
+      subscribeKsclExamsCloud(currentUser.role === 'admin', setCustomKsclExams)
     );
 
     return () => {
@@ -1009,14 +1031,15 @@ export default function App() {
 
   const handleSaveKsclExam = async (exam: KsclExam): Promise<void> => {
     await saveKsclExamCloud(exam);
-    setKsclExams((prev) =>
+    setCustomKsclExams((prev) =>
       sortKsclExams([exam, ...prev.filter((e) => e.id !== exam.id)])
     );
   };
 
   const handleDeleteKsclExam = async (id: string): Promise<void> => {
     await deleteKsclExamCloud(id);
-    setKsclExams((prev) => prev.filter((e) => e.id !== id));
+    setCustomKsclExams((prev) => prev.filter((e) => e.id !== id));
+    setStaticKsclExams((prev) => prev.filter((e) => e.id !== id));
   };
 
   const handleUpdateKsclProgress = useCallback(

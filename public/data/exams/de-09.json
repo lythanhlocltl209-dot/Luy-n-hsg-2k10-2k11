@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,9 +13,9 @@
       "topic": "Lượng giác (Lớp 11)",
       "skill": ", đưa về",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$\\tan x+\\tan\\left(x+\\frac{\\pi}{4}\\right)=2.$$",
-      "solution": "Điều kiện xác định: $\\cos x\\ne 0$ và $\\cos\\left(x+\\frac{\\pi}{4}\\right)\\ne 0$, tức $x\\ne \\frac{\\pi}{2}+k\\pi$ và $x\\ne \\frac{\\pi}{4}+k\\pi$ ($k\\in \\mathbb{Z}$). (0,25 điểm)\nBiến đổi phương trình về $\\sin,\\cos$:\n$\\frac{\\sin x}{\\cos x}+\\frac{\\sin\\left(x+\\frac{\\pi}{4}\\right)}{\\cos\\left(x+\\frac{\\pi}{4}\\right)}=2\\Leftrightarrow \\frac{\\sin\\left(2x+\\frac{\\pi}{4}\\right)}{\\cos x\\cos\\left(x+\\frac{\\pi}{4}\\right)}=2.$ (0,50 điểm)\nÁp dụng công thức biến đổi tích thành tổng $2\\cos x\\cos\\left(x+\\frac{\\pi}{4}\\right)=\\cos\\left(2x+\\frac{\\pi}{4}\\right)+\\cos\\frac{\\pi}{4}$:\n$\\sin\\left(2x+\\frac{\\pi}{4}\\right)=\\cos\\left(2x+\\frac{\\pi}{4}\\right)+\\frac{\\sqrt{2}}{2}\\Leftrightarrow \\sin\\left(2x+\\frac{\\pi}{4}\\right)-\\cos\\left(2x+\\frac{\\pi}{4}\\right)=\\frac{\\sqrt{2}}{2}.$ (0,50 điểm)\nDùng công thức $\\sinu-\\cosu=\\sqrt{2}\\sin\\left(u-\\frac{\\pi}{4}\\right)$:\n$x=\\frac{\\pi}{12}+k\\pi$\n$x=\\frac{5\\pi}{12}+k\\pi$\nCả hai họ nghiệm đều thỏa mãn điều kiện xác định.\nVậy $S={\\frac{\\pi}{12}+k\\pi;\\frac{5\\pi}{12}+k\\pi |k\\in \\mathbb{Z}}$. (0,75 điểm)",
+      "solution": "Điều kiện xác định: $\\cos x\\ne 0$ và $\\cos\\left(x+\\frac{\\pi}{4}\\right)\\ne 0$, tức $x\\ne \\frac{\\pi}{2}+k\\pi$ và $x\\ne \\frac{\\pi}{4}+k\\pi$ ($k\\in \\mathbb{Z}$). (0,25 điểm)\nBiến đổi phương trình về $\\sin,\\cos$:\n$\\frac{\\sin x}{\\cos x}+\\frac{\\sin\\left(x+\\frac{\\pi}{4}\\right)}{\\cos\\left(x+\\frac{\\pi}{4}\\right)}=2\\Leftrightarrow \\frac{\\sin\\left(2x+\\frac{\\pi}{4}\\right)}{\\cos x\\cos\\left(x+\\frac{\\pi}{4}\\right)}=2.$ (0,50 điểm)\nÁp dụng công thức biến đổi tích thành tổng $2\\cos x\\cos\\left(x+\\frac{\\pi}{4}\\right)=\\cos\\left(2x+\\frac{\\pi}{4}\\right)+\\cos\\frac{\\pi}{4}$:\n$\\sin\\left(2x+\\frac{\\pi}{4}\\right)=\\cos\\left(2x+\\frac{\\pi}{4}\\right)+\\frac{\\sqrt{2}}{2}\\Leftrightarrow \\sin\\left(2x+\\frac{\\pi}{4}\\right)-\\cos\\left(2x+\\frac{\\pi}{4}\\right)=\\frac{\\sqrt{2}}{2}.$ (0,50 điểm)\nDùng công thức $\\sin u-\\cos u=\\sqrt{2}\\sin\\left(u-\\frac{\\pi}{4}\\right)$:\n$x=\\frac{\\pi}{12}+k\\pi$\n$x=\\frac{5\\pi}{12}+k\\pi$\nCả hai họ nghiệm đều thỏa mãn điều kiện xác định.\nVậy $S={\\frac{\\pi}{12}+k\\pi;\\frac{5\\pi}{12}+k\\pi |k\\in \\mathbb{Z}}$. (0,75 điểm)",
       "finalAnswer": "$S={\\frac{\\pi}{12}+k\\pi;\\frac{5\\pi}{12}+k\\pi |k\\in \\mathbb{Z}}$. (0,75 điểm)"
     },
     {
@@ -23,7 +23,7 @@
       "topic": "Dãy số - Giới hạn",
       "skill": "Dãy bậc  phân thức, tìm SHTQ & giới hạn",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi:\n$u_{1}=2$\n$u_{n+1}=\\frac{u_{n}^{3}+3u_{n}}{3u_{n}^{2}+1},\\forall n\\in \\mathbb{N}*.$\nĐặt $v_{n}=\\frac{u_{n}-1}{u_{n}+1}$ ($\\forall n\\in \\mathbb{N}*$). Hãy tìm công thức số hạng tổng quát $u_{n}$ theo $n$, tính $\\lim_{n\\to +\\infty}u_{n}$ và tìm giới hạn $\\lim_{n\\to +\\infty}3^{3^{n-1}}\\left(u_{n}-1\\right)$.",
       "solution": "Dễ thấy $u_{n}>1$ với mọi $n\\in \\mathbb{N}*$ (vì $u_{1}=2>1$ và $u_{n+1}-1=\\frac{\\left(u_{n}-1\\right)^{3}}{3u_{n}^{2}+1}>0$).\nTa có:\n$v_{n+1}=\\frac{u_{n+1}-1}{u_{n+1}+1}=\\frac{\\frac{u_{n}^{3}-3u_{n}^{2}+3u_{n}-1}{3u_{n}^{2}+1}}{\\frac{u_{n}^{3}+3u_{n}^{2}+3u_{n}+1}{3u_{n}^{2}+1}}=\\left(\\frac{u_{n}-1}{u_{n}+1}\\right)^{3}=v_{n}^{3}.$ (0,75 điểm)\nVới $v_{1}=\\frac{2-1}{2+1}=\\frac{1}{3}$, bằng quy nạp suy ra $v_{n}=v_{1}^{3^{n-1}}=\\left(\\frac{1}{3}\\right)^{3^{n-1}}$ ($\\forall n\\in \\mathbb{N}*$). (0,25 điểm)\nTừ $\\frac{u_{n}-1}{u_{n}+1}=v_{n}$ rút ra:\n$u_{n}=\\frac{1+v_{n}}{1-v_{n}}=\\frac{3^{3^{n-1}}+1}{3^{3^{n-1}}-1},\\forall n\\in \\mathbb{N}*.$ (0,50 điểm)\nVì $\\lim_{n\\to +\\infty}v_{n}=0$ nên $\\lim_{n\\to +\\infty}u_{n}=\\frac{1+0}{1-0}=1$.\nTa có $u_{n}-1=\\frac{2}{3^{3^{n-1}}-1}$, suy ra:\n$\\lim_{n\\to +\\infty}3^{3^{n-1}}\\left(u_{n}-1\\right)=\\lim_{n\\to +\\infty}\\frac{2\\cdot 3^{3^{n-1}}}{3^{3^{n-1}}-1}=\\lim_{n\\to +\\infty}\\frac{2}{1-3^{-3^{n-1}}}=2.$ (0,50 điểm)",
       "finalAnswer": "$\\lim_{n\\to +\\infty}3^{3^{n-1}}\\left(u_{n}-1\\right)=\\lim_{n\\to +\\infty}\\frac{2\\cdot 3^{3^{n-1}}}{3^{3^{n-1}}-1}=\\lim_{n\\to +\\infty}\\frac{2}{1-3^{-3^{n-1}}}=2.$ (0,50 điểm)"
@@ -33,8 +33,8 @@
       "topic": "Hệ phương trình",
       "skill": "Hàm đặc trưng  đồng biến",
       "difficulty": "",
-      "points": 2.0,
-      "stem": "Giải hệ phương trình trên tập số thực:\n$\\left(x-1\\right)^{3}+\\sqrt{x+2}=\\left(y-1\\right)^{3}+\\sqrt{y+2}$\n$x^{2}+y^{2}-2x-2y-6=0.$",
+      "points": 2,
+      "stem": "Giải hệ phương trình trên tập số thực:\n$$\\begin{cases} \\left(x-1\\right)^{3}+\\sqrt{x+2}=\\left(y-1\\right)^{3}+\\sqrt{y+2} \\\\ x^{2}+y^{2}-2x-2y-6=0 \\end{cases}$$",
       "solution": "Điều kiện xác định: $x\\ge -2$ và $y\\ge -2$.\nXét hàm số $f\\left(t\\right)=\\left(t-1\\right)^{3}+\\sqrt{t+2}$ liên tục trên $[-2;+\\infty )$.\nTrên $\\left(-2;+\\infty\\right)$, ta có $f'\\left(t\\right)=3\\left(t-1\\right)^{2}+\\frac{1}{2\\sqrt{t+2}}>0$, suy ra $f\\left(t\\right)$ đồng biến trên $[-2;+\\infty )$. (0,75 điểm)\nPhương trình thứ nhất của hệ có dạng $f\\left(x\\right)=f\\left(y\\right)\\Leftrightarrow x=y$. (0,50 điểm)\nThay $y=x$ vào phương trình thứ hai:\n$2x^{2}-4x-6=0\\Leftrightarrow x^{2}-2x-3=0\\Leftrightarrow x=-1hoặcx=3.$ (0,50 điểm)\nCả hai giá trị $x=-1$ và $x=3$ đều thỏa mãn $x\\ge -2$.\nVậy hệ phương trình có hai nghiệm là $\\left(-1;-1\\right)$ và $\\left(3;3\\right)$. (0,25 điểm)",
       "finalAnswer": "hệ phương trình có hai nghiệm là $\\left(-1;-1\\right)$ và $\\left(3;3\\right)$. (0,25 điểm)"
     },
@@ -43,7 +43,7 @@
       "topic": "Tọa độ",
       "skill": "Hình bình hành, trung điểm ,",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho hình bình hành $ABCD$ có đỉnh $A\\left(-2;4\\right)$ và đường chéo $BD$ có phương trình $x+2y-4=0$. Biết điểm $M\\left(3;0\\right)$ là trung điểm của cạnh $BC$, độ dài cạnh $AB=2\\sqrt{2}$ và đỉnh $B$ có hoành độ không âm. Tìm tọa độ các đỉnh $B,C,D$.",
       "solution": "Vì $B\\in BD:x+2y-4=0$ và $x_{B}\\ge 0$ nên tham số hóa $B\\left(4-2t;t\\right)$ với $t\\le 2$.\nVì $M\\left(3;0\\right)$ là trung điểm $BC$ nên $C\\left(2+2t;-t\\right)$. (0,50 điểm)\nTheo giả thiết $AB=2\\sqrt{2}\\Leftrightarrow AB^{2}=8$:\n$\\left(4-2t+2\\right)^{2}+\\left(t-4\\right)^{2}=8\\Leftrightarrow \\left(6-2t\\right)^{2}+\\left(t-4\\right)^{2}=8\\Leftrightarrow 5t^{2}-32t+44=0.$\nGiải phương trình bậc hai: $\\left(t-2\\right)\\left(5t-22\\right)=0\\Leftrightarrow t=2$ hoặc $t=\\frac{22}{5}$. (0,75 điểm)\nĐối chiếu điều kiện $t\\le 2$ (tương ứng $x_{B}=4-2t\\ge 0$), ta nhận $t=2$ (loại $t=\\frac{22}{5}$).\nKhi $t=2$, suy ra $B\\left(0;2\\right)$ và $C\\left(6;-2\\right)$. (0,25 điểm)\nGọi $I$ là tâm hình bình hành $ABCD$: $I$ là trung điểm $AC$ nên $I\\left(\\frac{-2+6}{2};\\frac{4-2}{2}\\right)=\\left(2;1\\right)$ (thỏa mãn $I\\in BD$).\nVì $I$ là trung điểm $BD$ nên $D\\left(2\\cdot 2-0;2\\cdot 1-2\\right)=\\left(4;0\\right)$.\nVậy $B\\left(0;2\\right)$, $C\\left(6;-2\\right)$ và $D\\left(4;0\\right)$. (0,50 điểm)",
       "finalAnswer": "$B\\left(0;2\\right)$, $C\\left(6;-2\\right)$ và $D\\left(4;0\\right)$. (0,50 điểm)"
@@ -53,7 +53,7 @@
       "topic": "Quy hoạch tuyến tính",
       "skill": "Tối ưu trồng sen & nuôi cá (5 đỉnh nguyên)",
       "difficulty": "",
-      "points": 1.0,
+      "points": 1,
       "stem": "Một nông hộ tại vùng Tứ giác Long Xuyên có $12ha$ đất mặt nước dự định phân bổ để trồng sen lấy ngó ($xha$) và nuôi cá đồng ($yha$). Biết mỗi hécta trồng sen cần $2$ lao động và $10$ triệu đồng vốn, mang lại lợi nhuận $45$ triệu đồng; mỗi hécta nuôi cá đồng cần $1$ lao động và $20$ triệu đồng vốn, mang lại lợi nhuận $50$ triệu đồng. Nông hộ chỉ có tối đa $20$ lao động và $180$ triệu đồng vốn đầu tư. Hãy xác định phương án phân bổ diện tích $\\left(x;y\\right)$ sao cho tổng lợi nhuận thu được là lớn nhất và tính mức lợi nhuận lớn nhất đó.",
       "solution": "Theo đề bài, $\\left(x;y\\right)$ thỏa mãn hệ bất phương trình ràng buộc:\n$x\\ge 0,y\\ge 0$\n$x+y\\le 12$\n$2x+y\\le 20$\n$10x+20y\\le 180\\Leftrightarrow \\left(x\\ge 0,y\\ge 0;x+y\\le 12;2x+y\\le 20;x+2y\\le 18.\\right)$\nHàm mục tiêu (lợi nhuận, đơn vị: triệu đồng) là $F\\left(x;y\\right)=45x+50y$. (0,25 điểm)\nMiền nghiệm là ngũ giác lồi $OABCD$ với các đỉnh:\n$O\\left(0;0\\right)$, $A\\left(10;0\\right)$, $B\\left(8;4\\right)$ (giao của $x+y=12$ và $2x+y=20$), $C\\left(6;6\\right)$ (giao của $x+y=12$ và $x+2y=18$) và $D\\left(0;9\\right)$. (0,50 điểm)\nTính giá trị $F\\left(x;y\\right)=45x+50y$ tại các đỉnh:\n$F\\left(0;0\\right)=0$; $F\\left(10;0\\right)=450$; $F\\left(0;9\\right)=450$; $F\\left(8;4\\right)=560$; $F\\left(6;6\\right)=570$.\nVậy nên phân bổ $6ha$ trồng sen và $6ha$ nuôi cá đồng để đạt lợi nhuận lớn nhất là $570$ triệu đồng. (0,25 điểm)",
       "finalAnswer": "nên phân bổ $6ha$ trồng sen và $6ha$ nuôi cá đồng để đạt lợi nhuận lớn nhất là $570$ triệu đồng. (0,25 điểm)"
@@ -63,7 +63,7 @@
       "topic": "Lượng giác thực tế",
       "skill": "Đo khoảng cách  hải đăng ngoài khơi Phú Quốc",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Từ hai vị trí quan sát $A$ và $B$ cách nhau $AB=100m$ trên một bãi biển thẳng tại đảo Phú Quốc (tỉnh Kiên Giang), người ta ngắm thấy hai ngọn hải đăng đặt tại hai đảo nhỏ $C$ và $D$ ngoài khơi (xem như bốn điểm $A,B,C,D$ cùng nằm trên một mặt phẳng nằm ngang, $C$ và $D$ nằm về cùng một phía đối với đường thẳng $AB$, như hình vẽ). Bằng giác kế, người ta đo được các góc: $\\widehat{CAB}=75^\\circ$, $\\widehat{ABC}=60^\\circ$, $\\widehat{DAB}=45^\\circ$ và $\\widehat{ABD}=90^\\circ$. Không sử dụng máy tính cầm tay, hãy tính chính xác khoảng cách giữa hai ngọn hải đăng $C$ và $D$.",
       "solution": "Xét $\\triangle ABD$ có $\\widehat{ABD}=90^\\circ$ và $\\widehat{DAB}=45^\\circ$, suy ra $\\triangle ABD$ vuông cân tại $B$:\n$AD=AB\\sqrt{2}=100\\sqrt{2}( m ).$ (0,50 điểm)\nXét $\\triangle ABC$ có $\\widehat{CAB}=75^\\circ$ và $\\widehat{ABC}=60^\\circ\\Rightarrow \\widehat{ACB}=180^\\circ-\\left(75^\\circ+60^\\circ\\right)=45^\\circ$.\nÁp dụng Định lý Sin trong $\\triangle ABC$:\n$\\frac{AC}{\\sin\\widehat{ABC}}=\\frac{AB}{\\sin\\widehat{ACB}}\\Rightarrow AC=\\frac{100\\cdot \\sin 60^\\circ}{\\sin 45^\\circ}=\\frac{100\\cdot \\frac{\\sqrt{3}}{2}}{\\frac{\\sqrt{2}}{2}}=50\\sqrt{6}( m ).$ (0,75 điểm)\nTrong $\\triangle ACD$ có $\\widehat{CAD}=\\widehat{CAB}-\\widehat{DAB}=75^\\circ-45^\\circ=30^\\circ$.\nÁp dụng Định lý Cosin trong $\\triangle ACD$:\n$CD^{2}=AC^{2}+AD^{2}-2\\cdot AC\\cdot AD\\cdot \\cos 30^\\circ$\n$=\\left(50\\sqrt{6}\\right)^{2}+\\left(100\\sqrt{2}\\right)^{2}-2\\cdot 50\\sqrt{6}\\cdot 100\\sqrt{2}\\cdot \\frac{\\sqrt{3}}{2}$\n$=15000+20000-30000=5000.$\nSuy ra $CD=\\sqrt{5000}=50\\sqrt{2}( m )$. Vậy khoảng cách giữa hai ngọn hải đăng là $50\\sqrt{2}m$. (0,75 điểm)",
       "finalAnswer": "khoảng cách giữa hai ngọn hải đăng là $50\\sqrt{2}m$. (0,75 điểm)",
@@ -76,7 +76,7 @@
       "topic": "Hình học phẳng",
       "skill": "Trung trực , hệ thức lượng",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác $ABC$ nhọn ($AB<AC$) có hai đường cao $BE$ và $CF$ cắt nhau tại trực tâm $H$ ($E\\in AC,F\\in AB$). Gọi $M$ là trung điểm của cạnh $BC$, $N$ là trung điểm của đoạn thẳng $AH$ và $K$ là trung điểm của đoạn thẳng $EF$. Chứng minh rằng $MN\\perp EF$ tại $K$ và $NK\\cdot NM=NE^{2}$.",
       "solution": "Vì $\\widehat{BEC}=\\widehat{BFC}=90^\\circ$ nên $E,F$ thuộc đường tròn đường kính $BC$ tâm $M$, suy ra $ME=MF=\\frac{1}{2}BC$.\nTương tự, $\\widehat{AEH}=\\widehat{AFH}=90^\\circ$ nên $E,F$ thuộc đường tròn đường kính $AH$ tâm $N$, suy ra $NE=NF=\\frac{1}{2}AH$.\nDo $ME=MF$ và $NE=NF$ nên $MN$ là đường trung trực của đoạn thẳng $EF$, suy ra $MN\\perp EF$ tại trung điểm $K$ của $EF$. (0,75 điểm)\nGọi $D$ là chân đường cao kẻ từ $A$ xuống $BC$.\nTrong $\\triangle NAE$ cân tại $N$ ($NA=NE$), ta có $\\widehat{NEA}=\\widehat{NAE}=\\widehat{DAC}$.\nTrong $\\triangle MEC$ cân tại $M$ ($ME=MC$), ta có $\\widehat{MEC}=\\widehat{MCE}=\\widehat{DCA}$. (0,50 điểm)\nTrong $\\triangle ADC$ vuông tại $D$, ta có $\\widehat{DAC}+\\widehat{DCA}=90^\\circ\\Rightarrow \\widehat{NEA}+\\widehat{MEC}=90^\\circ$.\nSuy ra $\\widehat{MEN}=180^\\circ-\\left(\\widehat{NEA}+\\widehat{MEC}\\right)=90^\\circ$, tức $\\triangle MEN$ vuông tại $E$. (0,50 điểm)\nTrong $\\triangle MEN$ vuông tại $E$ có đường cao $EK$ ứng với cạnh huyền $MN$, áp dụng hệ thức lượng trong tam giác vuông ta được $NK\\cdot NM=NE^{2}$ (điều phải chứng minh). (0,25 điểm)",
       "finalAnswer": "Trong $\\triangle MEN$ vuông tại $E$ có đường cao $EK$ ứng với cạnh huyền $MN$, áp dụng hệ thức lượng trong tam giác vuông ta được $NK\\cdot NM=NE^{2}$ (điều phải chứng minh). (0,25 điểm)",
@@ -89,7 +89,7 @@
       "topic": "Bất đẳng thức",
       "skill": "Đánh giá điểm rơi  qua AM-GM",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho $a,b,c$ là các số thực dương thỏa mãn $a^{2}+b^{2}+c^{2}=3$. Chứng minh rằng:\n$$\\frac{a}{2-a}+\\frac{b}{2-b}+\\frac{c}{2-c}\\ge 3.$$",
       "solution": "Từ giả thiết $a^{2}+b^{2}+c^{2}=3$ và $a,b,c>0$, suy ra $0<a,b,c<\\sqrt{3}<2$, nên $2-a>0$, $2-b>0$, $2-c>0$. (0,25 điểm)\nÁp dụng bất đẳng thức AM-GM cho hai số dương $a$ và $2-a$:\n$a\\left(2-a\\right)\\le \\left(\\frac{a+\\left(2-a\\right)}{2}\\right)^{2}=1\\Rightarrow \\frac{1}{2-a}\\ge a.$\nNhân hai vế với $a>0$, ta thu được đánh giá:\n$\\frac{a}{2-a}\\ge a^{2}( hoặc\\frac{a}{2-a}-a^{2}=\\frac{a\\left(a-1\\right)^{2}}{2-a}\\ge 0).$ (1,00 điểm)\nThiết lập hai bất đẳng thức tương tự: $\\frac{b}{2-b}\\ge b^{2}$ và $\\frac{c}{2-c}\\ge c^{2}$.\nCộng vế theo vế ba bất đẳng thức trên, ta được:\n$\\frac{a}{2-a}+\\frac{b}{2-b}+\\frac{c}{2-c}\\ge a^{2}+b^{2}+c^{2}=3.$\nDấu \"$=$\" xảy ra khi và chỉ khi $a=b=c=1$. (0,75 điểm)",
       "finalAnswer": "Dấu \"$=$\" xảy ra khi và chỉ khi $a=b=c=1$. (0,75 điểm)"
@@ -99,7 +99,7 @@
       "topic": "Tổ hợp - Xác suất",
       "skill": "Đếm số  chia hết  (a) & Bayes (b)",
       "difficulty": "",
-      "points": 3.0,
+      "points": 3,
       "stem": "1) [a)] (1,5 điểm) Từ tập hợp $X={0;1;2;3;4;5;6}$, có thể lập được bao nhiêu số tự nhiên gồm $5$ chữ số đôi một khác nhau sao cho số đó lớn hơn $34000$ và chia hết cho $5$?\n2) [b)] (1,5 điểm) Có ba hộp đựng bi giống hệt nhau: hộp I chứa $3$ bi đỏ và $2$ bi xanh; hộp II chứa $4$ bi đỏ và $1$ bi xanh; hộp III chứa $2$ bi đỏ và $3$ bi xanh. Chọn ngẫu nhiên một hộp, rồi từ hộp đó lấy ngẫu nhiên đồng thời $2$ viên bi. Tính xác suất để cả $2$ viên bi lấy ra đều là bi đỏ; biết rằng cả $2$ viên bi lấy ra đều là bi đỏ, tính xác suất để hai viên bi đó được lấy từ hộp II.",
       "solution": "a) (1,5 điểm)\nGọi số cần tìm là $\\overline{abcde}$ ($a\\ne 0$, các chữ số đôi một khác nhau thuộc $X$, $e\\in {0;5}$ và $\\overline{abcde}>34000$).\nXét ba trường hợp theo chữ số $a$:\n• TH1: $a\\in {4;6}$ ($2$ cách): khi đó $e\\in {0;5}$ ($2$ cách), $3$ chữ số giữa có $A_{5}^{3}=60$ cách $\\Rightarrow 2\\cdot 2\\cdot 60=240$ số.\n• TH2: $a=5$ ($1$ cách): khi đó $e=0$ ($1$ cách), $3$ chữ số giữa có $A_{5}^{3}=60$ cách $\\Rightarrow 1\\cdot 1\\cdot 60=60$ số.\n• TH3: $a=3$ ($1$ cách): để $\\overline{3bcde}>34000$ thì $b\\in {4;5;6}$:\nnếu $b=5$ thì $e=0$, chọn $\\left(c,d\\right)$ có $A_{4}^{2}=12$ số;\nnếu $b\\in {4;6}$ ($2$ cách) thì $e\\in {0;5}$ ($2$ cách), chọn $\\left(c,d\\right)$ có $A_{4}^{2}=12$ cách $\\Rightarrow 2\\cdot 2\\cdot 12=48$ số. (1,25 điểm)\nVậy có tất cả $240+60+12+48=360$ số tự nhiên thỏa mãn yêu cầu. (0,25 điểm)\nb) (1,5 điểm)\nGọi $H_{1},H_{2},H_{3}$ lần lượt là các biến cố \"chọn được hộp I, II, III\" ($P\\left(H_{1}\\right)=P\\left(H_{2}\\right)=P\\left(H_{3}\\right)=\\frac{1}{3}$), và $A$ là biến cố \"lấy được $2$ bi đỏ\".\nTa có $P\\left(A|H_{1}\\right)=\\frac{C_{3}^{2}}{C_{5}^{2}}=\\frac{3}{10}$, $P\\left(A|H_{2}\\right)=\\frac{C_{4}^{2}}{C_{5}^{2}}=\\frac{6}{10}$, $P\\left(A|H_{3}\\right)=\\frac{C_{2}^{2}}{C_{5}^{2}}=\\frac{1}{10}$. (0,50 điểm)\nÁp dụng công thức xác suất toàn phần:\n$P\\left(A\\right)=\\frac{1}{3}\\left(\\frac{3}{10}+\\frac{6}{10}+\\frac{1}{10}\\right)=\\frac{1}{3}.$ (0,50 điểm)\nÁp dụng công thức Bayes để tính xác suất $2$ bi đỏ được lấy từ hộp II:\n$P\\left(H_{2}|A\\right)=\\frac{P\\left(H_{2}\\right)P\\left(A|H_{2}\\right)}{P\\left(A\\right)}=\\frac{\\frac{1}{3}\\cdot \\frac{6}{10}}{\\frac{1}{3}}=\\frac{3}{5}.$ (0,50 điểm)",
       "finalAnswer": "$P\\left(H_{2}|A\\right)=\\frac{P\\left(H_{2}\\right)P\\left(A|H_{2}\\right)}{P\\left(A\\right)}=\\frac{\\frac{1}{3}\\cdot \\frac{6}{10}}{\\frac{1}{3}}=\\frac{3}{5}.$ (0,50 điểm)"
@@ -109,7 +109,7 @@
       "topic": "Số học",
       "skill": "Phương trình Pell nguyên tố",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các cặp số nguyên tố $\\left(p;q\\right)$ thỏa mãn phương trình:\n$$p^{2}-2q^{2}=1.$$\n------- HẾT -------\nGhi chú:\n• *Thí sinh KHÔNG được sử dụng tài liệu và máy tính cầm tay.*\n• *Giám thị KHÔNG giải thích gì thêm.*\n----- HẾT -----",
       "solution": "Ta có $p^{2}=2q^{2}+1$. Vì $2q^{2}+1$ là số lẻ nên $p$ là số nguyên tố lẻ ($p\\ge 3$).\nXét trường hợp $q=2$: $p^{2}=2\\cdot 2^{2}+1=9\\Rightarrow p=3$ (thỏa mãn $p,q$ đều là số nguyên tố). (0,50 điểm)\nXét trường hợp $q$ là số nguyên tố lẻ ($q\\ge 3$):\n• Nếu $q=3$: $p^{2}=2\\cdot 9+1=19$ (loại vì $19$ không phải số chính phương).\n• Nếu $q>3$: vì $q$ nguyên tố lớn hơn $3$ nên $q∤3\\Rightarrow q^{2}\\equiv 1 (\\mod 3)$. (0,75 điểm)\nKhi đó $p^{2}=2q^{2}+1\\equiv 2\\cdot 1+1\\equiv 0 (\\mod 3)$, suy ra $p\\vdots 3$.\nVì $p$ là số nguyên tố nên $p=3$, dẫn đến $2q^{2}=9-1=8\\Leftrightarrow q=2$ (mâu thuẫn với $q>3$).\nVậy cặp số nguyên tố duy nhất thỏa mãn đề bài là $\\left(p;q\\right)=\\left(3;2\\right)$. (0,75 điểm)",
       "finalAnswer": "cặp số nguyên tố duy nhất thỏa mãn đề bài là $\\left(p;q\\right)=\\left(3;2\\right)$. (0,75 điểm)"

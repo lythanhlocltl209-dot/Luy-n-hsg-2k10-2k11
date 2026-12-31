@@ -55,8 +55,8 @@
       "difficulty": "Vận dụng",
       "points": 2,
       "stem": "Người ta cắt một sợi dây thép dài $20m$ thành hai đoạn: đoạn thứ nhất có độ dài $x$ ($0\\le x\\le 20$) được uốn thành hình vuông, đoạn còn lại $20-x$ được uốn thành đường tròn.\na) (1,0 điểm) Lập hàm số biểu thị tổng diện tích $S\\left(x\\right)$ (tính bằng $m^2$) của hai hình tạo thành theo $x$.\nb) (1,0 điểm) Tìm giá trị nhỏ nhất và giá trị lớn nhất của $S\\left(x\\right)$ trên đoạn $[0;20]$ (giữ kết quả chính xác).",
-      "solution": "a) (1,00 điểm): $S\\left(x\\right)=\\frac{x^{2}}{16}+\\frac{\\left(20-x\\right)^{2}}{4\\pi}$ với $x\\in [0;20]$.\nb) (1,00 điểm): $S'\\left(x\\right)=0\\Leftrightarrow x=\\frac{80}{\\pi +4}$. So sánh $S\\left(0\\right)=\\frac{100}{\\pi}$, $S\\left(20\\right)=25$, $S\\left(\\frac{80}{\\pi +4}\\right)=\\frac{100}{\\pi +4}$: $\\minS=\\frac{100}{\\pi +4}$ tại $x=\\frac{80}{\\pi +4}$, $\\maxS=\\frac{100}{\\pi}$ tại $x=0$.",
-      "finalAnswer": "b) (1,00 điểm): $S'\\left(x\\right)=0\\Leftrightarrow x=\\frac{80}{\\pi +4}$. So sánh $S\\left(0\\right)=\\frac{100}{\\pi}$, $S\\left(20\\right)=25$, $S\\left(\\frac{80}{\\pi +4}\\right)=\\frac{100}{\\pi +4}$: $\\minS=\\frac{100}{\\pi +4}$ tại $x=\\frac{80}{\\pi +4}$, $\\maxS=\\frac{100}{\\pi}$ tại $x=0$"
+      "solution": "a) (1,00 điểm): $S\\left(x\\right)=\\frac{x^{2}}{16}+\\frac{\\left(20-x\\right)^{2}}{4\\pi}$ với $x\\in [0;20]$.\nb) (1,00 điểm): $S'\\left(x\\right)=0\\Leftrightarrow x=\\frac{80}{\\pi +4}$. So sánh $S\\left(0\\right)=\\frac{100}{\\pi}$, $S\\left(20\\right)=25$, $S\\left(\\frac{80}{\\pi +4}\\right)=\\frac{100}{\\pi +4}$: $\\min S=\\frac{100}{\\pi +4}$ tại $x=\\frac{80}{\\pi +4}$, $\\max S=\\frac{100}{\\pi}$ tại $x=0$.",
+      "finalAnswer": "b) (1,00 điểm): $S'\\left(x\\right)=0\\Leftrightarrow x=\\frac{80}{\\pi +4}$. So sánh $S\\left(0\\right)=\\frac{100}{\\pi}$, $S\\left(20\\right)=25$, $S\\left(\\frac{80}{\\pi +4}\\right)=\\frac{100}{\\pi +4}$: $\\min S=\\frac{100}{\\pi +4}$ tại $x=\\frac{80}{\\pi +4}$, $\\max S=\\frac{100}{\\pi}$ tại $x=0$"
     },
     {
       "number": 6,

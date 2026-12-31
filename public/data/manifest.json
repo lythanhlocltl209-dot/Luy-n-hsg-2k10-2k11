@@ -1,14 +1,135 @@
 [
   {
+    "id": "exam-de-01",
+    "category": "exam",
+    "number": 1,
+    "title": "Đề minh họa số 01",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-01.json"
+  },
+  {
+    "id": "exam-de-02",
+    "category": "exam",
+    "number": 2,
+    "title": "Đề minh họa số 02",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-02.json"
+  },
+  {
+    "id": "exam-de-03",
+    "category": "exam",
+    "number": 3,
+    "title": "Đề minh họa số 03",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-03.json"
+  },
+  {
+    "id": "exam-de-04",
+    "category": "exam",
+    "number": 4,
+    "title": "Đề minh họa số 04",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-04.json"
+  },
+  {
+    "id": "exam-de-05",
+    "category": "exam",
+    "number": 5,
+    "title": "Đề minh họa số 05",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-05.json"
+  },
+  {
+    "id": "exam-de-06",
+    "category": "exam",
+    "number": 6,
+    "title": "Đề minh họa số 06",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-06.json"
+  },
+  {
+    "id": "exam-de-07",
+    "category": "exam",
+    "number": 7,
+    "title": "Đề minh họa số 07",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-07.json"
+  },
+  {
+    "id": "exam-de-08",
+    "category": "exam",
+    "number": 8,
+    "title": "Đề minh họa số 08",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-08.json"
+  },
+  {
+    "id": "exam-de-09",
+    "category": "exam",
+    "number": 9,
+    "title": "Đề minh họa số 09",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-09.json"
+  },
+  {
+    "id": "exam-de-10",
+    "category": "exam",
+    "number": 10,
+    "title": "Đề minh họa số 10",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-10.json"
+  },
+  {
     "id": "exam-de-11",
     "category": "exam",
     "number": 11,
     "title": "Đề minh họa số 11",
     "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/exams/de-11.json"
+  },
+  {
+    "id": "exam-de-12",
+    "category": "exam",
+    "number": 12,
+    "title": "Đề minh họa số 12",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-12.json"
   },
   {
     "id": "exam-de-13",
@@ -17,7 +138,7 @@
     "title": "Đề minh họa số 13",
     "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/exams/de-13.json"
   },
@@ -28,7 +149,7 @@
     "title": "Đề minh họa số 14",
     "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/exams/de-14.json"
   },
@@ -39,7 +160,7 @@
     "title": "Đề minh họa số 15",
     "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/exams/de-15.json"
   },
@@ -50,7 +171,7 @@
     "title": "Đề minh họa số 16",
     "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/exams/de-16.json"
   },
@@ -61,7 +182,7 @@
     "title": "Đề minh họa số 17",
     "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/exams/de-17.json"
   },
@@ -72,7 +193,7 @@
     "title": "Đề minh họa số 18",
     "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/exams/de-18.json"
   },
@@ -83,7 +204,7 @@
     "title": "Đề minh họa số 19",
     "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/exams/de-19.json"
   },
@@ -94,7 +215,7 @@
     "title": "Đề minh họa số 20",
     "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/exams/de-20.json"
   },
@@ -105,7 +226,7 @@
     "title": "Đề minh họa số 21",
     "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/exams/de-21.json"
   },
@@ -116,7 +237,7 @@
     "title": "Đề minh họa số 22",
     "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/exams/de-22.json"
   },
@@ -127,7 +248,7 @@
     "title": "Đề minh họa số 23",
     "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/exams/de-23.json"
   },
@@ -138,7 +259,7 @@
     "title": "Đề minh họa số 24",
     "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/exams/de-24.json"
   },
@@ -149,9 +270,174 @@
     "title": "Đề minh họa số 25",
     "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/exams/de-25.json"
+  },
+  {
+    "id": "exam-de-26",
+    "category": "exam",
+    "number": 26,
+    "title": "Đề minh họa số 26",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-26.json"
+  },
+  {
+    "id": "exam-de-27",
+    "category": "exam",
+    "number": 27,
+    "title": "Đề minh họa số 27",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-27.json"
+  },
+  {
+    "id": "exam-de-28",
+    "category": "exam",
+    "number": 28,
+    "title": "Đề minh họa số 28",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-28.json"
+  },
+  {
+    "id": "exam-de-29",
+    "category": "exam",
+    "number": 29,
+    "title": "Đề minh họa số 29",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-29.json"
+  },
+  {
+    "id": "exam-de-30",
+    "category": "exam",
+    "number": 30,
+    "title": "Đề minh họa số 30",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-30.json"
+  },
+  {
+    "id": "exam-de-31",
+    "category": "exam",
+    "number": 31,
+    "title": "Đề minh họa số 31",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-31.json"
+  },
+  {
+    "id": "exam-de-32",
+    "category": "exam",
+    "number": 32,
+    "title": "Đề minh họa số 32",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-32.json"
+  },
+  {
+    "id": "exam-de-33",
+    "category": "exam",
+    "number": 33,
+    "title": "Đề minh họa số 33",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-33.json"
+  },
+  {
+    "id": "exam-de-34",
+    "category": "exam",
+    "number": 34,
+    "title": "Đề minh họa số 34",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-34.json"
+  },
+  {
+    "id": "exam-de-35",
+    "category": "exam",
+    "number": 35,
+    "title": "Đề minh họa số 35",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-35.json"
+  },
+  {
+    "id": "exam-de-36",
+    "category": "exam",
+    "number": 36,
+    "title": "Đề minh họa số 36",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-36.json"
+  },
+  {
+    "id": "exam-de-37",
+    "category": "exam",
+    "number": 37,
+    "title": "Đề minh họa số 37",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-37.json"
+  },
+  {
+    "id": "exam-de-38",
+    "category": "exam",
+    "number": 38,
+    "title": "Đề minh họa số 38",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-38.json"
+  },
+  {
+    "id": "exam-de-39",
+    "category": "exam",
+    "number": 39,
+    "title": "Đề minh họa số 39",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-39.json"
+  },
+  {
+    "id": "exam-de-40",
+    "category": "exam",
+    "number": 40,
+    "title": "Đề minh họa số 40",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20,
+    "durationMinutes": 180,
+    "file": "data/exams/de-40.json"
   },
   {
     "id": "practice-cd-01",
@@ -161,7 +447,7 @@
     "title": "Chuyên đề 01: Lượng giác",
     "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/practice/luyen-tap-cd-01-luong-giac.json"
   },
@@ -173,7 +459,7 @@
     "title": "Chuyên đề 02: Hàm số Mũ - Logarit",
     "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/practice/luyen-tap-cd-02-mu-logarit.json"
   },
@@ -185,7 +471,7 @@
     "title": "Chuyên đề 03: Tổ hợp và Đếm",
     "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/practice/luyen-tap-cd-03-to-hop-dem.json"
   },
@@ -197,7 +483,7 @@
     "title": "Chuyên đề 04: Giới hạn và Liên tục",
     "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/practice/luyen-tap-cd-04-gioi-han-lien-tuc.json"
   },
@@ -209,7 +495,7 @@
     "title": "Chuyên đề 05: Dãy số",
     "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/practice/luyen-tap-cd-05-day-so.json"
   },
@@ -221,7 +507,7 @@
     "title": "Chuyên đề 06: Đạo hàm và Tối ưu thực tế",
     "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/practice/luyen-tap-cd-06-dao-ham-toi-uu.json"
   },
@@ -233,7 +519,7 @@
     "title": "Chuyên đề 07: Xác suất cổ điển",
     "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/practice/luyen-tap-cd-07-xac-suat.json"
   },
@@ -245,7 +531,7 @@
     "title": "Chuyên đề 08: Hình học phẳng",
     "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/practice/luyen-tap-cd-08-hinh-hoc-phang.json"
   },
@@ -257,7 +543,7 @@
     "title": "Chuyên đề 09: Bất đẳng thức",
     "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/practice/luyen-tap-cd-09-bat-dang-thuc.json"
   },
@@ -269,7 +555,7 @@
     "title": "Chuyên đề 10: Số học và Toán suy luận",
     "subtitle": "Luyện tập chuyên đề HSG Toán THPT · 10 câu tự luận · Thang điểm 20,0",
     "questionCount": 10,
-    "totalPoints": 20.0,
+    "totalPoints": 20,
     "durationMinutes": 180,
     "file": "data/practice/luyen-tap-cd-10-so-hoc-suy-luan.json"
   }

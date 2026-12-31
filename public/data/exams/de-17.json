@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "topic": "Lượng giác",
       "skill": "Phân tích tử thức và loại nghiệm theo mẫu",
       "difficulty": "Thông hiểu",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin3x-\\sin x+\\cos2x-1}{2\\cos2x-1}=0.$$",
       "solution": "Điều kiện xác định: $2\\cos2x-1\\ne 0\\Leftrightarrow \\sin x\\ne \\pm \\frac{1}{2}$. (0,50 điểm)\nTử thức phân tích thành $-2\\sin x\\left(2\\sin x-1\\right)\\left(\\sin x+1\\right)=0$. Đối chiếu điều kiện: loại $\\sin x=\\frac{1}{2}$, nhận $x=k\\pi$ và $x=-\\frac{\\pi}{2}+k2\\pi$ ($k\\in \\mathbb{Z}$). (1,50 điểm)",
       "finalAnswer": "Tử thức phân tích thành $-2\\sin x\\left(2\\sin x-1\\right)\\left(\\sin x+1\\right)=0$. Đối chiếu điều kiện: loại $\\sin x=\\frac{1}{2}$, nhận $x=k\\pi$ và $x=-\\frac{\\pi}{2}+k2\\pi$ ($k\\in \\mathbb{Z}$). (1,50 điểm)"
@@ -23,7 +23,7 @@
       "topic": "Lượng giác thực tế",
       "skill": "Đo đạc thực địa; chiều cao hải đăng & vách đá",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một ngọn hải đăng $CD$ được dựng thẳng đứng trên đỉnh $C$ của một vách đá dựng đứng $BC$ sát bờ biển ($B$ là chân vách đá ngang mực nước biển; $B,C,D$ thẳng hàng theo phương thẳng đứng). Một con tàu chạy thẳng trên mặt biển phẳng hướng về phía chân vách đá $B$ đi qua hai điểm $A$ và $E$ ($E$ nằm giữa $A$ và $B$, khoảng cách $AE=60m$). Tại vị trí $A$, góc nâng lên đỉnh hải đăng $D$ đo được là $30^\\circ$. Tại vị trí $E$, góc nâng lên đỉnh hải đăng $D$ là $45^\\circ$ và góc nâng lên đỉnh vách đá $C$ là $30^\\circ$.\na) Trình bày phương án đo đạc ngoài thực địa (dụng cụ cần chuẩn bị, cách xác định ba điểm $A,E,B$ thẳng hàng trên thực tế và quy trình đo các góc nâng để hạn chế sai số).\nb) Tính chính xác chiều cao vách đá $BC$ và chiều cao ngọn hải đăng $CD$ (không sử dụng máy tính cầm tay).",
       "solution": "a) Phương án đo đạc (0,75 điểm): Dùng giác kế đứng, thước dây $100m$, $2$ cọc tiêu; ngắm thẳng hàng $A,E,B$ hướng chân vách đá $B$, đo $AE=60m$ và đo lặp 2-3 lần các góc nâng tại $A,E$.\nb) Tính toán (1,25 điểm): Đặt $BD=H$, có $EB=H$, $AB=H\\sqrt{3}\\Rightarrow H\\left(\\sqrt{3}-1\\right)=60\\Rightarrow BD=30\\left(\\sqrt{3}+1\\right)m$. Suy ra $BC=EB\\tan 30^\\circ=10\\left(3+\\sqrt{3}\\right)m$ và $CD=20\\sqrt{3}m$.",
       "finalAnswer": "b) Tính toán (1,25 điểm): Đặt $BD=H$, có $EB=H$, $AB=H\\sqrt{3}\\Rightarrow H\\left(\\sqrt{3}-1\\right)=60\\Rightarrow BD=30\\left(\\sqrt{3}+1\\right)m$. Suy ra $BC=EB\\tan 30^\\circ=10\\left(3+\\sqrt{3}\\right)m$ và $CD=20\\sqrt{3}m$",
@@ -36,17 +36,17 @@
       "topic": "Dãy số",
       "skill": "Biến đổi phân thức lũy thừa bậc 2, tìm lim = 2",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
-      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=3$ và $u_{n+1}=\\frac{u_{n}^{2}+2}{2u_{n}-1}$ ($\\forall n\\ge 1$). Tìm công thức số hạng tổng quát $u_{n}$ theo $n$ và tính $\\limu_{n}$.",
-      "solution": "Quy nạp $u_{n}>2$. Ta có $\\frac{u_{n+1}-2}{u_{n+1}+1}=\\left(\\frac{u_{n}-2}{u_{n}+1}\\right)^{2}$. Đặt $v_{n}=\\frac{u_{n}-2}{u_{n}+1}$ có $v_{1}=\\frac{1}{4}$, suy ra $v_{n}=\\frac{1}{2^{2^{n}}}$, do đó $u_{n}=\\frac{2\\cdot 2^{2^{n}}+1}{2^{2^{n}}-1}$ và $\\limu_{n}=2$.",
-      "finalAnswer": "Quy nạp $u_{n}>2$. Ta có $\\frac{u_{n+1}-2}{u_{n+1}+1}=\\left(\\frac{u_{n}-2}{u_{n}+1}\\right)^{2}$. Đặt $v_{n}=\\frac{u_{n}-2}{u_{n}+1}$ có $v_{1}=\\frac{1}{4}$, suy ra $v_{n}=\\frac{1}{2^{2^{n}}}$, do đó $u_{n}=\\frac{2\\cdot 2^{2^{n}}+1}{2^{2^{n}}-1}$ và $\\limu_{n}=2$"
+      "points": 2,
+      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=3$ và $u_{n+1}=\\frac{u_{n}^{2}+2}{2u_{n}-1}$ ($\\forall n\\ge 1$). Tìm công thức số hạng tổng quát $u_{n}$ theo $n$ và tính $\\lim u_{n}$.",
+      "solution": "Quy nạp $u_{n}>2$. Ta có $\\frac{u_{n+1}-2}{u_{n+1}+1}=\\left(\\frac{u_{n}-2}{u_{n}+1}\\right)^{2}$. Đặt $v_{n}=\\frac{u_{n}-2}{u_{n}+1}$ có $v_{1}=\\frac{1}{4}$, suy ra $v_{n}=\\frac{1}{2^{2^{n}}}$, do đó $u_{n}=\\frac{2\\cdot 2^{2^{n}}+1}{2^{2^{n}}-1}$ và $\\lim u_{n}=2$.",
+      "finalAnswer": "Quy nạp $u_{n}>2$. Ta có $\\frac{u_{n+1}-2}{u_{n+1}+1}=\\left(\\frac{u_{n}-2}{u_{n}+1}\\right)^{2}$. Đặt $v_{n}=\\frac{u_{n}-2}{u_{n}+1}$ có $v_{1}=\\frac{1}{4}$, suy ra $v_{n}=\\frac{1}{2^{2^{n}}}$, do đó $u_{n}=\\frac{2\\cdot 2^{2^{n}}+1}{2^{2^{n}}-1}$ và $\\lim u_{n}=2$"
     },
     {
       "number": 4,
       "topic": "Hệ phương trình",
       "skill": "Đổi biến u = (x^2+1)/y, v = x+y",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+y^{2}+xy+1=4y \\\\ y\\left(x+y\\right)^{2}=2x^{2}+7y+2 \\end{cases}$$",
       "solution": "Nhận xét $y\\ne 0$, chia hai vế cho $y$ và đặt $u=\\frac{x^{2}+1}{y}$, $v=x+y$: được $u+v=4$ và $v^{2}=2u+7\\Rightarrow v=3,u=1$ hoặc $v=-5,u=9$. Giải ra nghiệm $\\left(1;2\\right)$ và $\\left(-2;5\\right)$.",
       "finalAnswer": "$\\left(-2;5\\right)$"
@@ -56,7 +56,7 @@
       "topic": "Bất đẳng thức",
       "skill": "Đổi biến nghịch đảo + Cauchy-Schwarz Engel",
       "difficulty": "Vận dụng cao",
-      "points": 1.0,
+      "points": 1,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $abc=1$. Chứng minh rằng:\n$$\\frac{1}{a^{3}\\left(b+c\\right)}+\\frac{1}{b^{3}\\left(c+a\\right)}+\\frac{1}{c^{3}\\left(a+b\\right)}\\ge \\frac{3}{2}.$$",
       "solution": "Đặt $x=\\frac{1}{a},y=\\frac{1}{b},z=\\frac{1}{c}$ ($xyz=1$). Biểu thức trở thành $\\frac{x^{2}}{y+z}+\\frac{y^{2}}{z+x}+\\frac{z^{2}}{x+y}\\ge \\frac{x+y+z}{2}\\ge \\frac{3\\sqrt[3]{xyz}}{2}=\\frac{3}{2}$. Đẳng thức khi $a=b=c=1$.",
       "finalAnswer": "Đặt $x=\\frac{1}{a},y=\\frac{1}{b},z=\\frac{1}{c}$ ($xyz=1$). Biểu thức trở thành $\\frac{x^{2}}{y+z}+\\frac{y^{2}}{z+x}+\\frac{z^{2}}{x+y}\\ge \\frac{x+y+z}{2}\\ge \\frac{3\\sqrt[3]{xyz}}{2}=\\frac{3}{2}$. Đẳng thức khi $a=b=c=1$"
@@ -66,7 +66,7 @@
       "topic": "Mũ & Logarit",
       "skill": "Phương trình logarit bậc 4 đối xứng",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình logarit sau trên $\\mathbb{R}$:\n$$\\log_{2}\\left(x^{2}+3x+2\\right)+\\log_{2}\\left(x^{2}+7x+12\\right)=3+\\log_{2}3.$$",
       "solution": "Điều kiện: $x\\in \\left(-\\infty;-4\\right)\\cup \\left(-3;-2\\right)\\cup \\left(-1;+\\infty\\right)$. Phương trình thành $\\left(x^{2}+5x+4\\right)\\left(x^{2}+5x+6\\right)=24$. Đặt $t=x^{2}+5x+5\\Rightarrow t^{2}=25\\Rightarrow t=5\\Rightarrow x\\in {-5;0}$ (thỏa mãn).",
       "finalAnswer": "Điều kiện: $x\\in \\left(-\\infty;-4\\right)\\cup \\left(-3;-2\\right)\\cup \\left(-1;+\\infty\\right)$. Phương trình thành $\\left(x^{2}+5x+4\\right)\\left(x^{2}+5x+6\\right)=24$. Đặt $t=x^{2}+5x+5\\Rightarrow t^{2}=25\\Rightarrow t=5\\Rightarrow x\\in {-5;0}$ (thỏa mãn)"
@@ -76,7 +76,7 @@
       "topic": "Hình học phẳng",
       "skill": "Đường tròn đường kính AH & trục đẳng phương",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$, các đường cao $AD,BE,CF$ đồng quy tại trực tâm $H$. Gọi $M$ là trung điểm của cạnh $BC$. Đường tròn ngoại tiếp tam giác $AEF$ cắt đường tròn $\\left(O\\right)$ tại điểm thứ hai là $K$ ($K\\ne A$).\na) Chứng minh ba điểm $K,H,M$ thẳng hàng.\nb) Gọi $P$ là giao điểm của hai đường thẳng $EF$ và $BC$. Chứng minh ba điểm $P,K,A$ thẳng hàng.",
       "solution": "a) (1,00 điểm): Kẻ đường kính $AG$ của $\\left(O\\right)$, $BHCG$ là hình bình hành $\\Rightarrow H,M,G$ thẳng hàng. Lại có $\\widehat{AKH}=\\widehat{AKG}=90^\\circ\\Rightarrow K,H,G$ thẳng hàng $\\Rightarrow K,H,M$ thẳng hàng.\nb) (1,00 điểm): Xét ba đường tròn $\\left(O\\right)$, $\\left(AEF\\right)$ đường kính $AH$, và $\\left(BCEF\\right)$ đường kính $BC$: ba trục đẳng phương $AK,EF,BC$ đồng quy tại tâm đẳng phương $P$, suy ra $P,K,A$ thẳng hàng.",
       "finalAnswer": "b) (1,00 điểm): Xét ba đường tròn $\\left(O\\right)$, $\\left(AEF\\right)$ đường kính $AH$, và $\\left(BCEF\\right)$ đường kính $BC$: ba trục đẳng phương $AK,EF,BC$ đồng quy tại tâm đẳng phương $P$, suy ra $P,K,A$ thẳng hàng",
@@ -89,7 +89,7 @@
       "topic": "Tọa độ Oxy",
       "skill": "Hình chữ nhật biết tâm, trung điểm cạnh, tỉ lệ",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho hình chữ nhật $ABCD$ có tâm $I\\left(3;4\\right)$, đỉnh $A$ nằm trên đường thẳng $d:x-2y=0$, trung điểm của cạnh $BC$ là $M\\left(7;6\\right)$ và $AB=2BC$. Tìm tọa độ các đỉnh $A,B,C,D$ của hình chữ nhật.",
       "solution": "$\\overrightarrow{IM}=\\left(4;2\\right)\\Rightarrow AB=2IM=4\\sqrt{5},BC=2\\sqrt{5}\\Rightarrow IA=5$ và $BC:2x+y-20=0$. Giải $IA^{2}=25$ với $A\\left(2t;t\\right)\\in d$ được $t=0$ (nhận $A\\left(0;0\\right)$) hoặc $t=4$ (loại vì $A\\in BC$). Suy ra $C\\left(6;8\\right),B\\left(8;4\\right),D\\left(-2;4\\right)$.",
       "finalAnswer": "$\\overrightarrow{IM}=\\left(4;2\\right)\\Rightarrow AB=2IM=4\\sqrt{5},BC=2\\sqrt{5}\\Rightarrow IA=5$ và $BC:2x+y-20=0$. Giải $IA^{2}=25$ với $A\\left(2t;t\\right)\\in d$ được $t=0$ (nhận $A\\left(0;0\\right)$) hoặc $t=4$ (loại vì $A\\in BC$). Suy ra $C\\left(6;8\\right),B\\left(8;4\\right),D\\left(-2;4\\right)$",
@@ -102,7 +102,7 @@
       "topic": "Tổ hợp - Xác suất - Suy luận",
       "skill": "Lập số chẵn không kề; nguyên tắc cực hạn",
       "difficulty": "Vận dụng cao",
-      "points": 3.0,
+      "points": 3,
       "stem": "a) (1,5 điểm) Từ tập hợp $S={0,1,2,3,4,5,6,7}$, lập ngẫu nhiên một số tự nhiên có $5$ chữ số đôi một khác nhau. Tính xác suất để số lập được là số chẵn và luôn có mặt hai chữ số $1$ và $2$ sao cho hai chữ số này không đứng cạnh nhau.\nb) (1,5 điểm) Trên một bảng hình tròn có viết $2026$ số thực sao cho mỗi số đều bằng trung bình cộng của hai số đứng kề nó. Chứng minh rằng tất cả $2026$ số trên bảng đều bằng nhau.",
       "solution": "a) (1,50 điểm): $n\\left(\\Omega\\right)=7\\cdot A_{7}^{4}=5880$. Chia 3 trường hợp chữ số tận cùng $e=2$ ($320$ số), $e=0$ ($120$ số), $e\\in {4,6}$ ($224$ số) được $n\\left(A\\right)=664\\Rightarrow P\\left(A\\right)=\\frac{83}{735}$.\nb) (1,50 điểm): Xét số lớn nhất $M$ trên bảng (tồn tại do hữu hạn). Nếu $x=M$ kề $y,z$ thì $M=\\frac{y+z}{2}\\le \\frac{M+M}{2}=M\\Rightarrow y=z=M$. Lập luận dọc vòng tròn suy ra mọi số đều bằng $M$.",
       "finalAnswer": "b) (1,50 điểm): Xét số lớn nhất $M$ trên bảng (tồn tại do hữu hạn). Nếu $x=M$ kề $y,z$ thì $M=\\frac{y+z}{2}\\le \\frac{M+M}{2}=M\\Rightarrow y=z=M$. Lập luận dọc vòng tròn suy ra mọi số đều bằng $M$"
@@ -112,7 +112,7 @@
       "topic": "Số học",
       "skill": "Phương trình x^3 + y^3 = (x + y)^2",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình $x^{3}+y^{3}=\\left(x+y\\right)^{2}$.\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
       "solution": "Chia cho $x+y>0$ được $x^{2}-xy+y^{2}=x+y\\Leftrightarrow \\left(x-y\\right)^{2}+\\left(x-1\\right)^{2}+\\left(y-1\\right)^{2}=2$. Suy ra các nghiệm nguyên dương là $\\left(1;2\\right),\\left(2;1\\right),\\left(2;2\\right)$.",
       "finalAnswer": "$\\left(1;2\\right),\\left(2;1\\right),\\left(2;2\\right)$"

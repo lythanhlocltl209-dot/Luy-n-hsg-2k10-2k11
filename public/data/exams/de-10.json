@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "topic": "Lượng giác (Lớp 11)",
       "skill": "Hạ bậc  số hạng, tích",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$\\sin^{2}x+\\sin^{2}2x+\\sin^{2}3x+\\sin^{2}4x=2.$$",
       "solution": "Áp dụng công thức hạ bậc $\\sin^{2}\\alpha =\\frac{1-\\cos 2\\alpha}{2}$ cho cả $4$ số hạng:\n$\\frac{1-\\cos2x}{2}+\\frac{1-\\cos4x}{2}+\\frac{1-\\cos6x}{2}+\\frac{1-\\cos8x}{2}=2\\Leftrightarrow \\cos2x+\\cos4x+\\cos6x+\\cos8x=0.$ (0,50 điểm)\nNhóm $\\left(\\cos8x+\\cos2x\\right)+\\left(\\cos6x+\\cos4x\\right)=0$ và biến đổi tổng thành tích:\n$2\\cos5x\\cos3x+2\\cos5x\\cos x=0\\Leftrightarrow 2\\cos5x\\left(\\cos3x+\\cos x\\right)=0$\n$\\Leftrightarrow 4\\cos5x\\cos2x\\cos x=0.$ (0,75 điểm)\nGiải ba phương trình cơ bản:\n$\\cos x=0$\n$\\cos2x=0$\n$\\cos5x=0$\nChú ý họ nghiệm $x=\\frac{\\pi}{2}+k\\pi$ là tập con của họ $x=\\frac{\\pi}{10}+\\frac{k\\pi}{5}$ (ứng với $k=5m+2$).\nVậy tập nghiệm là $S={\\frac{\\pi}{4}+\\frac{k\\pi}{2};\\frac{\\pi}{10}+\\frac{k\\pi}{5}|k\\in \\mathbb{Z}}$. (0,75 điểm)",
       "finalAnswer": "tập nghiệm là $S={\\frac{\\pi}{4}+\\frac{k\\pi}{2};\\frac{\\pi}{10}+\\frac{k\\pi}{5}|k\\in \\mathbb{Z}}$. (0,75 điểm)"
@@ -23,7 +23,7 @@
       "topic": "Dãy số - Giới hạn",
       "skill": "Dãy , sai phân",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi:\n$u_{1}=\\frac{5}{2}$\n$u_{n+1}=u_{n}^{2}-2,\\forall n\\in \\mathbb{N}*.$\nTìm công thức số hạng tổng quát $u_{n}$ theo $n$. Đặt $S_{n}=\\sum_{k=1}^{n}\\frac{1}{\\sqrt{u_{k}^{2}-4}}$, tính giới hạn $\\lim_{n\\to +\\infty}S_{n}$.",
       "solution": "Ta chứng minh bằng quy nạp $u_{n}=2^{2^{n-1}}+\\frac{1}{2^{2^{n-1}}}$ với mọi $n\\in \\mathbb{N}*$:\n• Với $n=1$: $u_{1}=2^{1}+\\frac{1}{2^{1}}=\\frac{5}{2}$ (đúng).\n• Giả sử đúng đến $n=k$. Khi đó:\n$u_{k+1}=u_{k}^{2}-2=\\left(2^{2^{k-1}}+\\frac{1}{2^{2^{k-1}}}\\right)^{2}-2=2^{2^{k}}+\\frac{1}{2^{2^{k}}}.$\nVậy $u_{n}=2^{2^{n-1}}+\\frac{1}{2^{2^{n-1}}}$ với mọi $n\\in \\mathbb{N}*$. (0,75 điểm)\nĐặt $a_{k}=2^{2^{k-1}}>1$ ($\\forall k\\ge 1$), ta có $a_{k+1}=a_{k}^{2}$ và $u_{k}=a_{k}+\\frac{1}{a_{k}}$.\nSuy ra:\n$\\sqrt{u_{k}^{2}-4}=\\sqrt{\\left(a_{k}+\\frac{1}{a_{k}}\\right)^{2}-4}=a_{k}-\\frac{1}{a_{k}}=\\frac{a_{k}^{2}-1}{a_{k}}.$ (0,50 điểm)\nPhân tích sai phân cho số hạng tổng quát của $S_{n}$:\n$\\frac{1}{\\sqrt{u_{k}^{2}-4}}=\\frac{a_{k}}{a_{k}^{2}-1}=\\frac{\\left(a_{k}+1\\right)-1}{a_{k}^{2}-1}=\\frac{1}{a_{k}-1}-\\frac{1}{a_{k}^{2}-1}=\\frac{1}{a_{k}-1}-\\frac{1}{a_{k+1}-1}.$ (0,50 điểm)\nCộng vế theo vế với $k=1,2,\\ldots,n$:\n$S_{n}=\\frac{1}{a_{1}-1}-\\frac{1}{a_{n+1}-1}=\\frac{1}{2-1}-\\frac{1}{2^{2^{n}}-1}=1-\\frac{1}{2^{2^{n}}-1}.$\nKhi $n\\to +\\infty$ thì $2^{2^{n}}\\to +\\infty$, suy ra $\\lim_{n\\to +\\infty}S_{n}=1$. (0,25 điểm)",
       "finalAnswer": "Khi $n\\to +\\infty$ thì $2^{2^{n}}\\to +\\infty$, suy ra $\\lim_{n\\to +\\infty}S_{n}=1$. (0,25 điểm)"
@@ -33,8 +33,8 @@
       "topic": "Hệ phương trình",
       "skill": "Cauchy-Schwarz khử  trong hệ vô tỉ",
       "difficulty": "",
-      "points": 2.0,
-      "stem": "Giải hệ phương trình trên tập số thực:\n$\\sqrt{x^{2}+y^{2}}+\\sqrt{2xy}=8\\sqrt{2}$\n$\\sqrt{x}+\\sqrt{y}=4.$",
+      "points": 2,
+      "stem": "Giải hệ phương trình trên tập số thực:\n$$\\begin{cases} \\sqrt{x^{2}+y^{2}}+\\sqrt{2xy}=8\\sqrt{2} \\\\ \\sqrt{x}+\\sqrt{y}=4 \\end{cases}$$",
       "solution": "Điều kiện xác định: $x\\ge 0$ và $y\\ge 0$.\nTừ phương trình thứ hai của hệ, bình phương hai vế ta được:\n$x+y+2\\sqrt{xy}=16\\Leftrightarrow x+y=16-2\\sqrt{xy}.$ (0,50 điểm)\nÁp dụng bất đẳng thức Cauchy-Schwarz (hoặc $\\left(x-y\\right)^{2}\\ge 0$):\n$x^{2}+y^{2}\\ge \\frac{\\left(x+y\\right)^{2}}{2}\\Rightarrow \\sqrt{x^{2}+y^{2}}\\ge \\frac{x+y}{\\sqrt{2}}.$ (0,50 điểm)\nThay $x+y=16-2\\sqrt{xy}$ vào vế trái của phương trình thứ nhất:\n$\\sqrt{x^{2}+y^{2}}+\\sqrt{2xy}\\ge \\frac{16-2\\sqrt{xy}}{\\sqrt{2}}+\\sqrt{2xy}=8\\sqrt{2}-\\sqrt{2xy}+\\sqrt{2xy}=8\\sqrt{2}.$ (0,50 điểm)\nDấu \"$=$\" xảy ra khi và chỉ khi $x=y$. Thay vào phương trình $\\sqrt{x}+\\sqrt{y}=4\\Rightarrow 2\\sqrt{x}=4\\Leftrightarrow x=4\\Rightarrow y=4$ (thỏa mãn ĐKXĐ).\nVậy hệ phương trình có nghiệm duy nhất $\\left(x;y\\right)=\\left(4;4\\right)$. (0,50 điểm)",
       "finalAnswer": "hệ phương trình có nghiệm duy nhất $\\left(x;y\\right)=\\left(4;4\\right)$. (0,50 điểm)"
     },
@@ -43,7 +43,7 @@
       "topic": "Tọa độ",
       "skill": "Đường cao , trung tuyến  tìm",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có đỉnh $A\\left(1;3\\right)$, đường trung tuyến kẻ từ đỉnh $B$ có phương trình $3x-4y-1=0$ và đường cao kẻ từ đỉnh $C$ có phương trình $x+2y-7=0$. Tìm tọa độ các đỉnh $B$ và $C$.",
       "solution": "Vì đường cao $CH:x+2y-7=0$ vuông góc với cạnh $AB$ nên đường thẳng $AB$ nhận $\\vec{n}_AB=\\left(2;-1\\right)$ làm vectơ pháp tuyến.\nLại có $A\\left(1;3\\right)\\in AB$ nên phương trình đường thẳng $AB$ là:\n$2\\left(x-1\\right)-\\left(y-3\\right)=0\\Leftrightarrow 2x-y+1=0.$ (0,50 điểm)\nTọa độ đỉnh $B$ là giao điểm của $AB$ và trung tuyến $BM$:\n$2x-y=-1$\n$3x-4y=1\\Leftrightarrow \\left(x=-1;y=-1\\right)\\Rightarrow B\\left(-1;-1\\right).$ (0,50 điểm)\nVì $C\\in CH:x+2y-7=0$ nên tham số hóa $C\\left(7-2t;t\\right)$ ($t\\in \\mathbb{R}$).\nGọi $M$ là trung điểm của $AC$, ta có $M\\left(\\frac{8-2t}{2};\\frac{t+3}{2}\\right)=\\left(4-t;\\frac{t+3}{2}\\right)$. (0,50 điểm)\nVì $M$ thuộc đường trung tuyến $BM:3x-4y-1=0$ nên:\n$3\\left(4-t\\right)-4\\cdot \\frac{t+3}{2}-1=0\\Leftrightarrow 12-3t-2t-6-1=0\\Leftrightarrow 5t=5\\Leftrightarrow t=1.$\nSuy ra $C\\left(5;1\\right)$. Vậy tọa độ các đỉnh là $B\\left(-1;-1\\right)$ và $C\\left(5;1\\right)$. (0,50 điểm)",
       "finalAnswer": "tọa độ các đỉnh là $B\\left(-1;-1\\right)$ và $C\\left(5;1\\right)$. (0,50 điểm)"
@@ -53,7 +53,7 @@
       "topic": "Mũ - Logarit",
       "skill": "PT mũ tham số  thỏa",
       "difficulty": "",
-      "points": 1.0,
+      "points": 1,
       "stem": "Tìm tất cả các giá trị thực của tham số $m$ để phương trình\n$$4^{x}-\\left(m+1\\right)\\cdot 2^{x+1}+8m-8=0$$\ncó hai nghiệm thực phân biệt $x_{1},x_{2}$ thỏa mãn $|x_{1}-x_{2}|=1$.",
       "solution": "Đặt $t=2^{x}$ ($t>0$). Phương trình trở thành:\n$t^{2}-2\\left(m+1\\right)t+8m-8=0.\\left(*\\right)$\nĐể phương trình ban đầu có hai nghiệm thực phân biệt $x_{1},x_{2}$ thì $\\left(*\\right)$ phải có hai nghiệm dương phân biệt $t_{1},t_{2}$:\n$\\Delta '=\\left(m+1\\right)^{2}-\\left(8m-8\\right)=m^{2}-6m+9=\\left(m-3\\right)^{2}>0$\n$S=2\\left(m+1\\right)>0$\n$P=8m-8>0\\Leftrightarrow \\left(m>1;m\\ne 3.\\right)$ (0,50 điểm)\nGiả sử $x_{2}>x_{1}$, điều kiện $|x_{1}-x_{2}|=1\\Leftrightarrow x_{2}-x_{1}=1\\Leftrightarrow 2^{x_{2}}=2\\cdot 2^{x_{1}}\\Leftrightarrow t_{2}=2t_{1}$.\nTheo định lý Viète: $t_{1}+t_{2}=3t_{1}=2\\left(m+1\\right)\\Rightarrow t_{1}=\\frac{2\\left(m+1\\right)}{3}$.\nThay vào $t_{1}t_{2}=2t_{1}^{2}=8m-8$:\n$2\\cdot \\frac{4\\left(m+1\\right)^{2}}{9}=8\\left(m-1\\right)\\Leftrightarrow \\left(m+1\\right)^{2}=9\\left(m-1\\right)$\n$\\Leftrightarrow m^{2}-7m+10=0\\Leftrightarrow m=2hoặcm=5.$\nCả hai giá trị đều thỏa mãn $m>1$ và $m\\ne 3$. Vậy $m\\in {2;5}$. (0,50 điểm)",
       "finalAnswer": "$m\\in {2;5}$. (0,50 điểm)"
@@ -63,7 +63,7 @@
       "topic": "Lượng giác thực tế",
       "skill": "Đo chiều cao hải đăng Hà Tiên ()",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tại khu vực bãi biển Hà Tiên (tỉnh Kiên Giang), để xác định chiều cao $h=SH$ của một ngọn hải đăng đặt trên một cồn đá nhỏ gần bờ (với $H$ là chân tháp trên mặt phẳng nằm ngang), một nhóm trắc địa chọn hai điểm $A$ và $B$ trên bãi đất phẳng ven bờ cách nhau $AB=60m$ (như hình vẽ). Dùng giác kế (bỏ qua chiều cao giác kế), họ đo được các góc trên mặt phẳng ngang là $\\widehat{HAB}=45^\\circ$, $\\widehat{HBA}=105^\\circ$ và góc nâng từ vị trí $A$ nhìn lên đỉnh ngọn hải đăng $S$ là $\\widehat{SAH}=60^\\circ$. Không sử dụng máy tính cầm tay, hãy tính chính xác khoảng cách $AH$ và chiều cao $h$ của ngọn hải đăng.",
       "solution": "Xét $\\triangle HAB$ trên mặt phẳng nằm ngang, ta có:\n$\\widehat{AHB}=180^\\circ-\\left(\\widehat{HAB}+\\widehat{HBA}\\right)=180^\\circ-\\left(45^\\circ+105^\\circ\\right)=30^\\circ.$ (0,50 điểm)\nTính chính xác $\\sin 105^\\circ$ không dùng máy tính cầm tay:\n$\\sin 105^\\circ=\\sin\\left(60^\\circ+45^\\circ\\right)$\n$=\\sin 60^\\circ\\cos 45^\\circ+\\cos 60^\\circ\\sin 45^\\circ=\\frac{\\sqrt{6}+\\sqrt{2}}{4}.$ (0,50 điểm)\nÁp dụng Định lý Sin trong $\\triangle HAB$:\n$\\frac{AH}{\\sin\\widehat{HBA}}=\\frac{AB}{\\sin\\widehat{AHB}}\\Rightarrow AH=\\frac{60\\cdot \\sin 105^\\circ}{\\sin 30^\\circ}$\n$=\\frac{60\\cdot \\frac{\\sqrt{6}+\\sqrt{2}}{4}}{\\frac{1}{2}}=30\\left(\\sqrt{6}+\\sqrt{2}\\right)( m ).$ (0,50 điểm)\nXét $\\triangle SAH$ vuông tại $H$ có $\\widehat{SAH}=60^\\circ$, chiều cao của ngọn hải đăng là:\n$h=SH=AH\\cdot \\tan 60^\\circ=30\\left(\\sqrt{6}+\\sqrt{2}\\right)\\sqrt{3}=30\\left(3\\sqrt{2}+\\sqrt{6}\\right)( m ).$\nVậy $AH=30\\left(\\sqrt{6}+\\sqrt{2}\\right)m$ và $h=30\\left(3\\sqrt{2}+\\sqrt{6}\\right)m$. (0,50 điểm)",
       "finalAnswer": "$AH=30\\left(\\sqrt{6}+\\sqrt{2}\\right)m$ và $h=30\\left(3\\sqrt{2}+\\sqrt{6}\\right)m$. (0,50 điểm)",
@@ -76,7 +76,7 @@
       "topic": "Hình học phẳng",
       "skill": "Đường đối trung  ()",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$. Hai tiếp tuyến của đường tròn $\\left(O\\right)$ tại $B$ và $C$ cắt nhau tại $P$. Đường thẳng $AP$ cắt đường tròn $\\left(O\\right)$ tại điểm thứ hai $D$ ($D\\ne A$). Gọi $M$ là trung điểm của cạnh $BC$. Chứng minh rằng $\\widehat{BAD}=\\widehat{CAM}$.",
       "solution": "Xét hai tam giác $\\triangle PBD$ và $\\triangle PAB$ có $\\widehat{P}$ chung và $\\widehat{PBD}=\\widehat{PAB}$ (góc tạo bởi tiếp tuyến $PB$ và dây cung $BD$ bằng góc nội tiếp $\\widehat{DAB}$ chắn cung $BD$).\nSuy ra $\\triangle PBD\\sim \\triangle PAB$ (g.g), kéo theo $\\frac{BD}{AB}=\\frac{PD}{PB}$. (0,50 điểm)\nTương tự, $\\triangle PCD\\sim \\triangle PAC$ (g.g) vì có $\\widehat{P}$ chung và $\\widehat{PCD}=\\widehat{PAC}$.\nSuy ra $\\frac{CD}{AC}=\\frac{PD}{PC}$.\nVì $PB=PC$ (hai tiếp tuyến cắt nhau tại $P$) nên $\\frac{BD}{AB}=\\frac{CD}{AC}\\Leftrightarrow \\frac{BD}{CD}=\\frac{AB}{AC}$. (0,50 điểm)\nÁp dụng Định lý Sin trong đường tròn $\\left(O\\right)$ bán kính $R$:\n$BD=2R\\sin\\widehat{BAD}$ và $CD=2R\\sin\\widehat{CAD}$, nên $\\frac{BD}{CD}=\\frac{\\sin\\widehat{BAD}}{\\sin\\widehat{CAD}}$.\nMặt khác, xét tỷ số diện tích $S_{\\triangle ABM}=S_{\\triangle ACM}$ (vì chung đường cao hạ từ $A$ và $BM=CM$):\n$\\frac{1}{2}AB\\cdot AM\\sin\\widehat{BAM}=\\frac{1}{2}AC\\cdot AM\\sin\\widehat{CAM}\\Rightarrow \\frac{AB}{AC}=\\frac{\\sin\\widehat{CAM}}{\\sin\\widehat{BAM}}.$ (0,50 điểm)\nKết hợp hai đẳng thức trên, ta được:\n$\\frac{\\sin\\widehat{BAD}}{\\sin\\widehat{CAD}}=\\frac{\\sin\\widehat{CAM}}{\\sin\\widehat{BAM}}.$\nĐặt $\\alpha =\\widehat{BAC}$ ($0^\\circ<\\alpha <90^\\circ$), $\\widehat{BAD}=x$, $\\widehat{CAM}=y$ ($x,y\\in \\left(0;\\alpha\\right)$). Khi đó $\\widehat{CAD}=\\alpha -x$ và $\\widehat{BAM}=\\alpha -y$, nên:\n$\\frac{\\sin x}{\\sin\\left(\\alpha -x\\right)}=\\frac{\\sin y}{\\sin\\left(\\alpha -y\\right)}\\Leftrightarrow \\sin x\\sin\\left(\\alpha -y\\right)=\\sin y\\sin\\left(\\alpha -x\\right).$\nBiến đổi tích thành tổng:\n$\\cos\\left(x-\\alpha +y\\right)-\\cos\\left(x+\\alpha -y\\right)=\\cos\\left(y-\\alpha +x\\right)-\\cos\\left(y+\\alpha -x\\right)$\n$\\Leftrightarrow \\cos\\left(\\alpha +x-y\\right)=\\cos\\left(\\alpha -x+y\\right),$\nsuy ra $x=y$ (vì $x,y\\in \\left(0;\\alpha\\right)$). Vậy $\\widehat{BAD}=\\widehat{CAM}$. (0,50 điểm)",
       "finalAnswer": "$\\widehat{BAD}=\\widehat{CAM}$. (0,50 điểm)",
@@ -89,7 +89,7 @@
       "topic": "Bất đẳng thức",
       "skill": "AM-GM mẫu số + đồng nhất thức",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho $a,b,c$ là các số thực dương thỏa mãn $abc=1$. Chứng minh rằng:\n$$\\frac{1}{a^{2}+2b^{2}+3}+\\frac{1}{b^{2}+2c^{2}+3}+\\frac{1}{c^{2}+2a^{2}+3}\\le \\frac{1}{2}.$$",
       "solution": "Áp dụng bất đẳng thức AM-GM cho các số dương:\n$a^{2}+b^{2}\\ge 2ab$ và $b^{2}+1\\ge 2b$.\nDo đó:\n$a^{2}+2b^{2}+3=\\left(a^{2}+b^{2}\\right)+\\left(b^{2}+1\\right)+2\\ge 2ab+2b+2=2\\left(ab+b+1\\right).$ (0,75 điểm)\nThiết lập hai bất đẳng thức tương tự rồi lấy nghịch đảo và cộng vế theo vế:\n$\\frac{1}{a^{2}+2b^{2}+3}+\\frac{1}{b^{2}+2c^{2}+3}+\\frac{1}{c^{2}+2a^{2}+3}\\le \\frac{1}{2}\\left(\\frac{1}{ab+b+1}+\\frac{1}{bc+c+1}+\\frac{1}{ca+a+1}\\right).$ (0,50 điểm)\nVì $abc=1$, ta quy đồng biểu thức trong ngoặc về cùng mẫu $ab+b+1$:\n• $\\frac{1}{bc+c+1}=\\frac{a}{abc+ac+a}=\\frac{a}{1+ac+a}$ (và nhân tiếp $b$: $\\frac{ab}{b+abc+ab}=\\frac{ab}{ab+b+1}$);\n• $\\frac{1}{ca+a+1}=\\frac{b}{abc+ab+b}=\\frac{b}{ab+b+1}$.\nCộng lại ta được $\\frac{1}{ab+b+1}+\\frac{ab}{ab+b+1}+\\frac{b}{ab+b+1}=1$.\nSuy ra $VT\\le \\frac{1}{2}\\cdot 1=\\frac{1}{2}$. Dấu \"$=$\" xảy ra khi và chỉ khi $a=b=c=1$. (0,75 điểm)",
       "finalAnswer": "Suy ra $VT\\le \\frac{1}{2}\\cdot 1=\\frac{1}{2}$. Dấu \"$=$\" xảy ra khi và chỉ khi $a=b=c=1$. (0,75 điểm)"
@@ -99,7 +99,7 @@
       "topic": "Tổ hợp - Xác suất",
       "skill": "Song ánh không liên tiếp (a) & Độc lập - ĐK (b)",
       "difficulty": "",
-      "points": 3.0,
+      "points": 3,
       "stem": "1) [a)] (1,5 điểm) Cho tập hợp $A={1;2;3;\\ldots;15}$. Có bao nhiêu cách chọn ra $4$ số phân biệt từ tập hợp $A$ sao cho trong $4$ số được chọn không có hai số nào là hai số nguyên liên tiếp?\n2) [b)] (1,5 điểm) Ba xạ thủ $X_{1},X_{2},X_{3}$ cùng bắn vào một tấm bia một cách độc lập, mỗi người bắn một viên đạn. Biết xác suất bắn trúng bia của từng người lần lượt là $0,7$; $0,8$ và $0,9$. Tính xác suất để có đúng $2$ xạ thủ bắn trúng bia; biết rằng có đúng $2$ xạ thủ bắn trúng bia, tính xác suất để xạ thủ thứ nhất $X_{1}$ bắn trượt.",
       "solution": "a) (1,5 điểm)\nGọi $4$ số được chọn xếp theo thứ tự tăng dần là $1\\le a_{1}<a_{2}<a_{3}<a_{4}\\le 15$.\nĐiều kiện không có hai số nào liên tiếp tương đương với $a_{2}-a_{1}\\ge 2$, $a_{3}-a_{2}\\ge 2$ và $a_{4}-a_{3}\\ge 2$. (0,50 điểm)\nĐặt $b_{1}=a_{1}$, $b_{2}=a_{2}-1$, $b_{3}=a_{3}-2$, $b_{4}=a_{4}-3$.\nKhi đó $1\\le b_{1}<b_{2}<b_{3}<b_{4}\\le 12$, và đây là một tương ứng $1-1$ (song ánh) giữa tập các bộ $\\left(a_{1},a_{2},a_{3},a_{4}\\right)$ thỏa mãn điều kiện và tập các tập con $4$ phần tử của ${1;2;\\ldots;12}$.\nVậy số cách chọn thỏa mãn là $C_{12}^{4}=\\frac{12\\cdot 11\\cdot 10\\cdot 9}{24}=495$ cách. (1,00 điểm)\nb) (1,5 điểm)\nGọi $A_{i}$ là biến cố \"xạ thủ $X_{i}$ bắn trúng bia\" ($i\\in {1;2;3}$). Ba biến cố $A_{1},A_{2},A_{3}$ độc lập với $P\\left(A_{1}\\right)=0,7$, $P\\left(A_{2}\\right)=0,8$, $P\\left(A_{3}\\right)=0,9$.\nGọi $B$ là biến cố \"có đúng $2$ xạ thủ bắn trúng bia\". Khi đó $B=\\left(\\overline{A_{1}}A_{2}A_{3}\\right)\\cup \\left(A_{1}\\overline{A_{2}}A_{3}\\right)\\cup \\left(A_{1}A_{2}\\overline{A_{3}}\\right)$. (0,50 điểm)\nTính xác suất của biến cố $B$:\n$P\\left(B\\right)=0,3\\cdot 0,8\\cdot 0,9+0,7\\cdot 0,2\\cdot 0,9+0,7\\cdot 0,8\\cdot 0,1$\n$=0,216+0,126+0,056=0,398=\\frac{199}{500}.$ (0,50 điểm)\nBiến cố \"$X_{1}$ bắn trượt khi biết có đúng $2$ người trúng\" chính là $\\overline{A_{1}}|B$:\n$P\\left(\\overline{A_{1}}|B\\right)=\\frac{P\\left(\\overline{A_{1}}\\cap B\\right)}{P\\left(B\\right)}=\\frac{P\\left(\\overline{A_{1}}A_{2}A_{3}\\right)}{P\\left(B\\right)}=\\frac{0,216}{0,398}=\\frac{108}{199}.$ (0,50 điểm)",
       "finalAnswer": "$P\\left(\\overline{A_{1}}|B\\right)=\\frac{P\\left(\\overline{A_{1}}\\cap B\\right)}{P\\left(B\\right)}=\\frac{P\\left(\\overline{A_{1}}A_{2}A_{3}\\right)}{P\\left(B\\right)}=\\frac{0,216}{0,398}=\\frac{108}{199}.$ (0,50 điểm)"
@@ -109,7 +109,7 @@
       "topic": "Số học",
       "skill": "Hằng đẳng thức Sophie Germain cho",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các số nguyên dương $n$ sao cho $n^{4}+4^{n}$ là một số nguyên tố.\n------- HẾT -------\nGhi chú:\n• *Thí sinh KHÔNG được sử dụng tài liệu và máy tính cầm tay.*\n• *Giám thị KHÔNG giải thích gì thêm.*\n----- HẾT -----",
       "solution": "Xét$n=1$:} $1^{4}+4^{1}=5$ là số nguyên tố (nhận $n=1$).\nXét$n$ chẵn ($n\\ge 2$):} $n^{4}+4^{n}$ là số chẵn lớn hơn $2$ nên là hợp số (loại). (0,50 điểm)\nXét$n$ lẻ và $n\\ge 3$:} Đặt $n=2k+1$ ($k\\in \\mathbb{N}*$).\nÁp dụng hằng đẳng thức Sophie Germain $a^{4}+4b^{4}=\\left(a^{2}+2b^{2}-2ab\\right)\\left(a^{2}+2b^{2}+2ab\\right)$ với $a=n$ và $b=2^{k}$:\n$n^{4}+4^{2k+1}=n^{4}+4\\cdot \\left(2^{k}\\right)^{4}=\\left(n^{2}+2\\cdot 2^{2k}\\right)^{2}-\\left(2n\\cdot 2^{k}\\right)^{2}$\n$=\\left(n^{2}-n\\cdot 2^{k+1}+2^{2k+1}\\right)\\left(n^{2}+n\\cdot 2^{k+1}+2^{2k+1}\\right).$ (1,00 điểm)\nĐánh giá thừa số nhỏ hơn:\n$n^{2}-n\\cdot 2^{k+1}+2^{2k+1}=\\left(n-2^{k}\\right)^{2}+2^{2k}\\ge 0+2^{2}=4>1\\left(dok\\ge 1\\right).$\nCả hai thừa số đều lớn hơn $1$ nên $n^{4}+4^{n}$ là hợp số với mọi $n$ lẻ lớn hơn hoặc bằng $3$.\nVậy số nguyên dương duy nhất thỏa mãn đề bài là $n=1$. (0,50 điểm)",
       "finalAnswer": "số nguyên dương duy nhất thỏa mãn đề bài là $n=1$. (0,50 điểm)"

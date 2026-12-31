@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "topic": "Phương trình lượng giác chứa mẫu thức",
       "skill": "Nhân tử cos 2x, lọc ĐKXĐ",
       "difficulty": "TH - VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin3x-\\sin x+2\\cos^{2}x-1}{\\sin x+\\cos x}=0.$$",
       "solution": "ĐKXĐ: $\\sin x+\\cos x\\ne 0\\Leftrightarrow x\\ne -\\frac{\\pi}{4}+k\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nTử số: $\\cos2x\\left(2\\sin x+1\\right)=0$. (0,50 điểm)\nGiải $\\cos2x=0$ (giữ $\\frac{\\pi}{4}+k\\pi$, loại $-\\frac{\\pi}{4}+k\\pi$) và $\\sin x=-\\frac{1}{2}$ (giữ $-\\frac{\\pi}{6}+k2\\pi,\\frac{7\\pi}{6}+k2\\pi$). (0,75 điểm)\nKết luận $S={\\frac{\\pi}{4}+k\\pi;-\\frac{\\pi}{6}+k2\\pi;\\frac{7\\pi}{6}+k2\\pi |k\\in \\mathbb{Z}}$. (0,25 điểm)",
       "finalAnswer": "$S={\\frac{\\pi}{4}+k\\pi;-\\frac{\\pi}{6}+k2\\pi;\\frac{7\\pi}{6}+k2\\pi |k\\in \\mathbb{Z}}$. (0,25 điểm)"
@@ -23,7 +23,7 @@
       "topic": "Phương trình logarit không tham số",
       "skill": "Tích hai logarit",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình logarit sau trên tập xác định:\n$$\\log_{2}x\\cdot \\log_{5}x=2\\log_{2}x+\\log_{5}x-2.$$",
       "solution": "ĐKXĐ: $x>0$. (0,25 điểm)\nNhóm nhân tử: $\\left(\\log_{2}x-1\\right)\\left(\\log_{5}x-2\\right)=0$. (1,25 điểm)\nKết quả: $x=2$ hoặc $x=25$ (nhận). Vậy $S={2;25}$. (0,50 điểm)",
       "finalAnswer": "$S={2;25}$. (0,50 điểm)"
@@ -33,7 +33,7 @@
       "topic": "Dãy số không thuần nhất & tổng, giới hạn",
       "skill": "Dãy phụ v_n = u_n + n",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=3$ và:\n$$u_{n+1}=2u_{n}+n-1, \\forall n\\in \\mathbb{N}^*.$$\na) (1,0 điểm) Tìm công thức số hạng tổng quát của dãy số $\\left(u_{n}\\right)$.\nb) (1,0 điểm) Đặt $S_{n}=u_{1}+u_{2}+\\ldots +u_{n}$. Rút gọn $S_{n}$ theo $n$ và tính $\\lim_{n\\to +\\infty}\\frac{S_{n}}{2^{n}}$.",
       "solution": "a) Có $u_{n+1}+\\left(n+1\\right)=2\\left(u_{n}+n\\right)$. Đặt $v_{n}=u_{n}+n$, CSN $q=2,v_{1}=4\\Rightarrow v_{n}=2^{n+1}$. (0,50 điểm)\nSuy ra $u_{n}=2^{n+1}-n$. (0,50 điểm)\nb) $S_{n}=2^{n+2}-4-\\frac{n\\left(n+1\\right)}{2}$. (0,50 điểm) $\\lim_{n\\to +\\infty}\\frac{S_{n}}{2^{n}}=4$. (0,50 điểm)",
       "finalAnswer": "b) $S_{n}=2^{n+2}-4-\\frac{n\\left(n+1\\right)}{2}$. (0,50 điểm) $\\lim_{n\\to +\\infty}\\frac{S_{n}}{2^{n}}=4$. (0,50 điểm)"
@@ -43,8 +43,8 @@
       "topic": "Hệ phương trình đối xứng loại I",
       "skill": "Bẫy S$^2$ $\\ge$ 4P",
       "difficulty": "TH - VD",
-      "points": 2.0,
-      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$x^{2}+y^{2}+xy=7, x+y+xy=5.$$",
+      "points": 2,
+      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+y^{2}+xy=7 \\\\ x+y+xy=5 \\end{cases}$$",
       "solution": "Đặt $S=x+y,P=xy$ ($S^{2}\\ge 4P$). Hệ thành $S^{2}-P=7,S+P=5$. (0,25 điểm)\nSuy ra $S^{2}+S-12=0\\Leftrightarrow S=3$ ($P=2$) hoặc $S=-4$ ($P=9$). (0,75 điểm)\nLoại $S=-4,P=9$ (do $S^{2}-4P=-20<0$). Nghiệm thực: $\\left(1;2\\right),\\left(2;1\\right)$. (1,00 điểm)",
       "finalAnswer": "$\\left(1;2\\right),\\left(2;1\\right)$. (1,00 điểm)"
     },
@@ -53,7 +53,7 @@
       "topic": "Tối ưu chi phí lắp đặt cáp qua sông",
       "skill": "Đạo hàm trên [0; 8]",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một công ty điện lực cần kéo dây cáp từ trạm phát điện $A$ nằm trên một bờ sông thẳng đến trạm biến áp $B$ nằm trên bờ sông đối diện. Biết bề rộng con sông là 4 km, khoảng cách từ hình chiếu vuông góc $H$ của $A$ trên bờ bên kia đến $B$ là 8 km. Chi phí lắp đặt dây cáp dưới nước là 5 triệu đồng/km và trên bờ là 3 triệu đồng/km. Người ta kéo dây thẳng từ $A$ đến một điểm $M$ nằm trên đoạn $HB$ rồi kéo dọc bờ từ $M$ đến $B$.\na) (1,0 điểm) Đặt $HM=x$ (km, $0\\le x\\le 8$). Lập hàm số biểu thị tổng chi phí lắp đặt $f\\left(x\\right)$ (triệu đồng) theo $x$.\nb) (1,0 điểm) Xác định vị trí điểm $M$ để tổng chi phí lắp đặt là nhỏ nhất và tính chi phí nhỏ nhất đó.",
       "solution": "a) $AM=\\sqrt{x^{2}+16}$, $MB=8-x$, $f\\left(x\\right)=5\\sqrt{x^{2}+16}+3\\left(8-x\\right)$ trên $[0;8]$. (1,00 điểm)\nb) $f'\\left(x\\right)=\\frac{5x}{\\sqrt{x^{2}+16}}-3=0\\Leftrightarrow x=3$ km. (0,50 điểm)\nSo sánh $f\\left(0\\right)=44,f\\left(3\\right)=40,f\\left(8\\right)=20\\sqrt{5}$. Kết luận min $=40$ triệu đồng khi $HM=3$ km. (0,50 điểm)",
       "finalAnswer": "min $=40$ triệu đồng khi $HM=3$ km. (0,50 điểm)"
@@ -63,7 +63,7 @@
       "topic": "Bất đẳng thức ba biến có điều kiện tổng",
       "skill": "Cauchy ngược dấu",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $a+b+c=3$. Chứng minh rằng:\n$$\\frac{a}{1+b^{2}}+\\frac{b}{1+c^{2}}+\\frac{c}{1+a^{2}}\\ge \\frac{3}{2}.$$",
       "solution": "Cauchy ngược dấu: $\\frac{a}{1+b^{2}}=a-\\frac{ab^{2}}{1+b^{2}}\\ge a-\\frac{ab}{2}$ (do $1+b^{2}\\ge 2b$). (1,25 điểm)\nCộng vòng hoán vị: $VT\\ge \\left(a+b+c\\right)-\\frac{ab+bc+ca}{2}\\ge 3-\\frac{3}{2}=\\frac{3}{2}$. Dấu bằng khi $a=b=c=1$. (0,75 điểm)",
       "finalAnswer": "Cộng vòng hoán vị: $VT\\ge \\left(a+b+c\\right)-\\frac{ab+bc+ca}{2}\\ge 3-\\frac{3}{2}=\\frac{3}{2}$. Dấu bằng khi $a=b=c=1$. (0,75 điểm)"
@@ -73,7 +73,7 @@
       "topic": "Hình học phẳng - Nửa đường tròn & tiếp tuyến",
       "skill": "Không dùng HHKG/Oxyz",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho nửa đường tròn tâm $O$ đường kính $AB=2R$. Lấy điểm $C$ thuộc nửa đường tròn ($C$ khác $A$ và $B$). Kẻ $CH\\perp AB$ tại $H$. Gọi $D,E$ lần lượt là hình chiếu vuông góc của $H$ lên $AC$ và $BC$.\na) (1,0 điểm) Chứng minh rằng tứ giác $CDHE$ là hình chữ nhật và $CD\\cdot CA=CE\\cdot CB$.\nb) (1,0 điểm) Chứng minh rằng tứ giác $ABED$ nội tiếp đường tròn và $OC\\perp DE$.",
       "solution": "a) Ba góc vuông $\\angleACB=\\angleCDH=\\angleCEH=90^\\circ\\Rightarrow CDHE$ là hình chữ nhật. (0,50 điểm)\nHệ thức lượng: $CD\\cdot CA=CH^{2}=CE\\cdot CB$. (0,50 điểm)\nb) $\\triangle CDE∽\\triangle CBA$ (c.g.c) $\\Rightarrow \\angleCDE=\\angleCBA\\Rightarrow ABED$ nội tiếp. (0,50 điểm)\nTiếp tuyến $Cx$: $\\anglexCB=\\angleCAB=\\angleCED\\Rightarrow Cx\\parallel DE\\Rightarrow OC\\perp DE$. (0,50 điểm)",
       "finalAnswer": "Tiếp tuyến $Cx$: $\\anglexCB=\\angleCAB=\\angleCED\\Rightarrow Cx\\parallel DE\\Rightarrow OC\\perp DE$. (0,50 điểm)"
@@ -83,7 +83,7 @@
       "topic": "Tọa độ Oxy - Đường tròn tiếp xúc đường thẳng",
       "skill": "Tiếp điểm & song song",
       "difficulty": "TH - VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho đường thẳng $d:3x-4y+10=0$ và điểm $M\\left(1;2\\right)$.\na) (1,0 điểm) Tính khoảng cách từ $M$ đến $d$ và viết phương trình đường tròn $\\left(C\\right)$ tâm $M$ tiếp xúc với đường thẳng $d$.\nb) (1,0 điểm) Tìm tọa độ tiếp điểm $H$ của $\\left(C\\right)$ với $d$ và viết phương trình đường thẳng $d'$ đi qua $M$ song song với $d$.",
       "solution": "a) $d\\left(M,d\\right)=\\frac{|3-8+10|}{5}=1$. Đường tròn $\\left(C\\right):\\left(x-1\\right)^{2}+\\left(y-2\\right)^{2}=1$. (1,00 điểm)\nb) Đường $MH:x=1+3t,y=2-4t$ cắt $d$ tại $t=-\\frac{1}{5}\\Rightarrow H\\left(\\frac{2}{5};\\frac{14}{5}\\right)$. (0,50 điểm)\nĐường thẳng $d'\\parallel d$ đi qua $M\\left(1;2\\right)$: $3x-4y+5=0$. (0,50 điểm)",
       "finalAnswer": "Đường thẳng $d'\\parallel d$ đi qua $M\\left(1;2\\right)$: $3x-4y+5=0$. (0,50 điểm)"
@@ -93,7 +93,7 @@
       "topic": "Tổ hợp - Xác suất (TDM CĐ 06 & CĐ 09)",
       "skill": "Không XS có ĐK / Bayes",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "a) (1,0 điểm) Một hộp chứa 5 viên bi đỏ và 7 viên bi xanh cùng kích thước. Lấy ngẫu nhiên đồng thời 4 viên bi từ hộp. Tính xác suất để trong 4 viên bi lấy ra có số bi đỏ lớn hơn số bi xanh.\nb) (1,0 điểm) Chọn ngẫu nhiên 3 số khác nhau từ tập hợp $S={1;2;\\ldots;10}$. Tính xác suất để trong 3 số được chọn không có hai số nào liên tiếp nhau.",
       "solution": "a) (CĐ 06) $n\\left(\\Omega\\right)=C_{12}^{4}=495$. Số cách (3 đỏ, 1 xanh) hoặc (4 đỏ, 0 xanh): $C_{5}^{3}C_{7}^{1}+C_{5}^{4}=75$. Xác suất $P=\\frac{75}{495}=\\frac{5}{33}$. (1,00 điểm)\nb) (CĐ 09) $n\\left(\\Omega\\right)=C_{10}^{3}=120$. Tịnh tiến $a'=a,b'=b-1,c'=c-2$ ($1\\le a'<b'<c'\\le 8$): $C_{8}^{3}=56$. Xác suất $P=\\frac{56}{120}=\\frac{7}{15}$. (1,00 điểm)",
       "finalAnswer": "b) (CĐ 09) $n\\left(\\Omega\\right)=C_{10}^{3}=120$. Tịnh tiến $a'=a,b'=b-1,c'=c-2$ ($1\\le a'<b'<c'\\le 8$): $C_{8}^{3}=56$. Xác suất $P=\\frac{56}{120}=\\frac{7}{15}$. (1,00 điểm)"
@@ -103,7 +103,7 @@
       "topic": "Số học - PT Diophantine & chia hết quy nạp",
       "skill": "(x-3)(y-3)=9 & mod 64",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình: $\\frac{1}{x}+\\frac{1}{y}=\\frac{1}{3}$.\nb) (1,0 điểm) Chứng minh rằng với mọi số tự nhiên $n$, biểu thức $9^{n}-8n-1$ chia hết cho 64.\n--- HẾT ---\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Cán bộ coi thi không giải thích gì thêm.",
       "solution": "a) $\\left(x-3\\right)\\left(y-3\\right)=9$ với $x,y>3\\Rightarrow \\left(x;y\\right)\\in {\\left(4;12\\right);\\left(6;6\\right);\\left(12;4\\right)}$. (1,00 điểm)\nb) Quy nạp: $n=0$ đúng ($0\\vdots 64$). Bước quy nạp: $9^{k+1}-8\\left(k+1\\right)-1=9\\left(9^{k}-8k-1\\right)+64k\\vdots 64$. ĐPCM. (1,00 điểm)",
       "finalAnswer": "b) Quy nạp: $n=0$ đúng ($0\\vdots 64$). Bước quy nạp: $9^{k+1}-8\\left(k+1\\right)-1=9\\left(9^{k}-8k-1\\right)+64k\\vdots 64$. ĐPCM. (1,00 điểm)"

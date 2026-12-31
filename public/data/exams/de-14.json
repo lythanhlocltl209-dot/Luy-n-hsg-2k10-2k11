@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "topic": "Lượng giác",
       "skill": "Biến đổi hiệu thành tích và đối chiếu điều kiện mẫu",
       "difficulty": "Thông hiểu",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\cos3x-\\cos x+\\sin2x}{\\sin2x+2\\sin x}=0.$$",
       "solution": "Điều kiện: $\\sin2x+2\\sin x\\ne 0\\Leftrightarrow \\sin x\\ne 0\\Leftrightarrow x\\ne k\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nTử thức $\\cos3x-\\cos x+\\sin2x=\\sin2x\\left(1-2\\sin x\\right)=0$. Đối chiếu điều kiện được $x=\\frac{\\pi}{2}+k\\pi$, $x=\\frac{\\pi}{6}+k2\\pi$, $x=\\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$). (1,50 điểm)",
       "finalAnswer": "Tử thức $\\cos3x-\\cos x+\\sin2x=\\sin2x\\left(1-2\\sin x\\right)=0$. Đối chiếu điều kiện được $x=\\frac{\\pi}{2}+k\\pi$, $x=\\frac{\\pi}{6}+k2\\pi$, $x=\\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$). (1,50 điểm)"
@@ -23,7 +23,7 @@
       "topic": "Quy hoạch tuyến tính",
       "skill": "Mô hình hóa bài toán trồng lúa tối đa hóa lợi nhuận",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một hợp tác xã nông nghiệp tại An Giang dự định trồng hai giống lúa chất lượng cao $A$ và $B$ trên tổng diện tích tối đa $10ha$. Để trồng $1ha$ giống $A$ cần $2tấn$ phân bón hữu cơ và $30ngày công$, thu được lợi nhuận dự kiến $40triệu đồng$. Để trồng $1ha$ giống $B$ cần $1tấn$ phân bón hữu cơ và $50ngày công$, thu được lợi nhuận dự kiến $50triệu đồng$. Biết rằng hợp tác xã hiện có tối đa $14tấn$ phân bón hữu cơ và $350ngày công$. Hỏi cần trồng bao nhiêu hecta mỗi giống lúa để tổng lợi nhuận thu được là lớn nhất?",
       "solution": "Gọi $x,y\\ge 0$ (ha) là diện tích giống $A,B$. Hệ ràng buộc: $x+y\\le 10$, $2x+y\\le 14$, $3x+5y\\le 35$, hàm mục tiêu $F\\left(x;y\\right)=40x+50y$. (0,75 điểm)\nMiền nghiệm là tứ giác $OABC$ với $O\\left(0;0\\right),A\\left(7;0\\right),B\\left(5;4\\right),C\\left(0;7\\right)$. Giá trị lớn nhất $F\\left(5;4\\right)=400$ triệu đồng khi trồng $5ha$ giống $A$ và $4ha$ giống $B$. (1,25 điểm)",
       "finalAnswer": "$O\\left(0;0\\right),A\\left(7;0\\right),B\\left(5;4\\right),C\\left(0;7\\right)$. Giá trị lớn nhất $F\\left(5;4\\right)=400$ triệu đồng khi trồng $5ha$ giống $A$ và $4ha$ giống $B$. (1,25 điểm)",
@@ -36,8 +36,8 @@
       "topic": "Dãy số",
       "skill": "Dãy Sylvester tăng ra +$\\infty$ và sai phân tìm lim S_n = 1",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
-      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=2$ và $u_{n+1}=u_{n}^{2}-u_{n}+1$ ($\\forall n\\ge 1$).\na) Chứng minh $\\left(u_{n}\\right)$ là dãy số tăng và $\\limu_{n}=+\\infty$.\nb) Đặt $S_{n}=\\sum_{k=1}^{n}\\frac{1}{u_{k}}$. Chứng minh dãy số $\\left(S_{n}\\right)$ có giới hạn hữu hạn và tìm $\\limS_{n}$.",
+      "points": 2,
+      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=2$ và $u_{n+1}=u_{n}^{2}-u_{n}+1$ ($\\forall n\\ge 1$).\na) Chứng minh $\\left(u_{n}\\right)$ là dãy số tăng và $\\lim u_{n}=+\\infty$.\nb) Đặt $S_{n}=\\sum_{k=1}^{n}\\frac{1}{u_{k}}$. Chứng minh dãy số $\\left(S_{n}\\right)$ có giới hạn hữu hạn và tìm $\\lim S_{n}$.",
       "solution": "a) (1,00 điểm): Quy nạp $u_{n}\\ge 2$. Hiệu $u_{n+1}-u_{n}=\\left(u_{n}-1\\right)^{2}\\ge 1\\Rightarrow u_{n}\\ge n+1\\to +\\infty$.\nb) (1,00 điểm): Từ $u_{k+1}-1=u_{k}\\left(u_{k}-1\\right)\\Rightarrow \\frac{1}{u_{k}}=\\frac{1}{u_{k}-1}-\\frac{1}{u_{k+1}-1}\\Rightarrow S_{n}=1-\\frac{1}{u_{n+1}-1}\\to 1$.",
       "finalAnswer": "b) (1,00 điểm): Từ $u_{k+1}-1=u_{k}\\left(u_{k}-1\\right)\\Rightarrow \\frac{1}{u_{k}}=\\frac{1}{u_{k}-1}-\\frac{1}{u_{k+1}-1}\\Rightarrow S_{n}=1-\\frac{1}{u_{n+1}-1}\\to 1$"
     },
@@ -46,7 +46,7 @@
       "topic": "Phương trình vô tỉ",
       "skill": "Đặt ẩn phụ phân tích nhân tử",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình vô tỉ sau trên $\\mathbb{R}$:\n$$x^{2}+3x+1=\\left(x+3\\right)\\sqrt{x^{2}+1}.$$",
       "solution": "Đặt $t=\\sqrt{x^{2}+1}\\ge 1$, phương trình thành $t^{2}+3x-\\left(x+3\\right)t=0\\Leftrightarrow \\left(t-3\\right)\\left(t-x\\right)=0$. (1,00 điểm)\nVới $t=3\\Rightarrow x=\\pm 2\\sqrt{2}$; với $t=x\\Rightarrow \\sqrt{x^{2}+1}=x$ (vô nghiệm). Vậy $S={-2\\sqrt{2};2\\sqrt{2}}$. (1,00 điểm)",
       "finalAnswer": "$S={-2\\sqrt{2};2\\sqrt{2}}$. (1,00 điểm)"
@@ -56,7 +56,7 @@
       "topic": "Bất đẳng thức",
       "skill": "Bất đẳng thức Cauchy-Schwarz dạng Engel",
       "difficulty": "Vận dụng cao",
-      "points": 1.0,
+      "points": 1,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $a^{2}+b^{2}+c^{2}=3$. Chứng minh rằng:\n$$\\frac{a^{3}}{b+c}+\\frac{b^{3}}{c+a}+\\frac{c^{3}}{a+b}\\ge \\frac{3}{2}.$$",
       "solution": "Áp dụng Cauchy-Schwarz: $\\sum \\frac{a^{4}}{ab+ac}\\ge \\frac{\\left(a^{2}+b^{2}+c^{2}\\right)^{2}}{2\\left(ab+bc+ca\\right)}\\ge \\frac{a^{2}+b^{2}+c^{2}}{2}=\\frac{3}{2}$. Dấu bằng tại $a=b=c=1$.",
       "finalAnswer": "Áp dụng Cauchy-Schwarz: $\\sum \\frac{a^{4}}{ab+ac}\\ge \\frac{\\left(a^{2}+b^{2}+c^{2}\\right)^{2}}{2\\left(ab+bc+ca\\right)}\\ge \\frac{a^{2}+b^{2}+c^{2}}{2}=\\frac{3}{2}$. Dấu bằng tại $a=b=c=1$"
@@ -66,7 +66,7 @@
       "topic": "Mũ & Logarit",
       "skill": "Điều kiện 2 nghiệm phân biệt phương trình mũ",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các giá trị thực của tham số $m$ để phương trình $\\log_{2}\\left(4^{x}-m\\right)=x+1$ có đúng hai nghiệm thực phân biệt.",
       "solution": "Phương trình thành $\\left(2^{x}\\right)^{2}-2\\cdot 2^{x}-m=0$. Đặt $t=2^{x}>0$, yêu cầu phương trình $t^{2}-2t-m=0$ có $2$ nghiệm dương phân biệt $\\Leftrightarrow \\Delta '=1+m>0$ và $P=-m>0\\Leftrightarrow -1<m<0$.",
       "finalAnswer": "Phương trình thành $\\left(2^{x}\\right)^{2}-2\\cdot 2^{x}-m=0$. Đặt $t=2^{x}>0$, yêu cầu phương trình $t^{2}-2t-m=0$ có $2$ nghiệm dương phân biệt $\\Leftrightarrow \\Delta '=1+m>0$ và $P=-m>0\\Leftrightarrow -1<m<0$"
@@ -76,7 +76,7 @@
       "topic": "Hình học phẳng",
       "skill": "Đường thẳng Simson và tính chất đường thẳng Steiner",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$ và có trực tâm $H$. Lấy điểm $M$ nằm trên cung nhỏ $BC$ ($M\\ne B,C$). Gọi $D,E,F$ lần lượt là hình chiếu vuông góc của $M$ lên các đường thẳng $BC,CA,AB$.\na) Chứng minh ba điểm $D,E,F$ thẳng hàng (đường thẳng Simson).\nb) Chứng minh đường thẳng $DF$ đi qua trung điểm của đoạn thẳng $MH$.",
       "solution": "a) (1,00 điểm): Tứ giác $AFME$ và $MDCE$ nội tiếp nên $\\widehat{MEF}=\\widehat{MAB}=\\widehat{MCB}$ và $\\widehat{MED}=180^\\circ-\\widehat{MCB}\\Rightarrow \\widehat{MEF}+\\widehat{MED}=180^\\circ\\Rightarrow D,E,F$ thẳng hàng.\nb) (1,00 điểm): Gọi $P=MD\\cap \\left(O\\right)$, $M'$ đối xứng $M$ qua $BC$ ($D$ là trung điểm $MM'$), $H_{1}=AH\\cap \\left(O\\right)$. Ta có $DF\\parallel AP\\parallel M'H$, nên trong $\\triangle MM'H$, đường thẳng $DF$ đi qua trung điểm $D$ của $MM'$ và song song $M'H$ sẽ đi qua trung điểm $MH$.",
       "finalAnswer": "b) (1,00 điểm): Gọi $P=MD\\cap \\left(O\\right)$, $M'$ đối xứng $M$ qua $BC$ ($D$ là trung điểm $MM'$), $H_{1}=AH\\cap \\left(O\\right)$. Ta có $DF\\parallel AP\\parallel M'H$, nên trong $\\triangle MM'H$, đường thẳng $DF$ đi qua trung điểm $D$ của $MM'$ và song song $M'H$ sẽ đi qua trung điểm $MH$",
@@ -89,7 +89,7 @@
       "topic": "Tọa độ Oxy",
       "skill": "Đường đối cực tiếp tuyến đường tròn và diện tích",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho đường tròn $\\left(C\\right):\\left(x-1\\right)^{2}+\\left(y-2\\right)^{2}=25$ và điểm $M\\left(7;10\\right)$. Từ $M$ kẻ hai tiếp tuyến $MA,MB$ đến đường tròn $\\left(C\\right)$ ($A,B$ là các tiếp điểm). Viết phương trình đường thẳng $AB$ và tính diện tích tam giác $MAB$.",
       "solution": "$\\left(C\\right)$ có tâm $I\\left(1;2\\right),R=5$; $IM=10\\Rightarrow MA=MB=5\\sqrt{3}$. Đường thẳng $AB$: $\\left(7-1\\right)\\left(x-1\\right)+\\left(10-2\\right)\\left(y-2\\right)=25\\Leftrightarrow 6x+8y-47=0$. Lại có $\\widehat{AMB}=60^\\circ\\Rightarrow \\triangle MAB$ đều $\\Rightarrow S_{\\triangle MAB}=\\frac{75\\sqrt{3}}{4}$.",
       "finalAnswer": "$\\left(C\\right)$ có tâm $I\\left(1;2\\right),R=5$; $IM=10\\Rightarrow MA=MB=5\\sqrt{3}$. Đường thẳng $AB$: $\\left(7-1\\right)\\left(x-1\\right)+\\left(10-2\\right)\\left(y-2\\right)=25\\Leftrightarrow 6x+8y-47=0$. Lại có $\\widehat{AMB}=60^\\circ\\Rightarrow \\triangle MAB$ đều $\\Rightarrow S_{\\triangle MAB}=\\frac{75\\sqrt{3}}{4}$",
@@ -102,7 +102,7 @@
       "topic": "Tổ hợp - Xác suất - Suy luận",
       "skill": "Lưới ô vuông 4$\\times$5; trò chơi chiến thuật chia hết cho 4",
       "difficulty": "Vận dụng cao",
-      "points": 3.0,
+      "points": 3,
       "stem": "a) (1,5 điểm) Trên một lưới ô vuông kích thước $4\\times 5$ (gồm $4$ ô theo chiều ngang và $5$ ô theo chiều dọc, từ đỉnh $A\\left(0;0\\right)$ đến đỉnh $B\\left(4;5\\right)$), một con kiến đi từ $A$ đến $B$ theo các cạnh lưới và ở mỗi bước chỉ đi sang phải hoặc lên trên. Chọn ngẫu nhiên một đường đi ngắn nhất từ $A$ đến $B$. Tính xác suất để đường đi đó đi qua điểm $M\\left(2;2\\right)$ nhưng không đi qua điểm $N\\left(3;4\\right)$.\nb) (1,5 điểm) Có một đống sỏi gồm $2026$ viên. Hai bạn An và Bình chơi một trò chơi: An đi trước, hai bạn luân phiên thực hiện nước đi; mỗi lượt được bốc ra $1$, $2$ hoặc $3$ viên sỏi từ đống sỏi. Người nào bốc được viên sỏi cuối cùng là người thắng cuộc. Hỏi ai là người có chiến thuật chắc chắn thắng và hãy chỉ rõ chiến thuật đó?",
       "solution": "a) Lưới ô vuông (1,50 điểm): $n\\left(\\Omega\\right)=C_{9}^{4}=126$. Số đường qua $M\\left(2;2\\right)$ là $C_{4}^{2}C_{5}^{2}=60$, số đường qua cả $M\\left(2;2\\right)$ và $N\\left(3;4\\right)$ là $C_{4}^{2}C_{3}^{1}C_{2}^{1}=36$. Vậy $n\\left(A\\right)=60-36=24\\Rightarrow P\\left(A\\right)=\\frac{24}{126}=\\frac{4}{21}$.\nb) Trò chơi chiến thuật (1,50 điểm): An thắng. Do $2026=4\\cdot 506+2$, lượt đầu An bốc $2$ viên đưa về $2024\\vdots4$; sau đó nếu Bình bốc $k$ viên ($1\\le k\\le 3$) thì An bốc $4-k$ viên, luôn giữ số sỏi còn lại chia hết cho $4$ đến khi thắng.",
       "finalAnswer": "$n\\left(A\\right)=60-36=24\\Rightarrow P\\left(A\\right)=\\frac{24}{126}=\\frac{4}{21}$"
@@ -112,7 +112,7 @@
       "topic": "Số học",
       "skill": "Phương trình nghiệm nguyên bậc 2 dùng biệt thức $\\Delta$",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình $x^{2}+2y^{2}+2xy+3x+3y-2=0$.\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
       "solution": "Coi là phương trình bậc hai theo $x$: $\\Delta =\\left(2y+3\\right)^{2}-4\\left(2y^{2}+3y-2\\right)=17-4y^{2}\\ge 0\\Rightarrow y\\in {-2;-1;0;1;2}$. Chỉ $y=\\pm 2$ cho $\\Delta =1$ chính phương, thu được $4$ nghiệm $\\left(-4;2\\right),\\left(-3;2\\right),\\left(0;-2\\right),\\left(1;-2\\right)$.",
       "finalAnswer": "$\\left(-4;2\\right),\\left(-3;2\\right),\\left(0;-2\\right),\\left(1;-2\\right)$"

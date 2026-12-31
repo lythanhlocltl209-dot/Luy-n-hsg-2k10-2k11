@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,17 +13,17 @@
       "topic": "Dãy số & Giới hạn",
       "skill": "Chứng minh giảm bị chặn dưới; nghịch đảo bình phương và định lý Stolz-Cesàro.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
-      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=\\frac{1}{3}$ và\n$$u_{n+1}=\\frac{u_{n}}{1+u_{n}^{2}}, \\forall n\\in \\mathbb{N}.$$\na) (1,0 điểm) Chứng minh rằng $\\left(u_{n}\\right)$ là dãy số giảm và $\\limu_{n}=0$.\nb) (1,0 điểm) Tính giới hạn $\\lim\\left(nu_{n}^{2}\\right)$.",
-      "solution": "a) Chứng minh dãy giảm và có giới hạn 0 (1,0 điểm).\nTừ $u_{1}=\\frac{1}{3}>0$, quy nạp suy ra $u_{n}>0$ (0,25 đ). Xét $u_{n+1}-u_{n}=\\frac{-u_{n}^{3}}{1+u_{n}^{2}}<0$, nên $\\left(u_{n}\\right)$ giảm và bị chặn dưới bởi $0$ (0,25 đ).\nTheo Weierstrass tồn tại $L=\\limu_{n}\\ge 0$ (0,25 đ). Chuyển qua giới hạn: $L=\\frac{L}{1+L^{2}}\\Leftrightarrow L=0$ (0,25 đ).\nb) Tính giới hạn lim (n u_n^2) (1,0 điểm).\nNghịch đảo bình phương hai vế được $\\frac{1}{u_{n+1}^{2}}-\\frac{1}{u_{n}^{2}}=2+u_{n}^{2}$ (0,50 đ). Vì $\\limu_{n}=0$ nên hiệu trên tiến về $2$ (0,25 đ). Áp dụng định lý Stolz-Cesàro được $\\lim\\frac{1}{nu_{n}^{2}}=2\\Rightarrow \\lim\\left(nu_{n}^{2}\\right)=\\frac{1}{2}$ (0,25 đ).",
-      "finalAnswer": "Nghịch đảo bình phương hai vế được $\\frac{1}{u_{n+1}^{2}}-\\frac{1}{u_{n}^{2}}=2+u_{n}^{2}$ (0,50 đ). Vì $\\limu_{n}=0$ nên hiệu trên tiến về $2$ (0,25 đ). Áp dụng định lý Stolz-Cesàro được $\\lim\\frac{1}{nu_{n}^{2}}=2\\Rightarrow \\lim\\left(nu_{n}^{2}\\right)=\\frac{1}{2}$ (0,25 đ)"
+      "points": 2,
+      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=\\frac{1}{3}$ và\n$$u_{n+1}=\\frac{u_{n}}{1+u_{n}^{2}}, \\forall n\\in \\mathbb{N}.$$\na) (1,0 điểm) Chứng minh rằng $\\left(u_{n}\\right)$ là dãy số giảm và $\\lim u_{n}=0$.\nb) (1,0 điểm) Tính giới hạn $\\lim\\left(nu_{n}^{2}\\right)$.",
+      "solution": "a) Chứng minh dãy giảm và có giới hạn 0 (1,0 điểm).\nTừ $u_{1}=\\frac{1}{3}>0$, quy nạp suy ra $u_{n}>0$ (0,25 đ). Xét $u_{n+1}-u_{n}=\\frac{-u_{n}^{3}}{1+u_{n}^{2}}<0$, nên $\\left(u_{n}\\right)$ giảm và bị chặn dưới bởi $0$ (0,25 đ).\nTheo Weierstrass tồn tại $L=\\lim u_{n}\\ge 0$ (0,25 đ). Chuyển qua giới hạn: $L=\\frac{L}{1+L^{2}}\\Leftrightarrow L=0$ (0,25 đ).\nb) Tính giới hạn lim (n u_n^2) (1,0 điểm).\nNghịch đảo bình phương hai vế được $\\frac{1}{u_{n+1}^{2}}-\\frac{1}{u_{n}^{2}}=2+u_{n}^{2}$ (0,50 đ). Vì $\\lim u_{n}=0$ nên hiệu trên tiến về $2$ (0,25 đ). Áp dụng định lý Stolz-Cesàro được $\\lim\\frac{1}{nu_{n}^{2}}=2\\Rightarrow \\lim\\left(nu_{n}^{2}\\right)=\\frac{1}{2}$ (0,25 đ).",
+      "finalAnswer": "Nghịch đảo bình phương hai vế được $\\frac{1}{u_{n+1}^{2}}-\\frac{1}{u_{n}^{2}}=2+u_{n}^{2}$ (0,50 đ). Vì $\\lim u_{n}=0$ nên hiệu trên tiến về $2$ (0,25 đ). Áp dụng định lý Stolz-Cesàro được $\\lim\\frac{1}{nu_{n}^{2}}=2\\Rightarrow \\lim\\left(nu_{n}^{2}\\right)=\\frac{1}{2}$ (0,25 đ)"
     },
     {
       "number": 2,
       "topic": "Hàm số & Biện luận nghiệm",
       "skill": "Khảo sát 2 ln(x+1) - x^2 + 2x trên [0; 3]; so sánh 4 ln 2 với 3 qua e^3 > 16.",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các giá trị thực của tham số $m$ để phương trình sau có đúng $2$ nghiệm thực phân biệt thuộc đoạn $[0;3]$:\n$$2\\ln\\left(x+1\\right)-x^{2}+2x=m.$$",
       "solution": "Xét $f\\left(x\\right)=2\\ln\\left(x+1\\right)-x^{2}+2x$ trên $[0;3]$, có $f'\\left(x\\right)=\\frac{2\\left(2-x^{2}\\right)}{x+1}=0\\Leftrightarrow x=\\sqrt{2}$ (0,50 đ). Tính $f\\left(0\\right)=0$, $f\\left(\\sqrt{2}\\right)=2\\ln\\left(\\sqrt{2}+1\\right)+2\\sqrt{2}-2$, và $f\\left(3\\right)=4\\ln 2-3<0$ vì $e^{3}>\\left(2,7\\right)^{3}=19,683>16=2^{4}$ (0,75 đ). Từ bảng biến thiên trên $[0;3]$ (0,25 đ), phương trình có đúng $2$ nghiệm phân biệt khi $0\\le m<2\\ln\\left(\\sqrt{2}+1\\right)+2\\sqrt{2}-2$ (0,50 đ).",
       "finalAnswer": "Xét $f\\left(x\\right)=2\\ln\\left(x+1\\right)-x^{2}+2x$ trên $[0;3]$, có $f'\\left(x\\right)=\\frac{2\\left(2-x^{2}\\right)}{x+1}=0\\Leftrightarrow x=\\sqrt{2}$ (0,50 đ). Tính $f\\left(0\\right)=0$, $f\\left(\\sqrt{2}\\right)=2\\ln\\left(\\sqrt{2}+1\\right)+2\\sqrt{2}-2$, và $f\\left(3\\right)=4\\ln 2-3<0$ vì $e^{3}>\\left(2,7\\right)^{3}=19,683>16=2^{4}$ (0,75 đ). Từ bảng biến thiên trên $[0;3]$ (0,25 đ), phương trình có đúng $2$ nghiệm phân biệt khi $0\\le m<2\\ln\\left(\\sqrt{2}+1\\right)+2\\sqrt{2}-2$ (0,50 đ)"
@@ -33,7 +33,7 @@
       "topic": "Bất đẳng thức",
       "skill": "Đánh giá a^3 + b^3 >= ab(a + b) kết hợp thế 1 = abc.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $abc=1$. Chứng minh rằng:\n$$\\frac{1}{a^{3}+b^{3}+1}+\\frac{1}{b^{3}+c^{3}+1}+\\frac{1}{c^{3}+a^{3}+1}\\le 1.$$",
       "solution": "Với mọi $a,b>0$, ta có $a^{3}+b^{3}=\\left(a+b\\right)\\left(a^{2}-ab+b^{2}\\right)\\ge ab\\left(a+b\\right)$ (0,50 đ). Thay $1=abc$ được $a^{3}+b^{3}+1\\ge ab\\left(a+b+c\\right)$ (0,50 đ), suy ra:\n$$\\frac{1}{a^{3}+b^{3}+1}\\le \\frac{1}{ab\\left(a+b+c\\right)}=\\frac{c}{a+b+c}.$$\nCộng ba bất đẳng thức tương tự được VT $\\le 1$ (0,75 đ). Đẳng thức xảy ra khi $a=b=c=1$ (0,25 đ).",
       "finalAnswer": "Cộng ba bất đẳng thức tương tự được VT $\\le 1$ (0,75 đ). Đẳng thức xảy ra khi $a=b=c=1$ (0,25 đ)"
@@ -43,7 +43,7 @@
       "topic": "Phương trình lượng giác",
       "skill": "Xét cos x = 0, chia cos^3 x đưa về phương trình bậc ba theo tan x.",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$4\\sin^{3}x+3\\cos^{3}x-3\\sin x-\\sin^{2}x\\cos x=0.$$",
       "solution": "Xét $\\cos x=0$: thay vào được $\\pm 1\\ne 0$, loại (0,50 đ). Với $\\cos x\\ne 0$, chia cả hai vế cho $\\cos^{3}x$ thu được $\\tan^{3}x-\\tan^{2}x-3\\tan x+3=0\\Leftrightarrow \\left(\\tan x-1\\right)\\left(\\tan^{2}x-3\\right)=0$ (1,00 đ). Giải ra $x=\\frac{\\pi}{4}+k\\pi$ và $x=\\pm \\frac{\\pi}{3}+k\\pi$ với $k\\in \\mathbb{Z}$ (0,50 đ).",
       "finalAnswer": "Xét $\\cos x=0$: thay vào được $\\pm 1\\ne 0$, loại (0,50 đ). Với $\\cos x\\ne 0$, chia cả hai vế cho $\\cos^{3}x$ thu được $\\tan^{3}x-\\tan^{2}x-3\\tan x+3=0\\Leftrightarrow \\left(\\tan x-1\\right)\\left(\\tan^{2}x-3\\right)=0$ (1,00 đ). Giải ra $x=\\frac{\\pi}{4}+k\\pi$ và $x=\\pm \\frac{\\pi}{3}+k\\pi$ với $k\\in \\mathbb{Z}$ (0,50 đ)"
@@ -53,7 +53,7 @@
       "topic": "Ứng dụng thực tế Miền D",
       "skill": "Biểu diễn hàm lợi nhuận bậc hai qua khoảng cách đến I(4; 3) ngoài miền D.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một xưởng cơ khí dự định sản xuất hai loại linh kiện $A$ và $B$ với số lượng lần lượt là $x$ và $y$ (đơn vị: trăm chiếc; $x,y\\ge 0$). Do giới hạn về máy móc và nhân công, các đại lượng $x,y$ phải thỏa mãn hệ điều kiện: $2x+y\\le 8$, $x+2y\\le 7$, $x\\ge 0$, $y\\ge 0$. Biết tổng lợi nhuận thu được (đơn vị: triệu đồng) là $P\\left(x;y\\right)=-x^{2}-y^{2}+8x+6y+20$. Hãy tìm phương án sản xuất $\\left(x;y\\right)$ để tổng lợi nhuận đạt giá trị lớn nhất và tính giá trị lớn nhất đó.",
       "solution": "Miền nghiệm $D$ là tứ giác $OEAF$ với $O\\left(0;0\\right)$, $E\\left(4;0\\right)$, $A\\left(3;2\\right)$, $F\\left(0;3,5\\right)$ (0,50 đ). Viết lại $P\\left(x;y\\right)=45-MI^{2}$ với $M\\left(x;y\\right)\\in D$ và $I\\left(4;3\\right)$ (0,50 đ). Điểm $I\\left(4;3\\right)$ nằm ngoài $D$, hình chiếu của $I$ lên $AE$ và $AF$ đều nằm ngoài hai đoạn biên, nên điểm gần $I$ nhất thuộc $D$ là $A\\left(3;2\\right)$ với $IA=\\sqrt{2}$ (0,75 đ). Vậy lợi nhuận lớn nhất là $43$ triệu đồng khi $x=3$, $y=2$ (0,25 đ).",
       "finalAnswer": "lợi nhuận lớn nhất là $43$ triệu đồng khi $x=3$, $y=2$ (0,25 đ)",
@@ -66,7 +66,7 @@
       "topic": "Hình học phẳng",
       "skill": "Đối xứng trực tâm qua BC; bổ đề tâm nội tiếp và cực trị diện tích HBC.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho đường tròn $\\left(O;R\\right)$ và dây cung $BC$ cố định ($BC<2R$). Điểm $A$ di động trên cung lớn $BC$ sao cho tam giác $ABC$ nhọn. Gọi $H$ là trực tâm tam giác $ABC$, $D$ là chân đường cao kẻ từ $A$ xuống $BC$, và $A'$ là giao điểm thứ hai của đường thẳng $AH$ với $\\left(O\\right)$ ($A'\\ne A$).\na) (1,0 điểm) Chứng minh rằng $H$ và $A'$ đối xứng nhau qua đường thẳng $BC$ và $DB\\cdot DC=DA\\cdot DH$.\nb) (1,0 điểm) Gọi $I$ là tâm đường tròn nội tiếp tam giác $ABC$ và $M$ là điểm chính giữa cung $BC$ không chứa $A$. Chứng minh $MI=MB=MC$ và xác định vị trí của điểm $A$ để diện tích tam giác $HBC$ đạt giá trị lớn nhất.",
       "solution": "a) Chứng minh H, A' đối xứng qua BC và DB$\\cdot$DC = DA$\\cdot$DH (1,0 điểm).\nCó góc $HBD$ = góc $A'BD$ (cùng bằng $90^\\circ-C$), nên $BD$ là phân giác và đường cao tam giác $HBA'$, suy ra $DH=DA'$, tức $H$ và $A'$ đối xứng qua $BC$ (0,50 đ). Tam giác $DBA'$ đồng dạng tam giác $DAC$ (g.g) $\\Rightarrow DB\\cdot DC=DA\\cdot DA'=DA\\cdot DH$ (0,50 đ).\nb) Chứng minh MI = MB = MC và cực trị diện tích tam giác HBC (1,0 điểm).\nTính được hai góc $MIB$ và $MBI$ cùng bằng $\\frac{A+B}{2}$, suy ra $MI=MB=MC$ (0,50 đ). Gọi $O'$ là trung điểm $BC$, ta có $AH=2OO'$ không đổi nên $HD=AD-2OO'$. Do đó diện tích tam giác $HBC$ lớn nhất khi đường cao $AD$ lớn nhất, tức $A$ là điểm chính giữa cung lớn $BC$ (0,50 đ).",
       "finalAnswer": "Tính được hai góc $MIB$ và $MBI$ cùng bằng $\\frac{A+B}{2}$, suy ra $MI=MB=MC$ (0,50 đ). Gọi $O'$ là trung điểm $BC$, ta có $AH=2OO'$ không đổi nên $HD=AD-2OO'$. Do đó diện tích tam giác $HBC$ lớn nhất khi đường cao $AD$ lớn nhất, tức $A$ là điểm chính giữa cung lớn $BC$ (0,50 đ)",
@@ -79,7 +79,7 @@
       "topic": "Hình học tọa độ Oxy",
       "skill": "Tham số hóa A(t; -2t), giải phương trình diện tích tìm t = -2 và A, B, C, D.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho hình chữ nhật $ABCD$ có diện tích bằng $30$ ($AB<AD$) và tâm $I\\left(2;1\\right)$. Biết đường thẳng $BC$ đi qua gốc tọa độ $O\\left(0;0\\right)$ và đỉnh $A$ có hoành độ âm nằm trên đường thẳng $d:2x+y=0$. Tìm tọa độ các đỉnh $A,B,C,D$.",
       "solution": "Đặt $A\\left(t;-2t\\right)$ ($t<0$) $\\Rightarrow C\\left(4-t;2+2t\\right)$ (0,25 đ). Đường thẳng $BC$ qua $O\\left(0;0\\right)$ và $C$ có phương trình $\\left(2+2t\\right)x+\\left(t-4\\right)y=0$, nên $a=AB=d\\left(A;BC\\right)=\\frac{-2\\sqrt{5}t}{\\sqrt{t^{2}+4}}$ (0,50 đ). Lại có $b^{2}=AC^{2}-a^{2}=\\frac{20\\left(t^{2}+2\\right)^{2}}{t^{2}+4}$ (0,25 đ). Từ $a^{2}b^{2}=900$ và $t<0$ giải được $\\left(t+2\\right)\\left(2t^{2}-t+6\\right)=0\\Leftrightarrow t=-2$ (0,50 đ). Suy ra $A\\left(-2;4\\right)$, $C\\left(6;-2\\right)$, đường thẳng $BC:x+3y=0\\Rightarrow B\\left(-3;1\\right)$ và $D\\left(7;1\\right)$ (0,50 đ).",
       "finalAnswer": "Đặt $A\\left(t;-2t\\right)$ ($t<0$) $\\Rightarrow C\\left(4-t;2+2t\\right)$ (0,25 đ). Đường thẳng $BC$ qua $O\\left(0;0\\right)$ và $C$ có phương trình $\\left(2+2t\\right)x+\\left(t-4\\right)y=0$, nên $a=AB=d\\left(A;BC\\right)=\\frac{-2\\sqrt{5}t}{\\sqrt{t^{2}+4}}$ (0,50 đ). Lại có $b^{2}=AC^{2}-a^{2}=\\frac{20\\left(t^{2}+2\\right)^{2}}{t^{2}+4}$ (0,25 đ). Từ $a^{2}b^{2}=900$ và $t<0$ giải được $\\left(t+2\\right)\\left(2t^{2}-t+6\\right)=0\\Leftrightarrow t=-2$ (0,50 đ). Suy ra $A\\left(-2;4\\right)$, $C\\left(6;-2\\right)$, đường thẳng $BC:x+3y=0\\Rightarrow B\\left(-3;1\\right)$ và $D\\left(7;1\\right)$ (0,50 đ)",
@@ -92,7 +92,7 @@
       "topic": "Phương trình Mũ-Logarit",
       "skill": "Đánh giá kẹp chặt e^t + e^(-t) >= 2 + t^2 >= 2 + ln(1 + t^2).",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$e^{x-1}+e^{1-x}=2+\\ln\\left(x^{2}-2x+2\\right).$$",
       "solution": "Đặt $t=x-1$, phương trình thành $e^{t}+e^{-t}=2+\\ln\\left(1+t^{2}\\right)$ (0,25 đ). Xét $h\\left(t\\right)=e^{t}+e^{-t}-t^{2}-2$ có $h''\\left(t\\right)=e^{t}+e^{-t}-2\\ge 0$ và $h'\\left(0\\right)=0\\Rightarrow e^{t}+e^{-t}\\ge 2+t^{2}$ (0,75 đ). Lại có $\\ln\\left(1+t^{2}\\right)\\le t^{2}$ với mọi $t\\in \\mathbb{R}$ (0,50 đ). Dấu bằng xảy ra khi và chỉ khi $t=0\\Leftrightarrow x=1$ (0,50 đ).",
       "finalAnswer": "Đặt $t=x-1$, phương trình thành $e^{t}+e^{-t}=2+\\ln\\left(1+t^{2}\\right)$ (0,25 đ). Xét $h\\left(t\\right)=e^{t}+e^{-t}-t^{2}-2$ có $h''\\left(t\\right)=e^{t}+e^{-t}-2\\ge 0$ và $h'\\left(0\\right)=0\\Rightarrow e^{t}+e^{-t}\\ge 2+t^{2}$ (0,75 đ). Lại có $\\ln\\left(1+t^{2}\\right)\\le t^{2}$ với mọi $t\\in \\mathbb{R}$ (0,50 đ). Dấu bằng xảy ra khi và chỉ khi $t=0\\Leftrightarrow x=1$ (0,50 đ)"
@@ -102,7 +102,7 @@
       "topic": "Tổ hợp & Xác suất cổ điển",
       "skill": "Bài toán chia kẹo Euler kết hợp nguyên lý bù trừ.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Chọn ngẫu nhiên một bộ ba số nguyên dương $\\left(x;y;z\\right)$ thỏa mãn phương trình $x+y+z=21$. Tính xác suất để cả ba số $x,y,z$ đều không vượt quá $9$.",
       "solution": "Theo chia kẹo Euler, $n\\left(\\Omega\\right)=C_{20}^{2}=190$ (0,50 đ). Biến cố đối gồm các bộ có ít nhất một số $\\ge 10$: mỗi biến cố đơn có $C_{11}^{2}=55$ bộ; mỗi giao hai biến cố có $C_{2}^{2}=1$ bộ; giao ba biến cố bằng $0$ (0,75 đ). Theo nguyên lý bù trừ, $n\\left(\\overline{A}\\right)=3\\cdot 55-3\\cdot 1=162\\Rightarrow n\\left(A\\right)=28$ (0,50 đ). Vậy $P\\left(A\\right)=\\frac{28}{190}=\\frac{14}{95}$ (0,25 đ).",
       "finalAnswer": "$P\\left(A\\right)=\\frac{28}{190}=\\frac{14}{95}$ (0,25 đ)"
@@ -112,7 +112,7 @@
       "topic": "Số học (PT nghiệm nguyên)",
       "skill": "Xét đồng dư modulo 3 và phân tích nhân tử (p - 7)(p^2 + 6p + 36) = 0.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các cặp số nguyên tố $\\left(p;q\\right)$ thỏa mãn phương trình:\n$$p^{3}-q^{5}=\\left(p+q\\right)^{2}.$$\n-------------------- HẾT --------------------\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.",
       "solution": "Xét modulo $3$: thử cả $4$ cặp số dư $\\left(p\\mod3;q\\mod3\\right)\\in {1;2}^{2}$ đều không thỏa mãn $p^{3}-q^{5}\\equiv \\left(p+q\\right)^{2}$ (mod $3$), nên $p=3$ hoặc $q=3$ (0,75 đ). Nếu $p=3\\Rightarrow q^{5}+\\left(3+q\\right)^{2}=27$, vô nghiệm với $q\\ge 2$ (0,50 đ). Nếu $q=3\\Rightarrow \\left(p-7\\right)\\left(p^{2}+6p+36\\right)=0\\Rightarrow p=7$ (0,50 đ). Thử lại đúng, duy nhất $\\left(p;q\\right)=\\left(7;3\\right)$ (0,25 đ).",
       "finalAnswer": "đ). Nếu $q=3\\Rightarrow \\left(p-7\\right)\\left(p^{2}+6p+36\\right)=0\\Rightarrow p=7$ (0,50 đ). Thử lại đúng, duy nhất $\\left(p;q\\right)=\\left(7;3\\right)$ (0,25 đ)"

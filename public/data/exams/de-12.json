@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "topic": "Lượng giác",
       "skill": "Biến đổi tổng thành tích và đối chiếu điều kiện mẫu",
       "difficulty": "Thông hiểu",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin3x-\\sin x+\\cos2x-1}{2\\sin x-1}=0.$$",
       "solution": "Điều kiện xác định: $2\\sin x-1\\ne 0\\Leftrightarrow \\sin x\\ne \\frac{1}{2}\\Leftrightarrow x\\ne \\frac{\\pi}{6}+k2\\pi$ và $x\\ne \\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nPhương trình tương đương $2\\cos2x\\sin x-2\\sin^{2}x=0\\Leftrightarrow 2\\sin x\\left(\\cos2x-\\sin x\\right)=0$. (0,75 điểm)\n$\\sin x=0\\Leftrightarrow x=k\\pi$ ($k\\in \\mathbb{Z}$, thỏa mãn). (0,25 điểm)\n$\\cos2x-\\sin x=0\\Leftrightarrow \\left(2\\sin x-1\\right)\\left(\\sin x+1\\right)=0$. Đối chiếu điều kiện $\\sin x\\ne \\frac{1}{2}$, chỉ nhận $\\sin x=-1\\Leftrightarrow x=-\\frac{\\pi}{2}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nKết luận: $x=k\\pi$ và $x=-\\frac{\\pi}{2}+k2\\pi$ ($k\\in \\mathbb{Z}$).",
       "finalAnswer": "$x=k\\pi$ và $x=-\\frac{\\pi}{2}+k2\\pi$ ($k\\in \\mathbb{Z}$)"
@@ -23,7 +23,7 @@
       "topic": "Lượng giác thực tế",
       "skill": "Phương án đo hai điểm bên kia sông, định lý Sin & Cosin",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Hai điểm $P,Q$ nằm trên bờ sông bên kia (không thể tiếp cận trực tiếp). Từ bờ sông bên này, một nhóm trắc đạc chọn hai điểm quan sát $A,B$ cách nhau $AB=40\\sqrt{3}m$. Trên cùng một mặt phẳng ngang, nhóm đo được các góc $\\widehat{PAB}=75^\\circ$, $\\widehat{PBA}=45^\\circ$, $\\widehat{QAB}=45^\\circ$ và $\\widehat{QBA}=75^\\circ$.\na) Trình bày phương án đo đạc ngoài thực địa (dụng cụ sử dụng, cách chọn vị trí $A,B$, cách đo độ dài $AB$ và các góc ngang để hạn chế sai số).\nb) Tính chính xác khoảng cách $PQ$ (không sử dụng máy tính cầm tay).",
       "solution": "a) Phương án đo đạc ngoài thực địa (0,75 điểm):\nDụng cụ: Giác kế ngang (hoặc máy toàn đạc có ống ngắm), thước dây dài $100m$, $2$ cọc tiêu. (0,25 điểm)\n*Chọn $A,B$ và đo $AB$:* Chọn $A,B$ trên bãi đất bằng phẳng sao cho quan sát rõ $P,Q$; căng thước dây đo chính xác $AB=40\\sqrt{3}m$. (0,25 điểm)\nĐo góc ngang: Cân bằng giác kế tại $A,B$, đo các góc $\\widehat{PAB}=75^\\circ,\\widehat{QAB}=45^\\circ,\\widehat{PBA}=45^\\circ,\\widehat{QBA}=75^\\circ$; đo lặp 2-3 lần lấy trung bình. (0,25 điểm)\nb) Tính $PQ$ (1,25 điểm):\nTrong $\\triangle PAB$: $\\widehat{APB}=60^\\circ\\Rightarrow AP=\\frac{AB\\sin 45^\\circ}{\\sin 60^\\circ}=40\\sqrt{2}m$. (0,50 điểm)\nTrong $\\triangle QAB$: $\\widehat{AQB}=60^\\circ\\Rightarrow AQ=\\frac{AB\\sin 75^\\circ}{\\sin 60^\\circ}=20\\left(\\sqrt{6}+\\sqrt{2}\\right)m$. (0,25 điểm)\nÁp dụng định lý Cosin cho $\\triangle PAQ$ với $\\widehat{PAQ}=30^\\circ$: $PQ^{2}=AP^{2}+AQ^{2}-2\\cdot AP\\cdot AQ\\cos 30^\\circ=1600\\Rightarrow PQ=40m$. (0,50 điểm)",
       "finalAnswer": "Áp dụng định lý Cosin cho $\\triangle PAQ$ với $\\widehat{PAQ}=30^\\circ$: $PQ^{2}=AP^{2}+AQ^{2}-2\\cdot AP\\cdot AQ\\cos 30^\\circ=1600\\Rightarrow PQ=40m$. (0,50 điểm)",
@@ -36,9 +36,9 @@
       "topic": "Dãy số & Giới hạn",
       "skill": "Dãy phân thức tăng ra +$\\infty$, sai phân tìm giới hạn tổng",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
-      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=2$ và\n$$u_{n+1}=\\frac{u_{n}^{2}+3u_{n}-1}{u_{n}+2}, \\forall n\\ge 1.$$\na) Chứng minh $\\left(u_{n}\\right)$ là dãy số tăng và $\\limu_{n}=+\\infty$.\nb) Đặt $S_{n}=\\sum_{k=1}^{n}\\frac{1}{u_{k}^{2}+2u_{k}-3}$. Chứng minh dãy số $\\left(S_{n}\\right)$ có giới hạn hữu hạn và tìm $\\limS_{n}$.",
-      "solution": "a) Chứng minh $\\left(u_{n}\\right)$ tăng và $\\limu_{n}=+\\infty$ (1,00 điểm):\nQuy nạp: $u_{1}=2>1$ và $u_{n+1}-1=\\frac{\\left(u_{n}-1\\right)\\left(u_{n}+3\\right)}{u_{n}+2}>0\\Rightarrow u_{n}>1,\\forall n\\ge 1$. (0,25 điểm)\n$u_{n+1}-u_{n}=\\frac{u_{n}-1}{u_{n}+2}>0\\Rightarrow \\left(u_{n}\\right)$ tăng. Hơn nữa $u_{n+1}-u_{n}\\ge \\frac{1}{4}\\Rightarrow u_{n}\\ge 2+\\frac{n-1}{4}\\to +\\infty$. (0,75 điểm)\nb) Tìm $\\limS_{n}$ (1,00 điểm):\n$\\frac{1}{u_{k}-1}-\\frac{1}{u_{k+1}-1}=\\frac{1}{u_{k}^{2}+2u_{k}-3}\\Rightarrow S_{n}=1-\\frac{1}{u_{n+1}-1}\\to 1$ khi $n\\to +\\infty$. (1,00 điểm)",
+      "points": 2,
+      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=2$ và\n$$u_{n+1}=\\frac{u_{n}^{2}+3u_{n}-1}{u_{n}+2}, \\forall n\\ge 1.$$\na) Chứng minh $\\left(u_{n}\\right)$ là dãy số tăng và $\\lim u_{n}=+\\infty$.\nb) Đặt $S_{n}=\\sum_{k=1}^{n}\\frac{1}{u_{k}^{2}+2u_{k}-3}$. Chứng minh dãy số $\\left(S_{n}\\right)$ có giới hạn hữu hạn và tìm $\\lim S_{n}$.",
+      "solution": "a) Chứng minh $\\left(u_{n}\\right)$ tăng và $\\lim u_{n}=+\\infty$ (1,00 điểm):\nQuy nạp: $u_{1}=2>1$ và $u_{n+1}-1=\\frac{\\left(u_{n}-1\\right)\\left(u_{n}+3\\right)}{u_{n}+2}>0\\Rightarrow u_{n}>1,\\forall n\\ge 1$. (0,25 điểm)\n$u_{n+1}-u_{n}=\\frac{u_{n}-1}{u_{n}+2}>0\\Rightarrow \\left(u_{n}\\right)$ tăng. Hơn nữa $u_{n+1}-u_{n}\\ge \\frac{1}{4}\\Rightarrow u_{n}\\ge 2+\\frac{n-1}{4}\\to +\\infty$. (0,75 điểm)\nb) Tìm $\\lim S_{n}$ (1,00 điểm):\n$\\frac{1}{u_{k}-1}-\\frac{1}{u_{k+1}-1}=\\frac{1}{u_{k}^{2}+2u_{k}-3}\\Rightarrow S_{n}=1-\\frac{1}{u_{n+1}-1}\\to 1$ khi $n\\to +\\infty$. (1,00 điểm)",
       "finalAnswer": "$\\frac{1}{u_{k}-1}-\\frac{1}{u_{k+1}-1}=\\frac{1}{u_{k}^{2}+2u_{k}-3}\\Rightarrow S_{n}=1-\\frac{1}{u_{n+1}-1}\\to 1$ khi $n\\to +\\infty$. (1,00 điểm)"
     },
     {
@@ -46,7 +46,7 @@
       "topic": "Phương trình vô tỉ",
       "skill": "Đặt ẩn phụ đưa về phương trình tích",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$\\sqrt{2x+3}+\\sqrt{x+1}=3x-16+2\\sqrt{2x^{2}+5x+3}.$$",
       "solution": "Điều kiện: $x\\ge -1$. Đặt $a=\\sqrt{2x+3}>0$, $b=\\sqrt{x+1}\\ge 0$. Khi đó $a^{2}+b^{2}=3x+4$. (0,75 điểm)\nPhương trình thành $\\left(a+b\\right)^{2}-\\left(a+b\\right)-20=0\\Rightarrow a+b=5$ (vì $a+b>0$). (0,75 điểm)\nGiải $\\sqrt{2x+3}+\\sqrt{x+1}=5$: vế trái đồng biến nghiêm ngặt với mọi $x\\ge -1$, tại $x=3$ thỏa mãn nên $x=3$ là nghiệm duy nhất. (0,50 điểm)",
       "finalAnswer": "nhất. (0,50 điểm)"
@@ -56,7 +56,7 @@
       "topic": "Bất đẳng thức",
       "skill": "Kỹ thuật Cauchy ngược dấu và AM-GM",
       "difficulty": "Vận dụng cao",
-      "points": 1.0,
+      "points": 1,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $a+b+c=3$. Chứng minh rằng:\n$$\\frac{a}{1+b^{2}}+\\frac{b}{1+c^{2}}+\\frac{c}{1+a^{2}}\\ge \\frac{3}{2}.$$",
       "solution": "Cauchy ngược dấu: $\\frac{a}{1+b^{2}}=a-\\frac{ab^{2}}{1+b^{2}}\\ge a-\\frac{ab}{2}$. Cộng ba bất đẳng thức tương tự được $VT\\ge \\left(a+b+c\\right)-\\frac{ab+bc+ca}{2}$. (0,75 điểm)\nDo $ab+bc+ca\\le \\frac{\\left(a+b+c\\right)^{2}}{3}=3$ nên $VT\\ge 3-\\frac{3}{2}=\\frac{3}{2}$. Dấu bằng tại $a=b=c=1$. (0,25 điểm)",
       "finalAnswer": "Do $ab+bc+ca\\le \\frac{\\left(a+b+c\\right)^{2}}{3}=3$ nên $VT\\ge 3-\\frac{3}{2}=\\frac{3}{2}$. Dấu bằng tại $a=b=c=1$. (0,25 điểm)"
@@ -66,7 +66,7 @@
       "topic": "Mũ & Logarit",
       "skill": "Tham số m cho phương trình mũ bậc 2",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các giá trị thực của tham số $m$ để phương trình $9^{x}-2\\left(m+1\\right)\\cdot 3^{x}+m^{2}-3=0$ có hai nghiệm thực phân biệt $x_{1},x_{2}$ thỏa mãn $x_{1}+x_{2}=2$.",
       "solution": "Đặt $t=3^{x}>0$, phương trình thành $t^{2}-2\\left(m+1\\right)t+m^{2}-3=0$. Điều kiện có $2$ nghiệm dương phân biệt là $\\Delta '=2m+4>0$, $S=2\\left(m+1\\right)>0$ và $P=m^{2}-3>0\\Leftrightarrow m>\\sqrt{3}$. (1,25 điểm)\n$x_{1}+x_{2}=2\\Leftrightarrow t_{1}t_{2}=9\\Leftrightarrow m^{2}-3=9\\Leftrightarrow m=\\pm 2\\sqrt{3}$. Đối chiếu điều kiện, nhận $m=2\\sqrt{3}$. (0,75 điểm)",
       "finalAnswer": "$S=2\\left(m+1\\right)>0$ và $P=m^{2}-3>0\\Leftrightarrow m>\\sqrt{3}$. (1,25 điểm)"
@@ -76,7 +76,7 @@
       "topic": "Hình học phẳng",
       "skill": "Góc nội tiếp, tiếp tuyến và tứ giác điều hòa",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho đường tròn $\\left(O;R\\right)$ và dây cung $BC$ cố định ($BC<2R$). Điểm $A$ di chuyển trên cung lớn $BC$ ($A\\ne B,C$). Gọi $D,E,F$ lần lượt là chân các đường cao kẻ từ $A,B,C$ của tam giác $ABC$. Hai tiếp tuyến của $\\left(O\\right)$ tại $B$ và $C$ cắt nhau tại $S$.\na) Chứng minh đường thẳng $EF$ luôn vuông góc với $OA$.\nb) Đường thẳng $AS$ cắt đường tròn $\\left(O\\right)$ tại điểm thứ hai $T$ ($T\\ne A$). Chứng minh $BT\\cdot AC=CT\\cdot AB$.",
       "solution": "a) (1,00 điểm): Tứ giác $BCEF$ nội tiếp $\\Rightarrow \\widehat{AEF}=\\widehat{ABC}$. Kẻ tiếp tuyến $Ax$ của $\\left(O\\right)$ có $\\widehat{xAC}=\\widehat{ABC}=\\widehat{AEF}\\Rightarrow EF\\parallel Ax\\Rightarrow EF\\perp OA$.\nb) (1,00 điểm): $\\triangle SAB\\sim\\triangle SBT$ (g.g) $\\Rightarrow \\frac{BT}{AB}=\\frac{SB}{SA}$; tương tự $\\frac{CT}{AC}=\\frac{SC}{SA}$. Do $SB=SC$ nên $BT\\cdot AC=CT\\cdot AB$.",
       "finalAnswer": "b) (1,00 điểm): $\\triangle SAB\\sim\\triangle SBT$ (g.g) $\\Rightarrow \\frac{BT}{AB}=\\frac{SB}{SA}$; tương tự $\\frac{CT}{AC}=\\frac{SC}{SA}$. Do $SB=SC$ nên $BT\\cdot AC=CT\\cdot AB$",
@@ -89,7 +89,7 @@
       "topic": "Tọa độ Oxy",
       "skill": "Hình chữ nhật cho A, I và điều kiện vuông góc",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho hình chữ nhật $ABCD$ có diện tích bằng $30$, đỉnh $A\\left(1;2\\right)$, tâm $I\\left(\\frac{3}{2};6\\right)$ và đỉnh $B$ nằm trên đường thẳng $d:x+y-9=0$. Tìm tọa độ các đỉnh $B,C,D$.",
       "solution": "$I\\left(\\frac{3}{2};6\\right)$ là trung điểm $AC\\Rightarrow C\\left(2;10\\right)$. Đặt $B\\left(t;9-t\\right)\\in d$. Từ $\\overrightarrow{BA}\\cdot \\overrightarrow{BC}=0\\Leftrightarrow 2t^{2}-9t-5=0\\Leftrightarrow t=5$ hoặc $t=-\\frac{1}{2}$. (1,25 điểm)\nKiểm tra diện tích $S_{ABCD}=30$: chỉ có $t=5$ cho $B\\left(5;4\\right),D\\left(-2;8\\right)$ thỏa mãn ($AB=2\\sqrt{5},BC=3\\sqrt{5}$); loại $t=-\\frac{1}{2}$ (diện tích bằng $\\frac{39}{2}$). (0,75 điểm)",
       "finalAnswer": "Kiểm tra diện tích $S_{ABCD}=30$: chỉ có $t=5$ cho $B\\left(5;4\\right),D\\left(-2;8\\right)$ thỏa mãn ($AB=2\\sqrt{5},BC=3\\sqrt{5}$); loại $t=-\\frac{1}{2}$ (diện tích bằng $\\frac{39}{2}$). (0,75 điểm)",
@@ -102,7 +102,7 @@
       "topic": "Tổ hợp - Xác suất - Suy luận",
       "skill": "Đa giác đều 20 đỉnh (chia kẹo Euler); bất biến chẵn lẻ",
       "difficulty": "Vận dụng cao",
-      "points": 3.0,
+      "points": 3,
       "stem": "a) (1,5 điểm) Cho đa giác đều có $20$ đỉnh nội tiếp đường tròn $\\left(O\\right)$. Chọn ngẫu nhiên $3$ đỉnh của đa giác để lập thành một tam giác. Tính xác suất để tam giác được chọn là một tam giác tù không có cạnh nào là cạnh của đa giác đã cho.\nb) (1,5 điểm) Trên bảng viết $2026$ số tự nhiên liên tiếp $1,2,3,\\ldots,2026$. Mỗi bước, ta xóa hai số bất kỳ $a,b$ trên bảng và viết thêm vào bảng số $|a-b|$. Lặp lại thao tác đó cho đến khi trên bảng chỉ còn lại đúng một số. Hỏi số cuối cùng còn lại trên bảng có thể bằng $0$ hay không? Vì sao?",
       "solution": "a) Xác suất cổ điển (1,50 điểm):\n$n\\left(\\Omega\\right)=C_{20}^{3}=1140$. Chọn $1$ đỉnh làm đỉnh góc tù: $20$ cách. Hai cung kề đỉnh góc tù có độ dài $d_{1},d_{2}\\ge 2$ thỏa $d_{1}+d_{2}\\le 9$. (0,75 điểm)\nĐặt $x=d_{1}-2\\ge 0,y=d_{2}-2\\ge 0\\Rightarrow x+y\\le 5$, số cặp là $C_{7}^{2}=21$. Suy ra $n\\left(A\\right)=20\\cdot 21=420\\Rightarrow P\\left(A\\right)=\\frac{420}{1140}=\\frac{7}{19}$. (0,75 điểm)\nb) Toán suy luận - Bất biến chẵn lẻ (1,50 điểm):\nTổng ban đầu $T_{0}=\\frac{2026\\cdot 2027}{2}=1013\\cdot 2027$ là số lẻ. (0,50 điểm)\nMỗi bước tổng thay đổi $-2\\min\\left(a,b\\right)$ là số chẵn nên tính chẵn lẻ của tổng là bất biến. Số cuối cùng phải là số lẻ, không thể bằng $0$. (1,00 điểm)",
       "finalAnswer": "chẵn nên tính chẵn lẻ của tổng là bất biến. Số cuối cùng phải là số lẻ, không thể bằng $0$. (1,00 điểm)"
@@ -112,7 +112,7 @@
       "topic": "Số học",
       "skill": "Phương trình mũ 2^x + 57 = y^2 dùng đồng dư mod 3",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình $2^{x}+57=y^{2}$.\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
       "solution": "Xét mod $3$: $57\\equiv 0 (\\mod 3)$, $y^{2}\\equiv 0,1 (\\mod 3)$, nên $x$ không thể lẻ (vì $2^{x}\\equiv 2 (\\mod 3)$). Đặt $x=2k$ ($k\\in \\mathbb{N}^*$). (1,00 điểm)\nTa có $\\left(y-2^{k}\\right)\\left(y+2^{k}\\right)=57$. Xét ước của $57$: chỉ có $y-2^{k}=3,y+2^{k}=19\\Rightarrow 2^{k}=8\\Rightarrow k=3\\Rightarrow \\left(x;y\\right)=\\left(6;11\\right)$. (1,00 điểm)",
       "finalAnswer": "Ta có $\\left(y-2^{k}\\right)\\left(y+2^{k}\\right)=57$. Xét ước của $57$: chỉ có $y-2^{k}=3,y+2^{k}=19\\Rightarrow 2^{k}=8\\Rightarrow k=3\\Rightarrow \\left(x;y\\right)=\\left(6;11\\right)$. (1,00 điểm)"

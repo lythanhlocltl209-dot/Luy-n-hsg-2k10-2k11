@@ -19,9 +19,15 @@ import {
   KsclVideoItem,
   KsclVideoUnlockMode,
   QuestionItem,
+  resolvePublicAsset,
   StudentExamProgress,
   UserAccount,
 } from '../types';
+import { getDriveEmbedUrls } from '../utils/driveUrl';
+import {
+  validateAndNormalizeExamJson,
+  validateExamLatex,
+} from '../utils/examParser';
 import { normalizeProgress } from '../utils/storage';
 
 const KSCL_COLS = {
@@ -466,4 +472,405 @@ export function loadAllKsclSubmissionsLocal(
     }
   }
   return records;
+}
+
+// ===== Static public/data/kscl/ Auto-Loader & Merger =====
+export interface KsclManifestEntry {
+  id: string;
+  examNumber?: number;
+  title: string;
+  subtitle?: string;
+  questionCount?: number;
+  totalPoints?: number;
+  durationMinutes?: number;
+  file: string;
+}
+
+function normalizeVideosArray(rawVideos: unknown): {
+  videos: KsclVideoItem[];
+  errors: string[];
+} {
+  const videos: KsclVideoItem[] = [];
+  const errors: string[] = [];
+  if (rawVideos === undefined || rawVideos === null) {
+    return { videos, errors };
+  }
+  if (!Array.isArray(rawVideos)) {
+    return {
+      videos,
+      errors: ['Trường "videos" phải là một mảng JSON ([ { title, url }, ... ]).'],
+    };
+  }
+  rawVideos.forEach((v: any, idx: number) => {
+    const label = `Video #${idx + 1}`;
+    if (!v || typeof v !== 'object') {
+      errors.push(`${label}: Phải là đối tượng JSON có trường "url".`);
+      return;
+    }
+    const url = typeof v.url === 'string' ? v.url.trim() : '';
+    if (!url) {
+      errors.push(`${label}: Thiếu đường dẫn "url" Google Drive.`);
+      return;
+    }
+    if (!getDriveEmbedUrls(url)) {
+      errors.push(
+        `${label}: Link Google Drive không hợp lệ ("${url}"). Hãy dán /file/d/<ID>/view, /open?id=<ID>, uc?id=<ID> hoặc ID tệp.`
+      );
+      return;
+    }
+    videos.push({
+      id: typeof v.id === 'string' && v.id.trim() ? v.id.trim() : `vid-${idx + 1}`,
+      title:
+        typeof v.title === 'string' && v.title.trim()
+          ? v.title.trim()
+          : `Video chữa đề #${idx + 1}`,
+      url,
+      description:
+        typeof v.description === 'string' && v.description.trim()
+          ? v.description.trim()
+          : undefined,
+    });
+  });
+  return { videos, errors };
+}
+
+function resolveJsonSyntaxErrorDetails(
+  rawText: string,
+  err: unknown
+): string {
+  const message =
+    err instanceof Error ? err.message : 'Cú pháp JSON không hợp lệ.';
+
+  const lineColMatch = message.match(/line\s+(\d+)\s+column\s+(\d+)/i);
+  const posMatch = message.match(/position\s+(\d+)/i);
+
+  let line = 0;
+  let col = 0;
+  if (lineColMatch) {
+    line = Number(lineColMatch[1]);
+    col = Number(lineColMatch[2]);
+  } else if (posMatch) {
+    const pos = Math.max(0, Math.min(rawText.length, Number(posMatch[1])));
+    const before = rawText.slice(0, pos);
+    const lines = before.split(/\r\n|\r|\n/);
+    line = lines.length;
+    col = (lines[lines.length - 1]?.length ?? 0) + 1;
+  }
+
+  if (line > 0) {
+    const allLines = rawText.split(/\r\n|\r|\n/);
+    const snippet = (allLines[line - 1] ?? '').trim().slice(0, 120);
+    return `Lỗi cú pháp JSON tại dòng ${line}, cột ${col}: ${message}${
+      snippet ? ` | Đoạn lỗi: "${snippet}"` : ''
+    }`;
+  }
+
+  return `Lỗi cú pháp JSON: ${message}`;
+}
+
+export interface KsclJsonValidationSuccess {
+  ok: true;
+  exam: KsclExam;
+  warnings: string[];
+  questionCount: number;
+  totalPoints: number;
+  sizeBytes: number;
+}
+
+export interface KsclJsonValidationFailure {
+  ok: false;
+  errors: string[];
+}
+
+export type KsclJsonValidationResult =
+  | KsclJsonValidationSuccess
+  | KsclJsonValidationFailure;
+
+/**
+ * Parse and validate an imported KSCL JSON document.
+ * - Reports exact line/column for JSON syntax errors.
+ * - Validates essay questions (warns if count !== 10 rather than rejecting valid 8-question exams).
+ * - Validates scoring points, solutions, optional `videos` / per-question `videoUrl`,
+ *   `videoUnlockMode`, `status`, schedule timestamps, LaTeX balance, and Firestore size (< 950 KB).
+ */
+export function parseAndValidateKsclJson(
+  rawText: string
+): KsclJsonValidationResult {
+  const trimmed = rawText.trim();
+  if (!trimmed) {
+    return {
+      ok: false,
+      errors: ['Nội dung JSON đang trống. Hãy chọn file .json hoặc dán dữ liệu JSON.'],
+    };
+  }
+
+  let parsedRaw: Record<string, unknown>;
+  try {
+    const maybeObj = JSON.parse(rawText);
+    if (!maybeObj || typeof maybeObj !== 'object' || Array.isArray(maybeObj)) {
+      return {
+        ok: false,
+        errors: ['Dữ liệu gốc của file KSCL phải là một đối tượng JSON ({ ... }).'],
+      };
+    }
+    parsedRaw = maybeObj as Record<string, unknown>;
+  } catch (err) {
+    return {
+      ok: false,
+      errors: [resolveJsonSyntaxErrorDetails(rawText, err)],
+    };
+  }
+
+  const baseResult = validateAndNormalizeExamJson(rawText, 'exam');
+  if (!baseResult.ok) {
+    return { ok: false, errors: baseResult.errors };
+  }
+
+  const errors: string[] = [];
+  const warnings: string[] = [];
+  const paper = baseResult.data;
+
+  // Validate optional videos array
+  const { videos, errors: videoErrors } = normalizeVideosArray(parsedRaw.videos);
+  errors.push(...videoErrors);
+
+  // Validate optional per-question videoUrl
+  paper.questions.forEach((q) => {
+    if (q.videoUrl && q.videoUrl.trim() && !getDriveEmbedUrls(q.videoUrl)) {
+      errors.push(
+        `Câu ${q.number}: Link video Google Drive ("${q.videoUrl}") chưa hợp lệ.`
+      );
+    }
+  });
+
+  // Validate optional videoUnlockMode
+  let videoUnlockMode: KsclVideoUnlockMode = 'after_submit';
+  if (parsedRaw.videoUnlockMode !== undefined && parsedRaw.videoUnlockMode !== null) {
+    if (
+      parsedRaw.videoUnlockMode === 'always' ||
+      parsedRaw.videoUnlockMode === 'after_submit' ||
+      parsedRaw.videoUnlockMode === 'after_end'
+    ) {
+      videoUnlockMode = parsedRaw.videoUnlockMode;
+    } else {
+      errors.push(
+        `Trường "videoUnlockMode" không hợp lệ ("${String(
+          parsedRaw.videoUnlockMode
+        )}"). Chỉ nhận: "always", "after_submit", hoặc "after_end".`
+      );
+    }
+  }
+
+  // Validate optional status
+  let status: KsclStatus = 'published';
+  if (parsedRaw.status !== undefined && parsedRaw.status !== null) {
+    if (parsedRaw.status === 'draft' || parsedRaw.status === 'published') {
+      status = parsedRaw.status;
+    } else {
+      errors.push(
+        `Trường "status" không hợp lệ ("${String(
+          parsedRaw.status
+        )}"). Chỉ nhận: "draft" hoặc "published".`
+      );
+    }
+  }
+
+  // Validate schedule timestamps if supplied
+  if (
+    parsedRaw.startTime !== undefined &&
+    parsedRaw.startTime !== null &&
+    String(parsedRaw.startTime).trim() !== '' &&
+    Number.isNaN(Date.parse(String(parsedRaw.startTime)))
+  ) {
+    errors.push(
+      `Trường "startTime" không đúng định dạng ngày giờ ISO ("${String(
+        parsedRaw.startTime
+      )}").`
+    );
+  }
+  if (
+    parsedRaw.endTime !== undefined &&
+    parsedRaw.endTime !== null &&
+    String(parsedRaw.endTime).trim() !== '' &&
+    Number.isNaN(Date.parse(String(parsedRaw.endTime)))
+  ) {
+    errors.push(
+      `Trường "endTime" không đúng định dạng ngày giờ ISO ("${String(
+        parsedRaw.endTime
+      )}").`
+    );
+  }
+  if (paper.startTime && paper.endTime && Date.parse(paper.endTime) <= Date.parse(paper.startTime)) {
+    errors.push('Thời gian đóng đề ("endTime") phải sau thời gian mở đề ("startTime").');
+  }
+
+  // Firestore document size guard (1 MiB limit, warn > 800 KB, reject > 950 KB)
+  const sizeBytes = new TextEncoder().encode(JSON.stringify(parsedRaw)).length;
+  if (sizeBytes > 950 * 1024) {
+    errors.push(
+      `Dung lượng JSON quá lớn (${(sizeBytes / 1024).toFixed(
+        0
+      )} KB) — vượt ngưỡng an toàn 950 KB của một document Firestore (1 MB). Hãy nén ảnh base64 trong "solutionImages".`
+    );
+  } else if (sizeBytes > 800 * 1024) {
+    warnings.push(
+      `Dung lượng JSON khá lớn (${(sizeBytes / 1024).toFixed(
+        0
+      )} KB) — gần chạm giới hạn 1 MB của Firestore.`
+    );
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors };
+  }
+
+  // Informational warning if not the standard 10-question format (still allowed!)
+  if (paper.questions.length !== 10) {
+    warnings.push(
+      `Đề gồm ${paper.questions.length} câu tự luận (khác chuẩn 10 câu thường lệ) — vẫn có thể nhập nếu đúng đề gốc.`
+    );
+  }
+
+  // Check LaTeX consistency
+  warnings.push(...validateExamLatex(paper));
+
+  const examNumber =
+    typeof parsedRaw.examNumber === 'number' && parsedRaw.examNumber > 0
+      ? Math.floor(parsedRaw.examNumber)
+      : 1;
+  const padded = String(examNumber).padStart(2, '0');
+  const idFromJson =
+    typeof parsedRaw.id === 'string' && parsedRaw.id.trim()
+      ? parsedRaw.id.trim()
+      : '';
+  const id = idFromJson || `kscl-${padded}-${Date.now().toString(36)}`;
+
+  const totalPoints = Number(
+    paper.questions.reduce((sum, q) => sum + q.points, 0).toFixed(2)
+  );
+  const rawHeader =
+    parsedRaw.headerMeta && typeof parsedRaw.headerMeta === 'object'
+      ? (parsedRaw.headerMeta as Record<string, unknown>)
+      : undefined;
+  const examDate =
+    rawHeader && typeof rawHeader.examDate === 'string'
+      ? rawHeader.examDate
+      : undefined;
+
+  const exam: KsclExam = {
+    id,
+    examNumber,
+    title: paper.title,
+    subtitle:
+      paper.subtitle ||
+      `Kỳ thi khảo sát chất lượng HSG THPT · Môn Toán · ${paper.questions.length} câu tự luận · ${paper.durationMinutes} phút`,
+    status,
+    durationMinutes: paper.durationMinutes,
+    totalPoints,
+    questionCount: paper.questions.length,
+    mode: 'mock',
+    answersUnlocked: Boolean(parsedRaw.answersUnlocked),
+    autoUnlockAfterClose: Boolean(parsedRaw.autoUnlockAfterClose),
+    startTime: paper.startTime,
+    endTime: paper.endTime,
+    videoUnlockMode,
+    videos,
+    headerMeta: buildKsclHeaderMeta({
+      examNumber,
+      questionCount: paper.questions.length,
+      durationMinutes: paper.durationMinutes,
+      examDate,
+    }),
+    questions: paper.questions,
+    createdAt: new Date().toISOString().slice(0, 10),
+    updatedAt: new Date().toISOString(),
+    isStatic: false,
+    isLoaded: true,
+    solutionsLoaded: true,
+  };
+
+  return {
+    ok: true,
+    exam,
+    warnings,
+    questionCount: paper.questions.length,
+    totalPoints,
+    sizeBytes,
+  };
+}
+
+/** Auto-load bundled KSCL exams from public/data/kscl/manifest.json */
+export async function fetchStaticKsclExams(): Promise<KsclExam[]> {
+  try {
+    const manifestUrl = resolvePublicAsset('data/kscl/manifest.json');
+    const res = await fetch(manifestUrl, { cache: 'no-store' });
+    if (!res.ok) return [];
+    const entries = (await res.json()) as KsclManifestEntry[];
+    if (!Array.isArray(entries) || entries.length === 0) return [];
+
+    const loaded = await Promise.all(
+      entries.map(async (entry): Promise<KsclExam | null> => {
+        if (!entry?.file) return null;
+        try {
+          const dataRes = await fetch(resolvePublicAsset(entry.file), {
+            cache: 'no-store',
+          });
+          if (!dataRes.ok) return null;
+          const rawText = await dataRes.text();
+          const parsed = parseAndValidateKsclJson(rawText);
+          if (!parsed.ok) {
+            console.warn(
+              `Bỏ qua file KSCL tĩnh không hợp lệ (${entry.file}):`,
+              parsed.errors
+            );
+            return null;
+          }
+          const exam = parsed.exam;
+          const examNumber =
+            entry.examNumber ?? exam.examNumber ?? 1;
+          return {
+            ...exam,
+            id: entry.id || exam.id,
+            examNumber,
+            title: entry.title || exam.title,
+            subtitle: entry.subtitle || exam.subtitle,
+            durationMinutes: entry.durationMinutes ?? exam.durationMinutes,
+            status: 'published',
+            headerMeta: buildKsclHeaderMeta({
+              examNumber,
+              questionCount: exam.questions.length,
+              durationMinutes: entry.durationMinutes ?? exam.durationMinutes,
+              examDate: exam.headerMeta?.examDate,
+            }),
+            file: entry.file,
+            isStatic: true,
+            isLoaded: true,
+            solutionsLoaded: true,
+          };
+        } catch (err) {
+          console.warn(`Lỗi tải file KSCL tĩnh ${entry.file}:`, err);
+          return null;
+        }
+      })
+    );
+
+    return sortKsclExams(loaded.filter((x): x is KsclExam => Boolean(x)));
+  } catch {
+    return [];
+  }
+}
+
+/** Merge static public/data/kscl exams with Firestore/local overrides (cloud/local wins by id) */
+export function mergeKsclExams(
+  staticItems: KsclExam[],
+  cloudOrLocalItems: KsclExam[]
+): KsclExam[] {
+  const map = new Map<string, KsclExam>();
+  for (const item of staticItems) {
+    map.set(item.id, item);
+  }
+  for (const item of cloudOrLocalItems) {
+    map.set(item.id, item);
+  }
+  return sortKsclExams(Array.from(map.values()));
 }

@@ -24,6 +24,7 @@ import {
   Sun,
   Trash2,
   Unlock,
+  Upload,
   Video,
 } from 'lucide-react';
 import { buildKsclHeaderMeta } from '../services/ksclSync';
@@ -47,6 +48,7 @@ import {
 import { BrandMark } from './BrandMark';
 import { canUnlockKsclVideo, DriveVideoEmbed } from './DriveVideoEmbed';
 import { KsclEditorModal } from './KsclEditorModal';
+import { KsclImportJsonModal } from './KsclImportJsonModal';
 import { KsclTrackingTab } from './KsclTrackingTab';
 import { OfficialHeaderBlock } from './OfficialHeaderBlock';
 import { QuestionCard } from './QuestionCard';
@@ -121,6 +123,8 @@ export const KsclRoomView: React.FC<KsclRoomViewProps> = ({
   const [activeExamId, setActiveExamId] = useState<string>('');
   const [editorExam, setEditorExam] = useState<KsclExam | null>(null);
   const [showEditor, setShowEditor] = useState(false);
+  const [showImportModal, setShowImportModal] = useState(false);
+  const [importNotice, setImportNotice] = useState<string | null>(null);
   const [deletingId, setDeletingId] = useState<string | null>(null);
   const [pendingDeleteExam, setPendingDeleteExam] = useState<KsclExam | null>(null);
 
@@ -433,14 +437,27 @@ export const KsclRoomView: React.FC<KsclRoomViewProps> = ({
 
                 <div className="flex flex-wrap items-center gap-2">
                   {isAdmin && (
-                    <button
-                      type="button"
-                      onClick={openCreateEditor}
-                      className="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-[#003D8E] dark:bg-[#0284C7] hover:bg-[#002e6b] text-white text-xs font-semibold cursor-pointer whitespace-nowrap"
-                    >
-                      <Plus className="w-4 h-4" />
-                      <span>Tạo đề KSCL</span>
-                    </button>
+                    <>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setImportNotice(null);
+                          setShowImportModal(true);
+                        }}
+                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md border border-[#0079BC] dark:border-[#38BDF8] bg-white dark:bg-slate-800 hover:bg-[#E0F8FA] dark:hover:bg-slate-700 text-[#003D8E] dark:text-[#7DD3FC] text-xs font-semibold cursor-pointer whitespace-nowrap"
+                      >
+                        <Upload className="w-4 h-4" />
+                        <span>Nhập JSON</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={openCreateEditor}
+                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-[#003D8E] dark:bg-[#0284C7] hover:bg-[#002e6b] text-white text-xs font-semibold cursor-pointer whitespace-nowrap"
+                      >
+                        <Plus className="w-4 h-4" />
+                        <span>Tạo đề KSCL</span>
+                      </button>
+                    </>
                   )}
                 </div>
               </div>
@@ -504,6 +521,22 @@ export const KsclRoomView: React.FC<KsclRoomViewProps> = ({
               </div>
             </section>
 
+            {importNotice && (
+              <div className="rounded-md border border-emerald-300 dark:border-emerald-500/40 bg-emerald-50 dark:bg-emerald-950/35 px-4 py-3 flex items-center justify-between gap-3 text-xs text-emerald-900 dark:text-emerald-200">
+                <div className="flex items-center gap-2">
+                  <CheckCircle2 className="w-4 h-4 shrink-0 text-emerald-600 dark:text-emerald-400" />
+                  <span className="font-medium">{importNotice}</span>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setImportNotice(null)}
+                  className="font-bold hover:underline cursor-pointer shrink-0"
+                >
+                  Đóng
+                </button>
+              </div>
+            )}
+
             {subView === 'tracking' && isAdmin ? (
               <KsclTrackingTab
                 users={users}
@@ -544,9 +577,16 @@ export const KsclRoomView: React.FC<KsclRoomViewProps> = ({
                     >
                       <div className="space-y-3">
                         <div className="flex items-center justify-between gap-2 text-xs">
-                          <span className="font-bold text-[#0079BC] dark:text-[#38BDF8]">
-                            ĐỀ KSCL SỐ {String(ex.examNumber ?? 1).padStart(2, '0')}
-                          </span>
+                          <div className="flex items-center gap-2 min-w-0">
+                            <span className="font-bold text-[#0079BC] dark:text-[#38BDF8] whitespace-nowrap">
+                              ĐỀ KSCL SỐ {String(ex.examNumber ?? 1).padStart(2, '0')}
+                            </span>
+                            {ex.isStatic && (
+                              <span className="text-[10px] font-semibold text-[#334155]/75 dark:text-slate-400 whitespace-nowrap">
+                                · File sẵn có
+                              </span>
+                            )}
+                          </div>
                           <span
                             className={`inline-flex items-center gap-1 font-semibold ${
                               ex.status === 'published'
@@ -1158,6 +1198,21 @@ export const KsclRoomView: React.FC<KsclRoomViewProps> = ({
           suggestedNumber={suggestedNextNumber}
           onClose={() => setShowEditor(false)}
           onSave={onSaveKsclExam}
+        />
+      )}
+
+      {/* Admin JSON Import Modal */}
+      {showImportModal && isAdmin && (
+        <KsclImportJsonModal
+          suggestedNumber={suggestedNextNumber}
+          onClose={() => setShowImportModal(false)}
+          onImport={async (exam) => {
+            await onSaveKsclExam(exam);
+            setImportNotice(
+              `Đã nạp thành công ${exam.questions.length} câu tự luận vào "${exam.title}" (lưu trong kscl_exams).`
+            );
+            setSubView('list');
+          }}
         />
       )}
     </div>

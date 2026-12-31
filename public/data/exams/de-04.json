@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "topic": "Lượng giác (Lớp 11)",
       "skill": "Khử , phương trình tích, bẫy ĐKXĐ",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$\\left(1+\\tan x\\right)\\left(\\sin2x+\\cos2x+1\\right)=2\\left(\\sin x+\\cos x\\right).$$",
       "solution": "Điều kiện xác định: $\\cos x\\ne 0\\Leftrightarrow x\\ne \\frac{\\pi}{2}+k\\pi$ ($k\\in \\mathbb{Z}$). (0,25 điểm)\nBiến đổi vế trái:\n• $\\sin2x+\\cos2x+1=2\\sin x\\cos x+2\\cos^{2}x=2\\cos x\\left(\\sin x+\\cos x\\right)$.\n• $1+\\tan x=\\frac{\\cos x+\\sin x}{\\cos x}$.\nKhi đó phương trình trở thành:\n$2\\left(\\sin x+\\cos x\\right)^{2}=2\\left(\\sin x+\\cos x\\right)\\Leftrightarrow \\left(\\sin x+\\cos x\\right)\\left(\\sin x+\\cos x-1\\right)=0.$ (0,75 điểm)\nXét hai trường hợp:\n• $\\sin x+\\cos x=0\\Leftrightarrow \\tan x=-1\\Leftrightarrow x=-\\frac{\\pi}{4}+k\\pi$ ($k\\in \\mathbb{Z}$), thỏa mãn điều kiện.\n• $\\sin x+\\cos x=1\\Leftrightarrow \\cos\\left(x-\\frac{\\pi}{4}\\right)=\\frac{\\sqrt{2}}{2}\\Leftrightarrow x=k2\\pi$ (nhận) hoặc $x=\\frac{\\pi}{2}+k2\\pi$ (loại do vi phạm $\\cos x\\ne 0$). (0,75 điểm)\nVậy tập nghiệm của phương trình là $S={-\\frac{\\pi}{4}+k\\pi;k2\\pi |k\\in \\mathbb{Z}}$. (0,25 điểm)",
       "finalAnswer": "tập nghiệm của phương trình là $S={-\\frac{\\pi}{4}+k\\pi;k2\\pi |k\\in \\mathbb{Z}}$. (0,25 điểm)"
@@ -23,7 +23,7 @@
       "topic": "Dãy số - Giới hạn",
       "skill": "Dãy phân thức phân kỳ (a) &  hội tụ (b)",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi:\n$u_{1}=2$\n$u_{n+1}=\\frac{u_{n}^{2}+u_{n}-1}{u_{n}},\\forall n\\in \\mathbb{N}*.$\n1) [a)] (1,0 điểm) Chứng minh rằng dãy số $\\left(u_{n}\\right)$ phân kỳ (cụ thể, $\\lim_{n\\to +\\infty}u_{n}=+\\infty$).\n2) [b)] (1,0 điểm) Đặt $S_{n}=\\frac{1}{u_{1}^{2}-1}+\\frac{1}{u_{2}^{2}-1}+\\ldots +\\frac{1}{u_{n}^{2}-1}$ ($\\forall n\\in \\mathbb{N}*$). Chứng minh rằng dãy số $\\left(S_{n}\\right)$ có giới hạn hữu hạn và tìm giới hạn đó.",
       "solution": "a) (1,0 điểm)\nChứng minh bằng quy nạp $u_{n}>1$ với mọi $n\\in \\mathbb{N}*$:\n$u_{1}=2>1$; nếu $u_{k}>1$ thì $u_{k+1}-1=\\frac{u_{k}^{2}-1}{u_{k}}>0\\Rightarrow u_{k+1}>1$.\nXét hiệu $u_{n+1}-u_{n}=\\frac{u_{n}-1}{u_{n}}>0$ ($\\forall n\\ge 1$), suy ra $\\left(u_{n}\\right)$ là dãy số tăng ngặt. (0,50 điểm)\nGiả sử $\\left(u_{n}\\right)$ bị chặn trên; vì $\\left(u_{n}\\right)$ tăng nên tồn tại giới hạn hữu hạn $L=\\lim_{n\\to +\\infty}u_{n}\\ge u_{1}=2$.\nChuyển qua giới hạn hệ thức $u_{n+1}=\\frac{u_{n}^{2}+u_{n}-1}{u_{n}}$, ta được $L=\\frac{L^{2}+L-1}{L}\\Leftrightarrow L=1$ (vô lý vì $L\\ge 2$).\nDo đó $\\left(u_{n}\\right)$ không bị chặn trên, suy ra $\\lim_{n\\to +\\infty}u_{n}=+\\infty$ (dãy $\\left(u_{n}\\right)$ phân kỳ). (0,50 điểm)\nb) (1,0 điểm)\nTừ $u_{n+1}-1=\\frac{\\left(u_{n}-1\\right)\\left(u_{n}+1\\right)}{u_{n}}$ (với mọi $n\\ge 1$), lấy nghịch đảo hai vế:\n$\\frac{1}{u_{n+1}-1}=\\frac{u_{n}}{\\left(u_{n}-1\\right)\\left(u_{n}+1\\right)}=\\frac{1}{u_{n}-1}-\\frac{1}{u_{n}^{2}-1}\\Rightarrow \\frac{1}{u_{n}^{2}-1}=\\frac{1}{u_{n}-1}-\\frac{1}{u_{n+1}-1}.$ (0,50 điểm)\nCộng vế theo vế với $k=1,2,\\ldots,n$, ta thu được:\n$S_{n}=\\sum_{k=1}^{n}\\left(\\frac{1}{u_{k}-1}-\\frac{1}{u_{k+1}-1}\\right)=\\frac{1}{u_{1}-1}-\\frac{1}{u_{n+1}-1}=1-\\frac{1}{u_{n+1}-1}.$\nVì $\\lim_{n\\to +\\infty}u_{n+1}=+\\infty$ nên $\\lim_{n\\to +\\infty}S_{n}=1-0=1$. Vậy $\\left(S_{n}\\right)$ có giới hạn hữu hạn bằng $1$. (0,50 điểm)",
       "finalAnswer": "$\\left(S_{n}\\right)$ có giới hạn hữu hạn bằng $1$. (0,50 điểm)"
@@ -33,8 +33,8 @@
       "topic": "Hệ phương trình",
       "skill": "Hàm đặc trưng + đánh giá Cauchy-Schwarz",
       "difficulty": "",
-      "points": 2.0,
-      "stem": "Giải hệ phương trình trên tập số thực:\n$x^{3}+3x^{2}+4x=y^{3}+3y^{2}+4y$\n$\\sqrt{2x+2}+\\sqrt{6-2y}=x^{2}-2y+5.$",
+      "points": 2,
+      "stem": "Giải hệ phương trình trên tập số thực:\n$$\\begin{cases} x^{3}+3x^{2}+4x=y^{3}+3y^{2}+4y \\\\ \\sqrt{2x+2}+\\sqrt{6-2y}=x^{2}-2y+5 \\end{cases}$$",
       "solution": "Điều kiện xác định: $x\\ge -1$ và $y\\le 3$.\nXét hàm số $f\\left(t\\right)=t^{3}+3t^{2}+4t$ trên $\\mathbb{R}$.\nTa có $f'\\left(t\\right)=3t^{2}+6t+4=3\\left(t+1\\right)^{2}+1>0$ với mọi $t\\in \\mathbb{R}$, suy ra $f\\left(t\\right)$ đồng biến trên $\\mathbb{R}$. (0,50 điểm)\nPhương trình thứ nhất của hệ có dạng $f\\left(x\\right)=f\\left(y\\right)\\Leftrightarrow x=y$.\nThay $y=x$ vào phương trình thứ hai (với điều kiện $-1\\le x\\le 3$), ta được:\n$\\sqrt{2x+2}+\\sqrt{6-2x}=x^{2}-2x+5.\\left(*\\right)$ (0,50 điểm)\nĐánh giá hai vế của phương trình $\\left(*\\right)$ trên $[-1;3]$:\n• Áp dụng bất đẳng thức Cauchy-Schwarz cho vế trái:\n$\\sqrt{2x+2}+\\sqrt{6-2x}\\le \\sqrt{\\left(1^{2}+1^{2}\\right)[\\left(2x+2\\right)+\\left(6-2x\\right)]}=\\sqrt{16}=4.$\n• Biến đổi vế phải: $x^{2}-2x+5=\\left(x-1\\right)^{2}+4\\ge 4$. (0,75 điểm)\nDo đó $\\left(*\\right)$ xảy ra khi và chỉ khi đồng thời hai dấu \"$=$\" cùng xảy ra:\n$2x+2=6-2x$\n$x-1=0\\Leftrightarrow x=1\\Rightarrow y=1\\left(thỏa mãn ĐKXĐ\\right).$\nVậy hệ phương trình có nghiệm duy nhất $\\left(x;y\\right)=\\left(1;1\\right)$. (0,25 điểm)",
       "finalAnswer": "hệ phương trình có nghiệm duy nhất $\\left(x;y\\right)=\\left(1;1\\right)$. (0,25 điểm)"
     },
@@ -43,7 +43,7 @@
       "topic": "Hình học tọa độ",
       "skill": "Tâm , trực tâm , hệ thức",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ nhọn nội tiếp đường tròn $\\left(C\\right)$ có tâm $O\\left(0;1\\right)$ và có trực tâm $H\\left(-1;0\\right)$. Biết đường thẳng $BC$ có phương trình $x-y-1=0$. Hãy tìm tọa độ các đỉnh $A,B,C$ của tam giác $ABC$.",
       "solution": "Gọi $M$ là trung điểm của cạnh $BC$. Vì $O$ là tâm đường tròn ngoại tiếp $\\triangle ABC$ nên $OM\\perp BC$, tức $M$ là hình chiếu vuông góc của $O\\left(0;1\\right)$ lên đường thẳng $BC:x-y-1=0$.\nĐường thẳng $OM$ đi qua $O\\left(0;1\\right)$ và vuông góc với $BC$ có phương trình $x+y-1=0$.\nTọa độ $M$ là nghiệm hệ $\\left(x-y=1;x+y=1\\right)\\Leftrightarrow M\\left(1;0\\right)$. (0,50 điểm)\nÁp dụng tính chất hình học phẳng kinh điển: kẻ đường kính $AD$ của $\\left(C\\right)$, tứ giác $BHCD$ là hình bình hành nên $M$ là trung điểm của $HD$, suy ra $OM$ là đường trung bình của $\\triangle AHD$, hay $\\overrightarrow{AH}=2\\overrightarrow{OM}$.\nTa có $\\overrightarrow{OM}=\\left(1;-1\\right)\\Rightarrow \\overrightarrow{AH}=\\left(2;-2\\right)$.\nVì $H\\left(-1;0\\right)$ nên $x_{A}=x_{H}-2=-3$, $y_{A}=y_{H}+2=2\\Rightarrow A\\left(-3;2\\right)$. (0,75 điểm)\nBán kính đường tròn $\\left(C\\right)$ là $R=OA=\\sqrt{\\left(-3-0\\right)^{2}+\\left(2-1\\right)^{2}}=\\sqrt{10}$.\nPhương trình đường tròn ngoại tiếp $\\left(C\\right)$ là $x^{2}+\\left(y-1\\right)^{2}=10$. (0,25 điểm)\nTọa độ hai đỉnh $B,C$ là giao điểm của $\\left(C\\right)$ và đường thẳng $BC:y=x-1$. Thay vào $\\left(C\\right)$:\n$x^{2}+\\left(x-2\\right)^{2}=10\\Leftrightarrow 2x^{2}-4x-6=0\\Leftrightarrow x^{2}-2x-3=0\\Leftrightarrow x=-1hoặcx=3.$\nSuy ra tọa độ các đỉnh là $A\\left(-3;2\\right)$, $B\\left(-1;-2\\right)$, $C\\left(3;2\\right)$ (hoặc hoán đổi vai trò $B$ và $C$). (0,50 điểm)",
       "finalAnswer": "Suy ra tọa độ các đỉnh là $A\\left(-3;2\\right)$, $B\\left(-1;-2\\right)$, $C\\left(3;2\\right)$ (hoặc hoán đổi vai trò $B$ và $C$). (0,50 điểm)"
@@ -53,7 +53,7 @@
       "topic": "Hàm số liên tục (11)",
       "skill": "Tổ hợp tuyến tính chứng minh có nghiệm",
       "difficulty": "",
-      "points": 1.0,
+      "points": 1,
       "stem": "Cho ba số thực $a,b,c$ thỏa mãn $5a+6b+8c=0$. Chứng minh rằng phương trình $ax^{2}+bx+c=0$ luôn có ít nhất một nghiệm thuộc đoạn $[0;\\frac{5}{6}]$.",
       "solution": "Xét hàm số đa thức $f\\left(x\\right)=ax^{2}+bx+c$. Hàm số $f\\left(x\\right)$ liên tục trên $\\mathbb{R}$, do đó liên tục trên đoạn $[0;\\frac{5}{6}]$. (0,25 điểm)\nTa tính giá trị của $f\\left(x\\right)$ tại hai đầu mút $x=0$ và $x=\\frac{5}{6}$:\n$f\\left(0\\right)=cvàf\\left(\\frac{5}{6}\\right)=\\frac{25}{36}a+\\frac{5}{6}b+c.$ (0,25 điểm)\nThiết lập tổ hợp tuyến tính dương từ giả thiết $5a+6b+8c=0$:\n$\\frac{36}{5}f\\left(\\frac{5}{6}\\right)+\\frac{4}{5}f\\left(0\\right)=\\left(5a+6b+\\frac{36}{5}c\\right)+\\frac{4}{5}c=5a+6b+8c=0.$ (0,25 điểm)\nVì $\\frac{36}{5}>0$ và $\\frac{4}{5}>0$ nên $f\\left(0\\right)$ và $f\\left(\\frac{5}{6}\\right)$ hoặc cùng bằng $0$, hoặc trái dấu nhau, suy ra $f\\left(0\\right)\\cdot f\\left(\\frac{5}{6}\\right)\\le 0$.\nTheo định lý giá trị trung gian của hàm số liên tục, phương trình $f\\left(x\\right)=0$ luôn có ít nhất một nghiệm thuộc đoạn $[0;\\frac{5}{6}]$. (0,25 điểm)",
       "finalAnswer": "$[0;\\frac{5}{6}]$. (0,25 điểm)"
@@ -63,7 +63,7 @@
       "topic": "Lượng giác thực tế",
       "skill": "Phương án đo đạc cầu vuông góc qua sông",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Bên kia bờ sông Hậu (khu vực thành phố Long Xuyên, tỉnh An Giang), địa phương đang quy hoạch một tuyến đường đê kè thẳng đi qua hai cột mốc cố định $B$ và $C$. Bạn Nam đứng tại một vị trí $A$ trên bãi đất bằng phẳng ở bờ bên này và quan sát rõ hai cột mốc $B,C$ (xem như ba điểm $A,B,C$ cùng nằm trên một mặt phẳng nằm ngang, như hình vẽ). Người ta dự định bắc một cây cầu thẳng nối từ vị trí $A$ vuông góc tới tuyến đường đê kè $BC$ tại điểm $H$ sao cho chiều dài cây cầu $h=AH$ là ngắn nhất. Chỉ sử dụng các dụng cụ đo đạc đơn giản là thước dây đo độ dài và giác kế đo góc, với điều kiện không di chuyển trên sông và không sang bờ bên kia, em hãy giúp bạn Nam đề xuất một phương án đo đạc chi tiết và thiết lập công thức tính chiều dài ngắn nhất $h=AH$ của cây cầu theo các đại lượng đo được.",
       "solution": "Bước 1 (Đề xuất phương án đo đạc trên bờ bên này):\nTrên bãi đất bằng phẳng bờ bên này, chọn thêm vị trí $D$ (khác $A$) sao cho từ $A$ và $D$ đều nhìn rõ $B,C$ và các bộ ba điểm $\\left(A,D,B\\right)$, $\\left(A,D,C\\right)$ không thẳng hàng.\n• Dùng thước dây đo độ dài đoạn thẳng $AD=d$.\n• Tại $A$, dùng giác kế đo các góc $\\widehat{BAD}=\\alpha_{1}$ và $\\widehat{CAD}=\\alpha_{2}$ (suy ra góc $\\gamma =\\widehat{BAC}=|\\alpha_{1}-\\alpha_{2}|$).\n• Tại $D$, dùng giác kế đo các góc $\\widehat{BDA}=\\beta_{1}$ và $\\widehat{CDA}=\\beta_{2}$. (0,75 điểm)\nBước 2 (Tính$AB$, $AC$ và $BC$):}\nÁp dụng Định lý Sin trong $\\triangle ABD$ và $\\triangle ACD$ (với $\\widehat{ABD}=180^\\circ-\\left(\\alpha_{1}+\\beta_{1}\\right)$ và $\\widehat{ACD}=180^\\circ-\\left(\\alpha_{2}+\\beta_{2}\\right)$):\n$AB=\\frac{d\\sin\\beta_{1}}{\\sin\\left(\\alpha_{1}+\\beta_{1}\\right)},AC=\\frac{d\\sin\\beta_{2}}{\\sin\\left(\\alpha_{2}+\\beta_{2}\\right)}.$\nÁp dụng Định lý Cosin trong $\\triangle ABC$:\n$BC=\\sqrt{AB^{2}+AC^{2}-2\\cdot AB\\cdot AC\\cos\\gamma}.$ (0,75 điểm)\nBước 3 (Tính chiều dài ngắn nhất$h=AH$ bằng công thức diện tích):}\nXét diện tích $\\triangle ABC$: $S_{\\triangle ABC}=\\frac{1}{2}AB\\cdot AC\\sin\\gamma =\\frac{1}{2}AH\\cdot BC$.\nSuy ra chiều dài ngắn nhất của cây cầu là:\n$h=AH=\\frac{AB\\cdot AC\\sin|\\alpha_{1}-\\alpha_{2}|}{\\sqrt{AB^{2}+AC^{2}-2\\cdot AB\\cdot AC\\cos\\left(\\alpha_{1}-\\alpha_{2}\\right)}},$\nvới $AB,AC$ được xác định theo $d,\\alpha_{1},\\alpha_{2},\\beta_{1},\\beta_{2}$ ở Bước 2. (0,50 điểm)",
       "finalAnswer": "với $AB,AC$ được xác định theo $d,\\alpha_{1},\\alpha_{2},\\beta_{1},\\beta_{2}$ ở Bước 2. (0,50 điểm)",
@@ -79,7 +79,7 @@
       "topic": "Hình học phẳng",
       "skill": "Tứ giác nội tiếp  &",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$, có đường cao $AD$ ($D\\in BC$). Gọi $E$ và $F$ lần lượt là hình chiếu vuông góc của điểm $D$ lên các cạnh $AB$ và $AC$. Chứng minh rằng tứ giác $BEFC$ nội tiếp và $OA\\perp EF$.",
       "solution": "Chứng minh tứ giác$BEFC$ nội tiếp:}\nXét $\\triangle ABD$ vuông tại $D$ có đường cao $DE$: theo hệ thức lượng trong tam giác vuông, ta có $AE\\cdot AB=AD^{2}$.\nTương tự, trong $\\triangle ACD$ vuông tại $D$ có đường cao $DF$, ta có $AF\\cdot AC=AD^{2}$. (0,50 điểm)\nSuy ra $AE\\cdot AB=AF\\cdot AC\\Leftrightarrow \\frac{AE}{AC}=\\frac{AF}{AB}$.\nXét $\\triangle AEF$ và $\\triangle ACB$ có $\\widehat{A}$ chung và $\\frac{AE}{AC}=\\frac{AF}{AB}$, nên $\\triangle AEF\\sim \\triangle ACB$ (c.g.c).\nDo đó $\\widehat{AEF}=\\widehat{ACB}$.\nVì góc ngoài tại đỉnh $E$ của tứ giác $BEFC$ bằng góc trong tại đỉnh đối diện $C$ (hay $\\widehat{BEF}+\\widehat{BCF}=180^\\circ$) nên tứ giác $BEFC$ nội tiếp. (0,75 điểm)\nChứng minh$OA\\perp EF$:}\nKẻ tiếp tuyến $Ax$ của đường tròn $\\left(O\\right)$ nằm về phía chứa điểm $B$ (so với đường thẳng $AC$).\nTa có $\\widehat{xAB}=\\widehat{ACB}$ (góc tạo bởi tiếp tuyến và dây cung $AB$ bằng góc nội tiếp chắn cung $AB$).\nKết hợp với $\\widehat{AEF}=\\widehat{ACB}$ ở trên, suy ra $\\widehat{xAB}=\\widehat{AEF}$. (0,50 điểm)\nHai góc $\\widehat{xAB}$ và $\\widehat{AEF}$ ở vị trí so le trong nên $Ax\\parallel EF$.\nMặt khác $OA\\perp Ax$ (tính chất tiếp tuyến), do đó $OA\\perp EF$ (điều phải chứng minh). (0,25 điểm)",
       "finalAnswer": "Mặt khác $OA\\perp Ax$ (tính chất tiếp tuyến), do đó $OA\\perp EF$ (điều phải chứng minh). (0,25 điểm)",
@@ -92,7 +92,7 @@
       "topic": "Bất đẳng thức",
       "skill": "Đồng bậc hóa mẫu + AM-GM  số + CS",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho $x,y,z$ là các số thực dương thỏa mãn $xy+yz+zx=xyz$. Chứng minh rằng:\n$$\\frac{x^{2}}{x+yz}+\\frac{y^{2}}{y+zx}+\\frac{z^{2}}{z+xy}\\ge \\frac{9}{4}.$$",
       "solution": "Nhân cả tử và mẫu của mỗi phân thức với $x,y,z$ tương ứng rồi thay $xyz=xy+yz+zx$:\n$\\frac{x^{2}}{x+yz}=\\frac{x^{3}}{x^{2}+xyz}=\\frac{x^{3}}{x^{2}+xy+yz+zx}=\\frac{x^{3}}{\\left(x+y\\right)\\left(x+z\\right)}.$\nTương tự: $\\frac{y^{2}}{y+zx}=\\frac{y^{3}}{\\left(y+z\\right)\\left(y+x\\right)}$ và $\\frac{z^{2}}{z+xy}=\\frac{z^{3}}{\\left(z+x\\right)\\left(z+y\\right)}$. (0,50 điểm)\nÁp dụng bất đẳng thức AM-GM cho $3$ số thực dương $\\frac{x^{3}}{\\left(x+y\\right)\\left(x+z\\right)}$, $\\frac{x+y}{8}$ và $\\frac{x+z}{8}$:\n$\\frac{x^{3}}{\\left(x+y\\right)\\left(x+z\\right)}+\\frac{x+y}{8}+\\frac{x+z}{8}\\ge 3\\sqrt[3]{\\frac{x^{3}}{\\left(x+y\\right)\\left(x+z\\right)}\\cdot \\frac{x+y}{8}\\cdot \\frac{x+z}{8}}=\\frac{3x}{4}.$ (0,50 điểm)\nViết hai bất đẳng thức tương tự rồi cộng vế theo vế:\n$\\sum_{cyc}\\frac{x^{2}}{x+yz}+\\frac{x+y+z}{2}\\ge \\frac{3\\left(x+y+z\\right)}{4}$\n$\\Leftrightarrow \\frac{x^{2}}{x+yz}+\\frac{y^{2}}{y+zx}+\\frac{z^{2}}{z+xy}\\ge \\frac{x+y+z}{4}.$ (0,50 điểm)\nMặt khác, từ $xy+yz+zx=xyz$ chia hai vế cho $xyz>0$ ta được $\\frac{1}{x}+\\frac{1}{y}+\\frac{1}{z}=1$.\nÁp dụng bất đẳng thức Cauchy-Schwarz: $\\left(x+y+z\\right)\\left(\\frac{1}{x}+\\frac{1}{y}+\\frac{1}{z}\\right)\\ge 9\\Rightarrow x+y+z\\ge 9$.\nSuy ra $VT\\ge \\frac{9}{4}$. Dấu \"$=$\" xảy ra khi và chỉ khi $x=y=z=3$. (0,50 điểm)",
       "finalAnswer": "Suy ra $VT\\ge \\frac{9}{4}$. Dấu \"$=$\" xảy ra khi và chỉ khi $x=y=z=3$. (0,50 điểm)"
@@ -102,7 +102,7 @@
       "topic": "Xác suất",
       "skill": "Bernoulli bắn súng (a) & Cổ điển xúc xắc (b)",
       "difficulty": "",
-      "points": 3.0,
+      "points": 3,
       "stem": "1) [a)] (1,5 điểm) Một vận động viên bắn súng thực hiện $5$ phát bắn độc lập vào bia trong cùng điều kiện. Biết xác suất bắn trúng hồng tâm ở mỗi phát bắn là $0,6$. Tính xác suất để trong $5$ phát bắn đó, vận động viên bắn trúng hồng tâm ít nhất $4$ phát.\n2) [b)] (1,5 điểm) Gieo một con xúc xắc cân đối và đồng chất $3$ lần liên tiếp, gọi số chấm xuất hiện ở lần gieo thứ nhất, thứ hai và thứ ba lần lượt là $a,b,c$. Tính xác suất để phương trình bậc hai $ax^{2}+bx+c=0$ có nghiệm thực.",
       "solution": "a) (1,5 điểm)\nĐây là dãy $n=5$ phép thử Bernoulli độc lập với xác suất thành công mỗi lần là $p=0,6=\\frac{3}{5}$ và xác suất thất bại là $q=1-p=0,4=\\frac{2}{5}$. (0,25 điểm)\nGọi $A$ là biến cố \"xạ thủ bắn trúng hồng tâm ít nhất $4$ phát\". Biến cố $A$ là hợp của hai biến cố xung khắc: $A_{4}$ (trúng đúng $4$ phát) và $A_{5}$ (trúng cả $5$ phát).\nÁp dụng công thức xác suất Bernoulli:\n• $P\\left(A_{4}\\right)=C_{5}^{4}\\left(\\frac{3}{5}\\right)^{4}\\left(\\frac{2}{5}\\right)^{1}=5\\cdot \\frac{81}{625}\\cdot \\frac{2}{5}=\\frac{162}{625}=\\frac{810}{3125}$.\n• $P\\left(A_{5}\\right)=C_{5}^{5}\\left(\\frac{3}{5}\\right)^{5}\\left(\\frac{2}{5}\\right)^{0}=\\frac{243}{3125}$. (1,00 điểm)\nVậy $P\\left(A\\right)=P\\left(A_{4}\\right)+P\\left(A_{5}\\right)=\\frac{810+243}{3125}=\\frac{1053}{3125}=0,33696$. (0,25 điểm)\nb) (1,5 điểm)\nMỗi lần gieo có $6$ kết quả đồng khả năng nên số phần tử không gian mẫu là $n\\left(\\Omega\\right)=6^{3}=216$.\nGọi $B$ là biến cố \"phương trình $ax^{2}+bx+c=0$ có nghiệm thực\". Điều kiện là $\\Delta =b^{2}-4ac\\ge 0\\Leftrightarrow ac\\le \\frac{b^{2}}{4}$. (0,25 điểm)\nXét các giá trị của $b\\in {1;2;3;4;5;6}$ để đếm số cặp $\\left(a;c\\right)\\in {1;\\ldots;6}^{2}$ thỏa mãn $ac\\le \\frac{b^{2}}{4}$:\n• $b=1\\Rightarrow ac\\le 0,25$: có $0$ cặp.\n• $b=2\\Rightarrow ac\\le 1$: có $1$ cặp là $\\left(1;1\\right)$.\n• $b=3\\Rightarrow ac\\le 2,25\\Leftrightarrow ac\\le 2$: có $3$ cặp là $\\left(1;1\\right),\\left(1;2\\right),\\left(2;1\\right)$.\n• $b=4\\Rightarrow ac\\le 4$: với $a=1,2,3,4$ có tương ứng $4,2,1,1$ giá trị $c\\Rightarrow 8$ cặp.\n• $b=5\\Rightarrow ac\\le 6,25\\Leftrightarrow ac\\le 6$: với $a=1,2,3,4,5,6$ có tương ứng $6,3,2,1,1,1$ giá trị $c\\Rightarrow 14$ cặp.\n• $b=6\\Rightarrow ac\\le 9$: với $a=1,2,3,4,5,6$ có tương ứng $6,4,3,2,1,1$ giá trị $c\\Rightarrow 17$ cặp. (1,00 điểm)\nTổng số kết quả thuận lợi là $n\\left(B\\right)=0+1+3+8+14+17=43$.\nVậy xác suất cần tìm là $P\\left(B\\right)=\\frac{43}{216}$. (0,25 điểm)",
       "finalAnswer": "xác suất cần tìm là $P\\left(B\\right)=\\frac{43}{216}$. (0,25 điểm)"
@@ -112,7 +112,7 @@
       "topic": "Số học",
       "skill": "Phương trình nghiệm nguyên tích liên tiếp",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$x^{2}+xy+y^{2}=x^{2}.$$\n------- HẾT -------\nGhi chú:\n• *Thí sinh KHÔNG được sử dụng tài liệu và máy tính cầm tay.*\n• *Giám thị KHÔNG giải thích gì thêm.*\n----- HẾT -----",
       "solution": "Cộng $xy$ vào hai vế của phương trình $x^{2}+xy+y^{2}=x^{2}$, ta được:\n$x^{2}+2xy+y^{2}=x^{2}+xy\\Leftrightarrow \\left(x+y\\right)^{2}=xy\\left(xy+1\\right).$ (0,50 điểm)\nĐặt $t=xy$ ($t\\in \\mathbb{Z}$). Phương trình trở thành $\\left(x+y\\right)^{2}=t\\left(t+1\\right)$, tức $t\\left(t+1\\right)$ là một số chính phương.\nNhận xét:\n• Nếu $t\\ge 1$ thì $t^{2}<t\\left(t+1\\right)<\\left(t+1\\right)^{2}$ (không thể là số chính phương).\n• Nếu $t\\le -2$ thì đặt $k=-t\\ge 2$, ta có $\\left(k-1\\right)^{2}<k\\left(k-1\\right)=t\\left(t+1\\right)<k^{2}$ (không thể là số chính phương). (0,75 điểm)\nDo đó $t\\in {-1;0}$, tức là $xy=0$ hoặc $xy=-1$.\nTrong cả hai trường hợp đều có $t\\left(t+1\\right)=0\\Rightarrow \\left(x+y\\right)^{2}=0\\Leftrightarrow x+y=0\\Leftrightarrow y=-x$. (0,25 điểm)\nXét hai trường hợp:\n• $xy=0$ và $y=-x\\Rightarrow x=y=0$.\n• $xy=-1$ và $y=-x\\Rightarrow -x^{2}=-1\\Leftrightarrow x=\\pm 1\\Rightarrow \\left(1;-1\\right)$ và $\\left(-1;1\\right)$.\nThử lại cả ba cặp đều thỏa mãn. Vậy phương trình có $3$ nghiệm nguyên $\\left(x;y\\right)$ là $\\left(0;0\\right)$, $\\left(1;-1\\right)$ và $\\left(-1;1\\right)$. (0,50 điểm)",
       "finalAnswer": "phương trình có $3$ nghiệm nguyên $\\left(x;y\\right)$ là $\\left(0;0\\right)$, $\\left(1;-1\\right)$ và $\\left(-1;1\\right)$. (0,50 điểm)"

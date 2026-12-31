@@ -37,7 +37,7 @@
       "skill": "Dãy tuyến tính bậc 2 và sai phân tìm lim S_n = 2",
       "difficulty": "Vận dụng cao",
       "points": 2,
-      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=1$, $u_{2}=5$ và\n$u_{n+2}=5u_{n+1}-6u_{n}, \\forall n\\ge 1.$\na) Tìm công thức số hạng tổng quát của dãy số $\\left(u_{n}\\right)$.\nb) Đặt $S_{n}=\\sum_{k=1}^{n}\\frac{6^{k}}{u_{k}\\cdot u_{k+1}}$. Chứng minh dãy số $\\left(S_{n}\\right)$ có giới hạn hữu hạn và tìm $\\limS_{n}$.",
+      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=1$, $u_{2}=5$ và\n$u_{n+2}=5u_{n+1}-6u_{n}, \\forall n\\ge 1.$\na) Tìm công thức số hạng tổng quát của dãy số $\\left(u_{n}\\right)$.\nb) Đặt $S_{n}=\\sum_{k=1}^{n}\\frac{6^{k}}{u_{k}\\cdot u_{k+1}}$. Chứng minh dãy số $\\left(S_{n}\\right)$ có giới hạn hữu hạn và tìm $\\lim S_{n}$.",
       "solution": "a) (1,00 điểm): Phương trình đặc trưng $\\lambda^{2}-5\\lambda+6=0\\Rightarrow \\lambda=2,3$. Giải hệ điều kiện đầu $u_{1}=1,u_{2}=5$ được $u_{n}=3^{n}-2^{n}$.\nb) (1,00 điểm): Ta có $\\frac{2^{k}}{u_{k}}-\\frac{2^{k+1}}{u_{k+1}}=\\frac{6^{k}}{u_{k}u_{k+1}}\\Rightarrow S_{n}=2-\\frac{2^{n+1}}{3^{n+1}-2^{n+1}}\\to 2$ khi $n\\to +\\infty$.",
       "finalAnswer": "b) (1,00 điểm): Ta có $\\frac{2^{k}}{u_{k}}-\\frac{2^{k+1}}{u_{k+1}}=\\frac{6^{k}}{u_{k}u_{k+1}}\\Rightarrow S_{n}=2-\\frac{2^{n+1}}{3^{n+1}-2^{n+1}}\\to 2$ khi $n\\to +\\infty$"
     },

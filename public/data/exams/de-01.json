@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "topic": "Lượng giác (Lớp 11)",
       "skill": "Biến đổi tổng thành tích, giải PTLG",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$\\cos3x+\\sin2x-\\cos x=0.$$",
       "solution": "Áp dụng công thức biến đổi tổng thành tích: $\\cos3x-\\cos x=-2\\sin2x\\sin x$. (0,50 điểm)\nPhương trình đã cho tương đương với:\n$-2\\sin2x\\sin x+\\sin2x=0\\Leftrightarrow \\sin2x\\left(1-2\\sin x\\right)=0.$ (0,50 điểm)\nGiải phương trình tích:\n$\\sin2x\\left(1-2\\sin x\\right)=0\\Leftrightarrow [[\\sin2x=0$\n$\\sin x=\\frac{1}{2}]\\Leftrightarrow [[2x=k\\pi$\n$x=\\frac{\\pi}{6}+k2\\pi$\n$x=\\frac{5\\pi}{6}+k2\\pi ]$\n$\\Leftrightarrow [[x=\\frac{k\\pi}{2}$\n$x=\\frac{\\pi}{6}+k2\\pi$\n$x=\\frac{5\\pi}{6}+k2\\pi ]\\left(k\\in \\mathbb{Z}\\right).$ (0,75 điểm)\nKết luận tập nghiệm của phương trình là $S={\\frac{k\\pi}{2};\\frac{\\pi}{6}+k2\\pi;\\frac{5\\pi}{6}+k2\\pi |k\\in \\mathbb{Z}}$. (0,25 điểm)",
       "finalAnswer": "tập nghiệm của phương trình là $S={\\frac{k\\pi}{2};\\frac{\\pi}{6}+k2\\pi;\\frac{5\\pi}{6}+k2\\pi |k\\in \\mathbb{Z}}$. (0,25 điểm)"
@@ -23,7 +23,7 @@
       "topic": "Dãy số (Lớp 11)",
       "skill": "Dãy phụ, cấp số nhân tìm SHTQ",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi:\n$u_{1}=5$\n$u_{n+1}=3u_{n}-4n+2,\\forall n\\in \\mathbb{N}*.$\nTìm công thức số hạng tổng quát $u_{n}$ theo $n$.",
       "solution": "Ta biến đổi hệ thức truy hồi $u_{n+1}=3u_{n}-4n+2$ như sau:\n$u_{n+1}-2\\left(n+1\\right)=3u_{n}-6n\\Leftrightarrow u_{n+1}-2\\left(n+1\\right)=3\\left(u_{n}-2n\\right),\\forall n\\in \\mathbb{N}*.$ (0,75 điểm)\nĐặt $v_{n}=u_{n}-2n$ ($\\forall n\\in \\mathbb{N}*$). Khi đó $v_{1}=u_{1}-2\\cdot 1=5-2=3$ và $v_{n+1}=3v_{n}$, $\\forall n\\in \\mathbb{N}*$. (0,50 điểm)\nSuy ra $\\left(v_{n}\\right)$ là cấp số nhân có số hạng đầu $v_{1}=3$ và công bội $q=3$.\nDo đó $v_{n}=v_{1}\\cdot q^{n-1}=3\\cdot 3^{n-1}=3^{n}$, $\\forall n\\in \\mathbb{N}*$. (0,50 điểm)\nVậy số hạng tổng quát của dãy số $\\left(u_{n}\\right)$ là $u_{n}=3^{n}+2n$, $\\forall n\\in \\mathbb{N}*$. (0,25 điểm)",
       "finalAnswer": "số hạng tổng quát của dãy số $\\left(u_{n}\\right)$ là $u_{n}=3^{n}+2n$, $\\forall n\\in \\mathbb{N}*$. (0,25 điểm)"
@@ -33,8 +33,8 @@
       "topic": "Đại số (Lớp 10-11)",
       "skill": "Hệ PT đại số, đồng bậc hóa bậc 3",
       "difficulty": "",
-      "points": 2.0,
-      "stem": "Giải hệ phương trình trên tập số thực:\n$x^{3}-y^{3}-4x+y=0$\n$x^{2}-3y^{2}=1.$",
+      "points": 2,
+      "stem": "Giải hệ phương trình trên tập số thực:\n$$\\begin{cases} x^{3}-y^{3}-4x+y=0 \\\\ x^{2}-3y^{2}=1 \\end{cases}$$",
       "solution": "Thay $1=x^{2}-3y^{2}$ từ phương trình thứ hai vào phương trình thứ nhất, ta được:\n$x^{3}-y^{3}-\\left(4x-y\\right)\\left(x^{2}-3y^{2}\\right)=0$\n$\\Leftrightarrow x^{3}-y^{3}-\\left(4x^{3}-x^{2y}-12xy^{2}+3y^{3}\\right)=0$\n$\\Leftrightarrow 3x^{3}-x^{2y}-12xy^{2}+4y^{3}=0.$ (0,50 điểm)\nPhân tích vế trái thành nhân tử:\n$x^{2}\\left(3x-y\\right)-4y^{2}\\left(3x-y\\right)=0\\Leftrightarrow \\left(3x-y\\right)\\left(x-2y\\right)\\left(x+2y\\right)=0.$ (0,50 điểm)\nXét ba trường hợp kết hợp với phương trình $x^{2}-3y^{2}=1$:\n• TH1: $3x-y=0\\Leftrightarrow y=3x$. Thay vào $x^{2}-3y^{2}=1$ ta được $x^{2}-27x^{2}=1\\Leftrightarrow -26x^{2}=1$ (vô nghiệm).\n• TH2: $x=2y$. Thay vào $x^{2}-3y^{2}=1$ ta được $4y^{2}-3y^{2}=1\\Leftrightarrow y^{2}=1\\Leftrightarrow y=\\pm 1$, suy ra $\\left(x;y\\right)\\in {\\left(2;1\\right),\\left(-2;-1\\right)}$.\n• TH3: $x=-2y$. Thay vào $x^{2}-3y^{2}=1$ ta được $4y^{2}-3y^{2}=1\\Leftrightarrow y^{2}=1\\Leftrightarrow y=\\pm 1$, suy ra $\\left(x;y\\right)\\in {\\left(-2;1\\right),\\left(2;-1\\right)}$. (0,75 điểm)\nThử lại thấy cả $4$ cặp số đều thỏa mãn hệ. Vậy hệ phương trình có $4$ nghiệm $\\left(x;y\\right)$ là $\\left(2;1\\right)$, $\\left(-2;-1\\right)$, $\\left(-2;1\\right)$ và $\\left(2;-1\\right)$. (0,25 điểm)",
       "finalAnswer": "hệ phương trình có $4$ nghiệm $\\left(x;y\\right)$ là $\\left(2;1\\right)$, $\\left(-2;-1\\right)$, $\\left(-2;1\\right)$ và $\\left(2;-1\\right)$. (0,25 điểm)"
     },
@@ -43,7 +43,7 @@
       "topic": "Tọa độ  & Tối ưu",
       "skill": "Parabol, đường thẳng, GTNN thực tiễn",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tại một khu du lịch sinh thái vùng Tứ giác Long Xuyên, người ta quy hoạch một khu đất hình tam giác $ABC$ vuông tại $A$ với $AB=60m$, $AC=30m$ và cạnh $BC$ tiếp giáp với tuyến đường giao thông nông thôn. Bên trong khu đất, người ta thiết kế một hồ sen cảnh quan được giới hạn bởi hai cạnh $AB,AC$ và một cung parabol $\\left(P\\right)$ có đỉnh là trung điểm $I$ của cạnh $AB$ (trục đối xứng là đường thẳng $AB$) và đi qua trung điểm $M$ của cạnh $AC$ (như hình vẽ). Người ta dự định xây một cây cầu gỗ thẳng nối từ tuyến đường $BC$ đến bờ hồ parabol $\\left(P\\right)$ để phục vụ du khách tham quan. Để tiết kiệm chi phí, hãy tính chiều dài ngắn nhất của cây cầu gỗ đó.",
       "solution": "Chọn hệ trục tọa độ $Oxy$ sao cho gốc $O\\equiv A\\left(0;0\\right)$, tia $Ox$ trùng tia $AC$, tia $Oy$ trùng tia $AB$ (đơn vị trên hai trục là mét).\nKhi đó $B\\left(0;60\\right)$, $C\\left(30;0\\right)$, trung điểm $I\\left(0;30\\right)$ của $AB$ và trung điểm $M\\left(15;0\\right)$ của $AC$. (0,25 điểm)\nPhương trình đường thẳng $BC$ theo đoạn chắn là:\n$\\frac{x}{30}+\\frac{y}{60}=1\\Leftrightarrow 2x+y-60=0.$ (0,25 điểm)\nParabol $\\left(P\\right)$ có đỉnh $I\\left(0;30\\right)$ và trục đối xứng $Oy$ nên có phương trình $y=ax^{2}+30$ ($a\\ne 0$).\nVì $\\left(P\\right)$ đi qua $M\\left(15;0\\right)$ nên $225a+30=0\\Leftrightarrow a=-\\frac{2}{15}$.\nVậy cung parabol $\\left(P\\right)$ có phương trình $y=-\\frac{2}{15}x^{2}+30$ với $x\\in [0;15]$. (0,50 điểm)\nLấy điểm $N\\left(x;-\\frac{2}{15}x^{2}+30\\right)$ thuộc cung $\\left(P\\right)$ với $x\\in [0;15]$. Chiều dài cây cầu gỗ từ $N$ đến đường $BC$ nhỏ nhất chính là khoảng cách $d\\left(N,BC\\right)$:\n$d\\left(N,BC\\right)=\\frac{|2x+\\left(-\\frac{2}{15}x^{2}+30\\right)-60|}{\\sqrt{2^{2}+1^{2}}}=\\frac{|-\\frac{2}{15}x^{2}+2x-30|}{\\sqrt{5}}.$\nVì $-\\frac{2}{15}x^{2}+2x-30=-\\frac{2}{15}\\left(x-\\frac{15}{2}\\right)^{2}-\\frac{45}{2}<0$ với mọi $x\\in [0;15]$, nên:\n$d\\left(N,BC\\right)=\\frac{\\frac{2}{15}\\left(x-\\frac{15}{2}\\right)^{2}+\\frac{45}{2}}{\\sqrt{5}}\\ge \\frac{45}{2\\sqrt{5}}=\\frac{9\\sqrt{5}}{2}.$ (0,75 điểm)\nDấu \"$=$\" xảy ra khi $x=\\frac{15}{2}\\in [0;15]$ (ứng với $N\\left(\\frac{15}{2};\\frac{45}{2}\\right)$).\nVậy chiều dài ngắn nhất của cây cầu gỗ là $\\frac{9\\sqrt{5}}{2}m$. (Học sinh giải bằng tiếp tuyến song song với$BC$ cho đủ điểm tương đương.)} (0,25 điểm)",
       "finalAnswer": "chiều dài ngắn nhất của cây cầu gỗ là $\\frac{9\\sqrt{5}}{2}m$. (Học sinh giải bằng tiếp tuyến song song với$BC$ cho đủ điểm tương đương.)} (0,25 điểm)",
@@ -56,7 +56,7 @@
       "topic": "Vectơ (Lớp 10)",
       "skill": "Tích vô hướng và góc giữa hai vectơ",
       "difficulty": "",
-      "points": 1.0,
+      "points": 1,
       "stem": "Cho hai vectơ khác vectơ-không $\\vec{a},\\vec{b}$ thỏa mãn:\n$\\left(\\vec{a}-5\\vec{b}\\right)\\cdot \\left(2\\vec{a}+3\\vec{b}\\right)=0$\n$\\left(\\vec{a}-\\vec{b}\\right)\\cdot \\left(2\\vec{a}+5\\vec{b}\\right)=0.$\nTính $\\cos\\left(\\vec{a},\\vec{b}\\right)$.",
       "solution": "Khai triển hai đẳng thức tích vô hướng đã cho, ta có hệ:\n$2|\\vec{a}|^{2}-7\\vec{a}\\cdot \\vec{b}-15|\\vec{b}|^{2}=0\\left(1\\right)$\n$2|\\vec{a}|^{2}+3\\vec{a}\\cdot \\vec{b}-5|\\vec{b}|^{2}=0\\left(2\\right)$ (0,25 điểm)\nLấy $\\left(2\\right)$ trừ $\\left(1\\right)$ theo từng vế: $10\\vec{a}\\cdot \\vec{b}+10|\\vec{b}|^{2}=0\\Leftrightarrow \\vec{a}\\cdot \\vec{b}=-|\\vec{b}|^{2}$. (0,25 điểm)\nThay $\\vec{a}\\cdot \\vec{b}=-|\\vec{b}|^{2}$ vào $\\left(2\\right)$:\n$2|\\vec{a}|^{2}-3|\\vec{b}|^{2}-5|\\vec{b}|^{2}=0\\Leftrightarrow 2|\\vec{a}|^{2}=8|\\vec{b}|^{2}\\Leftrightarrow |\\vec{a}|=2|\\vec{b}|\\left(do|\\vec{a}|,|\\vec{b}|>0\\right).$ (0,25 điểm)\nSuy ra $\\cos\\left(\\vec{a},\\vec{b}\\right)=\\frac{\\vec{a}\\cdot \\vec{b}}{|\\vec{a}|\\cdot |\\vec{b}|}=\\frac{-|\\vec{b}|^{2}}{2|\\vec{b}|\\cdot |\\vec{b}|}=-\\frac{1}{2}$. (0,25 điểm)",
       "finalAnswer": "Suy ra $\\cos\\left(\\vec{a},\\vec{b}\\right)=\\frac{\\vec{a}\\cdot \\vec{b}}{|\\vec{a}|\\cdot |\\vec{b}|}=\\frac{-|\\vec{b}|^{2}}{2|\\vec{b}|\\cdot |\\vec{b}|}=-\\frac{1}{2}$. (0,25 điểm)"
@@ -66,7 +66,7 @@
       "topic": "Hệ thức lượng (Lớp 10)",
       "skill": "Đo đạc thực địa (Định lý Sin, Cosin)",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Từ một bãi đất bằng phẳng ven bờ biển thành phố Rạch Giá (tỉnh Kiên Giang), bạn Minh đứng tại vị trí $A$ và quan sát thấy một hòn đảo nhỏ ngoài khơi có hai mốc định vị cố định $B$ và $C$ (xem như ba điểm $A,B,C$ cùng nằm trên một mặt phẳng nằm ngang, như hình vẽ). Chỉ sử dụng các dụng cụ đo đạc đơn giản gồm thước dây đo độ dài và giác kế đo góc, với điều kiện không di chuyển ra biển, em hãy đề xuất một phương án đo đạc cụ thể và thiết lập công thức tính khoảng cách giữa hai mốc $B$ và $C$ theo các đại lượng đo được.",
       "solution": "Bước 1 (Đề xuất phương án đo đạc trên bờ):\nTrên bãi đất bằng phẳng ven bờ, chọn thêm một vị trí $D$ (khác $A$) sao cho từ $A$ và $D$ đều quan sát rõ hai mốc $B,C$ và ba điểm $A,D,B$ (cũng như $A,D,C$) không thẳng hàng.\n• Dùng thước dây đo độ dài đoạn thẳng $AD=d$.\n• Tại $A$, dùng giác kế đo hai góc $\\widehat{BAD}=\\alpha_{1}$ và $\\widehat{CAD}=\\alpha_{2}$ (giả sử tia $AC$ nằm giữa hai tia $AB,AD$, khi đó $\\widehat{BAC}=\\alpha_{1}-\\alpha_{2}$; tổng quát $\\widehat{BAC}=|\\alpha_{1}-\\alpha_{2}|$).\n• Tại $D$, dùng giác kế đo hai góc $\\widehat{BDA}=\\beta_{1}$ và $\\widehat{CDA}=\\beta_{2}$. (0,75 điểm)\nBước 2 (Tính$AB$ và $AC$ bằng Định lý Sin):}\n• Trong $\\triangle ABD$ có $\\widehat{ABD}=180^\\circ-\\left(\\alpha_{1}+\\beta_{1}\\right)$. Áp dụng Định lý Sin:\n$\\frac{AB}{\\sin\\beta_{1}}=\\frac{AD}{\\sin\\widehat{ABD}}\\Rightarrow AB=\\frac{d\\sin\\beta_{1}}{\\sin\\left(\\alpha_{1}+\\beta_{1}\\right)}.$\n• Tương tự, trong $\\triangle ACD$ có $\\widehat{ACD}=180^\\circ-\\left(\\alpha_{2}+\\beta_{2}\\right)$. Áp dụng Định lý Sin:\n$\\frac{AC}{\\sin\\beta_{2}}=\\frac{AD}{\\sin\\widehat{ACD}}\\Rightarrow AC=\\frac{d\\sin\\beta_{2}}{\\sin\\left(\\alpha_{2}+\\beta_{2}\\right)}.$ (0,75 điểm)\nBước 3 (Thiết lập công thức tính$BC$ bằng Định lý Cosin):}\nTrong $\\triangle ABC$ có $\\widehat{BAC}=|\\alpha_{1}-\\alpha_{2}|$, áp dụng Định lý Cosin ta thu được:\n$BC=\\sqrt{AB^{2}+AC^{2}-2\\cdot AB\\cdot AC\\cdot \\cos\\left(\\alpha_{1}-\\alpha_{2}\\right)},$\nvới $AB,AC$ xác định ở Bước 2. (Nếu học sinh chọn$D$ sao cho $AD$ tạo góc vuông hoặc dùng công thức tương đương đúng vẫn cho đủ điểm.)} (0,50 điểm)",
       "finalAnswer": "với $AB,AC$ xác định ở Bước 2. (Nếu học sinh chọn$D$ sao cho $AD$ tạo góc vuông hoặc dùng công thức tương đương đúng vẫn cho đủ điểm.)} (0,50 điểm)",
@@ -82,7 +82,7 @@
       "topic": "Hình học phẳng",
       "skill": "Trực tâm, tứ giác nội tiếp, đường kính",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$, có ba đường cao $AD,BE,CF$ cắt nhau tại trực tâm $H$. Gọi $M$ là trung điểm của cạnh $BC$. Đường thẳng đi qua $H$ và vuông góc với $HM$ cắt các đường thẳng $AB,AC$ lần lượt tại $P$ và $Q$. Chứng minh rằng $H$ là trung điểm của đoạn thẳng $PQ$.",
       "solution": "Kẻ đường kính $AK$ của đường tròn $\\left(O\\right)$.\nVì $AK$ là đường kính của $\\left(O\\right)$ nên $\\widehat{ABK}=90^\\circ$ và $\\widehat{ACK}=90^\\circ$, tức là $BK\\perp AB$ và $CK\\perp AC$. (0,25 điểm)\nMặt khác, $H$ là trực tâm $\\triangle ABC$ nên $CH\\perp AB$ và $BH\\perp AC$.\nSuy ra $BK\\parallel CH$ và $CK\\parallel BH$, do đó tứ giác $BHCK$ là hình bình hành.\nVì $M$ là trung điểm của đường chéo $BC$ nên $M$ cũng là trung điểm của đường chéo $HK$. Suy ra ba điểm $H,M,K$ thẳng hàng. (0,50 điểm)\nTheo giả thiết $PQ\\perp HM$ tại $H$, suy ra $KH\\perp PQ$ tại $H$.\nXét bốn điểm $P,B,H,K$: ta có $\\widehat{PBK}=90^\\circ$ và $\\widehat{PHK}=90^\\circ$ nên $B$ và $H$ cùng nhìn đoạn $PK$ dưới góc vuông. Do đó bốn điểm $P,B,H,K$ cùng thuộc đường tròn đường kính $PK$.\nSuy ra $\\widehat{KPH}=\\widehat{KBH}$ (hai góc nội tiếp cùng chắn cung $KH$). (0,50 điểm)\nTương tự, vì $\\widehat{QCK}=90^\\circ$ và $\\widehat{QHK}=90^\\circ$ nên bốn điểm $Q,C,H,K$ cùng thuộc đường tròn đường kính $QK$.\nSuy ra $\\widehat{KQH}=\\widehat{KCH}$ (hai góc nội tiếp cùng chắn cung $KH$). (0,25 điểm)\nVì $BHCK$ là hình bình hành nên $\\widehat{KBH}=\\widehat{KCH}$.\nTừ đó suy ra $\\widehat{KPH}=\\widehat{KQH}$, kéo theo $\\triangle KPQ$ cân tại $K$.\nDo $KH$ là đường cao ứng với cạnh đáy $PQ$ của tam giác cân $KPQ$ nên $KH$ đồng thời là đường trung tuyến. Vậy $H$ là trung điểm của đoạn thẳng $PQ$. (0,50 điểm)",
       "finalAnswer": "$H$ là trung điểm của đoạn thẳng $PQ$. (0,50 điểm)",
@@ -95,7 +95,7 @@
       "topic": "Tổ hợp - Nhị thức",
       "skill": "Phương trình , đẳng thức Pascal",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho đa thức\n$$P\\left(x\\right)=\\left(1+x\\right)^{5}+\\left(1+x\\right)^{6}+\\left(1+x\\right)^{7}+\\ldots +\\left(1+x\\right)^{n}.$$\nTìm hệ số của $x^{5}$ trong khai triển đa thức $P\\left(x\\right)$, biết rằng $n$ là số nguyên dương thỏa mãn $C_{n}^{2}+C_{n}^{3}=165$.",
       "solution": "Điều kiện: $n\\in \\mathbb{N}*$, $n\\ge 3$.\nÁp dụng công thức Pascal $C_{n}^{2}+C_{n}^{3}=C_{n+1}^{3}$, phương trình trở thành:\n$C_{n+1}^{3}=165\\Leftrightarrow \\frac{\\left(n+1\\right)n\\left(n-1\\right)}{6}=165\\Leftrightarrow \\left(n-1\\right)n\\left(n+1\\right)=990.$ (0,50 điểm)\nTa phân tích $990=9\\cdot 10\\cdot 11$. Vì $f\\left(n\\right)=\\left(n-1\\right)n\\left(n+1\\right)$ đồng biến trên $[3;+\\infty )$ nên phương trình có nghiệm duy nhất $n=10$ (thỏa mãn điều kiện). (0,50 điểm)\nKhi $n=10$, ta có $P\\left(x\\right)=\\left(1+x\\right)^{5}+\\left(1+x\\right)^{6}+\\ldots +\\left(1+x\\right)^{10}$.\nTrong khai triển mỗi số hạng $\\left(1+x\\right)^{k}$ ($5\\le k\\le 10$), hệ số của $x^{5}$ là $C_{k}^{5}$.\nDo đó hệ số của $x^{5}$ trong khai triển $P\\left(x\\right)$ là:\n$a_{5}=C_{5}^{5}+C_{6}^{5}+C_{7}^{5}+C_{8}^{5}+C_{9}^{5}+C_{10}^{5}.$ (0,50 điểm)\nÁp dụng liên tiếp công thức Pascal (với $C_{5}^{5}=C_{6}^{6}=1$):\n$a_{5}=C_{6}^{6}+C_{6}^{5}+C_{7}^{5}+C_{8}^{5}+C_{9}^{5}+C_{10}^{5}$\n$=C_{7}^{6}+C_{7}^{5}+C_{8}^{5}+C_{9}^{5}+C_{10}^{5}=\\ldots =C_{11}^{6}=\\frac{11\\cdot 10\\cdot 9\\cdot 8\\cdot 7}{5\\cdot 4\\cdot 3\\cdot 2\\cdot 1}=462.$\nVậy hệ số của $x^{5}$ trong khai triển $P\\left(x\\right)$ là $462$. (0,50 điểm)",
       "finalAnswer": "hệ số của $x^{5}$ trong khai triển $P\\left(x\\right)$ là $462$. (0,50 điểm)"
@@ -105,7 +105,7 @@
       "topic": "Tổ hợp - Xác suất",
       "skill": "Đa giác đều (a) & Xác suất độc lập (b)",
       "difficulty": "",
-      "points": 3.0,
+      "points": 3,
       "stem": "1) [a)] (1,5 điểm) Cho đa giác đều có $24$ đỉnh. Gọi $S$ là tập hợp tất cả các tứ giác có bốn đỉnh là bốn trong $24$ đỉnh của đa giác đều đã cho. Tính số hình chữ nhật thuộc $S$ và tính xác suất để khi chọn ngẫu nhiên một tứ giác thuộc $S$, ta được một hình chữ nhật không phải là hình vuông.\n2) [b)] (1,5 điểm) Một thí sinh tham gia kỳ thi đánh giá năng lực thực hành gồm hai phần thi độc lập. Ở phần thi thứ nhất, xác suất để thí sinh đạt $10$ điểm là $0,3$; đạt $9$ điểm là $0,4$ và đạt $8$ điểm là $0,2$. Ở phần thi thứ hai, xác suất để thí sinh đạt $10$ điểm là $0,25$; đạt $9$ điểm là $0,45$ và đạt $8$ điểm là $0,2$. Thí sinh được xếp loại Xuất sắc nếu tổng điểm hai phần thi đạt ít nhất $19$ điểm. Tính xác suất để thí sinh đó đạt loại Xuất sắc.",
       "solution": "a) (1,5 điểm)\nSố phần tử của tập $S$ (số tứ giác lập từ $24$ đỉnh) là $n\\left(\\Omega\\right)=C_{24}^{4}=10626$. (0,25 điểm)\nĐa giác đều $24$ đỉnh nội tiếp đường tròn có đúng $\\frac{24}{2}=12$ đường chéo đi qua tâm (đường kính).\nMỗi hình chữ nhật nội tiếp được tạo thành tương ứng duy nhất với một cặp $2$ đường kính khác nhau.\nDo đó số hình chữ nhật thuộc $S$ là $C_{12}^{2}=66$. (0,50 điểm)\nMỗi hình vuông ứng với một cặp $2$ đường kính vuông góc nhau. Vì có $12$ đường kính cách đều nhau nên có đúng $\\frac{12}{2}=6$ hình vuông thuộc $S$.\nGọi $A$ là biến cố \"chọn được hình chữ nhật không phải là hình vuông\". Khi đó:\n$n\\left(A\\right)=66-6=60.$ (0,50 điểm)\nXác suất của biến cố $A$ là:\n$P\\left(A\\right)=\\frac{n\\left(A\\right)}{n\\left(\\Omega\\right)}=\\frac{60}{10626}=\\frac{10}{1771}.$ (0,25 điểm)\nb) (1,5 điểm)\nGọi $X_{k}$ là biến cố \"thí sinh đạt $k$ điểm ở phần thi thứ nhất\" và $Y_{k}$ là biến cố \"thí sinh đạt $k$ điểm ở phần thi thứ hai\" ($k\\in {8;9;10}$).\nTheo đề bài, hai phần thi độc lập nên các cặp biến cố $X_{i}$ và $Y_{j}$ độc lập với nhau. (0,25 điểm)\nGọi $B$ là biến cố \"thí sinh đạt loại Xuất sắc\" (tổng điểm $\\ge 19$). Có $3$ trường hợp xung khắc từng đôi:\n• $B_{1}=X_{10}\\cap Y_{10}$ (tổng $20$ điểm): $P\\left(B_{1}\\right)=0,3\\cdot 0,25=0,075$.\n• $B_{2}=X_{10}\\cap Y_{9}$ (tổng $19$ điểm): $P\\left(B_{2}\\right)=0,3\\cdot 0,45=0,135$.\n• $B_{3}=X_{9}\\cap Y_{10}$ (tổng $19$ điểm): $P\\left(B_{3}\\right)=0,4\\cdot 0,25=0,100$. (0,75 điểm)\nÁp dụng quy tắc cộng cho các biến cố xung khắc:\n$P\\left(B\\right)=P\\left(B_{1}\\right)+P\\left(B_{2}\\right)+P\\left(B_{3}\\right)=0,075+0,135+0,100=0,31=\\frac{31}{100}.$\nVậy xác suất để thí sinh đạt loại Xuất sắc là $0,31$ (hay $\\frac{31}{100}$). (0,50 điểm)",
       "finalAnswer": "xác suất để thí sinh đạt loại Xuất sắc là $0,31$ (hay $\\frac{31}{100}$). (0,50 điểm)"
@@ -115,7 +115,7 @@
       "topic": "Số học",
       "skill": "Quan hệ chia hết, ước số, thử nghiệm",
       "difficulty": "",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các số nguyên $x$ sao cho $2x+5$ chia hết cho $x^{2}+2$.\n------- HẾT -------\nGhi chú:\n• *Thí sinh KHÔNG được sử dụng tài liệu và máy tính cầm tay.*\n• *Giám thị KHÔNG giải thích gì thêm.*\n----- HẾT -----",
       "solution": "Ta có $\\left(2x+5\\right)\\vdots \\left(x^{2}+2\\right)\\Rightarrow \\left(2x+5\\right)\\left(2x-5\\right)\\vdots \\left(x^{2}+2\\right)\\Leftrightarrow \\left(4x^{2}-25\\right)\\vdots \\left(x^{2}+2\\right)$. (0,50 điểm)\nBiến đổi $4x^{2}-25=4\\left(x^{2}+2\\right)-33$.\nDo $4\\left(x^{2}+2\\right)\\vdots \\left(x^{2}+2\\right)$ nên $33\\vdots \\left(x^{2}+2\\right)$, hay $x^{2}+2$ là ước dương của $33$. (0,50 điểm)\nVì $x\\in \\mathbb{Z}$ nên $x^{2}+2\\ge 2$. Tập các ước dương lớn hơn hoặc bằng $2$ của $33$ là ${3;11;33}$.\nXét các trường hợp:\n• $x^{2}+2=3\\Leftrightarrow x^{2}=1\\Leftrightarrow x=1$ hoặc $x=-1$.\n• $x^{2}+2=11\\Leftrightarrow x^{2}=9\\Leftrightarrow x=3$ hoặc $x=-3$.\n• $x^{2}+2=33\\Leftrightarrow x^{2}=31$ (loại vì $x\\in \\mathbb{Z}$). (0,50 điểm)\nThử lại trực tiếp vào điều kiện $\\left(2x+5\\right)\\vdots \\left(x^{2}+2\\right)$:\n• $x=-1$: $2\\left(-1\\right)+5=3\\vdots 3$ (nhận).\n• $x=1$: $2\\left(1\\right)+5=7∤3$ (loại).\n• $x=3$: $2\\left(3\\right)+5=11\\vdots 11$ (nhận).\n• $x=-3$: $2\\left(-3\\right)+5=-1∤11$ (loại).\nVậy tất cả các số nguyên $x$ thỏa mãn đề bài là $x\\in {-1;3}$. (Học sinh giải bằng bất đẳng thức kẹp$|2x+5|\\ge x^{2}+2$ đúng vẫn cho đủ điểm.)} (0,50 điểm)",
       "finalAnswer": "tất cả các số nguyên $x$ thỏa mãn đề bài là $x\\in {-1;3}$. (Học sinh giải bằng bất đẳng thức kẹp$|2x+5|\\ge x^{2}+2$ đúng vẫn cho đủ điểm.)} (0,50 điểm)"

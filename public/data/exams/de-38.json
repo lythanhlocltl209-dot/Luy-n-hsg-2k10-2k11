@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,7 +13,7 @@
       "topic": "Dãy số truy hồi không thuần nhất",
       "skill": "Nghiệm riêng đa thức bậc hai, quy nạp chẵn lẻ và giới hạn u_n/3^n.",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $(u_{n})$ xác định bởi $u_{1}=2$, $u_{2}=10$ và\n$u_{n+2}=4u_{n+1}-3u_{n}+6n+2, \\forall n\\in \\mathbb{N}^{*}.$\na) (1,0 điểm) Tìm công thức số hạng tổng quát $u_{n}$ theo $n$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên dương $n$, số hạng $u_{n}$ luôn là một số chẵn và tính giới hạn $L=\\lim_{n\\to +\\infty}\\frac{u_{n}}{3^{n}}$.",
       "solution": "a) Tìm công thức số hạng tổng quát (1,0 điểm).\n• Phương trình đặc trưng thuần nhất $\\lambda^{2}-4\\lambda +3=0\\Leftrightarrow \\lambda_{1}=1,\\lambda_{2}=3$. Nghiệm thuần nhất: $u_{n}^{(0)}=c_{1}+c_{2}\\cdot 3^{n}$. (0,25 đ)\n• Vì $\\lambda =1$ là nghiệm đơn nên tìm nghiệm riêng $u_{n}^{*}=An^{2}+Bn$. Thay vào hệ thức truy hồi: $-4An-2B=6n+2\\Leftrightarrow A=-\\frac{3}{2},B=-1$. (0,25 đ)\n• Thay $n=1,2$ với $u_{1}=2,u_{2}=10$ thu được $c_{1}=-\\frac{9}{4},c_{2}=\\frac{9}{4}$. (0,25 đ)\n$u_{n}=\\frac{3^{n+2}-6n^{2}-4n-9}{4}, \\forall n\\in \\mathbb{N}^{*}.$\nb) Chứng minh chẵn và tính giới hạn (1,0 điểm).\n• Quy nạp: $u_{1}=2,u_{2}=10$ chẵn; giả sử $u_{k},u_{k+1}$ chẵn thì $u_{k+2}=4u_{k+1}-3u_{k}+6k+2$ chẵn. Do đó $u_{n}$ chẵn với mọi $n\\in \\mathbb{N}^{*}$. (0,50 đ)\n• Chia cho $3^{n}$: $\\frac{u_{n}}{3^{n}}=\\frac{9}{4}-\\frac{3n^{2}}{2\\cdot 3^{n}}-\\frac{n}{3^{n}}-\\frac{9}{4\\cdot 3^{n}}\\to \\frac{9}{4}$ khi $n\\to +\\infty$. (0,50 đ)",
       "finalAnswer": "• Chia cho $3^{n}$: $\\frac{u_{n}}{3^{n}}=\\frac{9}{4}-\\frac{3n^{2}}{2\\cdot 3^{n}}-\\frac{n}{3^{n}}-\\frac{9}{4\\cdot 3^{n}}\\to \\frac{9}{4}$ khi $n\\to +\\infty$. (0,50 đ)"
@@ -23,9 +23,9 @@
       "topic": "Giới hạn dãy số",
       "skill": "Chứng minh tăng không bị chặn và định lý Stolz-Cesàro cho x_n^3/n.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $(x_{n})$ xác định bởi $x_{1}=2$ và\n$x_{n+1}=x_{n}+\\frac{2}{x_{n}^{2}}, \\forall n\\in \\mathbb{N}^{*}.$\nChứng minh rằng $\\lim_{n\\to +\\infty}x_{n}=+\\infty$ và tính giới hạn $\\lim_{n\\to +\\infty}\\frac{x_{n}}{\\sqrt[3]{n}}$.",
-      "solution": "• Quy nạp: $x_{n}>0$ với mọi $n\\ge 1$ và $x_{n+1}-x_{n}=\\frac{2}{x_{n}^{2}}>0$, nên $(x_{n})$ tăng nghiêm ngặt. (0,50 đ)\n• Giả sử $(x_{n})$ bị chặn trên, theo định lý Weierstrass tồn tại $a=\\limx_{n}\\ge 2$. Chuyển giới hạn được $a=a+\\frac{2}{a^{2}}$ (vô lý). Vậy $\\lim_{n\\to +\\infty}x_{n}=+\\infty$. (0,50 đ)\n• Xét hiệu $x_{n+1}^{3}-x_{n}^{3}=6+\\frac{12}{x_{n}^{3}}+\\frac{8}{x_{n}^{6}}\\to 6$ khi $n\\to +\\infty$. (0,50 đ)\n• Áp dụng định lý Stolz-Cesàro: $\\lim_{n\\to +\\infty}\\frac{x_{n}^{3}}{n}=\\lim_{n\\to +\\infty}(x_{n+1}^{3}-x_{n}^{3})=6\\Rightarrow \\lim_{n\\to +\\infty}\\frac{x_{n}}{\\sqrt[3]{n}}=\\sqrt[3]{6}$. (0,50 đ)",
+      "solution": "• Quy nạp: $x_{n}>0$ với mọi $n\\ge 1$ và $x_{n+1}-x_{n}=\\frac{2}{x_{n}^{2}}>0$, nên $(x_{n})$ tăng nghiêm ngặt. (0,50 đ)\n• Giả sử $(x_{n})$ bị chặn trên, theo định lý Weierstrass tồn tại $a=\\lim x_{n}\\ge 2$. Chuyển giới hạn được $a=a+\\frac{2}{a^{2}}$ (vô lý). Vậy $\\lim_{n\\to +\\infty}x_{n}=+\\infty$. (0,50 đ)\n• Xét hiệu $x_{n+1}^{3}-x_{n}^{3}=6+\\frac{12}{x_{n}^{3}}+\\frac{8}{x_{n}^{6}}\\to 6$ khi $n\\to +\\infty$. (0,50 đ)\n• Áp dụng định lý Stolz-Cesàro: $\\lim_{n\\to +\\infty}\\frac{x_{n}^{3}}{n}=\\lim_{n\\to +\\infty}(x_{n+1}^{3}-x_{n}^{3})=6\\Rightarrow \\lim_{n\\to +\\infty}\\frac{x_{n}}{\\sqrt[3]{n}}=\\sqrt[3]{6}$. (0,50 đ)",
       "finalAnswer": "$\\lim_{n\\to +\\infty}x_{n}=+\\infty$. (0,50 đ)"
     },
     {
@@ -33,7 +33,7 @@
       "topic": "Phương trình lượng giác",
       "skill": "Đưa về 2/sin2x + 2sin2x = 4, xét dấu kết hợp AM-GM.",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$\\frac{\\sin^{3}x}{\\cos x}+\\frac{\\cos^{3}x}{\\sin x}+3\\sin2x=4.$",
       "solution": "• Điều kiện xác định: $\\sin2x\\ne 0\\Leftrightarrow x\\ne k\\frac{\\pi}{2}$ ($k\\in \\mathbb{Z}$). (0,25 đ)\n• Biến đổi: $\\frac{\\sin^{3}x}{\\cos x}+\\frac{\\cos^{3}x}{\\sin x}=\\frac{\\sin^{4}x+\\cos^{4}x}{\\sin x\\cos x}=\\frac{1-\\frac{1}{2}\\sin^{2}2x}{\\frac{1}{2}\\sin2x}=\\frac{2}{\\sin2x}-\\sin2x$. (0,50 đ)\n• Phương trình trở thành $\\frac{2}{\\sin2x}+2\\sin2x=4$. (0,25 đ)\n• Nếu $\\sin2x<0$ thì VT $<0<4$ (vô nghiệm). (0,25 đ)\n• Nếu $\\sin2x>0$, theo AM-GM: $\\frac{2}{\\sin2x}+2\\sin2x\\ge 2\\sqrt{4}=4$. Đẳng thức khi $\\sin2x=1$. (0,50 đ)\n• Vậy $x=\\frac{\\pi}{4}+k\\pi$ ($k\\in \\mathbb{Z}$), thỏa mãn điều kiện. (0,25 đ)",
       "finalAnswer": "$x=\\frac{\\pi}{4}+k\\pi$ ($k\\in \\mathbb{Z}$), thỏa mãn điều kiện. (0,25 đ)"
@@ -43,7 +43,7 @@
       "topic": "Toán thực tế (Mũ - Logarit)",
       "skill": "Khấu hao cố định & quỹ gửi đầu kỳ; ước lượng bằng nhị thức Newton.",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một doanh nghiệp công nghệ tại An Giang đầu tư $2 500$ triệu đồng mua một dây chuyền sản xuất tự động. Theo quy định kế toán, giá trị còn lại của dây chuyền sau mỗi năm giảm $12%$ so với giá trị năm trước đó (khấu hao theo tỉ lệ cố định). Đồng thời, doanh nghiệp lập một quỹ tái đầu tư gửi ngân hàng theo hình thức lãi kép: đầu mỗi năm gửi $200$ triệu đồng với lãi suất $6%$/năm.\na) (1,0 điểm) Hỏi sau ít nhất bao nhiêu năm nguyên, giá trị còn lại của dây chuyền nhỏ hơn một nửa giá trị ban đầu? (Không dùng máy tính cầm tay; dùng gần đúng $\\ln 2\\approx 0,693$ và $\\ln 0,88\\approx -0,128$.)\nb) (1,0 điểm) Giả sử sau đúng $6$ năm, doanh nghiệp bán thanh lý dây chuyền bằng giá trị còn lại và rút toàn bộ số tiền trong quỹ tái đầu tư. Bằng các đánh giá đại số (không dùng máy tính cầm tay), hãy chứng minh rằng tổng số tiền thu về đủ để mua một dây chuyền mới cùng loại trị giá $2 500$ triệu đồng.",
       "solution": "a) Số năm nguyên ít nhất (1,0 điểm).\n• Sau $n$ năm, giá trị còn lại là $V_{n}=2500\\cdot 0,88^{n}$ (triệu đồng). (0,25 đ)\n• $V_{n}<1250\\Leftrightarrow 0,88^{n}<0,5\\Leftrightarrow n>\\frac{-\\ln 2}{\\ln 0,88}\\approx \\frac{0,693}{0,128}\\approx 5,414$. (0,50 đ)\n• Vậy sau ít nhất $6$ năm nguyên. (0,25 đ)\nb) Chứng minh đủ tiền mua dây chuyền mới (1,0 điểm).\n• Quỹ tái đầu tư sau $6$ năm: $F_{6}=200\\cdot 1,06\\cdot \\frac{1,06^{6}-1}{0,06}$. (0,25 đ)\n• Ta có $0,88^{3}=0,681472>0,68\\Rightarrow 0,88^{6}>0,4624\\Rightarrow V_{6}>2500\\cdot 0,4624=1156$ (triệu đồng). (0,25 đ)\n• Bằng nhị thức Newton: $1,06^{6}>1+6(0,06)+15(0,06)^{2}=1,414\\Rightarrow F_{6}>200\\cdot 1,06\\cdot 6,9=1462,8$ (triệu đồng). (0,25 đ)\n• Tổng $V_{6}+F_{6}>1156+1462,8=2618,8>2500$ (triệu đồng). Vậy đủ tiền mua dây chuyền mới. (0,25 đ)",
       "finalAnswer": "đủ tiền mua dây chuyền mới. (0,25 đ)"
@@ -53,7 +53,7 @@
       "topic": "Hàm số bậc ba & Tiếp tuyến",
       "skill": "Tách nhân tử cố định, định lý Viète tối ưu tổng bình phương hệ số góc.",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho hàm số $f(x)=x^{3}-3x^{2}+4$ có đồ thị $(C)$ và đường thẳng $d_{m}:y=m(x-2)$ ($m$ là tham số thực).\na) (1,0 điểm) Tìm tất cả các giá trị thực của tham số $m$ để đường thẳng $d_{m}$ cắt đồ thị $(C)$ tại ba điểm phân biệt $A,B,C$ (trong đó $A$ cố định).\nb) (1,0 điểm) Khi $d_{m}$ cắt $(C)$ tại ba điểm phân biệt $A,B,C$, hãy tìm giá trị của tham số $m$ sao cho tổng bình phương hệ số góc của ba tiếp tuyến với $(C)$ tại $A,B,C$ đạt giá trị nhỏ nhất.",
       "solution": "a) Điều kiện có ba giao điểm phân biệt (1,0 điểm).\n• PT hoành độ giao điểm: $(x-2)(x^{2}-x-2-m)=0$. Điểm cố định $A(2;0)$. (0,50 đ)\n• Để $g(x)=x^{2}-x-2-m=0$ có $2$ nghiệm phân biệt khác $2$: $\\Delta =4m+9>0$ và $g(2)=-m\\ne 0\\Leftrightarrow m>-\\frac{9}{4}$ và $m\\ne 0$. (0,50 đ)\nb) Tối ưu tổng bình phương hệ số góc tiếp tuyến (1,0 điểm).\n• Theo Viète: $x_{1}+x_{2}=1$, $x_{1}x_{2}=-2-m$, $x_{1}^{2}+x_{2}^{2}=2m+5$. (0,25 đ)\n• Có $f'(2)=0$ và $f'(x_{i})=3(x_{i}^{2}-2x_{i})=3(m+2-x_{i})$. (0,25 đ)\n• $S(m)=9(2m^{2}+8m+9)=18(m+2)^{2}+9\\ge 9$. (0,25 đ)\n• Đẳng thức tại $m=-2$ (thỏa $m>-\\frac{9}{4},m\\ne 0$). Vậy $m=-2$. (0,25 đ)",
       "finalAnswer": "$m=-2$. (0,25 đ)"
@@ -63,7 +63,7 @@
       "topic": "Bất đẳng thức",
       "skill": "Cauchy-Schwarz dạng Engel, phân tích nhân tử (a+b+c)(ab+bc+ca).",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho các số thực dương $a,b,c$. Chứng minh bất đẳng thức:\n$\\frac{a^{3}}{b^{2}+bc+c^{2}}+\\frac{b^{3}}{c^{2}+ca+a^{2}}+\\frac{c^{3}}{a^{2}+ab+b^{2}}\\ge \\frac{a+b+c}{3}.$\nDấu đẳng thức xảy ra khi nào?",
       "solution": "• Nhân tử và mẫu với $a,b,c$ tương ứng rồi áp dụng Cauchy-Schwarz dạng Engel: (0,75 đ)\n$VT=\\frac{a^{4}}{ab^{2}+abc+ac^{2}}+\\frac{b^{4}}{bc^{2}+abc+ba^{2}}+\\frac{c^{4}}{ca^{2}+abc+cb^{2}}\\ge \\frac{(a^{2}+b^{2}+c^{2})^{2}}{ab(a+b)+bc(b+c)+ca(c+a)+3abc}.$\n• Chứng minh đồng nhất thức $ab(a+b)+bc(b+c)+ca(c+a)+3abc=(a+b+c)(ab+bc+ca)$. (0,50 đ)\n• Vì $ab+bc+ca\\le a^{2}+b^{2}+c^{2}$ và $(a+b+c)^{2}\\le 3(a^{2}+b^{2}+c^{2})$ nên $(a+b+c)^{2}(ab+bc+ca)\\le 3(a^{2}+b^{2}+c^{2})^{2}$, suy ra VT $\\ge \\frac{a+b+c}{3}$. (0,50 đ)\n• Dấu đẳng thức xảy ra khi và chỉ khi $a=b=c$. (0,25 đ)",
       "finalAnswer": "• Dấu đẳng thức xảy ra khi và chỉ khi $a=b=c$. (0,25 đ)"
@@ -73,7 +73,7 @@
       "topic": "Hình học phẳng",
       "skill": "Định lý Ceva, Menelaus, tam giác đồng dạng và tỉ số khoảng cách.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác nhọn $ABC$ ($AB<AC$). Trên cạnh $BC$ lấy điểm $D$ sao cho $\\frac{BD}{DC}=\\frac{1}{2}$; trên cạnh $CA$ lấy điểm $E$ sao cho $\\frac{CE}{EA}=\\frac{1}{3}$. Gọi $F$ là giao điểm của $AD$ và $BE$. Tia $CF$ cắt cạnh $AB$ tại $K$.\na) (1,0 điểm) Tính các tỉ số $\\frac{AK}{KB}$ và $\\frac{AF}{FD}$.\nb) (1,0 điểm) Gọi $M$ là trung điểm của đoạn thẳng $DE$. Đường thẳng qua $M$ song song với $AB$ cắt các đường thẳng $AD,BE$ lần lượt tại $P,Q$. Tính tỉ số diện tích $\\frac{S_{\\triangle FPQ}}{S_{\\triangle ABC}}$.",
       "solution": "a) Tính tỉ số (1,0 điểm).\n• Định lý Ceva cho $\\triangle ABC$: $\\frac{BD}{DC}\\cdot \\frac{CE}{EA}\\cdot \\frac{AK}{KB}=1\\Rightarrow \\frac{1}{2}\\cdot \\frac{1}{3}\\cdot \\frac{AK}{KB}=1\\Rightarrow \\frac{AK}{KB}=6$. (0,50 đ)\n• Định lý Menelaus cho $\\triangle ADC$ với cát tuyến $B-F-E$: $\\frac{AF}{FD}\\cdot \\frac{DB}{BC}\\cdot \\frac{CE}{EA}=1\\Rightarrow \\frac{AF}{FD}\\cdot \\frac{1}{3}\\cdot \\frac{1}{3}=1\\Rightarrow \\frac{AF}{FD}=9$. (0,50 đ)\nb) Tính tỉ số diện tích (1,0 điểm).\n• Khoảng cách tới $AB$: $\\frac{h_{D}}{h_{C}}=\\frac{1}{3}$, $\\frac{h_{E}}{h_{C}}=\\frac{3}{4}\\Rightarrow \\frac{h_{M}}{h_{C}}=\\frac{1}{2}(\\frac{1}{3}+\\frac{3}{4})=\\frac{13}{24}$. (0,50 đ)\n• $\\frac{S_{\\triangle FAB}}{S_{\\triangle ABC}}=\\frac{9}{10}\\cdot \\frac{1}{3}=\\frac{3}{10}\\Rightarrow \\frac{h_{F}}{h_{C}}=\\frac{3}{10}$. Do $\\triangle FPQ\\sim \\triangle FAB$ với $k=\\frac{h_{M}-h_{F}}{h_{F}}=\\frac{29}{36}$. (0,25 đ)\n• Vậy $\\frac{S_{\\triangle FPQ}}{S_{\\triangle ABC}}=(\\frac{29}{36})^{2}\\cdot \\frac{3}{10}=\\frac{841}{4320}$. (0,25 đ)",
       "finalAnswer": "$\\frac{S_{\\triangle FPQ}}{S_{\\triangle ABC}}=(\\frac{29}{36})^{2}\\cdot \\frac{3}{10}=\\frac{841}{4320}$. (0,25 đ)",
@@ -86,7 +86,7 @@
       "topic": "Hình học tọa độ Oxy",
       "skill": "Đường đối cực qua điểm cố định K và cực trị độ dài dây cung AB.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho đường tròn $(C):(x-1)^{2}+(y-2)^{2}=5$ và đường thẳng $\\Delta:x+2y-15=0$.\na) (1,0 điểm) Chứng minh rằng đường thẳng $\\Delta$ không cắt đường tròn $(C)$ và tìm tọa độ điểm $H\\in \\Delta$ gần tâm $I$ của $(C)$ nhất.\nb) (1,0 điểm) Lấy điểm $M$ bất kỳ trên $\\Delta$. Từ $M$ kẻ hai tiếp tuyến $MA,MB$ đến đường tròn $(C)$ ($A,B$ là các tiếp điểm). Chứng minh rằng đường thẳng $AB$ luôn đi qua một điểm cố định $K$ khi $M$ thay đổi trên $\\Delta$ và tìm giá trị nhỏ nhất của độ dài đoạn thẳng $AB$.",
       "solution": "a) Chứng minh không cắt và tìm H (1,0 điểm).\n• Tâm $I(1;2)$, bán kính $R=\\sqrt{5}$. $d(I,\\Delta )=\\frac{|1+4-15|}{\\sqrt{5}}=2\\sqrt{5}>\\sqrt{5}=R$ nên $\\Delta$ không cắt $(C)$. (0,50 đ)\n• Hình chiếu $H$ của $I$ lên $\\Delta$: $x=1+t,y=2+2t\\Rightarrow 5t=10\\Rightarrow t=2\\Rightarrow H(3;6)$. (0,50 đ)\nb) Điểm cố định K và GTNN của AB (1,0 điểm).\n• Với $M(15-2y_{0};y_{0})\\in \\Delta$, đường đối cực $AB:(14-2y_{0})(x-1)+(y_{0}-2)(y-2)=5$ luôn qua $K(\\frac{3}{2};3)$. (0,50 đ)\n• $\\frac{AB}{2}=R\\sqrt{1-\\frac{R^{2}}{IM^{2}}}\\ge R\\sqrt{1-\\frac{R^{2}}{IH^{2}}}$ khi $M\\equiv H(3;6)$. Do đó $AB_{\\min}=2\\sqrt{5}\\cdot \\frac{\\sqrt{3}}{2}=\\sqrt{15}$. (0,50 đ)",
       "finalAnswer": "• $\\frac{AB}{2}=R\\sqrt{1-\\frac{R^{2}}{IM^{2}}}\\ge R\\sqrt{1-\\frac{R^{2}}{IH^{2}}}$ khi $M\\equiv H(3;6)$. Do đó $AB_{\\min}=2\\sqrt{5}\\cdot \\frac{\\sqrt{3}}{2}=\\sqrt{15}$. (0,50 đ)",
@@ -99,7 +99,7 @@
       "topic": "Tổ hợp & Xác suất cổ điển",
       "skill": "Bổ đề Kaplansky (dịch chuyển) kết hợp tính chẵn lẻ tổng 4 thẻ.",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một hộp kín chứa $20$ tấm thẻ giống nhau được đánh số từ $1$ đến $20$. Chọn ngẫu nhiên $4$ tấm thẻ khác nhau từ hộp.\na) (1,0 điểm) Có bao nhiêu cách chọn $4$ tấm thẻ sao cho không có hai tấm thẻ nào mang số liên tiếp?\nb) (1,0 điểm) Tính xác suất để $4$ tấm thẻ được chọn thỏa mãn đồng thời: không có hai tấm thẻ nào mang số liên tiếp và tổng các số ghi trên $4$ tấm thẻ là một số chẵn.",
       "solution": "a) Đếm số cách chọn không liên tiếp (1,0 điểm).\n• Giả sử $1\\le x_{1}<x_{2}<x_{3}<x_{4}\\le 20$ với $x_{i+1}-x_{i}\\ge 2$. (0,25 đ)\n• Đặt $y_{i}=x_{i}-(i-1)$ lập song ánh đến các bộ $1\\le y_{1}<y_{2}<y_{3}<y_{4}\\le 17$. (0,50 đ)\n• Số cách chọn: $C_{17}^{4}=2380$ cách. (0,25 đ)\nb) Tính xác suất (1,0 điểm).\n• Không gian mẫu $|\\Omega |=C_{20}^{4}=4845$. (0,25 đ)\n• Tổng $x_{1}+x_{2}+x_{3}+x_{4}=(y_{1}+y_{2}+y_{3}+y_{4})+6$, nên cùng tính chẵn lẻ với tổng $y_{i}$. (0,25 đ)\n• Trong ${1..17}$ có $9$ lẻ, $8$ chẵn: $|A|=C_{8}^{4}+C_{8}^{2}C_{9}^{2}+C_{9}^{4}=70+1008+126=1204$. (0,25 đ)\n• Xác suất: $P(A)=\\frac{1204}{4845}$. (0,25 đ)",
       "finalAnswer": "$x_{1}+x_{2}+x_{3}+x_{4}=(y_{1}+y_{2}+y_{3}+y_{4})+6$, nên cùng tính chẵn lẻ với tổng $y_{i}$. (0,25 đ)"
@@ -109,7 +109,7 @@
       "topic": "Toán suy luận & Bất biến",
       "skill": "Bất biến chẵn lẻ của tổng qua thao tác |a-b| và thuật toán đạt cực trị.",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trên bảng ban đầu viết $2027$ số nguyên dương: $1,2,3,\\ldots,2027$. Mỗi lần thực hiện thao tác, ta xóa hai số bất kỳ $a,b$ trên bảng và viết thêm vào bảng số $|a-b|$. Sau $2026$ lần thực hiện thao tác, trên bảng còn lại đúng một số $S$.\na) (1,0 điểm) Chứng minh rằng $S$ luôn là một số chẵn.\nb) (1,0 điểm) Tìm giá trị nhỏ nhất và giá trị lớn nhất của $S$ có thể đạt được và chỉ ra cách thực hiện thao tác để đạt được từng giá trị đó.\n---------------------- HẾT ----------------------\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.",
       "solution": "a) Chứng minh S luôn chẵn (1,0 điểm).\n• Tổng ban đầu $T_{0}=\\frac{2027\\cdot 2028}{2}=2027\\cdot 1014$ là số chẵn. (0,50 đ)\n• Mỗi thao tác thay $(a,b)$ bằng $|a-b|$ làm tổng đổi một lượng $-2\\min(a,b)$ (luôn chẵn), nên $S\\equiv T_{0}\\equiv 0 (\\mod 2)$. (0,50 đ)\nb) Tìm GTNN, GTLN của S (1,0 điểm).\n• $S_{\\min}=0$: ghép $(2027;2026),\\ldots,(3;2)$ thành $1013$ số $1$; cộng với số $1$ đầu thành $1014$ số $1$; ghép cặp $(1;1)$ thành $507$ số $0$ rồi gộp về $0$. (0,50 đ)\n• $S_{\\max}=2026$ (vì $S\\le 2027$ và $S$ chẵn): ghép $(2026;2025),\\ldots,(4;3)$ thành $1012$ số $1$ rồi gộp thành $0$; từ ${1;2;0;2027}$ lấy $|2-1|=1$, $|1-0|=1$, $|2027-1|=2026$. (0,50 đ)",
       "finalAnswer": "chẵn), nên $S\\equiv T_{0}\\equiv 0 (\\mod 2)$. (0,50 đ)"

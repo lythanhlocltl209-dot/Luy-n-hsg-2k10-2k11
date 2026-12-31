@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,9 +13,9 @@
       "topic": "Dãy số & Tổng sai phân",
       "skill": "Đại số hóa hyperbolic và khử tổng sai phân tỷ số.",
       "difficulty": "VMO",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $(x_{n})$ xác định bởi $x_{1}=2$ và $x_{n+1}=2x_{n}^{2}-1$ với mọi $n\\in \\mathbb{N}^{*}$.\na) (1,0 điểm) Tìm công thức số hạng tổng quát $x_{n}$ theo $n$ dưới dạng biểu thức đại số.\nb) (1,0 điểm) Đặt $S_{n}=\\sum_{k=2}^{n}\\frac{1}{\\sqrt{x_{k}^{2}-1}}$ ($n\\ge 2$). Chứng minh dãy $(S_{n})$ có giới hạn hữu hạn và tính $\\lim_{n\\to +\\infty}S_{n}$.",
-      "solution": "Định hướng thực chiến: Đại số hóa công thức nhân đôi $x_{n}=\\frac{1}{2}(t^{2^{n-1}}+t^{-2^{n-1}})$ với $t=2+\\sqrt{3}$ rồi khử tổng bằng sai phân tỷ số.\n• a) Đặt $t=2+\\sqrt{3}$, quy nạp chứng minh $x_{n}=\\frac{t^{2^{n-1}}+t^{-2^{n-1}}}{2}$ với mọi $n\\ge 1$. (1,00 đ)\n• b) Đặt $a_{k}=t^{2^{k-1}}=a_{k-1}^{2}$. Có $\\frac{1}{\\sqrt{x_{k}^{2}-1}}=\\frac{2a_{k}}{a_{k}^{2}-1}=\\frac{a_{k-1}^{2}+1}{a_{k-1}^{2}-1}-\\frac{a_{k}^{2}+1}{a_{k}^{2}-1}$. (0,75 đ)\n• Cộng dồn từ $k=2$ đến $n$ rồi cho $n\\to +\\infty$: $\\limS_{n}=\\frac{t^{2}+1}{t^{2}-1}-1=\\frac{2\\sqrt{3}}{3}-1$. (0,25 đ)",
+      "solution": "Định hướng thực chiến: Đại số hóa công thức nhân đôi $x_{n}=\\frac{1}{2}(t^{2^{n-1}}+t^{-2^{n-1}})$ với $t=2+\\sqrt{3}$ rồi khử tổng bằng sai phân tỷ số.\n• a) Đặt $t=2+\\sqrt{3}$, quy nạp chứng minh $x_{n}=\\frac{t^{2^{n-1}}+t^{-2^{n-1}}}{2}$ với mọi $n\\ge 1$. (1,00 đ)\n• b) Đặt $a_{k}=t^{2^{k-1}}=a_{k-1}^{2}$. Có $\\frac{1}{\\sqrt{x_{k}^{2}-1}}=\\frac{2a_{k}}{a_{k}^{2}-1}=\\frac{a_{k-1}^{2}+1}{a_{k-1}^{2}-1}-\\frac{a_{k}^{2}+1}{a_{k}^{2}-1}$. (0,75 đ)\n• Cộng dồn từ $k=2$ đến $n$ rồi cho $n\\to +\\infty$: $\\lim S_{n}=\\frac{t^{2}+1}{t^{2}-1}-1=\\frac{2\\sqrt{3}}{3}-1$. (0,25 đ)",
       "finalAnswer": "số"
     },
     {
@@ -23,7 +23,7 @@
       "topic": "Phương trình hàm",
       "skill": "Cân bằng hai đối số trong f, ép điểm f(x) $\\in$ {0; x$^2$} và khử pha trộn.",
       "difficulty": "VMO",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các hàm số $f:\\mathbb{R}\\to \\mathbb{R}$ thỏa mãn điều kiện:\n$f(f(x)+y)=f(x^{2}-y)+4f(x)y, \\forall x,y\\in \\mathbb{R}.$",
       "solution": "Định hướng thực chiến: Chọn $y=\\frac{x^{2}-f(x)}{2}$ để cân bằng hai đối số trong $f$, ép ra $f(x)\\in {0;x^{2}}$, sau đó loại trừ nghiệm pha trộn.\n• Chọn $y=\\frac{x^{2}-f(x)}{2}\\Rightarrow 2f(x)(x^{2}-f(x))=0\\Rightarrow f(x)\\in {0;x^{2}}$ với mọi $x\\in \\mathbb{R}$ và $f(0)=0$. (0,50 đ)\n• Giả sử tồn tại $a\\ne 0$ có $f(a)=a^{2}$ và $b\\ne 0$ có $f(b)=0$. Thay $x=b$ được $f(y)=f(b^{2}-y)$. Thay $y=a\\Rightarrow b^{2}=2a$. (0,75 đ)\n• Thay $x=a,y=a^{2}\\Rightarrow f(2a^{2})=4a^{4}\\Rightarrow b^{2}=4a^{2}\\Rightarrow a=\\frac{1}{2},b^{2}=1$. Thay $x=\\frac{1}{2},y=1$ dẫn đến $f(-\\frac{1}{4})=\\frac{25}{16}$ (vô lý). Đáp số: $f(x)\\equiv 0$ hoặc $f(x)=x^{2}$. (0,75 đ)",
       "finalAnswer": "$f(x)\\equiv 0$ hoặc $f(x)=x^{2}$. (0,75 đ)"
@@ -33,9 +33,9 @@
       "topic": "Lượng giác",
       "skill": "Đẳng thức cos$^3$x cos3x + sin$^3$x sin3x = cos$^3$2x, hàm bậc ba bội hai.",
       "difficulty": "VMO",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho biểu thức $P(x)=\\cos^{3}x\\cos3x+\\sin^{3}x\\sin3x+\\sin^{3}2x$ với $x\\in \\mathbb{R}$.\na) (1,0 điểm) Chứng minh rằng $\\cos^{3}x\\cos3x+\\sin^{3}x\\sin3x=\\cos^{3}2x$ và tìm giá trị lớn nhất của $P(x)$ trên $\\mathbb{R}$.\nb) (1,0 điểm) Giải phương trình $P(x)=1$ trên $\\mathbb{R}$.",
-      "solution": "Định hướng thực chiến: Thu gọn $\\cos^{3}x\\cos3x+\\sin^{3}x\\sin3x=\\cos^{3}2x$, đặt $t=\\sin2x+\\cos2x\\in [-\\sqrt{2};\\sqrt{2}]$.\n• a) Biến đổi trực tiếp thu được $\\cos^{3}x\\cos3x+\\sin^{3}x\\sin3x=\\cos^{3}2x$. Đặt $t=\\sin2x+\\cos2x\\Rightarrow 1-P(x)=\\frac{(t-1)^{2}(t+2)}{2}\\ge 0\\Rightarrow \\maxP(x)=1$. (1,00 đ)\n• b) $P(x)=1\\Leftrightarrow t=1\\Leftrightarrow \\sin(2x+\\frac{\\pi}{4})=\\frac{\\sqrt{2}}{2}\\Leftrightarrow x=k\\pi$ hoặc $x=\\frac{\\pi}{4}+k\\pi$ ($k\\in \\mathbb{Z}$). (1,00 đ)",
+      "solution": "Định hướng thực chiến: Thu gọn $\\cos^{3}x\\cos3x+\\sin^{3}x\\sin3x=\\cos^{3}2x$, đặt $t=\\sin2x+\\cos2x\\in [-\\sqrt{2};\\sqrt{2}]$.\n• a) Biến đổi trực tiếp thu được $\\cos^{3}x\\cos3x+\\sin^{3}x\\sin3x=\\cos^{3}2x$. Đặt $t=\\sin2x+\\cos2x\\Rightarrow 1-P(x)=\\frac{(t-1)^{2}(t+2)}{2}\\ge 0\\Rightarrow \\max P(x)=1$. (1,00 đ)\n• b) $P(x)=1\\Leftrightarrow t=1\\Leftrightarrow \\sin(2x+\\frac{\\pi}{4})=\\frac{\\sqrt{2}}{2}\\Leftrightarrow x=k\\pi$ hoặc $x=\\frac{\\pi}{4}+k\\pi$ ($k\\in \\mathbb{Z}$). (1,00 đ)",
       "finalAnswer": "• b) $P(x)=1\\Leftrightarrow t=1\\Leftrightarrow \\sin(2x+\\frac{\\pi}{4})=\\frac{\\sqrt{2}}{2}\\Leftrightarrow x=k\\pi$ hoặc $x=\\frac{\\pi}{4}+k\\pi$ ($k\\in \\mathbb{Z}$). (1,00 đ)"
     },
     {
@@ -43,7 +43,7 @@
       "topic": "Đa thức trên $\\mathbb{C}$",
       "skill": "Động lực học nghiệm phức & đẳng thức hình bình hành ép z = $\\pm$i.",
       "difficulty": "VMO",
-      "points": 2.0,
+      "points": 2,
       "stem": "Tìm tất cả các đa thức $P(x)$ với hệ số thực thỏa mãn đồng nhất thức:\n$P(x)P(x+1)=P(x^{2}+x+1), \\forall x\\in \\mathbb{R}.$",
       "solution": "Định hướng thực chiến: Động lực học nghiệm phức: nếu $P(z)=0$ thì $P(z^{2}\\pm z+1)=0$; dùng đẳng thức hình bình hành tại nghiệm có mô-đun lớn nhất.\n• Nghiệm hằng: $P(x)\\equiv 0$ hoặc $P(x)\\equiv 1$. Với $degP\\ge 1$, $P$ monic và vô nghiệm thực. (0,50 đ)\n• Gọi $z\\in C$ là nghiệm có $|z|$ lớn nhất. Khi đó $|z^{2}+z+1|\\le |z|$ và $|z^{2}-z+1|\\le |z|$. (0,50 đ)\n• Đẳng thức hình bình hành: $2(|z^{2}+1|^{2}+|z|^{2})=|z^{2}+z+1|^{2}+|z^{2}-z+1|^{2}\\le 2|z|^{2}\\Rightarrow z^{2}+1=0\\Rightarrow P(x)=(x^{2}+1)^{k}$ ($k\\in \\mathbb{N}^{*}$). (1,00 đ)",
       "finalAnswer": "nhất. Khi đó $|z^{2}+z+1|\\le |z|$ và $|z^{2}-z+1|\\le |z|$. (0,50 đ)"
@@ -53,7 +53,7 @@
       "topic": "Giải tích",
       "skill": "Chia đoạn kết hợp IVT, định lý Lagrange và định lý Cauchy.",
       "difficulty": "VMO",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho hàm số $f:[0;1]\\to \\mathbb{R}$ liên tục trên $[0;1]$, có đạo hàm trên $(0;1)$ và thỏa mãn $f(0)=0,f(1)=1$.\na) (1,0 điểm) Chứng minh rằng tồn tại hai số thực phân biệt $a,b\\in (0;1)$ sao cho $f'(a)\\cdot f'(b)=1$.\nb) (1,0 điểm) Chứng minh rằng tồn tại hai số thực phân biệt $x_{1},x_{2}\\in (0;1)$ sao cho $\\frac{f'(x_{1})}{x_{1}}+\\frac{f'(x_{2})}{x_{2}}=4$.",
       "solution": "Định hướng thực chiến: Chia đoạn $[0;1]$ bằng điểm $c$ thích hợp, kết hợp IVT với Lagrange (câu a) và định lý Cauchy với $h(x)=x^{2}$ (câu b).\n• a) Xét $g(x)=f(x)+x-1$: tồn tại $c\\in (0;1)$ có $f(c)=1-c$. Dùng Lagrange trên $[0;c]$ và $[c;1]$ được $f'(a)=\\frac{1-c}{c},f'(b)=\\frac{c}{1-c}\\Rightarrow f'(a)f'(b)=1$. (1,00 đ)\n• b) Áp dụng định lý Cauchy cho $f(x)$ và $h(x)=x^{2}$ trên $[0;\\frac{1}{\\sqrt{2}}]$ và $[\\frac{1}{\\sqrt{2}};1]$ được $\\frac{f'(x_{1})}{2x_{1}}+\\frac{f'(x_{2})}{2x_{2}}=2\\Rightarrow \\frac{f'(x_{1})}{x_{1}}+\\frac{f'(x_{2})}{x_{2}}=4$. (1,00 đ)",
       "finalAnswer": "• b) Áp dụng định lý Cauchy cho $f(x)$ và $h(x)=x^{2}$ trên $[0;\\frac{1}{\\sqrt{2}}]$ và $[\\frac{1}{\\sqrt{2}};1]$ được $\\frac{f'(x_{1})}{2x_{1}}+\\frac{f'(x_{2})}{2x_{2}}=2\\Rightarrow \\frac{f'(x_{1})}{x_{1}}+\\frac{f'(x_{2})}{x_{2}}=4$. (1,00 đ)"
@@ -63,7 +63,7 @@
       "topic": "Bất đẳng thức",
       "skill": "Khử mẫu đưa về x$^2$+y$^2$+z$^2$+xyz $\\ge$ 4, chọn biến nhỏ nhất + AM-GM.",
       "difficulty": "VMO",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $ab+bc+ca=3$. Chứng minh bất đẳng thức:\n$\\frac{1}{a^{2}+2}+\\frac{1}{b^{2}+2}+\\frac{1}{c^{2}+2}\\le 1.$\nDấu đẳng thức xảy ra khi nào?",
       "solution": "Định hướng thực chiến: Khử mẫu đưa về $x^{2}+y^{2}+z^{2}+xyz\\ge 4$ với $x=ab,y=bc,z=ca$ ($x+y+z=3$), sau đó giả sử $z=\\min\\le 1$ và dùng AM-GM.\n• Khử mẫu rút gọn thành $a^{2}b^{2}c^{2}+a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2}\\ge 4\\Leftrightarrow x^{2}+y^{2}+z^{2}+xyz\\ge 4$ với $x+y+z=3$. (1,00 đ)\n• Giả sử $z=\\min{x;y;z}\\le 1\\Rightarrow z-2<0$. Dùng $xy\\le \\frac{(3-z)^{2}}{4}$ suy ra $x^{2}+y^{2}+z^{2}+xyz-4\\ge \\frac{(z-1)^{2}(z+2)}{4}\\ge 0$. Đẳng thức khi $a=b=c=1$. (1,00 đ)",
       "finalAnswer": "• Giả sử $z=\\min{x;y;z}\\le 1\\Rightarrow z-2<0$. Dùng $xy\\le \\frac{(3-z)^{2}}{4}$ suy ra $x^{2}+y^{2}+z^{2}+xyz-4\\ge \\frac{(z-1)^{2}(z+2)}{4}\\ge 0$. Đẳng thức khi $a=b=c=1$. (1,00 đ)"
@@ -73,7 +73,7 @@
       "topic": "Hình học phẳng",
       "skill": "Tứ giác điều hòa ABDC, đường đối trung và tiếp tuyến OS $\\perp$ AD.",
       "difficulty": "VMO",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp đường tròn $(O)$. Hai tiếp tuyến của $(O)$ tại $B$ và $C$ cắt nhau tại $T$. Đường thẳng $AT$ cắt $(O)$ tại điểm thứ hai $D$ ($D\\ne A$). Gọi $M$ là trung điểm của đoạn thẳng $BC$.\na) (1,0 điểm) Chứng minh rằng $AB\\cdot CD=AC\\cdot BD$ và $widehatBAM=widehatCAD$.\nb) (1,0 điểm) Tiếp tuyến của $(O)$ tại $A$ cắt đường thẳng $BC$ tại $S$. Chứng minh rằng $SD$ cũng là tiếp tuyến của đường tròn $(O)$ và $OS\\perp AD$.",
       "solution": "Định hướng thực chiến: Khai thác cấu hình tứ giác điều hòa $ABDC$ từ hai tiếp tuyến $TB,TC$ và đối xứng đường đối trung.\n• a) Từ $\\triangle TBD\\sim \\triangle TAB$ và $\\triangle TCD\\sim \\triangle TAC$ suy ra $AB\\cdot CD=AC\\cdot BD$. So sánh tỉ số sin trên trung tuyến $AM$ suy ra $widehatBAM=widehatCAD$. (1,00 đ)\n• b) Dựng tiếp tuyến thứ hai $SD'$ từ $S\\in BC$ tới $(O)$. Khi đó $\\frac{BD'}{CD'}=\\frac{AB}{AC}=\\frac{BD}{CD}$ nên $D'\\equiv D$. Vậy $SD$ tiếp xúc $(O)$ và $OS\\perp AD$. (1,00 đ)",
       "finalAnswer": "$SD$ tiếp xúc $(O)$ và $OS\\perp AD$. (1,00 đ)",
@@ -86,7 +86,7 @@
       "topic": "Tọa độ Oxy",
       "skill": "Tham số hóa parabol y$^2$=4x, điều kiện dây qua tiêu điểm ab = -1.",
       "difficulty": "VMO",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho parabol $(P):y^{2}=4x$ có tiêu điểm $F(1;0)$ và đường chuẩn $\\Delta:x=-1$. Một đường thẳng $d$ thay đổi đi qua $F$ cắt $(P)$ tại hai điểm phân biệt $A,B$.\na) (1,0 điểm) Chứng minh rằng hai tiếp tuyến của $(P)$ tại $A$ và $B$ luôn vuông góc với nhau và giao điểm $M$ của chúng luôn nằm trên đường chuẩn $\\Delta$.\nb) (1,0 điểm) Tìm phương trình đường thẳng $d$ để diện tích tam giác $OAB$ đạt giá trị nhỏ nhất (với $O$ là gốc tọa độ) và chứng minh rằng đường tròn đường kính $AB$ luôn tiếp xúc với đường chuẩn $\\Delta$.",
       "solution": "Định hướng thực chiến: Tham số hóa $A(a^{2};2a),B(b^{2};2b)$ với điều kiện $A,B,F(1;0)$ thẳng hàng tương đương $ab=-1$.\n• a) $A,B,F$ thẳng hàng $\\Leftrightarrow ab=-1$. Tiếp tuyến tại $A,B$ có hệ số góc $\\frac{1}{a},\\frac{1}{b}$ tích bằng $-1$ nên vuông góc, cắt nhau tại $M(-1;a+b)\\in \\Delta$. (1,00 đ)\n• b) $S_{\\triangle OAB}=|a-b|=|a+\\frac{1}{a}|\\ge 2$ tại $d:x=1$. Đường tròn đường kính $AB$ có tâm $J(\\frac{a^{2}+b^{2}}{2};a+b)$ và bán kính $R=\\frac{a^{2}+b^{2}+2}{2}=d(J,\\Delta )$ nên tiếp xúc $\\Delta$. (1,00 đ)",
       "finalAnswer": "• b) $S_{\\triangle OAB}=|a-b|=|a+\\frac{1}{a}|\\ge 2$ tại $d:x=1$. Đường tròn đường kính $AB$ có tâm $J(\\frac{a^{2}+b^{2}}{2};a+b)$ và bán kính $R=\\frac{a^{2}+b^{2}+2}{2}=d(J,\\Delta )$ nên tiếp xúc $\\Delta$. (1,00 đ)",
@@ -99,7 +99,7 @@
       "topic": "Số học",
       "skill": "Ước nguyên tố p $\\equiv$ 3 (mod 4) và bổ đề nâng lũy thừa LTE tại p = 2.",
       "difficulty": "VMO",
-      "points": 2.0,
+      "points": 2,
       "stem": "a) (1,0 điểm) Chứng minh rằng không tồn tại cặp số nguyên $(x;y)$ nào thỏa mãn phương trình $x^{2}-y^{3}=7$.\nb) (1,0 điểm) Tìm tất cả các số nguyên dương $n$ sao cho $3^{n}-1$ chia hết cho $2^{n}$.",
       "solution": "Định hướng thực chiến: Câu a: phân tích $x^{2}+1=(y+2)(y^{2}-2y+4)$ tìm ước nguyên tố $4k+3$; Câu b: dùng Bổ đề LTE cho $p=2$.\n• a) $y$ chẵn $\\Rightarrow x^{2}\\equiv 7 (\\mod 8)$ (loại). $y$ lẻ $\\Rightarrow y^{2}-2y+4\\equiv 3 (\\mod 4)$, có ước nguyên tố $p\\equiv 3 (\\mod 4)$ chia hết $x^{2}+1$, mâu thuẫn Fermat nhỏ. (1,00 đ)\n• b) $n$ lẻ cho $n=1$. $n$ chẵn: theo LTE $v_{2}(3^{n}-1)=2+v_{2}(n)\\ge n\\Rightarrow n\\in {2;4}$. Đáp số: $n\\in {1;2;4}$. (1,00 đ)",
       "finalAnswer": "$n\\in {1;2;4}$. (1,00 đ)"
@@ -109,7 +109,7 @@
       "topic": "Tổ hợp - Đồ thị",
       "skill": "Đếm tam giác bằng hai cách + Cauchy-Schwarz (chặn Mantel-Goodman).",
       "difficulty": "VMO",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong một giải đấu giao hữu có $2n$ đội bóng ($n\\in \\mathbb{N}^{*},n\\ge 2$). Mỗi cặp hai đội thi đấu với nhau nhiều nhất một trận. Biết rằng đã có tổng cộng $n^{2}+1$ trận đấu diễn ra.\na) (1,0 điểm) Chứng minh rằng luôn tồn tại ít nhất một bộ ba đội bóng mà hai đội bất kỳ trong đó đều đã thi đấu với nhau.\nb) (1,0 điểm) Chứng minh rằng số bộ ba đội bóng đôi một đã thi đấu với nhau không nhỏ hơn $\\frac{2n}{3}$. Áp dụng với $n=30$, chứng minh có ít nhất $21$ bộ ba như vậy.\n---------------------- HẾT ----------------------\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.",
       "solution": "Định hướng thực chiến: Đếm số tam giác $T$ bằng hai cách trên các cạnh $uv\\in E$ kết hợp bất đẳng thức Cauchy-Schwarz.\n• a) Với mọi cạnh $uv$, số tam giác chứa $uv$ là $t(uv)\\ge d(u)+d(v)-2n$. Cộng theo $e=n^{2}+1$ cạnh kết hợp Cauchy-Schwarz cho $3T\\ge \\frac{2e(e-n^{2})}{n}>0\\Rightarrow T\\ge 1$. (1,00 đ)\n• b) $3T\\ge \\frac{2(n^{2}+1)}{n}=2n+\\frac{2}{n}>2n\\Rightarrow T>\\frac{2n}{3}$. Với $n=30$ được $3T>60\\Rightarrow T\\ge 21$. (1,00 đ)",
       "finalAnswer": "• b) $3T\\ge \\frac{2(n^{2}+1)}{n}=2n+\\frac{2}{n}>2n\\Rightarrow T>\\frac{2n}{3}$. Với $n=30$ được $3T>60\\Rightarrow T\\ge 21$. (1,00 đ)"
