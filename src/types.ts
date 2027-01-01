@@ -185,7 +185,7 @@ export function resolvePublicAsset(relativePath: string): string {
 export const APP_BUILD_ID =
   typeof __APP_BUILD_ID__ !== 'undefined' ? __APP_BUILD_ID__ : 'dev';
 
-export const DATA_CACHE_VERSION = '20270101-exams-v2';
+export const DATA_CACHE_VERSION = '20270101-exams-cleared-v3';
 
 export function resolveVersionedDataAsset(relativePath: string): string {
   const url = resolvePublicAsset(relativePath);
