@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20,
+  "totalPoints": 20.0,
   "questionCount": 10,
   "questions": [
     {
@@ -13,17 +13,17 @@
       "topic": "Lượng giác",
       "skill": "Phương trình phân thức lượng giác, đối chiếu điều kiện",
       "difficulty": "Thông hiểu",
-      "points": 2,
+      "points": 2.0,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{2\\cos^{2}x+\\cos x-1}{\\sin2x-\\sqrt{3}\\cos x}=0.$$",
-      "solution": "Điều kiện xác định: $\\cos x\\left(2\\sin x-\\sqrt{3}\\right)\\ne 0\\Leftrightarrow \\cos x\\ne 0$ và $\\sin x\\ne \\frac{\\sqrt{3}}{2}$. (0,50 điểm)\nPhương trình tương đương $\\left(2\\cos x-1\\right)\\left(\\cos x+1\\right)=0\\Leftrightarrow \\cos x=\\frac{1}{2}$ hoặc $\\cos x=-1$. (0,50 điểm)\nVới $\\cos x=\\frac{1}{2}\\Leftrightarrow x=\\pm \\frac{\\pi}{3}+k2\\pi$: loại $x=\\frac{\\pi}{3}+k2\\pi$ (do $\\sin x=\\frac{\\sqrt{3}}{2}$), nhận $x=-\\frac{\\pi}{3}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nVới $\\cos x=-1\\Leftrightarrow x=\\pi +k2\\pi$ ($k\\in \\mathbb{Z}$), thỏa mãn điều kiện. (0,25 điểm)\nKết luận: $S=\\left\\{-\\frac{\\pi}{3}+k2\\pi;\\pi +k2\\pi |k\\in \\mathbb{Z}\\right\\}$. (0,25 điểm)",
-      "finalAnswer": "$S=\\left\\{-\\frac{\\pi}{3}+k2\\pi;\\pi +k2\\pi |k\\in \\mathbb{Z}\\right\\}$."
+      "solution": "Điều kiện xác định: $\\cos x\\left(2\\sin x-\\sqrt{3}\\right)\\ne 0\\Leftrightarrow \\cos x\\ne 0$ và $\\sin x\\ne \\frac{\\sqrt{3}}{2}$. (0,50 điểm)\nPhương trình tương đương $\\left(2\\cos x-1\\right)\\left(\\cos x+1\\right)=0\\Leftrightarrow \\cos x=\\frac{1}{2}$ hoặc $\\cos x=-1$. (0,50 điểm)\nVới $\\cos x=\\frac{1}{2}\\Leftrightarrow x=\\pm \\frac{\\pi}{3}+k2\\pi$: loại $x=\\frac{\\pi}{3}+k2\\pi$ (do $\\sin x=\\frac{\\sqrt{3}}{2}$), nhận $x=-\\frac{\\pi}{3}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nVới $\\cos x=-1\\Leftrightarrow x=\\pi +k2\\pi$ ($k\\in \\mathbb{Z}$), thỏa mãn điều kiện. (0,25 điểm)\nKết luận: $S={-\\frac{\\pi}{3}+k2\\pi;\\pi +k2\\pi |k\\in \\mathbb{Z}}$. (0,25 điểm)",
+      "finalAnswer": "$S={-\\frac{\\pi}{3}+k2\\pi;\\pi +k2\\pi |k\\in \\mathbb{Z}}$. (0,25 điểm)"
     },
     {
       "number": 2,
       "topic": "Lượng giác thực tế",
       "skill": "Phương án đo đạc và tính chiều cao tháp trên dốc 15$^\\circ$",
       "difficulty": "Vận dụng",
-      "points": 2,
+      "points": 2.0,
       "stem": "Một tháp truyền hình $CD$ được dựng thẳng đứng trên đỉnh của một con dốc thẳng nghiêng một góc $15^\\circ$ so với phương ngang ($C$ là chân tháp trên mặt dốc, $D$ là đỉnh tháp). Tại hai điểm $A$ và $B$ trên mặt dốc thẳng hàng với chân tháp $C$ ($B$ nằm giữa $A$ và $C$), người ta đo được khoảng cách theo mặt dốc $AB=30m$, góc nâng từ $A$ lên đỉnh tháp $D$ là $45^\\circ$ và góc nâng từ $B$ lên đỉnh tháp $D$ là $60^\\circ$ (các góc nâng đo so với phương nằm ngang).\na) Trình bày phương án đo đạc ngoài thực địa (dụng cụ cần chuẩn bị, cách xác định ba điểm $A,B,C$ thẳng hàng và quy trình đo khoảng cách $AB$ cùng các góc nâng sao cho hạn chế sai số).\nb) Tính chính xác chiều cao $CD$ của tháp truyền hình (không sử dụng máy tính cầm tay).",
       "solution": "a) Phương án đo đạc (0,75 điểm): Dùng giác kế đứng (hoặc máy kinh vĩ), thước dây $50m$, $2$ cọc tiêu; ngắm thẳng hàng $A,B,C$ qua cọc tiêu tại $B$, đo $AB=30m$ theo mặt dốc và đo lặp 2-3 lần các góc nâng tại $A,B$ để hạn chế sai số.\nb) Tính chiều cao tháp (1,25 điểm): Trong $\\triangle ABD$, có $\\widehat{DAB}=45^\\circ-15^\\circ=30^\\circ$, $\\widehat{DBA}=180^\\circ-45^\\circ=135^\\circ\\Rightarrow \\widehat{ADB}=15^\\circ$. Theo định lý Sin: $BD=\\frac{30\\sin 30^\\circ}{\\sin 15^\\circ}=\\frac{15}{\\sin 15^\\circ}$. Trong $\\triangle BCD$, $\\widehat{CBD}=45^\\circ,\\widehat{BCD}=105^\\circ\\Rightarrow CD=\\frac{15\\sin 45^\\circ}{\\sin 15^\\circ\\sin 105^\\circ}=\\frac{15\\cdot \\frac{\\sqrt{2}}{2}}{\\frac{1}{4}}=30\\sqrt{2}m$.",
       "finalAnswer": "b) Tính chiều cao tháp (1,25 điểm): Trong $\\triangle ABD$, có $\\widehat{DAB}=45^\\circ-15^\\circ=30^\\circ$, $\\widehat{DBA}=180^\\circ-45^\\circ=135^\\circ\\Rightarrow \\widehat{ADB}=15^\\circ$. Theo định lý Sin: $BD=\\frac{30\\sin 30^\\circ}{\\sin 15^\\circ}=\\frac{15}{\\sin 15^\\circ}$. Trong $\\triangle BCD$, $\\widehat{CBD}=45^\\circ,\\widehat{BCD}=105^\\circ\\Rightarrow CD=\\frac{15\\sin 45^\\circ}{\\sin 15^\\circ\\sin 105^\\circ}=\\frac{15\\cdot \\frac{\\sqrt{2}}{2}}{\\frac{1}{4}}=30\\sqrt{2}m$",
@@ -36,27 +36,27 @@
       "topic": "Dãy số",
       "skill": "Biến đổi phân thức lũy thừa bậc 3, số hạng tổng quát & lim",
       "difficulty": "Vận dụng cao",
-      "points": 2,
+      "points": 2.0,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=2$ và $u_{n+1}=\\frac{u_{n}^{3}+3u_{n}}{3u_{n}^{2}+1}$ ($\\forall n\\ge 1$). Tìm số hạng tổng quát $u_{n}$ theo $n$ và tính $\\lim u_{n}$.",
       "solution": "Quy nạp $u_{n}>1$ với mọi $n\\ge 1$. Ta có $\\frac{u_{n+1}-1}{u_{n+1}+1}=\\left(\\frac{u_{n}-1}{u_{n}+1}\\right)^{3}$ ($\\forall n\\ge 1$). (1,00 điểm)\nĐặt $v_{n}=\\frac{u_{n}-1}{u_{n}+1}$, có $v_{1}=\\frac{1}{3}$ và $v_{n}=\\left(\\frac{1}{3}\\right)^{3^{n-1}}$. Suy ra $u_{n}=\\frac{3^{3^{n-1}}+1}{3^{3^{n-1}}-1}$ và $\\lim u_{n}=1$. (1,00 điểm)",
-      "finalAnswer": "Đặt $v_{n}=\\frac{u_{n}-1}{u_{n}+1}$, có $v_{1}=\\frac{1}{3}$ và $v_{n}=\\left(\\frac{1}{3}\\right)^{3^{n-1}}$. Suy ra $u_{n}=\\frac{3^{3^{n-1}}+1}{3^{3^{n-1}}-1}$ và $\\lim u_{n}=1$."
+      "finalAnswer": "Đặt $v_{n}=\\frac{u_{n}-1}{u_{n}+1}$, có $v_{1}=\\frac{1}{3}$ và $v_{n}=\\left(\\frac{1}{3}\\right)^{3^{n-1}}$. Suy ra $u_{n}=\\frac{3^{3^{n-1}}+1}{3^{3^{n-1}}-1}$ và $\\lim u_{n}=1$. (1,00 điểm)"
     },
     {
       "number": 4,
       "topic": "Phương trình vô tỉ",
       "skill": "Nhân lượng liên hợp và đánh giá phần dư dương",
       "difficulty": "Vận dụng",
-      "points": 2,
+      "points": 2.0,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$\\sqrt{3x+1}-\\sqrt{6-x}+3x^{2}-14x-8=0.$$",
       "solution": "Điều kiện: $-\\frac{1}{3}\\le x\\le 6$. (0,25 điểm) Nhóm và nhân lượng liên hợp quanh $x=5$:\n$$\\left(x-5\\right)\\left(\\frac{3}{\\sqrt{3x+1}+4}+\\frac{1}{1+\\sqrt{6-x}}+3x+1\\right)=0.$$\nVới mọi $x\\in [-\\frac{1}{3};6]$, $3x+1\\ge 0$ nên biểu thức trong ngoặc luôn dương. Vậy phương trình có nghiệm duy nhất $x=5$. (1,75 điểm)",
-      "finalAnswer": "phương trình có nghiệm duy nhất $x=5$."
+      "finalAnswer": "phương trình có nghiệm duy nhất $x=5$. (1,75 điểm)"
     },
     {
       "number": 5,
       "topic": "Bất đẳng thức",
       "skill": "AM-GM khử căn kết hợp Cauchy-Schwarz dạng Engel",
       "difficulty": "Vận dụng cao",
-      "points": 1,
+      "points": 1.0,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $a+b+c=3$. Chứng minh rằng:\n$$\\frac{a}{\\sqrt{b+c}}+\\frac{b}{\\sqrt{c+a}}+\\frac{c}{\\sqrt{a+b}}\\ge \\frac{3}{\\sqrt{2}}.$$",
       "solution": "Áp dụng AM--GM: $\\sqrt{2\\left(b+c\\right)}\\le \\frac{b+c+2}{2}=\\frac{5-a}{2}\\Rightarrow \\frac{a}{\\sqrt{b+c}}\\ge \\frac{2\\sqrt{2}a}{5-a}$. Tương tự và dùng Cauchy--Schwarz dạng Engel: $\\sum \\frac{a}{5-a}=-3+5\\sum \\frac{1}{5-a}\\ge -3+\\frac{45}{15-3}=\\frac{3}{4}$. Suy ra $VT\\ge \\frac{3}{\\sqrt{2}}$. Đẳng thức khi $a=b=c=1$.",
       "finalAnswer": "Áp dụng AM--GM: $\\sqrt{2\\left(b+c\\right)}\\le \\frac{b+c+2}{2}=\\frac{5-a}{2}\\Rightarrow \\frac{a}{\\sqrt{b+c}}\\ge \\frac{2\\sqrt{2}a}{5-a}$. Tương tự và dùng Cauchy--Schwarz dạng Engel: $\\sum \\frac{a}{5-a}=-3+5\\sum \\frac{1}{5-a}\\ge -3+\\frac{45}{15-3}=\\frac{3}{4}$. Suy ra $VT\\ge \\frac{3}{\\sqrt{2}}$. Đẳng thức khi $a=b=c=1$"
@@ -66,17 +66,17 @@
       "topic": "Mũ & Logarit",
       "skill": "Hàm số đặc trưng f(t) = log_3(t) + 3^t đồng biến",
       "difficulty": "Vận dụng",
-      "points": 2,
+      "points": 2.0,
       "stem": "Giải bất phương trình sau trên $\\mathbb{R}$:\n$$\\log_{3}\\left(x^{2}+4x+5\\right)+\\log_{\\frac{1}{3}}\\left(x+3\\right)\\ge 3^{x+3}-3^{x^{2}+4x+5}.$$",
       "solution": "Điều kiện: $x>-3$. (0,25 điểm) Đưa bất phương trình về dạng $\\log_{3}\\left(x^{2}+4x+5\\right)+3^{x^{2}+4x+5}\\ge \\log_{3}\\left(x+3\\right)+3^{x+3}$. Xét hàm số $f\\left(t\\right)=\\log_{3}t+3^{t}$ đồng biến trên $\\left(0;+\\infty\\right)$, suy ra $x^{2}+4x+5\\ge x+3\\Leftrightarrow \\left(x+1\\right)\\left(x+2\\right)\\ge 0$. Kết hợp điều kiện được $S$ = (-3; -2] $\\cup$ [-1; +$\\infty$). (1,75 điểm)",
-      "finalAnswer": "Điều kiện: $x>-3$. (0,25 điểm) Đưa bất phương trình về dạng $\\log_{3}\\left(x^{2}+4x+5\\right)+3^{x^{2}+4x+5}\\ge \\log_{3}\\left(x+3\\right)+3^{x+3}$. Xét hàm số $f\\left(t\\right)=\\log_{3}t+3^{t}$ đồng biến trên $\\left(0;+\\infty\\right)$, suy ra $x^{2}+4x+5\\ge x+3\\Leftrightarrow \\left(x+1\\right)\\left(x+2\\right)\\ge 0$. Kết hợp điều kiện được $S$ = (-3; -2] $\\cup$ [-1; +$\\infty$)."
+      "finalAnswer": "Điều kiện: $x>-3$. (0,25 điểm) Đưa bất phương trình về dạng $\\log_{3}\\left(x^{2}+4x+5\\right)+3^{x^{2}+4x+5}\\ge \\log_{3}\\left(x+3\\right)+3^{x+3}$. Xét hàm số $f\\left(t\\right)=\\log_{3}t+3^{t}$ đồng biến trên $\\left(0;+\\infty\\right)$, suy ra $x^{2}+4x+5\\ge x+3\\Leftrightarrow \\left(x+1\\right)\\left(x+2\\right)\\ge 0$. Kết hợp điều kiện được $S$ = (-3; -2] $\\cup$ [-1; +$\\infty$). (1,75 điểm)"
     },
     {
       "number": 7,
       "topic": "Hình học phẳng",
       "skill": "Tứ giác nội tiếp đường tròn (OA) và chứng minh BF // AE",
       "difficulty": "Vận dụng cao",
-      "points": 2,
+      "points": 2.0,
       "stem": "Cho đường tròn $\\left(O;R\\right)$ và điểm $A$ nằm ngoài đường tròn. Từ $A$ kẻ hai tiếp tuyến $AB,AC$ tới $\\left(O\\right)$ ($B,C$ là các tiếp điểm) và một cát tuyến $ADE$ qua $A$ không đi qua tâm $O$ ($D$ nằm giữa $A$ và $E$). Gọi $M$ là trung điểm của đoạn thẳng $DE$. Đường thẳng $CM$ cắt đường tròn $\\left(O\\right)$ tại điểm thứ hai là $F$ ($F\\ne C$).\na) Chứng minh năm điểm $A,B,O,M,C$ cùng thuộc một đường tròn.\nb) Chứng minh $BF\\parallel AE$.",
       "solution": "a) (1,00 điểm): $\\widehat{OBA}=\\widehat{OCA}=90^\\circ$ (tiếp tuyến) và $\\widehat{OMA}=90^\\circ$ ($OM\\perp DE$ tại trung điểm $M$). Suy ra $A,B,O,M,C$ cùng thuộc đường tròn đường kính $OA$.\nb) (1,00 điểm): Do $M$ nằm trong $\\left(O\\right)$ nên $M$ thuộc cung $BOC$ của đường tròn đường kính $OA$, suy ra $\\widehat{AMC}=\\widehat{ABC}$. Trong $\\left(O\\right)$, góc nội tiếp $\\widehat{BFC}$ và góc tạo bởi tia tiếp tuyến và dây $\\widehat{ABC}$ cùng chắn cung $BC$ nên $\\widehat{BFC}=\\widehat{ABC}$. Vậy $\\widehat{AMC}=\\widehat{BFC}$ (ở vị trí đồng vị do $M$ nằm giữa $C,F$), suy ra $BF\\parallel AE$.",
       "finalAnswer": "$\\widehat{AMC}=\\widehat{BFC}$ (ở vị trí đồng vị do $M$ nằm giữa $C,F$), suy ra $BF\\parallel AE$",
@@ -89,7 +89,7 @@
       "topic": "Tọa độ Oxy",
       "skill": "Hình thoi biết tâm, cạnh AB, tỉ lệ đường chéo",
       "difficulty": "Vận dụng",
-      "points": 2,
+      "points": 2.0,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho hình thoi $ABCD$ có tâm $I\\left(2;1\\right)$, phương trình đường thẳng $AB$ là $x+2y-14=0$. Biết độ dài hai đường chéo thỏa mãn $AC=2BD$ và đỉnh $A$ có hoành độ dương. Tìm tọa độ các đỉnh $A,B,C,D$ của hình thoi.",
       "solution": "$h=d\\left(I,AB\\right)=2\\sqrt{5}$. Do $IA=2IB$ và $\\frac{1}{IA^{2}}+\\frac{1}{IB^{2}}=\\frac{1}{h^{2}}\\Rightarrow IB=5,IA=10$. Tham số hóa $A\\left(14-2t;t\\right)\\in AB$, giải $IA^{2}=100\\Rightarrow t=1$ (nhận $A\\left(12;1\\right)$) hoặc $t=9$ (loại $A\\left(-4;9\\right)$). Suy ra $C\\left(-8;1\\right)$, $BD:x=2\\Rightarrow B\\left(2;6\\right),D\\left(2;-4\\right)$.",
       "finalAnswer": "$h=d\\left(I,AB\\right)=2\\sqrt{5}$. Do $IA=2IB$ và $\\frac{1}{IA^{2}}+\\frac{1}{IB^{2}}=\\frac{1}{h^{2}}\\Rightarrow IB=5,IA=10$. Tham số hóa $A\\left(14-2t;t\\right)\\in AB$, giải $IA^{2}=100\\Rightarrow t=1$ (nhận $A\\left(12;1\\right)$) hoặc $t=9$ (loại $A\\left(-4;9\\right)$). Suy ra $C\\left(-8;1\\right)$, $BD:x=2\\Rightarrow B\\left(2;6\\right),D\\left(2;-4\\right)$",
@@ -102,7 +102,7 @@
       "topic": "Tổ hợp - Xác suất - Suy luận",
       "skill": "Buộc & chèn khe; bất biến tô màu & chu trình Hamilton",
       "difficulty": "Vận dụng cao",
-      "points": 3,
+      "points": 3.0,
       "stem": "a) (1,5 điểm) Có $10$ học sinh gồm $4$ học sinh lớp 11A, $3$ học sinh lớp 11B và $3$ học sinh lớp 11C được xếp ngẫu nhiên thành một hàng ngang. Tính xác suất để không có hai học sinh nào lớp 11A đứng cạnh nhau và cả $3$ học sinh lớp 11B đứng cạnh nhau.\nb) (1,5 điểm) Cho bàn cờ vua kích thước $8\\times 8$ ô vuông đơn vị.\n1) Chứng minh rằng nếu cắt bỏ hai ô ở hai góc đối diện nhau trên bàn cờ thì phần còn lại không thể lát kín được bằng $31$ quân domino kích thước $1\\times 2$.\n2) Chứng minh rằng nếu cắt bỏ hai ô bất kỳ có màu khác nhau trên bàn cờ (sau khi tô màu đen -- trắng xen kẽ như bàn cờ vua) thì phần còn lại luôn lát kín được bằng $31$ quân domino kích thước $1\\times 2$.",
       "solution": "a) (1,50 điểm): $n\\left(\\Omega\\right)=10!=3628800$. Buộc $3$ học sinh 11B thành $1$ khối ($3!$ cách), xếp cùng $3$ học sinh 11C ($4!$ cách), rồi chèn $4$ học sinh 11A vào $4$ trong $5$ khe trống ($A_{5}^{4}$ cách). Suy ra $n\\left(A\\right)=3!\\cdot 4!\\cdot A_{5}^{4}=17280\\Rightarrow P\\left(A\\right)=\\frac{1}{210}$.\nb) (1,50 điểm): 1) Tô màu đen -- trắng xen kẽ: hai góc đối diện cùng màu, khi bỏ đi còn $32$ ô trắng và $30$ ô đen, không thể lát bằng $31$ domino. 2) Xét chu trình Hamilton kín qua $64$ ô của bàn cờ; khi bỏ $1$ ô trắng và $1$ ô đen, chu trình bị chia thành tối đa $2$ đoạn có độ dài chẵn nên luôn lát kín được bằng $31$ domino.",
       "finalAnswer": "b) (1,50 điểm): 1) Tô màu đen -- trắng xen kẽ: hai góc đối diện cùng màu, khi bỏ đi còn $32$ ô trắng và $30$ ô đen, không thể lát bằng $31$ domino. 2) Xét chu trình Hamilton kín qua $64$ ô của bàn cờ; khi bỏ $1$ ô trắng và $1$ ô đen, chu trình bị chia thành tối đa $2$ đoạn có độ dài chẵn nên luôn lát kín được bằng $31$ domino"
@@ -112,8 +112,8 @@
       "topic": "Số học",
       "skill": "Phương trình nghiệm nguyên 3^x + 7 = 2^y (mod 8, mod 3)",
       "difficulty": "Vận dụng cao",
-      "points": 2,
-      "stem": "Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình $3^{x}+7=2^{y}$.",
+      "points": 2.0,
+      "stem": "Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình $3^{x}+7=2^{y}$.\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
       "solution": "Thử $y=1,2$ vô nghiệm. Với $y\\ge 3$: $3^{x}\\equiv -7\\equiv 1 (\\mod 8)\\Rightarrow x=2k$; đồng thời $2^{y}\\equiv 1 (\\mod 3)\\Rightarrow y=2m$. Khi đó $\\left(2^{m}-3^{k}\\right)\\left(2^{m}+3^{k}\\right)=7\\Rightarrow 2^{m}-3^{k}=1,2^{m}+3^{k}=7\\Rightarrow m=2,k=1\\Rightarrow \\left(x;y\\right)=\\left(2;4\\right)$.",
       "finalAnswer": "Thử $y=1,2$ vô nghiệm. Với $y\\ge 3$: $3^{x}\\equiv -7\\equiv 1 (\\mod 8)\\Rightarrow x=2k$; đồng thời $2^{y}\\equiv 1 (\\mod 3)\\Rightarrow y=2m$. Khi đó $\\left(2^{m}-3^{k}\\right)\\left(2^{m}+3^{k}\\right)=7\\Rightarrow 2^{m}-3^{k}=1,2^{m}+3^{k}=7\\Rightarrow m=2,k=1\\Rightarrow \\left(x;y\\right)=\\left(2;4\\right)$"
     }

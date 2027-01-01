@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20,
+  "totalPoints": 20.0,
   "questionCount": 10,
   "questions": [
     {
@@ -13,100 +13,100 @@
       "topic": "Lượng giác",
       "skill": "Biến đổi lượng giác, phương trình tích, đối chiếu điều kiện",
       "difficulty": "",
-      "points": 2,
+      "points": 2.0,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin3x+\\cos2x-\\sin x-1}{2\\cos2x-1}=0.$$",
-      "solution": "Điều kiện xác định: $2\\cos2x-1\\ne 0\\Leftrightarrow \\cos2x\\ne \\frac{1}{2}\\Leftrightarrow x\\ne \\pm \\frac{\\pi}{6}+k\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nPhương trình tương đương $\\sin3x-\\sin x-\\left(1-\\cos2x\\right)=0\\Leftrightarrow 2\\sin x\\left(\\cos2x-\\sin x\\right)=0$. (0,50 điểm)\nBiến đổi $-2\\sin x\\left(2\\sin x-1\\right)\\left(\\sin x+1\\right)=0\\Leftrightarrow \\sin x=0$ hoặc $\\sin x=\\frac{1}{2}$ hoặc $\\sin x=-1$. (0,25 điểm)\n$\\sin x=0\\Leftrightarrow x=k\\pi$ ($k\\in \\mathbb{Z}$, thỏa mãn điều kiện). (0,25 điểm)\n$\\sin x=-1\\Leftrightarrow x=-\\frac{\\pi}{2}+k2\\pi$ ($k\\in \\mathbb{Z}$, thỏa mãn điều kiện). (0,25 điểm)\n$\\sin x=\\frac{1}{2}\\Leftrightarrow x=\\frac{\\pi}{6}+k2\\pi$ hoặc $x=\\frac{5\\pi}{6}+k2\\pi$ (loại do vi phạm $\\cos2x\\ne \\frac{1}{2}$). (0,25 điểm)\nKết luận: $S=\\left\\{k\\pi;-\\frac{\\pi}{2}+k2\\pi |k\\in \\mathbb{Z}\\right\\}$.",
-      "finalAnswer": "$S=\\left\\{k\\pi;-\\frac{\\pi}{2}+k2\\pi |k\\in \\mathbb{Z}\\right\\}$"
+      "solution": "Điều kiện xác định: $2\\cos2x-1\\ne 0\\Leftrightarrow \\cos2x\\ne \\frac{1}{2}\\Leftrightarrow x\\ne \\pm \\frac{\\pi}{6}+k\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nPhương trình tương đương $\\sin3x-\\sin x-\\left(1-\\cos2x\\right)=0\\Leftrightarrow 2\\sin x\\left(\\cos2x-\\sin x\\right)=0$. (0,50 điểm)\nBiến đổi $-2\\sin x\\left(2\\sin x-1\\right)\\left(\\sin x+1\\right)=0\\Leftrightarrow \\sin x=0$ hoặc $\\sin x=\\frac{1}{2}$ hoặc $\\sin x=-1$. (0,25 điểm)\n$\\sin x=0\\Leftrightarrow x=k\\pi$ ($k\\in \\mathbb{Z}$, thỏa mãn điều kiện). (0,25 điểm)\n$\\sin x=-1\\Leftrightarrow x=-\\frac{\\pi}{2}+k2\\pi$ ($k\\in \\mathbb{Z}$, thỏa mãn điều kiện). (0,25 điểm)\n$\\sin x=\\frac{1}{2}\\Leftrightarrow x=\\frac{\\pi}{6}+k2\\pi$ hoặc $x=\\frac{5\\pi}{6}+k2\\pi$ (loại do vi phạm $\\cos2x\\ne \\frac{1}{2}$). (0,25 điểm)\nKết luận: $S={k\\pi;-\\frac{\\pi}{2}+k2\\pi |k\\in \\mathbb{Z}}$.",
+      "finalAnswer": "$S={k\\pi;-\\frac{\\pi}{2}+k2\\pi |k\\in \\mathbb{Z}}$"
     },
     {
       "number": 2,
       "topic": "Mũ - Logarit",
       "skill": "Hàm đặc trưng giải bất phương trình mũ - logarit",
       "difficulty": "",
-      "points": 2,
+      "points": 2.0,
       "stem": "Giải bất phương trình sau trên $\\mathbb{R}$:\n$$\\log_{2}\\left(x^{2}-2x+5\\right)-\\log_{2}\\left(3x-1\\right)\\ge 2^{3x-1}-2^{x^{2}-2x+5}.$$",
       "solution": "Điều kiện xác định: $x^{2}-2x+5=\\left(x-1\\right)^{2}+4>0$ với mọi $x$, nên điều kiện là $3x-1>0\\Leftrightarrow x>\\frac{1}{3}$. (0,50 điểm)\nBiến đổi bất phương trình về dạng: $\\log_{2}\\left(x^{2}-2x+5\\right)+2^{x^{2}-2x+5}\\ge \\log_{2}\\left(3x-1\\right)+2^{3x-1}$. (0,50 điểm)\nXét hàm số $f\\left(t\\right)=\\log_{2}t+2^{t}$ trên $\\left(0;+\\infty\\right)$ có $f'\\left(t\\right)=\\frac{1}{t\\ln 2}+2^{t}\\ln 2>0$, nên $f$ đồng biến nghiêm ngặt trên $\\left(0;+\\infty\\right)$. (0,50 điểm)\nSuy ra $x^{2}-2x+5\\ge 3x-1\\Leftrightarrow x^{2}-5x+6\\ge 0\\Leftrightarrow x\\le 2$ hoặc $x\\ge 3$. (0,25 điểm)\nKết hợp $x>\\frac{1}{3}$ được tập nghiệm $S=\\left(\\frac{1}{3};2]\\cup [3;+\\infty\\right)$. (0,25 điểm)",
-      "finalAnswer": "Kết hợp $x>\\frac{1}{3}$ được tập nghiệm $S=\\left(\\frac{1}{3};2]\\cup [3;+\\infty\\right)$."
+      "finalAnswer": "Kết hợp $x>\\frac{1}{3}$ được tập nghiệm $S=\\left(\\frac{1}{3};2]\\cup [3;+\\infty\\right)$. (0,25 điểm)"
     },
     {
       "number": 3,
       "topic": "Dãy số - Giới hạn",
       "skill": "Quy nạp đơn điệu, giới hạn vô cực và tổng sai phân",
       "difficulty": "",
-      "points": 2,
+      "points": 2.0,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=\\frac{5}{2}$ và $u_{n+1}=u_{n}^{2}-3u_{n}+4$ với mọi $n\\in \\mathbb{N}^*$.\na) (1,0 điểm) Chứng minh rằng $\\left(u_{n}\\right)$ là dãy số tăng và $\\lim_{n\\to +\\infty}u_{n}=+\\infty$.\nb) (1,0 điểm) Đặt $S_{n}=\\sum_{k=1}^{n}\\frac{1}{u_{k}-1}$. Chứng minh dãy số $\\left(S_{n}\\right)$ có giới hạn hữu hạn và tìm $\\lim_{n\\to +\\infty}S_{n}$.",
       "solution": "a) Chứng minh $\\left(u_{n}\\right)$ tăng và $\\lim u_{n}=+\\infty$ (1,00 điểm):\nQuy nạp: $u_{1}=\\frac{5}{2}>2$; giả sử $u_{n}>2$, khi đó $u_{n+1}-2=\\left(u_{n}-1\\right)\\left(u_{n}-2\\right)>0\\Rightarrow u_{n+1}>2$. (0,25 điểm)\n$u_{n+1}-u_{n}=\\left(u_{n}-2\\right)^{2}>0$, suy ra $\\left(u_{n}\\right)$ là dãy số tăng. (0,25 điểm)\nDo $u_{n}\\ge u_{1}=\\frac{5}{2}$ nên $u_{n+1}-u_{n}\\ge \\frac{1}{4}$ với mọi $n\\ge 1$, suy ra $u_{n}\\ge \\frac{n+9}{4}\\to +\\infty$. (0,50 điểm)\nb) Tìm $\\lim S_{n}$ (1,00 điểm):\nTừ $u_{k+1}-2=\\left(u_{k}-1\\right)\\left(u_{k}-2\\right)$ suy ra $\\frac{1}{u_{k}-1}=\\frac{1}{u_{k}-2}-\\frac{1}{u_{k+1}-2}$. (0,50 điểm)\nCộng từ $1$ đến $n$ được $S_{n}=\\frac{1}{u_{1}-2}-\\frac{1}{u_{n+1}-2}=2-\\frac{1}{u_{n+1}-2}$. Do $\\lim u_{n+1}=+\\infty$ nên $\\lim S_{n}=2$. (0,50 điểm)",
-      "finalAnswer": "Cộng từ $1$ đến $n$ được $S_{n}=\\frac{1}{u_{1}-2}-\\frac{1}{u_{n+1}-2}=2-\\frac{1}{u_{n+1}-2}$. Do $\\lim u_{n+1}=+\\infty$ nên $\\lim S_{n}=2$."
+      "finalAnswer": "Cộng từ $1$ đến $n$ được $S_{n}=\\frac{1}{u_{1}-2}-\\frac{1}{u_{n+1}-2}=2-\\frac{1}{u_{n+1}-2}$. Do $\\lim u_{n+1}=+\\infty$ nên $\\lim S_{n}=2$. (0,50 điểm)"
     },
     {
       "number": 4,
       "topic": "Hệ phương trình",
       "skill": "Hàm đặc trưng đa thức bậc ba và hàm chứa căn",
       "difficulty": "",
-      "points": 2,
-      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{3}-3x^{2}+5x-3=\\left(y+1\\right)\\sqrt{y+1}+2\\sqrt{y+1} \\\\ \\sqrt{2x+3}+\\sqrt{y+13}=7 \\end{cases}$$",
+      "points": 2.0,
+      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$x^{3}-3x^{2}+5x-3=\\left(y+1\\right)\\sqrt{y+1}+2\\sqrt{y+1}$$\n$$\\sqrt{2x+3}+\\sqrt{y+13}=7.$$",
       "solution": "Điều kiện xác định: $x\\ge -\\frac{3}{2}$ và $y\\ge -1$. (0,25 điểm)\nPhương trình thứ nhất trở thành $\\left(x-1\\right)^{3}+2\\left(x-1\\right)=\\left(\\sqrt{y+1}\\right)^{3}+2\\sqrt{y+1}$. (0,50 điểm)\nHàm số $f\\left(t\\right)=t^{3}+2t$ đồng biến trên $\\mathbb{R}$ (vì $f'\\left(t\\right)=3t^{2}+2>0$), nên $x-1=\\sqrt{y+1}\\Leftrightarrow x\\ge 1$ và $y+1=\\left(x-1\\right)^{2}$. (0,50 điểm)\nThay vào phương trình thứ hai: $\\sqrt{2x+3}+\\sqrt{\\left(x-1\\right)^{2}+12}=7$. Hàm vế trái đồng biến nghiêm ngặt trên $[1;+\\infty )$ và bằng $7$ tại $x=3$. (0,50 điểm)\nSuy ra $x=3,y=3$. Vậy hệ có nghiệm duy nhất $\\left(x;y\\right)=\\left(3;3\\right)$. (0,25 điểm)",
-      "finalAnswer": "hệ có nghiệm duy nhất $\\left(x;y\\right)=\\left(3;3\\right)$."
+      "finalAnswer": "hệ có nghiệm duy nhất $\\left(x;y\\right)=\\left(3;3\\right)$. (0,25 điểm)"
     },
     {
       "number": 5,
       "topic": "Hàm số - Cực trị",
       "skill": "Tham số cực trị hàm bậc ba và diện tích tam giác",
       "difficulty": "",
-      "points": 2,
+      "points": 2.0,
       "stem": "Cho hàm số $y=x^{3}-3mx^{2}+3\\left(m^{2}-1\\right)x-m^{3}+4m$, với $m$ là tham số thực. Tìm tất cả các giá trị của $m$ để đồ thị hàm số có hai điểm cực trị $A,B$ sao cho diện tích tam giác $OAB$ bằng $6$ (với $O$ là gốc tọa độ).",
       "solution": "$y'=3x^{2}-6mx+3\\left(m^{2}-1\\right)=3\\left(x-m+1\\right)\\left(x-m-1\\right)$. Phương trình $y'=0$ luôn có hai nghiệm phân biệt $x_{1}=m-1$ và $x_{2}=m+1$. (0,75 điểm)\nTìm tọa độ hai điểm cực trị: $A\\left(m-1;m+2\\right)$ và $B\\left(m+1;m-2\\right)$. (0,50 điểm)\nDiện tích $S_{\\triangle OAB}=\\frac{1}{2}d=3|m|$ (với $d=|\\left(m-1\\right)\\left(m-2\\right)-\\left(m+1\\right)\\left(m+2\\right)|=6|m|$). (0,50 điểm)\nGiải $3|m|=6\\Leftrightarrow m=\\pm 2$. (0,25 điểm)",
-      "finalAnswer": "$x_{2}=m+1$."
+      "finalAnswer": "$x_{2}=m+1$. (0,75 điểm)"
     },
     {
       "number": 6,
       "topic": "Bất đẳng thức",
       "skill": "Kỹ thuật AM-GM ngược dấu",
       "difficulty": "",
-      "points": 1,
+      "points": 1.0,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $a+b+c=3$. Chứng minh rằng:\n$$\\frac{a^{2}}{a+2b^{2}}+\\frac{b^{2}}{b+2c^{2}}+\\frac{c^{2}}{c+2a^{2}}\\ge 1.$$",
       "solution": "Tách $\\frac{a^{2}}{a+2b^{2}}=a-\\frac{2ab^{2}}{a+2b^{2}}$. Áp dụng AM-GM: $a+2b^{2}\\ge 3\\sqrt[3]{ab^{4}}$, nên $\\frac{2ab^{2}}{a+2b^{2}}\\le \\frac{2}{3}\\sqrt[3]{a^{2}b^{2}}$. (0,50 điểm)\nTiếp tục dùng AM-GM cho ba số $ab,ab,1$: $\\sqrt[3]{a^{2}b^{2}}\\le \\frac{2ab+1}{3}$. Cộng ba vế và dùng $ab+bc+ca\\le \\frac{\\left(a+b+c\\right)^{2}}{3}=3$ suy ra $VT\\ge 3-\\frac{2}{9}\\left(2\\cdot 3+3\\right)=1$. Dấu bằng khi $a=b=c=1$. (0,50 điểm)",
-      "finalAnswer": "Tiếp tục dùng AM-GM cho ba số $ab,ab,1$: $\\sqrt[3]{a^{2}b^{2}}\\le \\frac{2ab+1}{3}$. Cộng ba vế và dùng $ab+bc+ca\\le \\frac{\\left(a+b+c\\right)^{2}}{3}=3$ suy ra $VT\\ge 3-\\frac{2}{9}\\left(2\\cdot 3+3\\right)=1$. Dấu bằng khi $a=b=c=1$."
+      "finalAnswer": "Tiếp tục dùng AM-GM cho ba số $ab,ab,1$: $\\sqrt[3]{a^{2}b^{2}}\\le \\frac{2ab+1}{3}$. Cộng ba vế và dùng $ab+bc+ca\\le \\frac{\\left(a+b+c\\right)^{2}}{3}=3$ suy ra $VT\\ge 3-\\frac{2}{9}\\left(2\\cdot 3+3\\right)=1$. Dấu bằng khi $a=b=c=1$. (0,50 điểm)"
     },
     {
       "number": 7,
       "topic": "Hình học phẳng",
       "skill": "Tứ giác điều hòa và tứ giác nội tiếp",
       "difficulty": "",
-      "points": 2,
+      "points": 2.0,
       "stem": "Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$. Các tiếp tuyến của đường tròn $\\left(O\\right)$ tại $B$ và $C$ cắt nhau tại $T$. Đường thẳng $AT$ cắt đường tròn $\\left(O\\right)$ tại điểm thứ hai là $D$ ($D\\ne A$). Gọi $M$ là trung điểm của cạnh $BC$ và $E$ là giao điểm của $AD$ với $BC$.\na) (1,0 điểm) Chứng minh rằng $AB\\cdot DC=AC\\cdot DB$ và bốn điểm $A,M,D,O$ cùng thuộc một đường tròn.\nb) (1,0 điểm) Chứng minh rằng $\\widehat{BAM}=\\widehat{DAC}$ và $\\frac{EB}{EC}=\\left(\\frac{AB}{AC}\\right)^{2}$.",
       "solution": "a) (1,00 điểm): Hai cặp tam giác đồng dạng $\\triangle TBD∽\\triangle TAB$ và $\\triangle TCD∽\\triangle TAC$ cùng với $TB=TC$ suy ra $AB\\cdot DC=AC\\cdot DB$. (0,50 điểm)\nDo $TM\\cdot TO=TB^{2}=TD\\cdot TA$ nên $\\triangle TDM∽\\triangle TOA$ (c.g.c), suy ra $\\widehat{TMD}=\\widehat{TAO}$, tức bốn điểm $A,M,D,O$ cùng thuộc một đường tròn. (0,50 điểm)\nb) (1,00 điểm): Từ $\\triangle EBD∽\\triangle ECA$ và $\\triangle ECD∽\\triangle EBA$ suy ra $\\frac{EB}{EC}=\\frac{AB}{DC}\\cdot \\frac{DB}{AC}=\\left(\\frac{AB}{AC}\\right)^{2}$. (0,50 điểm)\nSo sánh tỉ số diện tích của $\\triangle ABE,\\triangle ACE$ và $\\triangle ABM,\\triangle ACM$ suy ra $\\frac{\\sin\\widehat{BAM}}{\\sin\\widehat{CAM}}=\\frac{AC}{AB}=\\frac{\\sin\\widehat{DAB}}{\\sin\\widehat{DAC}}$, từ đó $\\widehat{BAM}=\\widehat{DAC}$. (0,50 điểm)",
-      "finalAnswer": "So sánh tỉ số diện tích của $\\triangle ABE,\\triangle ACE$ và $\\triangle ABM,\\triangle ACM$ suy ra $\\frac{\\sin\\widehat{BAM}}{\\sin\\widehat{CAM}}=\\frac{AC}{AB}=\\frac{\\sin\\widehat{DAB}}{\\sin\\widehat{DAC}}$, từ đó $\\widehat{BAM}=\\widehat{DAC}$."
+      "finalAnswer": "So sánh tỉ số diện tích của $\\triangle ABE,\\triangle ACE$ và $\\triangle ABM,\\triangle ACM$ suy ra $\\frac{\\sin\\widehat{BAM}}{\\sin\\widehat{CAM}}=\\frac{AC}{AB}=\\frac{\\sin\\widehat{DAB}}{\\sin\\widehat{DAC}}$, từ đó $\\widehat{BAM}=\\widehat{DAC}$. (0,50 điểm)"
     },
     {
       "number": 8,
       "topic": "Tọa độ phẳng Oxy",
       "skill": "Tiếp tuyến đường tròn tạo góc vuông",
       "difficulty": "",
-      "points": 2,
+      "points": 2.0,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho đường tròn $\\left(C\\right):\\left(x-1\\right)^{2}+\\left(y-2\\right)^{2}=10$ và đường thẳng $d:x+y-9=0$. Tìm tọa độ điểm $A$ thuộc $d$ (biết $A$ có hoành độ lớn hơn $4$) sao cho từ $A$ kẻ được hai tiếp tuyến $AB,AC$ tới $\\left(C\\right)$ ($B,C$ là các tiếp điểm) mà góc $\\widehat{BAC}=90^\\circ$. Khi đó, hãy tìm tọa độ các tiếp điểm $B,C$ và viết phương trình đường thẳng $BC$.",
       "solution": "Đường tròn $\\left(C\\right)$ có tâm $I\\left(1;2\\right)$, bán kính $R=\\sqrt{10}$. Vì $\\widehat{BAC}=90^\\circ$ nên $ABIC$ là hình vuông cạnh $\\sqrt{10}$, suy ra $IA=\\sqrt{20}$. (0,75 điểm)\nTham số hóa $A\\left(9-t;t\\right)\\in d$: $\\left(8-t\\right)^{2}+\\left(t-2\\right)^{2}=20\\Leftrightarrow t^{2}-10t+24=0\\Leftrightarrow t=4$ hoặc $t=6$. Do $x_{A}>4$ nên chọn $A\\left(5;4\\right)$. (0,50 điểm)\nTrung điểm $K$ của $IA$ là $K\\left(3;3\\right)$, $\\overrightarrow{KA}=\\left(2;1\\right)$. Từ $KB=KC=\\sqrt{5}$ và $BC\\perp IA$ tìm được $B\\left(2;5\\right),C\\left(4;1\\right)$ và phương trình đường thẳng $BC:2x+y-9=0$. (0,75 điểm)",
-      "finalAnswer": "Trung điểm $K$ của $IA$ là $K\\left(3;3\\right)$, $\\overrightarrow{KA}=\\left(2;1\\right)$. Từ $KB=KC=\\sqrt{5}$ và $BC\\perp IA$ tìm được $B\\left(2;5\\right),C\\left(4;1\\right)$ và phương trình đường thẳng $BC:2x+y-9=0$."
+      "finalAnswer": "Trung điểm $K$ của $IA$ là $K\\left(3;3\\right)$, $\\overrightarrow{KA}=\\left(2;1\\right)$. Từ $KB=KC=\\sqrt{5}$ và $BC\\perp IA$ tìm được $B\\left(2;5\\right),C\\left(4;1\\right)$ và phương trình đường thẳng $BC:2x+y-9=0$. (0,75 điểm)"
     },
     {
       "number": 9,
       "topic": "Tổ hợp - Xác suất",
       "skill": "Song ánh đếm bộ số mod 3; bất biến chẵn lẻ",
       "difficulty": "",
-      "points": 3,
-      "stem": "a) (1,5 điểm) Chọn ngẫu nhiên $4$ số từ tập hợp $A=\\{1;2;3;\\ldots;15\\}$. Tính xác suất để $4$ số được chọn có tổng chia hết cho $3$ và không có hai số nào là hai số tự nhiên liên tiếp.\nb) (1,5 điểm) Trên bảng viết $n$ số nguyên dương đầu tiên $1;2;\\ldots;n$ (với $n\\ge 2$). Mỗi bước thực hiện, ta xóa đi hai số $a,b$ bất kỳ đang có trên bảng và viết thêm lên bảng số $d=|a-b|$. Sau $n-1$ bước, trên bảng chỉ còn lại đúng một số.\n1) Chứng minh rằng với $n=2026$, số cuối cùng còn lại trên bảng không thể bằng $0$.\n2) Tìm tất cả các số nguyên dương $n\\ge 2$ sao cho tồn tại cách thực hiện để số cuối cùng còn lại trên bảng bằng $0$.",
+      "points": 3.0,
+      "stem": "a) (1,5 điểm) Chọn ngẫu nhiên $4$ số từ tập hợp $A={1;2;3;\\ldots;15}$. Tính xác suất để $4$ số được chọn có tổng chia hết cho $3$ và không có hai số nào là hai số tự nhiên liên tiếp.\nb) (1,5 điểm) Trên bảng viết $n$ số nguyên dương đầu tiên $1;2;\\ldots;n$ (với $n\\ge 2$). Mỗi bước thực hiện, ta xóa đi hai số $a,b$ bất kỳ đang có trên bảng và viết thêm lên bảng số $d=|a-b|$. Sau $n-1$ bước, trên bảng chỉ còn lại đúng một số.\n1) Chứng minh rằng với $n=2026$, số cuối cùng còn lại trên bảng không thể bằng $0$.\n2) Tìm tất cả các số nguyên dương $n\\ge 2$ sao cho tồn tại cách thực hiện để số cuối cùng còn lại trên bảng bằng $0$.",
       "solution": "a) (1,50 điểm): $n\\left(\\Omega\\right)=C_{15}^{4}=1365$. (0,25 điểm) Đặt $b_{k}=a_{k}-\\left(k-1\\right)$ ($k=1,2,3,4$) để có $1\\le b_{1}<b_{2}<b_{3}<b_{4}\\le 12$ và tổng $b_{1}+b_{2}+b_{3}+b_{4}\\equiv a_{1}+a_{2}+a_{3}+a_{4} (\\mod 3)$. (0,50 điểm)\nĐếm theo $3$ lớp đồng dư mod $3$ trên ${1;\\ldots;12}$ (mỗi lớp $4$ số) cho $n\\left(E\\right)=1+96+32+36=165$. Suy ra $P\\left(E\\right)=\\frac{165}{1365}=\\frac{11}{91}$. (0,75 điểm)\nb) (1,50 điểm): 1) Mỗi bước thay $\\left(a,b\\right)$ bằng $d=|a-b|$ làm tổng $S$ giảm đi $2\\min\\left(a,b\\right)$ là số chẵn, nên tính chẵn lẻ của tổng bất biến. Với $n=2026$, $S_{0}=1013\\cdot 2027$ lẻ nên số cuối cùng lẻ, không thể bằng $0$. (0,75 điểm)\n2) Điều kiện cần $S_{0}=\\frac{n\\left(n+1\\right)}{2}$ chẵn $\\Leftrightarrow n\\equiv 0$ hoặc $n\\equiv 3 (\\mod 4)$. Chỉ ra cách ghép nhóm $4$ số liên tiếp (và nhóm ${1;2;3}$ nếu $n=4k+3$) để đưa về $0$. (0,75 điểm)",
-      "finalAnswer": "số chẵn, nên tính chẵn lẻ của tổng bất biến. Với $n=2026$, $S_{0}=1013\\cdot 2027$ lẻ nên số cuối cùng lẻ, không thể bằng $0$."
+      "finalAnswer": "số chẵn, nên tính chẵn lẻ của tổng bất biến. Với $n=2026$, $S_{0}=1013\\cdot 2027$ lẻ nên số cuối cùng lẻ, không thể bằng $0$. (0,75 điểm)"
     },
     {
       "number": 10,
       "topic": "Số học",
       "skill": "Số nguyên tố và đồng dư modulo 3",
       "difficulty": "",
-      "points": 2,
-      "stem": "Tìm tất cả các bộ ba số nguyên tố $\\left(p;q;r\\right)$ thỏa mãn:\n$$p^{q}+q^{p}=r.$$",
+      "points": 2.0,
+      "stem": "Tìm tất cả các bộ ba số nguyên tố $\\left(p;q;r\\right)$ thỏa mãn:\n$$p^{q}+q^{p}=r.$$\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
       "solution": "Giả sử $p\\le q$. Vì $r=p^{q}+q^{p}\\ge 8$ là số nguyên tố lẻ nên $p,q$ khác tính chẵn lẻ, suy ra $p=2$ và $q$ nguyên tố lẻ. (0,75 điểm)\nVới $q=3$: $r=2^{3}+3^{2}=17$ (thỏa mãn). Với $q>3$: $q^{2}\\equiv 1 (\\mod 3)$ và $2^{q}\\equiv 2 (\\mod 3)$ (vì $q$ lẻ), suy ra $r\\equiv 0 (\\mod 3)$ và $r>3$ (hợp số, loại). (1,00 điểm)\nVậy có $2$ bộ số thỏa mãn: $\\left(2;3;17\\right)$ và $\\left(3;2;17\\right)$. (0,25 điểm)",
-      "finalAnswer": "có $2$ bộ số thỏa mãn: $\\left(2;3;17\\right)$ và $\\left(3;2;17\\right)$."
+      "finalAnswer": "có $2$ bộ số thỏa mãn: $\\left(2;3;17\\right)$ và $\\left(3;2;17\\right)$. (0,25 điểm)"
     }
   ]
 }

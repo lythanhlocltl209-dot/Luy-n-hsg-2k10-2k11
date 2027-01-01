@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20,
+  "totalPoints": 20.0,
   "questionCount": 10,
   "questions": [
     {
@@ -13,17 +13,17 @@
       "topic": "Lượng giác",
       "skill": "Rút gọn tử thức và đối chiếu loại nghiệm theo mẫu",
       "difficulty": "Thông hiểu",
-      "points": 2,
+      "points": 2.0,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin3x-2\\sin x\\cos2x+\\cos2x-1}{2\\cos x-\\sqrt{3}}=0.$$",
       "solution": "Điều kiện: $\\cos x\\ne \\frac{\\sqrt{3}}{2}\\Leftrightarrow x\\ne \\pm \\frac{\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nTử thức rút gọn thành $\\sin x\\left(1-2\\sin x\\right)=0$. Đối chiếu điều kiện: nhận $x=k\\pi$ và $x=\\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$), loại $x=\\frac{\\pi}{6}+k2\\pi$. (1,50 điểm)",
-      "finalAnswer": "Tử thức rút gọn thành $\\sin x\\left(1-2\\sin x\\right)=0$. Đối chiếu điều kiện: nhận $x=k\\pi$ và $x=\\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$), loại $x=\\frac{\\pi}{6}+k2\\pi$."
+      "finalAnswer": "Tử thức rút gọn thành $\\sin x\\left(1-2\\sin x\\right)=0$. Đối chiếu điều kiện: nhận $x=k\\pi$ và $x=\\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$), loại $x=\\frac{\\pi}{6}+k2\\pi$. (1,50 điểm)"
     },
     {
       "number": 2,
       "topic": "Lượng giác thực tế",
       "skill": "Đo đạc chiều cao tòa nhà & ăng-ten từ mặt đất",
       "difficulty": "Vận dụng",
-      "points": 2,
+      "points": 2.0,
       "stem": "Một cột ăng-ten $CD$ dựng thẳng đứng trên đỉnh $C$ của một tòa nhà cao tầng $BC$ ($B$ là chân tòa nhà trên mặt đất phẳng, $B,C,D$ thẳng hàng theo phương thẳng đứng). Tại điểm quan sát $A$ trên mặt đất, người ta đo được góc nâng lên đỉnh $C$ của tòa nhà là $30^\\circ$ và góc nâng lên đỉnh $D$ của cột ăng-ten là $45^\\circ$. Tiến thẳng từ $A$ về phía chân tòa nhà $B$ một đoạn $AE=20\\sqrt{3}m$ ($E$ nằm giữa $A$ và $B$), người ta đo được góc nâng từ $E$ lên đỉnh $C$ là $60^\\circ$.\na) Trình bày phương án đo đạc ngoài thực địa (dụng cụ, cách xác định ba điểm $A,E,B$ thẳng hàng và cách đo các góc nâng sao cho hạn chế sai số).\nb) Tính chính xác chiều cao tòa nhà $BC$ và chiều cao cột ăng-ten $CD$ (không dùng máy tính cầm tay).",
       "solution": "a) Phương án đo đạc (0,75 điểm): Dùng giác kế đứng, thước dây $50m$, $2$ cọc tiêu; ngắm thẳng hàng $A,E,B$ qua cọc tiêu tại $E$, đo $AE=20\\sqrt{3}m$ và đo lặp 2-3 lần các góc nâng tại $A,E$.\nb) Tính toán (1,25 điểm): Đặt $BC=h$, ta có $AE=h\\left(\\sqrt{3}-\\frac{1}{\\sqrt{3}}\\right)=\\frac{2h}{\\sqrt{3}}=20\\sqrt{3}\\Rightarrow BC=30m$. Suy ra $AB=30\\sqrt{3}m=BD\\Rightarrow CD=30\\left(\\sqrt{3}-1\\right)m$.",
       "finalAnswer": "b) Tính toán (1,25 điểm): Đặt $BC=h$, ta có $AE=h\\left(\\sqrt{3}-\\frac{1}{\\sqrt{3}}\\right)=\\frac{2h}{\\sqrt{3}}=20\\sqrt{3}\\Rightarrow BC=30m$. Suy ra $AB=30\\sqrt{3}m=BD\\Rightarrow CD=30\\left(\\sqrt{3}-1\\right)m$",
@@ -36,7 +36,7 @@
       "topic": "Dãy số",
       "skill": "Dãy phân thức tăng ra +$\\infty$ và sai phân tìm lim S_n = 1",
       "difficulty": "Vận dụng cao",
-      "points": 2,
+      "points": 2.0,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=2$ và $u_{n+1}=\\frac{u_{n}^{2}+4u_{n}-1}{u_{n}+3}$ ($\\forall n\\ge 1$).\na) Chứng minh $\\left(u_{n}\\right)$ là dãy số tăng và $\\lim u_{n}=+\\infty$.\nb) Đặt $S_{n}=\\sum_{k=1}^{n}\\frac{1}{u_{k}^{2}+3u_{k}-4}$. Chứng minh dãy số $\\left(S_{n}\\right)$ có giới hạn hữu hạn và tìm $\\lim S_{n}$.",
       "solution": "a) (1,00 điểm): Quy nạp $u_{n}>1$; $u_{n+1}-u_{n}=\\frac{u_{n}-1}{u_{n}+3}\\ge \\frac{1}{5}\\Rightarrow u_{n}\\ge 2+\\frac{n-1}{5}\\to +\\infty$.\nb) (1,00 điểm): $\\frac{1}{u_{k}-1}-\\frac{1}{u_{k+1}-1}=\\frac{1}{u_{k}^{2}+3u_{k}-4}\\Rightarrow S_{n}=1-\\frac{1}{u_{n+1}-1}\\to 1$.",
       "finalAnswer": "b) (1,00 điểm): $\\frac{1}{u_{k}-1}-\\frac{1}{u_{k+1}-1}=\\frac{1}{u_{k}^{2}+3u_{k}-4}\\Rightarrow S_{n}=1-\\frac{1}{u_{n+1}-1}\\to 1$"
@@ -46,7 +46,7 @@
       "topic": "Hệ phương trình",
       "skill": "Phân tích nhân tử bậc 2 kết hợp phương trình căn",
       "difficulty": "Vận dụng",
-      "points": 2,
+      "points": 2.0,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} 2x^{2}+y^{2}-3xy+3x-2y+1=0 \\\\ \\sqrt{2x+2y+3}=x+2 \\end{cases}$$",
       "solution": "Phương trình đầu phân tích thành $\\left(x-y+1\\right)\\left(2x-y+1\\right)=0$. Thế vào phương trình thứ hai (điều kiện $x\\ge -2$): nhánh $y=x+1$ cho $\\left(1;2\\right),\\left(-1;0\\right)$; nhánh $y=2x+1$ cho $\\left(1+\\sqrt{2};3+2\\sqrt{2}\\right)$ và $\\left(1-\\sqrt{2};3-2\\sqrt{2}\\right)$.",
       "finalAnswer": "Phương trình đầu phân tích thành $\\left(x-y+1\\right)\\left(2x-y+1\\right)=0$. Thế vào phương trình thứ hai (điều kiện $x\\ge -2$): nhánh $y=x+1$ cho $\\left(1;2\\right),\\left(-1;0\\right)$; nhánh $y=2x+1$ cho $\\left(1+\\sqrt{2};3+2\\sqrt{2}\\right)$ và $\\left(1-\\sqrt{2};3-2\\sqrt{2}\\right)$"
@@ -56,7 +56,7 @@
       "topic": "Bất đẳng thức",
       "skill": "Cauchy ngược dấu kết hợp AM-GM 3 số bậc 3",
       "difficulty": "Vận dụng cao",
-      "points": 1,
+      "points": 1.0,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $a+b+c=3$. Chứng minh rằng:\n$$\\frac{a^{2}}{a+2b^{2}}+\\frac{b^{2}}{b+2c^{2}}+\\frac{c^{2}}{c+2a^{2}}\\ge 1.$$",
       "solution": "Cauchy ngược dấu kết hợp AM-GM: $\\frac{a^{2}}{a+2b^{2}}=a-\\frac{2ab^{2}}{a+2b^{2}}\\ge a-\\frac{2}{3}\\sqrt[3]{a^{2}b^{2}}\\ge a-\\frac{2}{9}\\left(2ab+1\\right)$. Cộng $3$ bất đẳng thức và dùng $ab+bc+ca\\le 3$ suy ra $VT\\ge 1$.",
       "finalAnswer": "Cauchy ngược dấu kết hợp AM-GM: $\\frac{a^{2}}{a+2b^{2}}=a-\\frac{2ab^{2}}{a+2b^{2}}\\ge a-\\frac{2}{3}\\sqrt[3]{a^{2}b^{2}}\\ge a-\\frac{2}{9}\\left(2ab+1\\right)$. Cộng $3$ bất đẳng thức và dùng $ab+bc+ca\\le 3$ suy ra $VT\\ge 1$"
@@ -66,17 +66,17 @@
       "topic": "Mũ & Logarit",
       "skill": "Biến đổi đưa về phương trình tích (2^u - 1)(2^v - 1) = 0",
       "difficulty": "Vận dụng",
-      "points": 2,
+      "points": 2.0,
       "stem": "Giải phương trình mũ sau trên $\\mathbb{R}$:\n$$2^{x^{2}-3x+2}+2^{x+1}=2^{x^{2}-2x+3}+1.$$",
-      "solution": "Đặt $u=x^{2}-3x+2,v=x+1\\Rightarrow u+v=x^{2}-2x+3$. Phương trình thành $\\left(2^{u}-1\\right)\\left(2^{v}-1\\right)=0\\Leftrightarrow u=0$ hoặc $v=0\\Leftrightarrow x\\in \\{-1;1;2\\}$.",
-      "finalAnswer": "Đặt $u=x^{2}-3x+2,v=x+1\\Rightarrow u+v=x^{2}-2x+3$. Phương trình thành $\\left(2^{u}-1\\right)\\left(2^{v}-1\\right)=0\\Leftrightarrow u=0$ hoặc $v=0\\Leftrightarrow x\\in \\{-1;1;2\\}$"
+      "solution": "Đặt $u=x^{2}-3x+2,v=x+1\\Rightarrow u+v=x^{2}-2x+3$. Phương trình thành $\\left(2^{u}-1\\right)\\left(2^{v}-1\\right)=0\\Leftrightarrow u=0$ hoặc $v=0\\Leftrightarrow x\\in {-1;1;2}$.",
+      "finalAnswer": "Đặt $u=x^{2}-3x+2,v=x+1\\Rightarrow u+v=x^{2}-2x+3$. Phương trình thành $\\left(2^{u}-1\\right)\\left(2^{v}-1\\right)=0\\Leftrightarrow u=0$ hoặc $v=0\\Leftrightarrow x\\in {-1;1;2}$"
     },
     {
       "number": 7,
       "topic": "Hình học phẳng",
       "skill": "Đường tròn nội tiếp (I), giao điểm EF với phân giác",
       "difficulty": "Vận dụng cao",
-      "points": 2,
+      "points": 2.0,
       "stem": "Cho tam giác $ABC$ nhọn ($AB<AC$) có đường tròn nội tiếp $\\left(I\\right)$ tiếp xúc với các cạnh $BC,CA,AB$ lần lượt tại $D,E,F$. Đường thẳng $EF$ cắt các tia phân giác trong $BI$ và $CI$ lần lượt tại $M$ và $N$. Gọi $P$ là trung điểm của cạnh $BC$.\na) Chứng minh $\\widehat{BMC}=\\widehat{BNC}=90^\\circ$.\nb) Chứng minh bốn điểm $B,C,M,N$ cùng thuộc một đường tròn tâm $P$ và tính góc $\\widehat{MPN}$ theo góc $\\widehat{A}$ của tam giác $ABC$.",
       "solution": "a) (1,00 điểm): $\\widehat{MIC}=90^\\circ-\\frac{\\widehat{A}}{2}=\\widehat{AEF}$ nên tứ giác $IMCE$ nội tiếp $\\Rightarrow \\widehat{IMC}=\\widehat{IEC}=90^\\circ\\Rightarrow \\widehat{BMC}=90^\\circ$. Tương tự $\\widehat{BNC}=90^\\circ$.\nb) (1,00 điểm): Do $P$ là trung điểm $BC$, $B,C,M,N$ cùng thuộc đường tròn tâm $P$ đường kính $BC$. Có $\\widehat{MPB}=180^\\circ-\\widehat{B}$, $\\widehat{NPC}=180^\\circ-\\widehat{C}\\Rightarrow \\widehat{MPN}=\\widehat{A}$.",
       "finalAnswer": "b) (1,00 điểm): Do $P$ là trung điểm $BC$, $B,C,M,N$ cùng thuộc đường tròn tâm $P$ đường kính $BC$. Có $\\widehat{MPB}=180^\\circ-\\widehat{B}$, $\\widehat{NPC}=180^\\circ-\\widehat{C}\\Rightarrow \\widehat{MPN}=\\widehat{A}$",
@@ -89,7 +89,7 @@
       "topic": "Tọa độ Oxy",
       "skill": "Đối xứng qua phân giác và trung điểm cạnh trên trung tuyến",
       "difficulty": "Vận dụng",
-      "points": 2,
+      "points": 2.0,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có đỉnh $A\\left(2;5\\right)$, đường phân giác trong của góc $A$ có phương trình $d_{1}:x-y+3=0$, đường trung tuyến kẻ từ $B$ có phương trình $d_{2}:3x-2y-1=0$ và đỉnh $C$ nằm trên đường thẳng $\\Delta:x-y=0$. Tìm tọa độ các đỉnh $B,C$.",
       "solution": "Đặt $C\\left(c;c\\right)\\in \\Delta$, trung điểm $M\\left(\\frac{2+c}{2};\\frac{5+c}{2}\\right)\\in d_{2}\\Rightarrow c=6\\Rightarrow C\\left(6;6\\right)$. Đối xứng $C$ qua $d_{1}$ được $C'\\left(3;9\\right)\\in AB\\Rightarrow AB:4x-y-3=0$. Giao $AB$ với $d_{2}$ được $B\\left(1;1\\right)$.",
       "finalAnswer": "Đặt $C\\left(c;c\\right)\\in \\Delta$, trung điểm $M\\left(\\frac{2+c}{2};\\frac{5+c}{2}\\right)\\in d_{2}\\Rightarrow c=6\\Rightarrow C\\left(6;6\\right)$. Đối xứng $C$ qua $d_{1}$ được $C'\\left(3;9\\right)\\in AB\\Rightarrow AB:4x-y-3=0$. Giao $AB$ với $d_{2}$ được $B\\left(1;1\\right)$",
@@ -102,20 +102,20 @@
       "topic": "Tổ hợp - Xác suất - Suy luận",
       "skill": "Khai triển đa thức, song ánh mod 3; Dirichlet 52 số",
       "difficulty": "Vận dụng cao",
-      "points": 3,
-      "stem": "a) (1,5 điểm) 1) Tìm hệ số của $x^{8}$ trong khai triển của biểu thức $P\\left(x\\right)=\\left(1+x^{2}-x^{3}\\right)^{8}$.\n2) Từ tập hợp $X=\\{1,2,3,\\ldots,20\\}$, chọn ngẫu nhiên $3$ số phân biệt. Tính xác suất để $3$ số được chọn có tổng chia hết cho $3$ và không có hai số nào liên tiếp nhau.\nb) (1,5 điểm) Chứng minh rằng trong $52$ số nguyên bất kỳ, luôn tồn tại hai số sao cho tổng hoặc hiệu của chúng chia hết cho $100$.",
-      "solution": "a) (1,50 điểm): 1) Hệ số $x^{8}$ ứng với $\\left(k;i\\right)\\in \\{\\left(4;0\\right),\\left(3;2\\right)\\}$ cho $C_{8}^{4}+C_{8}^{3}C_{3}^{2}=70+168=238$. 2) Đặt $x=a,y=b-1,z=c-2\\in \\{1..18\\}$ với $x+y+z\\equiv 0 (\\mod 3)$, đếm được $3C_{6}^{3}+6^{3}=276\\Rightarrow P=\\frac{276}{1140}=\\frac{23}{95}$.\nb) Dirichlet (1,50 điểm): Chia $100$ số dư thành $51$ nhóm ${0},{1;99},\\ldots,{49;51},{50}$. Xếp $52$ số vào $51$ nhóm có ít nhất $2$ số cùng nhóm $\\Rightarrow$ hiệu hoặc tổng chia hết cho $100$.",
-      "finalAnswer": "a) 1) Hệ số của $x^{8}$ là $238$; 2) $P=\\frac{23}{95}$. b) Điều phải chứng minh (theo nguyên lý Dirichlet với $51$ nhóm số dư)."
+      "points": 3.0,
+      "stem": "a) (1,5 điểm) 1) Tìm hệ số của $x^{8}$ trong khai triển của biểu thức $P\\left(x\\right)=\\left(1+x^{2}-x^{3}\\right)^{8}$.\n2) Từ tập hợp $X={1,2,3,\\ldots,20}$, chọn ngẫu nhiên $3$ số phân biệt. Tính xác suất để $3$ số được chọn có tổng chia hết cho $3$ và không có hai số nào liên tiếp nhau.\nb) (1,5 điểm) Chứng minh rằng trong $52$ số nguyên bất kỳ, luôn tồn tại hai số sao cho tổng hoặc hiệu của chúng chia hết cho $100$.",
+      "solution": "a) (1,50 điểm): 1) Hệ số $x^{8}$ ứng với $\\left(k;i\\right)\\in {\\left(4;0\\right),\\left(3;2\\right)}$ cho $C_{8}^{4}+C_{8}^{3}C_{3}^{2}=70+168=238$. 2) Đặt $x=a,y=b-1,z=c-2\\in {1..18}$ với $x+y+z\\equiv 0 (\\mod 3)$, đếm được $3C_{6}^{3}+6^{3}=276\\Rightarrow P=\\frac{276}{1140}=\\frac{23}{95}$.\nb) Dirichlet (1,50 điểm): Chia $100$ số dư thành $51$ nhóm ${0},{1;99},\\ldots,{49;51},{50}$. Xếp $52$ số vào $51$ nhóm có ít nhất $2$ số cùng nhóm $\\Rightarrow$ hiệu hoặc tổng chia hết cho $100$.",
+      "finalAnswer": "a) : 1) Hệ số $x^{8}$ ứng với $\\left(k;i\\right)\\in {\\left(4;0\\right),\\left(3;2\\right)}$ cho $C_{8}^{4}+C_{8}^{3}C_{3}^{2}=70+168=238$. 2) Đặt $x=a,y=b-1,z=c-2\\in {1..18}$ với $x+y+z\\equiv 0 (\\mod 3)$, đếm được $3C_{6}^{3}+6^{3}=276\\Rightarrow P=\\frac{276}{1140}=\\frac{23}{95}$. | b) Dirichlet : Chia $100$ số dư thành..."
     },
     {
       "number": 10,
       "topic": "Số học",
       "skill": "Phương trình nguyên tố p^q + q^p = r dùng tính chẵn lẻ & mod 3",
       "difficulty": "Vận dụng cao",
-      "points": 2,
-      "stem": "Tìm tất cả các bộ ba số nguyên tố $\\left(p;q;r\\right)$ thỏa mãn $p^{q}+q^{p}=r$.",
-      "solution": "Vì $r>2$ lẻ nên một trong hai số $p,q$ bằng $2$, giả sử $p=2$: $2^{q}+q^{2}=r$. Với $q=3\\Rightarrow r=17$ (nhận). Với $q>3$: $2^{q}+q^{2}\\equiv 2+1\\equiv 0 (\\mod 3)$ là hợp số (loại). Vậy $\\left(p;q;r\\right)\\in \\{\\left(2;3;17\\right),\\left(3;2;17\\right)\\}$.",
-      "finalAnswer": "$\\left(p;q;r\\right)\\in \\{\\left(2;3;17\\right),\\left(3;2;17\\right)\\}$"
+      "points": 2.0,
+      "stem": "Tìm tất cả các bộ ba số nguyên tố $\\left(p;q;r\\right)$ thỏa mãn $p^{q}+q^{p}=r$.\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
+      "solution": "Vì $r>2$ lẻ nên một trong hai số $p,q$ bằng $2$, giả sử $p=2$: $2^{q}+q^{2}=r$. Với $q=3\\Rightarrow r=17$ (nhận). Với $q>3$: $2^{q}+q^{2}\\equiv 2+1\\equiv 0 (\\mod 3)$ là hợp số (loại). Vậy $\\left(p;q;r\\right)\\in {\\left(2;3;17\\right),\\left(3;2;17\\right)}$.",
+      "finalAnswer": "$\\left(p;q;r\\right)\\in {\\left(2;3;17\\right),\\left(3;2;17\\right)}$"
     }
   ]
 }

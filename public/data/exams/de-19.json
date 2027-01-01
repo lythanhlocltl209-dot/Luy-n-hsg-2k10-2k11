@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20,
+  "totalPoints": 20.0,
   "questionCount": 10,
   "questions": [
     {
@@ -13,17 +13,17 @@
       "topic": "Lượng giác",
       "skill": "Phân tích tử thức và lọc nghiệm sin 3x = 1",
       "difficulty": "Thông hiểu",
-      "points": 2,
+      "points": 2.0,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin4x+\\sin2x-2\\cos x}{2\\sin x-1}=0.$$",
-      "solution": "Điều kiện: $2\\sin x-1\\ne 0\\Leftrightarrow \\sin x\\ne \\frac{1}{2}$. (0,50 điểm)\nTử thức thành $2\\cos x\\left(\\sin3x-1\\right)=0$. Với $\\cos x=0\\Rightarrow x=\\frac{\\pi}{2}+k\\pi$ (nhận). Với $\\sin3x=1\\Rightarrow x=\\frac{\\pi}{6}+\\frac{k2\\pi}{3}$, xét $k=3m,3m+1$ bị loại do $\\sin x=\\frac{1}{2}$, còn $k=3m+2$ trùng với họ $x=\\frac{\\pi}{2}+k\\pi$. Vậy $S=\\left\\{\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}\\right\\}$. (1,50 điểm)",
-      "finalAnswer": "$S=\\left\\{\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}\\right\\}$."
+      "solution": "Điều kiện: $2\\sin x-1\\ne 0\\Leftrightarrow \\sin x\\ne \\frac{1}{2}$. (0,50 điểm)\nTử thức thành $2\\cos x\\left(\\sin3x-1\\right)=0$. Với $\\cos x=0\\Rightarrow x=\\frac{\\pi}{2}+k\\pi$ (nhận). Với $\\sin3x=1\\Rightarrow x=\\frac{\\pi}{6}+\\frac{k2\\pi}{3}$, xét $k=3m,3m+1$ bị loại do $\\sin x=\\frac{1}{2}$, còn $k=3m+2$ trùng với họ $x=\\frac{\\pi}{2}+k\\pi$. Vậy $S={\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}}$. (1,50 điểm)",
+      "finalAnswer": "$S={\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}}$. (1,50 điểm)"
     },
     {
       "number": 2,
       "topic": "Lượng giác thực tế",
       "skill": "Đo đạc thực địa; tính độ cao khinh khí cầu",
       "difficulty": "Vận dụng",
-      "points": 2,
+      "points": 2.0,
       "stem": "Một khinh khí cầu đang bay thẳng đứng lên cao. Tại hai điểm quan sát $A$ và $B$ trên mặt đất nằm ngang cách nhau $AB=120m$ (cùng nằm về một phía so với hình chiếu $H$ của khinh khí cầu trên mặt đất, $B$ nằm giữa $A$ và $H$), tại thời điểm $t_{1}$, người ta đo được góc nâng từ $A$ và $B$ lên khinh khí cầu ở vị trí $C$ lần lượt là $30^\\circ$ và $60^\\circ$. Sau đó khinh khí cầu tiếp tục bay thẳng đứng lên vị trí $D$, lúc này góc nâng từ $B$ lên $D$ đo được là $75^\\circ$.\na) Trình bày phương án đo đạc ngoài thực địa (dụng cụ cần chuẩn bị, cách xác định ba điểm $A,B,H$ thẳng hàng và quy trình đo các góc nâng để hạn chế sai số).\nb) Tính chính xác độ cao $HC$ ở thời điểm $t_{1}$ và quãng đường $CD$ khinh khí cầu đã bay lên thêm (không sử dụng máy tính cầm tay).",
       "solution": "a) Phương án đo đạc (0,75 điểm): Dùng giác kế đứng, thước dây $150m$, $2$ cọc tiêu; ngắm thẳng hàng $A,B,H$, đo $AB=120m$ và đo lặp 2-3 lần các góc nâng tại $A,B$.\nb) Tính toán (1,25 điểm): $\\widehat{ACB}=60^\\circ-30^\\circ=30^\\circ\\Rightarrow BC=AB=120m$. Suy ra $HC=120\\sin 60^\\circ=60\\sqrt{3}m$, $BH=60m$. Tiếp theo $HD=60\\tan 75^\\circ=120+60\\sqrt{3}m\\Rightarrow CD=120m$.",
       "finalAnswer": "b) Tính toán (1,25 điểm): $\\widehat{ACB}=60^\\circ-30^\\circ=30^\\circ\\Rightarrow BC=AB=120m$. Suy ra $HC=120\\sin 60^\\circ=60\\sqrt{3}m$, $BH=60m$. Tiếp theo $HD=60\\tan 75^\\circ=120+60\\sqrt{3}m\\Rightarrow CD=120m$",
@@ -36,7 +36,7 @@
       "topic": "Dãy số",
       "skill": "Dãy phân thức bậc nhất đưa về CSN q = 1/5",
       "difficulty": "Vận dụng cao",
-      "points": 2,
+      "points": 2.0,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=2$ và $u_{n+1}=\\frac{2u_{n}+3}{u_{n}+4}$ ($\\forall n\\ge 1$). Tìm công thức số hạng tổng quát $u_{n}$ theo $n$ và tính $\\lim u_{n}$.",
       "solution": "Ta có $\\frac{u_{n+1}-1}{u_{n+1}+3}=\\frac{1}{5}\\cdot \\frac{u_{n}-1}{u_{n}+3}$. Đặt $v_{n}=\\frac{u_{n}-1}{u_{n}+3}$, được $v_{1}=\\frac{1}{5}$, $v_{n}=\\frac{1}{5^{n}}\\Rightarrow u_{n}=\\frac{5^{n}+3}{5^{n}-1}$ và $\\lim u_{n}=1$.",
       "finalAnswer": "Ta có $\\frac{u_{n+1}-1}{u_{n+1}+3}=\\frac{1}{5}\\cdot \\frac{u_{n}-1}{u_{n}+3}$. Đặt $v_{n}=\\frac{u_{n}-1}{u_{n}+3}$, được $v_{1}=\\frac{1}{5}$, $v_{n}=\\frac{1}{5^{n}}\\Rightarrow u_{n}=\\frac{5^{n}+3}{5^{n}-1}$ và $\\lim u_{n}=1$"
@@ -46,7 +46,7 @@
       "topic": "Hệ phương trình",
       "skill": "Hằng đẳng thức bậc 3 và đánh giá Bunyakovsky",
       "difficulty": "Vận dụng",
-      "points": 2,
+      "points": 2.0,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{3}-y^{3}+3\\left(x^{2}-y^{2}\\right)+3\\left(x-y\\right)=0 \\\\ \\sqrt{x+2}+\\sqrt{6-y}=x^{2}-4x+8 \\end{cases}$$",
       "solution": "Phương trình đầu viết thành $\\left(x+1\\right)^{3}=\\left(y+1\\right)^{3}\\Leftrightarrow x=y$. Thế vào phương trình sau (với $-2\\le x\\le 6$): $VT=\\sqrt{x+2}+\\sqrt{6-x}\\le 4\\le \\left(x-2\\right)^{2}+4=VP$. Đẳng thức xảy ra khi $x=y=2$.",
       "finalAnswer": "Phương trình đầu viết thành $\\left(x+1\\right)^{3}=\\left(y+1\\right)^{3}\\Leftrightarrow x=y$. Thế vào phương trình sau (với $-2\\le x\\le 6$): $VT=\\sqrt{x+2}+\\sqrt{6-x}\\le 4\\le \\left(x-2\\right)^{2}+4=VP$. Đẳng thức xảy ra khi $x=y=2$"
@@ -56,7 +56,7 @@
       "topic": "Bất đẳng thức",
       "skill": "Đổi biến phần bù + Cauchy-Schwarz Engel",
       "difficulty": "Vận dụng cao",
-      "points": 1,
+      "points": 1.0,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $ab+bc+ca=3$. Chứng minh rằng:\n$$\\frac{1}{a^{2}+2}+\\frac{1}{b^{2}+2}+\\frac{1}{c^{2}+2}\\le 1.$$",
       "solution": "Đưa về $\\sum \\frac{a^{2}}{a^{2}+2}\\ge 1$. Áp dụng Cauchy--Schwarz dạng Engel: $\\sum \\frac{a^{2}}{a^{2}+2}\\ge \\frac{\\left(a+b+c\\right)^{2}}{a^{2}+b^{2}+c^{2}+6}=1$ (do $2\\left(ab+bc+ca\\right)=6$). Đẳng thức khi $a=b=c=1$.",
       "finalAnswer": "Đưa về $\\sum \\frac{a^{2}}{a^{2}+2}\\ge 1$. Áp dụng Cauchy--Schwarz dạng Engel: $\\sum \\frac{a^{2}}{a^{2}+2}\\ge \\frac{\\left(a+b+c\\right)^{2}}{a^{2}+b^{2}+c^{2}+6}=1$ (do $2\\left(ab+bc+ca\\right)=6$). Đẳng thức khi $a=b=c=1$"
@@ -66,7 +66,7 @@
       "topic": "Mũ & Logarit",
       "skill": "Bất phương trình logarit cơ số 1/2 và 2",
       "difficulty": "Vận dụng",
-      "points": 2,
+      "points": 2.0,
       "stem": "Giải bất phương trình logarit sau trên $\\mathbb{R}$:\n$$\\log_{\\frac{1}{2}}\\left(x^{2}-6x+8\\right)+2\\log_{2}\\left(x-1\\right)\\ge 0.$$",
       "solution": "Điều kiện: $x\\in \\left(1;2\\right)\\cup \\left(4;+\\infty\\right)$. Bất phương trình tương đương $\\left(x-1\\right)^{2}\\ge x^{2}-6x+8\\Leftrightarrow 4x\\ge 7\\Leftrightarrow x\\ge \\frac{7}{4}$. Kết hợp điều kiện được $S$ = [7/4; 2) $\\cup$ (4; +$\\infty$).",
       "finalAnswer": "Điều kiện: $x\\in \\left(1;2\\right)\\cup \\left(4;+\\infty\\right)$. Bất phương trình tương đương $\\left(x-1\\right)^{2}\\ge x^{2}-6x+8\\Leftrightarrow 4x\\ge 7\\Leftrightarrow x\\ge \\frac{7}{4}$. Kết hợp điều kiện được $S$ = [7/4; 2) $\\cup$ (4; +$\\infty$)"
@@ -76,7 +76,7 @@
       "topic": "Hình học phẳng",
       "skill": "Đường trung trực MN của EF và góc vuông MEN",
       "difficulty": "Vận dụng cao",
-      "points": 2,
+      "points": 2.0,
       "stem": "Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$, đường cao $AD$, trực tâm $H$. Đường tròn đường kính $BC$ cắt hai cạnh $AB,AC$ lần lượt tại $F,E$ ($E\\ne C,F\\ne B$). Gọi $M$ là trung điểm của đoạn thẳng $AH$ và $N$ là trung điểm của cạnh $BC$.\na) Chứng minh $MN$ là đường trung trực của đoạn thẳng $EF$.\nb) Chứng minh $\\widehat{MEN}=90^\\circ$.",
       "solution": "a) (1,00 điểm): $NE=NF=\\frac{BC}{2}$ và $ME=MF=\\frac{AH}{2}$ (trung tuyến ứng với cạnh huyền trong $\\triangle AEH,\\triangle AFH$ vuông). Suy ra $MN$ là trung trực của $EF$.\nb) (1,00 điểm): $\\widehat{MEA}=\\widehat{MAE}$ và $\\widehat{NEC}=\\widehat{NCE}$, mà $\\widehat{MAE}+\\widehat{NCE}=90^\\circ$ (trong $\\triangle ADC$ vuông) $\\Rightarrow \\widehat{MEN}=90^\\circ$.",
       "finalAnswer": "b) (1,00 điểm): $\\widehat{MEA}=\\widehat{MAE}$ và $\\widehat{NEC}=\\widehat{NCE}$, mà $\\widehat{MAE}+\\widehat{NCE}=90^\\circ$ (trong $\\triangle ADC$ vuông) $\\Rightarrow \\widehat{MEN}=90^\\circ$",
@@ -89,7 +89,7 @@
       "topic": "Tọa độ Oxy",
       "skill": "Đối xứng qua phân giác + vuông góc tại A",
       "difficulty": "Vận dụng",
-      "points": 2,
+      "points": 2.0,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ vuông tại $A$ có đỉnh $B\\left(-1;2\\right)$, đường phân giác trong góc $A$ có phương trình $d:x+y-3=0$, đỉnh $C$ nằm trên đường thẳng $\\Delta:x+y-7=0$ và đỉnh $A$ có hoành độ dương. Tìm tọa độ các đỉnh $A$ và $C$.",
       "solution": "Đối xứng $B\\left(-1;2\\right)$ qua $d:x+y-3=0$ được $B'\\left(1;4\\right)\\in AC$. Đặt $A\\left(t;3-t\\right)\\in d$ ($t>0$), từ $\\overrightarrow{AB}\\cdot \\overrightarrow{AB'}=0$ giải được $t=1\\Rightarrow A\\left(1;2\\right)$. Đường thẳng $AC:x=1$ cắt $\\Delta$ tại $C\\left(1;6\\right)$.",
       "finalAnswer": "Đối xứng $B\\left(-1;2\\right)$ qua $d:x+y-3=0$ được $B'\\left(1;4\\right)\\in AC$. Đặt $A\\left(t;3-t\\right)\\in d$ ($t>0$), từ $\\overrightarrow{AB}\\cdot \\overrightarrow{AB'}=0$ giải được $t=1\\Rightarrow A\\left(1;2\\right)$. Đường thẳng $AC:x=1$ cắt $\\Delta$ tại $C\\left(1;6\\right)$",
@@ -102,18 +102,18 @@
       "topic": "Tổ hợp - Xác suất - Suy luận",
       "skill": "Tam giác tù 20-giác đều; Dirichlet phần lẻ",
       "difficulty": "Vận dụng cao",
-      "points": 3,
+      "points": 3.0,
       "stem": "a) (1,5 điểm) Cho đa giác đều có $20$ đỉnh nội tiếp đường tròn $\\left(O\\right)$. Chọn ngẫu nhiên $3$ đỉnh trong $20$ đỉnh đó để tạo thành một tam giác. Tính xác suất để tam giác được chọn là tam giác tù.\nb) (1,5 điểm) Chứng minh rằng trong $101$ số tự nhiên phân biệt bất kỳ được chọn từ tập hợp ${1;2;3;\\ldots;200}$, luôn tồn tại hai số sao cho số này chia hết cho số kia.",
-      "solution": "a) (1,50 điểm): $n\\left(\\Omega\\right)=C_{20}^{3}=1140$. Tam giác tù có 3 đỉnh nằm trong cung nhỏ hơn nửa đường tròn: $n\\left(A\\right)=20\\cdot C_{9}^{2}=720\\Rightarrow P\\left(A\\right)=\\frac{12}{19}$.\nb) (1,50 điểm): Viết mỗi số dạng $2^{k}\\cdot m$ với $m$ lẻ $\\in \\{1;3;\\ldots;199\\}$ (100 giá trị). Chọn $101$ số theo Dirichlet có 2 số cùng phần lẻ $m$, suy ra số lớn chia hết cho số nhỏ.",
-      "finalAnswer": "b) (1,50 điểm): Viết mỗi số dạng $2^{k}\\cdot m$ với $m$ lẻ $\\in \\{1;3;\\ldots;199\\}$ (100 giá trị). Chọn $101$ số theo Dirichlet có 2 số cùng phần lẻ $m$, suy ra số lớn chia hết cho số nhỏ"
+      "solution": "a) (1,50 điểm): $n\\left(\\Omega\\right)=C_{20}^{3}=1140$. Tam giác tù có 3 đỉnh nằm trong cung nhỏ hơn nửa đường tròn: $n\\left(A\\right)=20\\cdot C_{9}^{2}=720\\Rightarrow P\\left(A\\right)=\\frac{12}{19}$.\nb) (1,50 điểm): Viết mỗi số dạng $2^{k}\\cdot m$ với $m$ lẻ $\\in {1;3;\\ldots;199}$ (100 giá trị). Chọn $101$ số theo Dirichlet có 2 số cùng phần lẻ $m$, suy ra số lớn chia hết cho số nhỏ.",
+      "finalAnswer": "b) (1,50 điểm): Viết mỗi số dạng $2^{k}\\cdot m$ với $m$ lẻ $\\in {1;3;\\ldots;199}$ (100 giá trị). Chọn $101$ số theo Dirichlet có 2 số cùng phần lẻ $m$, suy ra số lớn chia hết cho số nhỏ"
     },
     {
       "number": 10,
       "topic": "Số học",
       "skill": "Phương trình p^2 - 2q^2 = 1 chia hết cho 8",
       "difficulty": "Vận dụng cao",
-      "points": 2,
-      "stem": "Tìm tất cả các cặp số nguyên tố $\\left(p;q\\right)$ thỏa mãn phương trình $p^{2}-2q^{2}=1$.",
+      "points": 2.0,
+      "stem": "Tìm tất cả các cặp số nguyên tố $\\left(p;q\\right)$ thỏa mãn phương trình $p^{2}-2q^{2}=1$.\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
       "solution": "$\\left(p-1\\right)\\left(p+1\\right)=2q^{2}$. Do $p$ nguyên tố lẻ nên $\\left(p-1\\right)\\left(p+1\\right)\\vdots 8\\Rightarrow q^{2}\\vdots 4\\Rightarrow q=2\\Rightarrow p=3$. Vậy $\\left(p;q\\right)=\\left(3;2\\right)$.",
       "finalAnswer": "$\\left(p;q\\right)=\\left(3;2\\right)$"
     }

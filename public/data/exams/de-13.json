@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20,
+  "totalPoints": 20.0,
   "questionCount": 10,
   "questions": [
     {
@@ -13,17 +13,17 @@
       "topic": "Lượng giác",
       "skill": "Phân tích nhân tử tử thức, đối chiếu ĐKXĐ của mẫu",
       "difficulty": "Thông hiểu",
-      "points": 2,
+      "points": 2.0,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$\\frac{2\\sin2x-2\\sin x-2\\cos x+1}{\\cos2x-\\sin x}=0.$",
       "solution": "Điều kiện: $\\cos2x-\\sin x\\ne 0\\Leftrightarrow -\\left(2\\sin x-1\\right)\\left(\\sin x+1\\right)\\ne 0\\Leftrightarrow \\sin x\\ne \\frac{1}{2}$ và $\\sin x\\ne -1$. (0,50 điểm)\nPhân tích tử thức: $\\left(2\\sin x-1\\right)\\left(2\\cos x-1\\right)=0$. Đối chiếu điều kiện, ta được $2\\cos x-1=0\\Leftrightarrow x=\\pm \\frac{\\pi}{3}+k2\\pi$ ($k\\in \\mathbb{Z}$, thỏa mãn). (1,50 điểm)",
-      "finalAnswer": "Phân tích tử thức: $\\left(2\\sin x-1\\right)\\left(2\\cos x-1\\right)=0$. Đối chiếu điều kiện, ta được $2\\cos x-1=0\\Leftrightarrow x=\\pm \\frac{\\pi}{3}+k2\\pi$ ($k\\in \\mathbb{Z}$, thỏa mãn)."
+      "finalAnswer": "Phân tích tử thức: $\\left(2\\sin x-1\\right)\\left(2\\cos x-1\\right)=0$. Đối chiếu điều kiện, ta được $2\\cos x-1=0\\Leftrightarrow x=\\pm \\frac{\\pi}{3}+k2\\pi$ ($k\\in \\mathbb{Z}$, thỏa mãn). (1,50 điểm)"
     },
     {
       "number": 2,
       "topic": "Lượng giác thực tế",
       "skill": "Đo đạc chiều cao núi khi chân khuất & định lý Sin",
       "difficulty": "Vận dụng",
-      "points": 2,
+      "points": 2.0,
       "stem": "Để đo chiều cao $h=CH$ của một ngọn núi (với $C$ là đỉnh núi và $H$ là hình chiếu vuông góc của $C$ trên mặt phẳng ngang chứa mặt đất), một trắc đạc viên chọn hai điểm $A,B$ trên mặt đất bằng phẳng cách nhau $AB=30\\sqrt{2}m$ ($A,B,H$ không thẳng hàng). Trên mặt phẳng ngang, người ta đo được $\\widehat{HAB}=75^\\circ$, $\\widehat{HBA}=45^\\circ$; đồng thời góc nâng từ $A$ lên đỉnh $C$ là $\\widehat{CAH}=30^\\circ$.\na) Trình bày phương án đo đạc ngoài thực địa (dụng cụ, cách đo các góc ngang $\\widehat{HAB},\\widehat{HBA}$ khi $H$ nằm khuất bên trong lòng núi và cách đo góc nâng $\\widehat{CAH}$).\nb) Tính chính xác chiều cao $h=CH$ của ngọn núi và tính $\\tan\\widehat{CBH}$ (không dùng máy tính cầm tay).",
       "solution": "a) Phương án đo đạc (0,75 điểm): Dùng máy kinh vĩ (hoặc giác kế), thước dây $50m$, $2$ cọc tiêu. Do $CH$ thẳng đứng nên ngắm theo phương ngang từ $A$ và $B$ về đỉnh $C$ cho đúng hướng về $H$, đo $\\widehat{HAB}=75^\\circ$, $\\widehat{HBA}=45^\\circ$, rồi quay ống ngắm theo phương thẳng đứng tại $A$ đo góc nâng $\\widehat{CAH}=30^\\circ$ (lặp 2-3 lần).\nb) Tính toán (1,25 điểm): Trong $\\triangle ABH$, $\\widehat{AHB}=60^\\circ\\Rightarrow AH=\\frac{30\\sqrt{2}\\sin 45^\\circ}{\\sin 60^\\circ}=20\\sqrt{3}m\\Rightarrow CH=AHtan30^\\circ=20m$. Lại có $BH=\\frac{30\\sqrt{2}\\sin 75^\\circ}{\\sin 60^\\circ}=30+10\\sqrt{3}m\\Rightarrow \\tan\\widehat{CBH}=\\frac{20}{30+10\\sqrt{3}}=1-\\frac{\\sqrt{3}}{3}$.",
       "finalAnswer": "b) Tính toán (1,25 điểm): Trong $\\triangle ABH$, $\\widehat{AHB}=60^\\circ\\Rightarrow AH=\\frac{30\\sqrt{2}\\sin 45^\\circ}{\\sin 60^\\circ}=20\\sqrt{3}m\\Rightarrow CH=AHtan30^\\circ=20m$. Lại có $BH=\\frac{30\\sqrt{2}\\sin 75^\\circ}{\\sin 60^\\circ}=30+10\\sqrt{3}m\\Rightarrow \\tan\\widehat{CBH}=\\frac{20}{30+10\\sqrt{3}}=1-\\frac{\\sqrt{3}}{3}$",
@@ -36,7 +36,7 @@
       "topic": "Dãy số & Giới hạn",
       "skill": "Dãy tuyến tính bậc 2 và sai phân tìm lim S_n = 2",
       "difficulty": "Vận dụng cao",
-      "points": 2,
+      "points": 2.0,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=1$, $u_{2}=5$ và\n$u_{n+2}=5u_{n+1}-6u_{n}, \\forall n\\ge 1.$\na) Tìm công thức số hạng tổng quát của dãy số $\\left(u_{n}\\right)$.\nb) Đặt $S_{n}=\\sum_{k=1}^{n}\\frac{6^{k}}{u_{k}\\cdot u_{k+1}}$. Chứng minh dãy số $\\left(S_{n}\\right)$ có giới hạn hữu hạn và tìm $\\lim S_{n}$.",
       "solution": "a) (1,00 điểm): Phương trình đặc trưng $\\lambda^{2}-5\\lambda+6=0\\Rightarrow \\lambda=2,3$. Giải hệ điều kiện đầu $u_{1}=1,u_{2}=5$ được $u_{n}=3^{n}-2^{n}$.\nb) (1,00 điểm): Ta có $\\frac{2^{k}}{u_{k}}-\\frac{2^{k+1}}{u_{k+1}}=\\frac{6^{k}}{u_{k}u_{k+1}}\\Rightarrow S_{n}=2-\\frac{2^{n+1}}{3^{n+1}-2^{n+1}}\\to 2$ khi $n\\to +\\infty$.",
       "finalAnswer": "b) (1,00 điểm): Ta có $\\frac{2^{k}}{u_{k}}-\\frac{2^{k+1}}{u_{k+1}}=\\frac{6^{k}}{u_{k}u_{k+1}}\\Rightarrow S_{n}=2-\\frac{2^{n+1}}{3^{n+1}-2^{n+1}}\\to 2$ khi $n\\to +\\infty$"
@@ -46,17 +46,17 @@
       "topic": "Hệ phương trình",
       "skill": "Hệ đối xứng loại 2 kết hợp đánh giá miền nghiệm",
       "difficulty": "Vận dụng",
-      "points": 2,
-      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+y=\\sqrt{5y+1}+8 \\\\ y^{2}+x=\\sqrt{5x+1}+8 \\end{cases}$$",
+      "points": 2.0,
+      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$x^{2}+y=\\sqrt{5y+1}+8 y^{2}+x=\\sqrt{5x+1}+8$",
       "solution": "Điều kiện: $x,y\\ge -\\frac{1}{5}$. Từ $x^{2}+y\\ge 8$ và $y^{2}+x\\ge 8$, suy ra $x+y\\ge 2$ (nếu $x<1$ thì $y\\ge 8-x^{2}>7\\Rightarrow x+y>2$). (0,75 điểm)\nTrừ hai phương trình: $\\left(x-y\\right)\\left(x+y-1+\\frac{5}{\\sqrt{5x+1}+\\sqrt{5y+1}}\\right)=0\\Rightarrow x=y$. Thế vào $x^{2}+x-8=\\sqrt{5x+1}$ ($x>2$) $\\Rightarrow \\left(x-3\\right)\\left(x^{3}+5x^{2}-21\\right)=0\\Rightarrow x=3$. Vậy $\\left(x;y\\right)=\\left(3;3\\right)$. (1,25 điểm)",
-      "finalAnswer": "$\\left(x;y\\right)=\\left(3;3\\right)$."
+      "finalAnswer": "$\\left(x;y\\right)=\\left(3;3\\right)$. (1,25 điểm)"
     },
     {
       "number": 5,
       "topic": "Bất đẳng thức",
       "skill": "Đổi biến x = 1/a và Cauchy-Schwarz dạng Engel",
       "difficulty": "Vận dụng cao",
-      "points": 1,
+      "points": 1.0,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $abc=1$. Chứng minh rằng:\n$\\frac{1}{a^{3}\\left(b+c\\right)}+\\frac{1}{b^{3}\\left(c+a\\right)}+\\frac{1}{c^{3}\\left(a+b\\right)}\\ge \\frac{3}{2}.$",
       "solution": "Đặt $x=\\frac{1}{a},y=\\frac{1}{b},z=\\frac{1}{c}$ ($xyz=1$). Biểu thức thành $\\frac{x^{2}}{y+z}+\\frac{y^{2}}{z+x}+\\frac{z^{2}}{x+y}\\ge \\frac{\\left(x+y+z\\right)^{2}}{2\\left(x+y+z\\right)}=\\frac{x+y+z}{2}\\ge \\frac{3\\sqrt[3]{xyz}}{2}=\\frac{3}{2}$. Dấu bằng tại $a=b=c=1$.",
       "finalAnswer": "Đặt $x=\\frac{1}{a},y=\\frac{1}{b},z=\\frac{1}{c}$ ($xyz=1$). Biểu thức thành $\\frac{x^{2}}{y+z}+\\frac{y^{2}}{z+x}+\\frac{z^{2}}{x+y}\\ge \\frac{\\left(x+y+z\\right)^{2}}{2\\left(x+y+z\\right)}=\\frac{x+y+z}{2}\\ge \\frac{3\\sqrt[3]{xyz}}{2}=\\frac{3}{2}$. Dấu bằng tại $a=b=c=1$"
@@ -66,7 +66,7 @@
       "topic": "Mũ & Logarit",
       "skill": "Bất phương trình dùng hàm đặc trưng",
       "difficulty": "Vận dụng",
-      "points": 2,
+      "points": 2.0,
       "stem": "Giải bất phương trình mũ - logarit sau trên $\\mathbb{R}$:\n$\\log_{2}\\left(\\frac{x^{2}-2x+3}{x+3}\\right)+2^{x^{2}-2x+3}-8\\cdot 2^{x}\\le 0.$",
       "solution": "Điều kiện: $x>-3$. Biến đổi thành $\\log_{2}\\left(x^{2}-2x+3\\right)+2^{x^{2}-2x+3}\\le \\log_{2}\\left(x+3\\right)+2^{x+3}$. Do $f\\left(t\\right)=\\log_{2}t+2^{t}$ đồng biến trên $\\left(0;+\\infty\\right)$ nên $x^{2}-2x+3\\le x+3\\Leftrightarrow 0\\le x\\le 3$.",
       "finalAnswer": "Điều kiện: $x>-3$. Biến đổi thành $\\log_{2}\\left(x^{2}-2x+3\\right)+2^{x^{2}-2x+3}\\le \\log_{2}\\left(x+3\\right)+2^{x+3}$. Do $f\\left(t\\right)=\\log_{2}t+2^{t}$ đồng biến trên $\\left(0;+\\infty\\right)$ nên $x^{2}-2x+3\\le x+3\\Leftrightarrow 0\\le x\\le 3$"
@@ -76,7 +76,7 @@
       "topic": "Hình học phẳng",
       "skill": "Tâm nội tiếp DB = DC = DI và hệ thức DI^2 = DM$\\cdot$DE",
       "difficulty": "Vận dụng cao",
-      "points": 2,
+      "points": 2.0,
       "stem": "Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$ và có trực tâm $H$. Gọi $I$ là tâm đường tròn nội tiếp tam giác $ABC$. Tia $AI$ cắt đường tròn $\\left(O\\right)$ tại điểm thứ hai $D$ ($D\\ne A$). Kẻ đường kính $DE$ của đường tròn $\\left(O\\right)$, gọi $M$ là trung điểm của cạnh $BC$.\na) Chứng minh $DB=DC=DI$.\nb) Chứng minh $DI^{2}=DM\\cdot DE$ và đường thẳng $AD$ là phân giác của góc $\\widehat{OAH}$.",
       "solution": "a) (1,00 điểm): $D$ là điểm chính giữa cung $BC$ nên $DB=DC$. Lại có $\\widehat{BID}=\\widehat{IBD}=\\frac{\\widehat{A}+\\widehat{B}}{2}\\Rightarrow DB=DI$.\nb) (1,00 điểm): Trong $\\triangle DBE$ vuông tại $B$ đường cao $BM$: $DB^{2}=DM\\cdot DE\\Rightarrow DI^{2}=DM\\cdot DE$. Có $AH\\parallel OM$ (cùng $\\perp BC$) $\\Rightarrow \\widehat{HAD}=\\widehat{ADE}=\\widehat{OAD}$, tức $AD$ là phân giác $\\widehat{OAH}$.",
       "finalAnswer": "b) (1,00 điểm): Trong $\\triangle DBE$ vuông tại $B$ đường cao $BM$: $DB^{2}=DM\\cdot DE\\Rightarrow DI^{2}=DM\\cdot DE$. Có $AH\\parallel OM$ (cùng $\\perp BC$) $\\Rightarrow \\widehat{HAD}=\\widehat{ADE}=\\widehat{OAD}$, tức $AD$ là phân giác $\\widehat{OAH}$",
@@ -89,7 +89,7 @@
       "topic": "Tọa độ Oxy",
       "skill": "Tam giác cân, giao điểm và tham số hóa tọa độ",
       "difficulty": "Vận dụng",
-      "points": 2,
+      "points": 2.0,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ cân tại $A$. Biết đường thẳng $BC$ có phương trình $x-2y+3=0$, đường cao kẻ từ đỉnh $B$ có phương trình $4x-3y+2=0$ và đỉnh $A$ nằm trên đường thẳng $d:x+y-8=0$. Tìm tọa độ các đỉnh $A,B,C$.",
       "solution": "$B=BC\\cap BH=\\left(1;2\\right)$. Tham số hóa $A\\left(t;8-t\\right)$, $AC$ qua $A$ vuông góc $BH$ có phương trình $3x+4y-32+t=0$, cắt $BC$ tại $C\\left(\\frac{26-t}{5};\\frac{41-t}{10}\\right)$. Từ $AB^{2}=AC^{2}\\Leftrightarrow \\left(t-1\\right)\\left(t-21\\right)=0$. Loại $t=21$ (vì $C\\equiv B$), nhận $t=1\\Rightarrow A\\left(1;7\\right),B\\left(1;2\\right),C\\left(5;4\\right)$.",
       "finalAnswer": "$B=BC\\cap BH=\\left(1;2\\right)$. Tham số hóa $A\\left(t;8-t\\right)$, $AC$ qua $A$ vuông góc $BH$ có phương trình $3x+4y-32+t=0$, cắt $BC$ tại $C\\left(\\frac{26-t}{5};\\frac{41-t}{10}\\right)$. Từ $AB^{2}=AC^{2}\\Leftrightarrow \\left(t-1\\right)\\left(t-21\\right)=0$. Loại $t=21$ (vì $C\\equiv B$), nhận $t=1\\Rightarrow A\\left(1;7\\right),B\\left(1;2\\right),C\\left(5;4\\right)$",
@@ -102,7 +102,7 @@
       "topic": "Tổ hợp - Xác suất - Suy luận",
       "skill": "Xác suất Bernoulli độc lập; Nguyên tắc cực hạn",
       "difficulty": "Vận dụng cao",
-      "points": 3,
+      "points": 3.0,
       "stem": "a) (1,5 điểm) Hai xạ thủ $A$ và $B$ mỗi người bắn độc lập $3$ phát đạn vào bia. Xác suất bắn trúng bia ở mỗi phát của xạ thủ $A$ là $\\frac{2}{3}$, của xạ thủ $B$ là $\\frac{1}{2}$. Tính xác suất để xạ thủ $A$ có số phát bắn trúng nhiều hơn xạ thủ $B$.\nb) (1,5 điểm) Cho $2027$ điểm phân biệt trên mặt phẳng sao cho không có ba điểm nào thẳng hàng. Chứng minh rằng luôn tồn tại một đường tròn đi qua $3$ trong số các điểm đã cho mà bên trong đường tròn đó không chứa bất kỳ điểm nào trong $2024$ điểm còn lại.",
       "solution": "a) Xác suất Bernoulli (1,50 điểm): $P\\left(X=0\\right)=\\frac{1}{27},P\\left(X=1\\right)=\\frac{2}{9},P\\left(X=2\\right)=\\frac{4}{9},P\\left(X=3\\right)=\\frac{8}{27}$ và $P\\left(Y=0\\right)=\\frac{1}{8},P\\left(Y=1\\right)=\\frac{3}{8},P\\left(Y=2\\right)=\\frac{3}{8},P\\left(Y=3\\right)=\\frac{1}{8}$. Suy ra $P\\left(X>Y\\right)=\\frac{2}{9}\\cdot \\frac{1}{8}+\\frac{4}{9}\\cdot \\frac{4}{8}+\\frac{8}{27}\\cdot \\frac{7}{8}=\\frac{55}{108}$.\nb) Nguyên tắc cực hạn (1,50 điểm): Chọn $A,B$ có khoảng cách nhỏ nhất; chọn $C$ có $\\widehat{ACB}$ lớn nhất. Vì $AB$ nhỏ nhất nên $\\widehat{ACB}\\le 60^\\circ$. Nếu có $M$ nằm trong $\\left(ABC\\right)$: nếu $M$ cùng phía $C$ bờ $AB$ thì $\\widehat{AMB}>\\widehat{ACB}$ (mâu thuẫn); nếu $M$ khác phía $C$ bờ $AB$ thì $\\widehat{AMB}>180^\\circ-\\widehat{ACB}\\ge 120^\\circ\\Rightarrow MA<AB$ (mâu thuẫn).",
       "finalAnswer": "b) Nguyên tắc cực hạn (1,50 điểm): Chọn $A,B$ có khoảng cách nhỏ nhất; chọn $C$ có $\\widehat{ACB}$ lớn nhất. Vì $AB$ nhỏ nhất nên $\\widehat{ACB}\\le 60^\\circ$. Nếu có $M$ nằm trong $\\left(ABC\\right)$: nếu $M$ cùng phía $C$ bờ $AB$ thì $\\widehat{AMB}>\\widehat{ACB}$ (mâu thuẫn); nếu $M$ khác phía $C$ bờ $AB$ thì $\\widehat{AMB}>180^\\circ-\\widehat{ACB}\\ge 120^\\circ\\Rightarrow MA<AB$ (mâu thuẫn)"
@@ -112,8 +112,8 @@
       "topic": "Số học",
       "skill": "Tính chia hết cho 121 dùng biến đổi (2n+3)^2 + 11",
       "difficulty": "Vận dụng cao",
-      "points": 2,
-      "stem": "Tìm tất cả các số nguyên dương $n$ sao cho $n^{2}+3n+5$ chia hết cho $121$.",
+      "points": 2.0,
+      "stem": "Tìm tất cả các số nguyên dương $n$ sao cho $n^{2}+3n+5$ chia hết cho $121$.\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
       "solution": "Nếu $n^{2}+3n+5\\vdots121$ thì $4\\left(n^{2}+3n+5\\right)=\\left(2n+3\\right)^{2}+11\\vdots11\\Rightarrow 2n+3=11k\\Rightarrow 4\\left(n^{2}+3n+5\\right)=121k^{2}+11\\not\\vdots121$ (vô lý). Vậy không tồn tại số nguyên dương $n$ nào.",
       "finalAnswer": "không tồn tại số nguyên dương $n$ nào"
     }

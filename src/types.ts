@@ -185,10 +185,12 @@ export function resolvePublicAsset(relativePath: string): string {
 export const APP_BUILD_ID =
   typeof __APP_BUILD_ID__ !== 'undefined' ? __APP_BUILD_ID__ : 'dev';
 
+export const DATA_CACHE_VERSION = '20270101-exams-v2';
+
 export function resolveVersionedDataAsset(relativePath: string): string {
   const url = resolvePublicAsset(relativePath);
   const sep = url.includes('?') ? '&' : '?';
-  return `${url}${sep}v=${encodeURIComponent(APP_BUILD_ID)}`;
+  return `${url}${sep}v=${encodeURIComponent(`${APP_BUILD_ID}-${DATA_CACHE_VERSION}`)}`;
 }
 
 export const DEFAULT_LOGO_PATH = resolvePublicAsset('ltl-logo.webp');

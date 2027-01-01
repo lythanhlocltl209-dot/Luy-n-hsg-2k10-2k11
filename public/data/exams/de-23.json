@@ -5,7 +5,7 @@
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20,
+  "totalPoints": 20.0,
   "questionCount": 10,
   "questions": [
     {
@@ -13,27 +13,27 @@
       "topic": "Lượng giác",
       "skill": "Biến đổi tổng thành tích, đối chiếu điều kiện theo mod 3",
       "difficulty": "",
-      "points": 2,
+      "points": 2.0,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin4x+\\sin2x-2\\cos x}{2\\sin x-1}=0.$$",
-      "solution": "Điều kiện xác định: $\\sin x\\ne \\frac{1}{2}\\Leftrightarrow x\\ne \\frac{\\pi}{6}+k2\\pi$ và $x\\ne \\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nPhương trình tương đương $2\\cos x\\left(\\sin3x-1\\right)=0$. (0,50 điểm)\n$\\cos x=0\\Leftrightarrow x=\\frac{\\pi}{2}+k\\pi$ (thỏa mãn $\\sin x=\\pm 1\\ne \\frac{1}{2}$). (0,50 điểm)\n$\\sin3x=1\\Leftrightarrow x=\\frac{\\pi}{6}+\\frac{k2\\pi}{3}$: loại $k=3m,3m+1$ (vì $\\sin x=\\frac{1}{2}$), còn $k=3m+2$ trùng họ $\\cos x=0$. Kết luận $S=\\left\\{\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}\\right\\}$. (0,50 điểm)",
-      "finalAnswer": "$S=\\left\\{\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}\\right\\}$."
+      "solution": "Điều kiện xác định: $\\sin x\\ne \\frac{1}{2}\\Leftrightarrow x\\ne \\frac{\\pi}{6}+k2\\pi$ và $x\\ne \\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nPhương trình tương đương $2\\cos x\\left(\\sin3x-1\\right)=0$. (0,50 điểm)\n$\\cos x=0\\Leftrightarrow x=\\frac{\\pi}{2}+k\\pi$ (thỏa mãn $\\sin x=\\pm 1\\ne \\frac{1}{2}$). (0,50 điểm)\n$\\sin3x=1\\Leftrightarrow x=\\frac{\\pi}{6}+\\frac{k2\\pi}{3}$: loại $k=3m,3m+1$ (vì $\\sin x=\\frac{1}{2}$), còn $k=3m+2$ trùng họ $\\cos x=0$. Kết luận $S={\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}}$. (0,50 điểm)",
+      "finalAnswer": "$S={\\frac{\\pi}{2}+k\\pi |k\\in \\mathbb{Z}}$. (0,50 điểm)"
     },
     {
       "number": 2,
       "topic": "Mũ - Logarit",
       "skill": "Hàm đặc trưng giải phương trình mũ - logarit",
       "difficulty": "",
-      "points": 2,
+      "points": 2.0,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$\\log_{5}\\left(\\frac{x^{2}+4x+5}{3x+7}\\right)=5^{3x+7}-5^{x^{2}+4x+5}.$$",
       "solution": "Điều kiện xác định: $3x+7>0\\Leftrightarrow x>-\\frac{7}{3}$. (0,50 điểm)\nĐưa phương trình về $\\log_{5}\\left(x^{2}+4x+5\\right)+5^{x^{2}+4x+5}=\\log_{5}\\left(3x+7\\right)+5^{3x+7}$. (0,50 điểm)\nHàm $f\\left(t\\right)=\\log_{5}t+5^{t}$ đồng biến trên $\\left(0;+\\infty\\right)$, suy ra $x^{2}+4x+5=3x+7\\Leftrightarrow x^{2}+x-2=0\\Leftrightarrow x=1$ hoặc $x=-2$ (đều thỏa mãn). (1,00 điểm)",
-      "finalAnswer": "Hàm $f\\left(t\\right)=\\log_{5}t+5^{t}$ đồng biến trên $\\left(0;+\\infty\\right)$, suy ra $x^{2}+4x+5=3x+7\\Leftrightarrow x^{2}+x-2=0\\Leftrightarrow x=1$ hoặc $x=-2$ (đều thỏa mãn)."
+      "finalAnswer": "Hàm $f\\left(t\\right)=\\log_{5}t+5^{t}$ đồng biến trên $\\left(0;+\\infty\\right)$, suy ra $x^{2}+4x+5=3x+7\\Leftrightarrow x^{2}+x-2=0\\Leftrightarrow x=1$ hoặc $x=-2$ (đều thỏa mãn). (1,00 điểm)"
     },
     {
       "number": 3,
       "topic": "Dãy số - Giới hạn",
       "skill": "Lượng giác hóa dãy số và giới hạn dạng tan t / t",
       "difficulty": "",
-      "points": 2,
+      "points": 2.0,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=\\frac{1}{\\sqrt{3}}$ và $u_{n+1}=\\frac{u_{n}}{1+\\sqrt{1+u_{n}^{2}}}$, $\\forall n\\in \\mathbb{N}^*$.\na) (1,0 điểm) Tìm công thức số hạng tổng quát $u_{n}$ theo $n$.\nb) (1,0 điểm) Tính giới hạn $\\lim_{n\\to +\\infty}\\left(2^{n}u_{n}\\right)$.",
       "solution": "a) (1,00 điểm): Đặt $u_{n}=\\tan\\alpha_{n}$ với $\\alpha_{1}=\\frac{\\pi}{6}$. Từ $u_{n+1}=\\frac{\\sin\\alpha_{n}}{1+\\cos\\alpha_{n}}=\\tan\\frac{\\alpha_{n}}{2}$ suy ra $u_{n}=\\tan\\left(\\frac{\\pi}{3\\cdot 2^{n}}\\right)$.\nb) (1,00 điểm): $\\lim_{n\\to +\\infty}\\left(2^{n}u_{n}\\right)=\\frac{\\pi}{3}\\lim_{n\\to +\\infty}\\frac{\\tan\\left(\\frac{\\pi}{3\\cdot 2^{n}}\\right)}{\\frac{\\pi}{3\\cdot 2^{n}}}=\\frac{\\pi}{3}$.",
       "finalAnswer": "b) (1,00 điểm): $\\lim_{n\\to +\\infty}\\left(2^{n}u_{n}\\right)=\\frac{\\pi}{3}\\lim_{n\\to +\\infty}\\frac{\\tan\\left(\\frac{\\pi}{3\\cdot 2^{n}}\\right)}{\\frac{\\pi}{3\\cdot 2^{n}}}=\\frac{\\pi}{3}$"
@@ -43,17 +43,17 @@
       "topic": "Hệ phương trình",
       "skill": "Phân tích nhân tử bậc hai 2 ẩn và phương trình vô tỉ",
       "difficulty": "",
-      "points": 2,
-      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} 2x^{2}+y^{2}-3xy+3x-2y+1=0 \\\\ \\sqrt{x+2}+\\sqrt{y+4}=5 \\end{cases}$$",
+      "points": 2.0,
+      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$2x^{2}+y^{2}-3xy+3x-2y+1=0$$\n$$\\sqrt{x+2}+\\sqrt{y+4}=5.$$",
       "solution": "Điều kiện: $x\\ge -2,y\\ge -4$. (0,25 điểm) Phương trình đầu phân tích thành $\\left(2x-y+1\\right)\\left(x-y+1\\right)=0$. (0,50 điểm)\nVới $y=2x+1$: $\\sqrt{x+2}+\\sqrt{2x+5}=5\\Rightarrow x=2,y=5$. (0,50 điểm)\nVới $y=x+1$: $\\sqrt{x+2}+\\sqrt{x+5}=5\\Rightarrow \\sqrt{\\left(x+2\\right)\\left(x+5\\right)}=9-x\\Rightarrow x=\\frac{71}{25},y=\\frac{96}{25}$. (0,75 điểm)",
-      "finalAnswer": "Với $y=x+1$: $\\sqrt{x+2}+\\sqrt{x+5}=5\\Rightarrow \\sqrt{\\left(x+2\\right)\\left(x+5\\right)}=9-x\\Rightarrow x=\\frac{71}{25},y=\\frac{96}{25}$."
+      "finalAnswer": "Với $y=x+1$: $\\sqrt{x+2}+\\sqrt{x+5}=5\\Rightarrow \\sqrt{\\left(x+2\\right)\\left(x+5\\right)}=9-x\\Rightarrow x=\\frac{71}{25},y=\\frac{96}{25}$. (0,75 điểm)"
     },
     {
       "number": 5,
       "topic": "Hàm số - Thực tế",
       "skill": "Mô hình hóa thời gian trên bán nguyệt, GTLN - GTNN",
       "difficulty": "",
-      "points": 2,
+      "points": 2.0,
       "stem": "Trên một hồ nước hình bán nguyệt đường kính $AB=4km$, một vận động viên xuất phát từ $A$ để đi đến $B$ theo hành trình gồm hai chặng: chèo thuyền thẳng từ $A$ đến một điểm $C$ trên nửa đường tròn với vận tốc không đổi $4km / h$, sau đó chạy bộ dọc theo cung tròn $CB$ từ $C$ đến $B$ với vận tốc không đổi $8km / h$. Đặt $\\alpha =\\widehat{CAB}$ với $\\alpha \\in [0;\\frac{\\pi}{2}]$.\na) (1,0 điểm) Lập hàm số biểu thị tổng thời gian $T\\left(\\alpha\\right)$ (tính bằng giờ) mà vận động viên đi từ $A$ đến $B$ theo $\\alpha$.\nb) (1,0 điểm) Tìm giá trị lớn nhất và giá trị nhỏ nhất của $T\\left(\\alpha\\right)$ trên $[0;\\frac{\\pi}{2}]$ (giữ kết quả chính xác).",
       "solution": "a) (1,00 điểm): $AC=4\\cos\\alpha$, độ dài cung $CB$ là $2\\cdot 2\\alpha =4\\alpha$, suy ra $T\\left(\\alpha\\right)=\\cos\\alpha +\\frac{\\alpha}{2}$ trên $[0;\\frac{\\pi}{2}]$.\nb) (1,00 điểm): $T'\\left(\\alpha\\right)=-\\sin\\alpha +\\frac{1}{2}=0\\Leftrightarrow \\alpha =\\frac{\\pi}{6}$. So sánh $T\\left(0\\right)=1$, $T\\left(\\frac{\\pi}{6}\\right)=\\frac{\\sqrt{3}}{2}+\\frac{\\pi}{12}$, $T\\left(\\frac{\\pi}{2}\\right)=\\frac{\\pi}{4}$: $\\max T=\\frac{\\sqrt{3}}{2}+\\frac{\\pi}{12}$ tại $\\alpha =\\frac{\\pi}{6}$ và $\\min T=\\frac{\\pi}{4}$ tại $\\alpha =\\frac{\\pi}{2}$.",
       "finalAnswer": "b) (1,00 điểm): $T'\\left(\\alpha\\right)=-\\sin\\alpha +\\frac{1}{2}=0\\Leftrightarrow \\alpha =\\frac{\\pi}{6}$. So sánh $T\\left(0\\right)=1$, $T\\left(\\frac{\\pi}{6}\\right)=\\frac{\\sqrt{3}}{2}+\\frac{\\pi}{12}$, $T\\left(\\frac{\\pi}{2}\\right)=\\frac{\\pi}{4}$: $\\max T=\\frac{\\sqrt{3}}{2}+\\frac{\\pi}{12}$ tại $\\alpha =\\frac{\\pi}{6}$ và $\\min T=\\frac{\\pi}{4}$ tại $\\alpha =\\frac{\\pi}{2}$"
@@ -63,7 +63,7 @@
       "topic": "Bất đẳng thức",
       "skill": "Đánh giá AM-GM kết hợp đồng nhất thức abc = 1",
       "difficulty": "",
-      "points": 1,
+      "points": 1.0,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $abc=1$. Chứng minh rằng:\n$$\\frac{1}{a^{2}+2b^{2}+3}+\\frac{1}{b^{2}+2c^{2}+3}+\\frac{1}{c^{2}+2a^{2}+3}\\le \\frac{1}{2}.$$",
       "solution": "Ta có $a^{2}+2b^{2}+3=\\left(a^{2}+b^{2}\\right)+\\left(b^{2}+1\\right)+2\\ge 2\\left(ab+b+1\\right)$. Cộng ba bất đẳng thức và dùng đẳng thức $\\sum \\frac{1}{ab+b+1}=1$ (khi $abc=1$) suy ra $VT\\le \\frac{1}{2}$. Dấu bằng tại $a=b=c=1$.",
       "finalAnswer": "Ta có $a^{2}+2b^{2}+3=\\left(a^{2}+b^{2}\\right)+\\left(b^{2}+1\\right)+2\\ge 2\\left(ab+b+1\\right)$. Cộng ba bất đẳng thức và dùng đẳng thức $\\sum \\frac{1}{ab+b+1}=1$ (khi $abc=1$) suy ra $VT\\le \\frac{1}{2}$. Dấu bằng tại $a=b=c=1$"
@@ -73,38 +73,38 @@
       "topic": "Hình học phẳng",
       "skill": "Tiếp tuyến đường kính, tứ giác nội tiếp và tỉ số Sin",
       "difficulty": "",
-      "points": 2,
+      "points": 2.0,
       "stem": "Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$ có đường kính $AD$. Tiếp tuyến của đường tròn $\\left(O\\right)$ tại $D$ cắt đường thẳng $BC$ tại điểm $E$. Đường thẳng $EO$ cắt các đường thẳng $AB$ và $AC$ lần lượt tại $M$ và $N$. Chứng minh rằng $OM=ON$.",
       "solution": "Gọi $H$ là trung điểm $BC$, ta có $OH\\perp BC$ và $OD\\perp DE$, nên $O,H,D,E$ đồng viên trên đường tròn đường kính $OE$, và $OH=R\\cos A$. (1,00 điểm) Áp dụng định lý Sin trong $\\triangle OAM,\\triangle OAN$ và liên hệ góc từ đường tròn $\\left(OHDE\\right)$ chứng minh được $OM=ON$. (1,00 điểm)",
-      "finalAnswer": "Gọi $H$ là trung điểm $BC$, ta có $OH\\perp BC$ và $OD\\perp DE$, nên $O,H,D,E$ đồng viên trên đường tròn đường kính $OE$, và $OH=R\\cos A$. (1,00 điểm) Áp dụng định lý Sin trong $\\triangle OAM,\\triangle OAN$ và liên hệ góc từ đường tròn $\\left(OHDE\\right)$ chứng minh được $OM=ON$."
+      "finalAnswer": "Gọi $H$ là trung điểm $BC$, ta có $OH\\perp BC$ và $OD\\perp DE$, nên $O,H,D,E$ đồng viên trên đường tròn đường kính $OE$, và $OH=R\\cos A$. (1,00 điểm) Áp dụng định lý Sin trong $\\triangle OAM,\\triangle OAN$ và liên hệ góc từ đường tròn $\\left(OHDE\\right)$ chứng minh được $OM=ON$. (1,00 điểm)"
     },
     {
       "number": 8,
       "topic": "Tọa độ phẳng Oxy",
       "skill": "Đường cao, vectơ và diện tích tam giác trên Oxy",
       "difficulty": "",
-      "points": 2,
+      "points": 2.0,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có phương trình cạnh $AB:x-1=0$, phương trình cạnh $BC:x-2y+3=0$ và đường cao kẻ từ đỉnh $B$ có phương trình $4x-3y+2=0$. Biết diện tích tam giác $ABC$ bằng $10$ và đỉnh $C$ có hoành độ lớn hơn $1$. Tìm tọa độ các đỉnh $A,B,C$ của tam giác $ABC$.",
       "solution": "Giao điểm của $AB$ và $BC$ là $B\\left(1;2\\right)$. (0,50 điểm) Đặt $A\\left(1;a\\right)$ và $C\\left(2t-3;t\\right)$ với $t>2$. Do $AC\\perp d_{B}$ nên $a=\\frac{5t-6}{2}$. (0,75 điểm) Từ $S_{\\triangle ABC}=|\\left(t-2\\right)\\left(a-2\\right)|=10$ giải được $t=4$ (nhận), suy ra $A\\left(1;7\\right),B\\left(1;2\\right),C\\left(5;4\\right)$. (0,75 điểm)",
-      "finalAnswer": "Giao điểm của $AB$ và $BC$ là $B\\left(1;2\\right)$. (0,50 điểm) Đặt $A\\left(1;a\\right)$ và $C\\left(2t-3;t\\right)$ với $t>2$. Do $AC\\perp d_{B}$ nên $a=\\frac{5t-6}{2}$. (0,75 điểm) Từ $S_{\\triangle ABC}=|\\left(t-2\\right)\\left(a-2\\right)|=10$ giải được $t=4$ (nhận), suy ra $A\\left(1;7\\right),B\\left(1;2\\right),C\\left(5;4\\right)$."
+      "finalAnswer": "Giao điểm của $AB$ và $BC$ là $B\\left(1;2\\right)$. (0,50 điểm) Đặt $A\\left(1;a\\right)$ và $C\\left(2t-3;t\\right)$ với $t>2$. Do $AC\\perp d_{B}$ nên $a=\\frac{5t-6}{2}$. (0,75 điểm) Từ $S_{\\triangle ABC}=|\\left(t-2\\right)\\left(a-2\\right)|=10$ giải được $t=4$ (nhận), suy ra $A\\left(1;7\\right),B\\left(1;2\\right),C\\left(5;4\\right)$. (0,75 điểm)"
     },
     {
       "number": 9,
       "topic": "Tổ hợp - Xác suất",
       "skill": "Đếm tam giác tù trên đa giác đều; Dirichlet chia hết",
       "difficulty": "",
-      "points": 3,
-      "stem": "a) (1,5 điểm) Cho đa giác đều $20$ đỉnh nội tiếp đường tròn $\\left(O\\right)$. Chọn ngẫu nhiên $3$ đỉnh trong $20$ đỉnh đó để tạo thành một tam giác. Tính xác suất để tam giác được chọn là tam giác tù và không có cạnh nào là cạnh của đa giác đã cho.\nb) (1,5 điểm) Cho tập hợp $S=\\{1;2;3;\\ldots;2026\\}$.\n1) Chứng minh rằng nếu chọn ngẫu nhiên $1014$ số phân biệt từ $S$ thì luôn tồn tại ít nhất hai số được chọn sao cho số này chia hết cho số kia.\n2) Hãy chỉ ra một cách chọn gồm đúng $1013$ số phân biệt từ $S$ sao cho không có hai số nào trong $1013$ số đó chia hết cho nhau.",
-      "solution": "a) (1,50 điểm): $n\\left(\\Omega\\right)=C_{20}^{3}=1140$. Tam giác tù không có cạnh đa giác ứng với cung lớn nhất $m\\in \\{11;\\ldots;16\\}$: $n\\left(E\\right)=20\\sum_{m=11}^{16}\\left(17-m\\right)=420\\Rightarrow P\\left(E\\right)=\\frac{420}{1140}=\\frac{7}{19}$.\nb) (1,50 điểm): 1) Biểu diễn $x=2^{k}m$ với $m$ lẻ $\\in \\{1;3;\\ldots;2025\\}$ ($1013$ số lẻ). Chọn $1014$ số chắc chắn có $2$ số cùng $m$, nên số lớn chia hết cho số nhỏ. 2) Chọn $T=\\{1014;1015;\\ldots;2026\\}$ ($1013$ số) thỏa mãn không có hai số nào chia hết cho nhau.",
-      "finalAnswer": "b) (1,50 điểm): 1) Biểu diễn $x=2^{k}m$ với $m$ lẻ $\\in \\{1;3;\\ldots;2025\\}$ ($1013$ số lẻ). Chọn $1014$ số chắc chắn có $2$ số cùng $m$, nên số lớn chia hết cho số nhỏ. 2) Chọn $T=\\{1014;1015;\\ldots;2026\\}$ ($1013$ số) thỏa mãn không có hai số nào chia hết cho nhau"
+      "points": 3.0,
+      "stem": "a) (1,5 điểm) Cho đa giác đều $20$ đỉnh nội tiếp đường tròn $\\left(O\\right)$. Chọn ngẫu nhiên $3$ đỉnh trong $20$ đỉnh đó để tạo thành một tam giác. Tính xác suất để tam giác được chọn là tam giác tù và không có cạnh nào là cạnh của đa giác đã cho.\nb) (1,5 điểm) Cho tập hợp $S={1;2;3;\\ldots;2026}$.\n1) Chứng minh rằng nếu chọn ngẫu nhiên $1014$ số phân biệt từ $S$ thì luôn tồn tại ít nhất hai số được chọn sao cho số này chia hết cho số kia.\n2) Hãy chỉ ra một cách chọn gồm đúng $1013$ số phân biệt từ $S$ sao cho không có hai số nào trong $1013$ số đó chia hết cho nhau.",
+      "solution": "a) (1,50 điểm): $n\\left(\\Omega\\right)=C_{20}^{3}=1140$. Tam giác tù không có cạnh đa giác ứng với cung lớn nhất $m\\in {11;\\ldots;16}$: $n\\left(E\\right)=20\\sum_{m=11}^{16}\\left(17-m\\right)=420\\Rightarrow P\\left(E\\right)=\\frac{420}{1140}=\\frac{7}{19}$.\nb) (1,50 điểm): 1) Biểu diễn $x=2^{k}m$ với $m$ lẻ $\\in {1;3;\\ldots;2025}$ ($1013$ số lẻ). Chọn $1014$ số chắc chắn có $2$ số cùng $m$, nên số lớn chia hết cho số nhỏ. 2) Chọn $T={1014;1015;\\ldots;2026}$ ($1013$ số) thỏa mãn không có hai số nào chia hết cho nhau.",
+      "finalAnswer": "b) (1,50 điểm): 1) Biểu diễn $x=2^{k}m$ với $m$ lẻ $\\in {1;3;\\ldots;2025}$ ($1013$ số lẻ). Chọn $1014$ số chắc chắn có $2$ số cùng $m$, nên số lớn chia hết cho số nhỏ. 2) Chọn $T={1014;1015;\\ldots;2026}$ ($1013$ số) thỏa mãn không có hai số nào chia hết cho nhau"
     },
     {
       "number": 10,
       "topic": "Số học",
       "skill": "Phương trình nghiệm nguyên kẹp số chính phương",
       "difficulty": "",
-      "points": 2,
-      "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$x^{2}+xy+y^{2}=x^{2}y^{2}.$$",
+      "points": 2.0,
+      "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$x^{2}+xy+y^{2}=x^{2}y^{2}.$$\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
       "solution": "Với $xy=0$ được $\\left(0;0\\right)$. Với $xy\\ne 0$, viết lại thành $\\left(x+y\\right)^{2}=xy\\left(xy+1\\right)$. Đặt $t=xy$: với $t\\ge 1$ hoặc $t\\le -2$, tích $t\\left(t+1\\right)$ nằm kẹp giữa hai số chính phương liên tiếp nên loại; với $t=-1$ được $\\left(1;-1\\right)$ và $\\left(-1;1\\right)$.",
       "finalAnswer": "Với $xy=0$ được $\\left(0;0\\right)$. Với $xy\\ne 0$, viết lại thành $\\left(x+y\\right)^{2}=xy\\left(xy+1\\right)$. Đặt $t=xy$: với $t\\ge 1$ hoặc $t\\le -2$, tích $t\\left(t+1\\right)$ nằm kẹp giữa hai số chính phương liên tiếp nên loại; với $t=-1$ được $\\left(1;-1\\right)$ và $\\left(-1;1\\right)$"
     }
