@@ -21,7 +21,7 @@ const KEYS = {
   CUSTOM_PRACTICE: 'ltl_hsg_custom_practice_v2',
   META_OVERRIDES: 'ltl_hsg_meta_overrides_v2',
   DELETED_STATIC: 'ltl_hsg_deleted_static_v2',
-  LEGACY_CLEANED: 'ltl_hsg_legacy_cleaned_v2',
+  LEGACY_CLEANED: 'ltl_hsg_legacy_cleaned_v3',
   ACTIVE_EXAM_ID: 'ltl_hsg_active_exam_id_v1',
   WATERMARK: 'ltl_hsg_watermark_v1',
   THEME: 'ltl_hsg_theme_v1',
@@ -87,6 +87,7 @@ export function cleanupLegacyHardcodedStorage(): void {
       }
       localStorage.removeItem(KEYS.PRACTICE_LEGACY);
     }
+    localStorage.removeItem(KEYS.DELETED_STATIC);
     safeWrite(KEYS.LEGACY_CLEANED, true);
   } catch {
     // Ignore storage quota issues during cleanup

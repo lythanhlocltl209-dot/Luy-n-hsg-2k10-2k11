@@ -194,17 +194,17 @@ export function validateAndNormalizeExamJson(
       }
 
       // Support both "solutionSteps" (array) and "solution" (newline-separated string),
-      // keeping multiline <svg>...</svg> blocks intact as a single step.
+      // keeping multiline <svg>...</svg>, $$...$$, and <img ...> blocks intact as a single step.
       let solutionSteps: string[] = [];
       if (Array.isArray(q.solutionSteps) && q.solutionSteps.length > 0) {
         solutionSteps = q.solutionSteps.map((s: any) => String(s).trim()).filter(Boolean);
       } else if (typeof q.solution === 'string' && q.solution.trim()) {
         const rawSol = q.solution;
-        const svgBlockRegex = /<svg\b[^>]*>[\s\S]*?<\/svg>/gi;
+        const intactBlockRegex = /<svg\b[^>]*>[\s\S]*?<\/svg>|\$\$[\s\S]*?\$\$|<img\b[^>]*\/?>/gi;
         let lastIdx = 0;
-        let svgMatch: RegExpExecArray | null;
-        while ((svgMatch = svgBlockRegex.exec(rawSol)) !== null) {
-          const before = rawSol.slice(lastIdx, svgMatch.index);
+        let blockMatch: RegExpExecArray | null;
+        while ((blockMatch = intactBlockRegex.exec(rawSol)) !== null) {
+          const before = rawSol.slice(lastIdx, blockMatch.index);
           if (before.trim()) {
             solutionSteps.push(
               ...before
@@ -213,8 +213,8 @@ export function validateAndNormalizeExamJson(
                 .filter(Boolean)
             );
           }
-          solutionSteps.push(svgMatch[0].trim());
-          lastIdx = svgBlockRegex.lastIndex;
+          solutionSteps.push(blockMatch[0].trim());
+          lastIdx = intactBlockRegex.lastIndex;
         }
         const tail = rawSol.slice(lastIdx);
         if (tail.trim()) {

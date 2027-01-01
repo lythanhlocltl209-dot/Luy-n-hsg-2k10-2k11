@@ -184,8 +184,13 @@ function tokenizeWithEmbeddedMedia(input: string): Segment[] {
 }
 
 function renderKatexSafe(tex: string, displayMode: boolean): string {
+  const normalizedTex = displayMode
+    ? tex
+        .replace(/\\begin\{align\*?\}/g, '\\begin{aligned}')
+        .replace(/\\end\{align\*?\}/g, '\\end{aligned}')
+    : tex;
   try {
-    return katex.renderToString(tex, {
+    return katex.renderToString(normalizedTex, {
       displayMode,
       throwOnError: false,
       strict: false,
