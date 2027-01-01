@@ -1,0 +1,111 @@
+{
+  "examNumber": 12,
+  "title": "Đề minh họa số 12",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-12",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 12 rèn kỹ năng nhận diện ẩn phụ trong phương trình vô tỉ có tích căn thức, bài toán đếm tam giác tù không chung cạnh trên đa giác đều và cách tận dụng đường tròn nội tiếp tứ giác khi chứng minh vuông góc."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Tử thức $\\sin 3x - \\sin x + \\cos 2x - 1$ tách thành hai cặp rất đẹp: $\\sin 3x - \\sin x = 2\\cos 2x\\sin x$ và $\\cos 2x - 1 = -2\\sin^2 x$, làm lộ ngay nhân tử chung $2\\sin x$.",
+        "Mấu chốt của câu này là đối chiếu với điều kiện mẫu $2\\sin x - 1 \\ne 0$: phần nhân tử còn lại $\\cos 2x - \\sin x = 0$ sinh ra nghiệm $\\sin x = \\frac{1}{2}$ trùng khít với điều kiện loại mẫu, học sinh nào quên vẽ đường tròn lượng giác kiểm tra sẽ mất điểm đáng tiếc."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Giải tam giác thực tế",
+      "theories": [],
+      "points": [
+        "Bài đo khoảng cách giữa hai điểm $P, Q$ bên kia bờ sông khi biết đoạn đáy $AB$ và bốn góc ngang lặp lại hoàn toàn mô hình của Câu 6 Đề 1 và Câu 6 Đề 9.",
+        "Ta tính lần lượt $AP$ trong $\\triangle PAB$ và $AQ$ trong $\\triangle QAB$ bằng định lý Sin, sau đó áp dụng định lý Cosin trong $\\triangle PAQ$ để ra khoảng cách $PQ$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số và giới hạn tổng",
+      "theories": [],
+      "points": [
+        "Cấu trúc dãy $u_{n+1} = \\frac{u_n^2 + 3u_n - 1}{u_n + 2}$ hoàn toàn tương tự Câu 3 Đề 11 và Câu 2 Đề 4.",
+        "Biến đổi $u_{n+1} - 1 = \\frac{(u_n - 1)(u_n + 3)}{u_n + 2}$ vừa giúp quy nạp $u_n > 1$, vừa là bàn đạp để tách tổng nghịch đảo $S_n$ thành hiệu dây chuyền ở ý thứ hai."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Phương trình vô tỉ",
+      "theories": [],
+      "points": [
+        "Nhìn thấy tích căn $2\\sqrt{2x^2 + 5x + 3} = 2\\sqrt{(2x + 3)(x + 1)}$ đi kèm với tổng hai căn $\\sqrt{2x + 3} + \\sqrt{x + 1}$, ta đặt ngay $a = \\sqrt{2x + 3}$ và $b = \\sqrt{x + 1}$.",
+        "Lúc này $a^2 + b^2 = 3x + 4$, nên biểu thức $3x - 16 + 2\\sqrt{2x^2 + 5x + 3}$ gom khít thành $(a + b)^2 - 20$.",
+        "Đặt tiếp $t = a + b > 0$, phương trình rút gọn về phương trình bậc hai $t^2 - t - 20 = 0$, giải ra $t = 5$ rồi bình phương đúng một lần là tìm được $x$."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 8 trong Đề 6.",
+        "Ta áp dụng đúng bước tách $\\frac{a}{1 + b^2} = a - \\frac{ab^2}{1 + b^2} \\ge a - \\frac{ab}{2}$ rồi cộng ba bất đẳng thức hoán vị và dùng $ab + bc + ca \\le 3$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Phương trình mũ chứa tham số",
+      "theories": [],
+      "points": [
+        "Tương tự Câu 5 Đề 10, phép đặt $t = 3^x > 0$ chuyển phương trình về bậc hai theo $t$.",
+        "Điểm khác nhẹ là ràng buộc $x_1 + x_2 = 2$ chuyển sang ẩn $t$ thành tích $t_1 t_2 = 3^{x_1 + x_2} = 9$, tức $m^2 - 3 = 9$.",
+        "Sau khi giải ra $m = \\pm 2\\sqrt{3}$, ta nhất thiết phải thế ngược vào điều kiện $\\Delta' > 0$ và $S = 2(m + 1) > 0$ để loại giá trị $m = -2\\sqrt{3}$ làm tổng hai nghiệm âm."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Ý đầu chứng minh $EF \\perp OA$ lặp lại đúng kỹ thuật kẻ tiếp tuyến tại $A$ của Câu 7 Đề 4 (vì $BCEF$ nội tiếp nên $\\widehat{AEF} = \\widehat{ABC} = \\widehat{xAC}$).",
+        "Ở ý sau liên quan đến giao điểm hai tiếp tuyến $B, C$ của $(O)$, ta kết hợp tính chất đường đối trung đã gặp ở Câu 7 Đề 10 hoặc tính chất tiếp tuyến đường tròn ngoại tiếp để suy ra đẳng thức độ dài hoặc đường thẳng đi qua điểm cố định."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Biết đỉnh $A$ và tâm $I$ của hình chữ nhật $ABCD$, ta tìm ngay đỉnh đối diện $C = 2I - A$.",
+        "Vì $B$ nằm trên đường thẳng $d$ và $\\widehat{ABC} = 90^\\circ$, điểm $B$ phải thuộc đường tròn đường kính $AC$ (chính là đường tròn tâm $I$ bán kính $IA$).",
+        "Tham số hóa $B(t; 9 - t)$ rồi giải điều kiện $IB = IA$ (hoặc $\\overrightarrow{BA}\\cdot\\overrightarrow{BC} = 0$) sẽ ra tối đa hai vị trí của $B$, sau đó dùng giả thiết diện tích $S_{ABCD} = BA \\cdot BC = 30$ để lọc đúng tọa độ thỏa mãn."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [],
+      "points": [
+        "Ý đầu kết hợp hai ý tưởng đã xuất hiện ở Câu 9b Đề 5 và Câu 9a Đề 7: đếm tam giác tù không chung cạnh nào với đa giác đều $20$ đỉnh.",
+        "Để một tam giác nội tiếp $(O)$ là tam giác tù, cả $3$ đỉnh phải nằm hẳn trên một nửa đường tròn (không tính hai đầu mút đường kính).",
+        "Chọn đỉnh đầu tiên $A_1$ theo chiều kim đồng hồ có $20$ cách; hai đỉnh còn lại chọn trong $9$ đỉnh kế tiếp sao cho ba đỉnh không có hai đỉnh nào kề nhau (không chung cạnh với đa giác).",
+        "Ta dễ dàng đếm bằng phép dịch chỉ số trên tập $9$ đỉnh đó mà không sợ trùng lặp."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên mũ",
+      "theories": [],
+      "points": [
+        "Phương trình $2^x + 57 = y^2$ đi theo mạch đồng dư đã gặp ở Câu 10 Đề 5 và Câu 10 Đề 11.",
+        "Xét theo modulo $3$: vì $57 \\vdots 3$ và $y^2 \\equiv 0$ hoặc $1 \\pmod 3$, ta buộc $2^x \\equiv 1 \\pmod 3$, kéo theo $x$ phải là số chẵn ($x = 2k$).",
+        "Ngay khi có $x = 2k$, ta chuyển $2^{2k}$ sang vế phải để phân tích thành tích ước số $(y - 2^k)(y + 2^k) = 57$.",
+        "Nhờ $57 = 1 \\cdot 57 = 3 \\cdot 19$, ta giải hai hệ bậc nhất nhỏ là chốt xong toàn bộ nghiệm nguyên dương."
+      ]
+    }
+  ]
+}

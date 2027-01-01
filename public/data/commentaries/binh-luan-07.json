@@ -1,0 +1,124 @@
+{
+  "examNumber": 7,
+  "title": "Đề minh họa số 07",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-07",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 7 kết nối chặt chẽ giữa các chuyên đề: dãy số hội tụ nhanh bậc hai, bất đẳng thức dùng đổi biến nghịch đảo kết hợp Cauchy-Schwarz dạng Engel, và kết quả thẳng hàng kinh điển của điểm Miquel $K$ trong đường tròn đường kính $AH$."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Tích hai hàm $\\cot$ ở vế phải có hai góc tưởng như lệch pha là $x + \\frac{\\pi}{3}$ và $\\frac{\\pi}{6} - x$.",
+        "Phản xạ đầu tiên mỗi khi thấy hai cung có dấu $x$ ngược nhau là cộng chúng lại: $(x + \\frac{\\pi}{3}) + (\\frac{\\pi}{6} - x) = \\frac{\\pi}{2}$.",
+        "Hai góc phụ nhau kéo theo tích hai $\\cot$ của chúng bằng đúng $1$ (trên miền xác định).",
+        "Nhờ nhận xét ngắn gọn đó, vế phải sụp xuống còn đúng $\\frac{7}{8}$, còn vế trái dùng hằng đẳng thức $\\sin^4 x + \\cos^4 x = 1 - \\frac{1}{2}\\sin^2 2x$ giải ra ngay trong hai dòng."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Dãy số lặp Newton",
+      "theories": [],
+      "points": [
+        "Dãy số $u_{n+1} = \\frac{u_n^2 + 3}{2u_n}$ chính là dãy lặp Newton để xấp xỉ $\\sqrt{3}$.",
+        "Ý tưởng đổi biến $v_n = \\frac{u_n - \\sqrt{3}}{u_n + \\sqrt{3}}$ tương tự cách dùng điểm bất động ở Câu 2 Đề 5, nhưng điểm mới ở đây là hai nghiệm đặc trưng $\\pm\\sqrt{3}$ cho hệ thức bậc hai $v_{n+1} = v_n^2$ khác với cấp số nhân thông thường.",
+        "Nhờ đó $v_n = v_1^{2^{n-1}}$ hội tụ về $0$ cực nhanh.",
+        "Khi chứng minh dãy giảm và bị chặn dưới bởi $\\sqrt{3}$ ở ý đầu, ta dùng AM-GM cho $u_n + \\frac{3}{u_n}$ kết hợp nhận xét dấu bằng không thể xảy ra từ $u_1 = 3$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Phương trình thứ nhất của hệ chỉ phụ thuộc vào $x + y$ và $xy$, nhưng xuất hiện mẫu số $x + y$.",
+        "Ta viết $x^2 + y^2 = (x + y)^2 - 2xy$ rồi nhóm các hạng tử có $1$ và $2xy$ để thử phân tích nhân tử: $[(x + y)^2 - 1] - 2xy(1 - \\frac{1}{x+y}) = 0$.",
+        "Nhân tử chung $(x + y - 1)$ lập tức tách ra.",
+        "Phần còn lại $x + y + 1 - \\frac{2xy}{x+y}$ có thể chứng minh dương hẳn nhờ điều kiện $x + y > 0$ và đánh giá $2xy \\le \\frac{(x+y)^2}{2}$, giúp ta loại sạch nhân tử thứ hai và chỉ còn thế $y = 1 - x$ vào phương trình chứa căn."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Với tam giác $ABC$ cân tại $A$ nội tiếp đường tròn tâm $I(2; 1)$ bán kính $R = 5\\sqrt{2}$, mọi yếu tố kích thước đều xoay quanh một ẩn duy nhất là khoảng cách $d = IH$ từ tâm $I$ đến cạnh đáy $BC$.",
+        "Khi đó nửa đáy là $\\sqrt{R^2 - d^2}$ và chiều cao là $R \\pm d$.",
+        "Thay vào công thức diện tích $S = (R \\pm d)\\sqrt{R^2 - d^2} = 64$, ta thu được phương trình ẩn $d$ có nghiệm rất đẹp $d = \\sqrt{2}$ (lưu ý kiểm tra cả trường hợp $H$ nằm cùng phía $A$ so với $I$, thường bị loại vì diện tích tối đa nhỏ hơn $64$).",
+        "Khi đã biết $d(I, BC) = \\sqrt{2}$ và $BC$ đi qua $M(0; -3)$, ta viết phương trình đường thẳng $BC$ bằng công thức khoảng cách rồi tìm nốt các đỉnh."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Vectơ và tích vô hướng",
+      "theories": [],
+      "points": [
+        "Bài toán tìm tỷ số $k$ để hai đường thẳng $AM$ và $BN$ vuông góc là ứng dụng chuẩn mực của phương pháp vectơ cơ sở.",
+        "Chọn hai vectơ gốc $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ vì ta đã biết đủ độ dài hai cạnh và góc xen giữa $60^\\circ$ (nên tính được ngay tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 3$).",
+        "Phân tích $\\overrightarrow{AM}$ và $\\overrightarrow{BN}$ theo cặp vectơ gốc này rồi cho tích vô hướng bằng $0$, ta thu được phương trình bậc nhất giải thẳng ra $k$ mà không cần kẻ thêm bất kỳ đường phụ nào."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Giải tam giác thực tế",
+      "theories": [],
+      "points": [
+        "Bài đo chiều cao cột ăng-ten trên nóc tòa nhà thực chất là sự kết hợp của hai tam giác vuông chung đáy $OC$ và $OD$, tương tự mạch biến đổi ở Câu 6 Đề 3.",
+        "Gọi chiều cao tòa nhà là $h_1$ và tổng chiều cao đến đỉnh ăng-ten là $h_2$.",
+        "Các góc $45^\\circ$ và $60^\\circ$ tại $C$ cho ngay $OC = h_1$ và $h_2 = h_1\\sqrt{3}$.",
+        "Khi lùi ra điểm $D$ cách $C$ một đoạn đã biết, góc nâng mới tại $D$ cung cấp phương trình thứ hai liên hệ $h_1, h_2$ với đoạn $CD$, giải ra ngay hiệu $h_2 - h_1$."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Kết quả ba điểm $K, H, M$ thẳng hàng chính là bổ đề trung gian đã được dùng ngầm trong Câu 7 Đề 2 và bám sát cấu hình đối xứng trực tâm ở Câu 7 Đề 1.",
+        "Kẻ đường kính $AQ$ của đường tròn $(O)$, ta chứng minh $BHCQ$ là hình bình hành để có $H, M, Q$ thẳng hàng.",
+        "Lúc này việc chứng minh $K, H, M$ thẳng hàng quy về chứng minh $K, H, Q$ thẳng hàng, tức là $\\widehat{AKH} + \\widehat{AKQ} = 180^\\circ$.",
+        "Do $K$ thuộc đồng thời đường tròn đường kính $AH$ và đường tròn đường kính $AQ$, cả hai góc $\\widehat{AKH}$ và $\\widehat{AKQ}$ đều bằng $90^\\circ$, bài toán khép lại gọn gàng."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [
+        "cauchy_schwarz_engel"
+      ],
+      "points": [
+        "Bất đẳng thức $\\sum \\frac{1}{a^3(b+c)} \\ge \\frac{3}{2}$ với $abc = 1$ trông khá nặng ở mẫu vì tích bậc bốn.",
+        "Khi có điều kiện $abc = 1$ và biến nằm ở mẫu với số mũ cao, phản xạ rất hiệu quả là đổi biến nghịch đảo $x = \\frac{1}{a}, y = \\frac{1}{b}, z = \\frac{1}{c}$ ($xyz = 1$).",
+        "Biểu thức lập tức đổi hình hài thành $\\sum \\frac{x^2}{y + z}$.",
+        "Đến đây, kiến thức cốt lõi cần dùng là bất đẳng thức Cauchy-Schwarz dạng Engel (dạng cộng mẫu): $\\sum \\frac{x^2}{y + z} \\ge \\frac{(x + y + z)^2}{2(x + y + z)} = \\frac{x + y + z}{2}$.",
+        "Cuối cùng dùng AM-GM cho ba số dương $x + y + z \\ge 3\\sqrt[3]{xyz} = 3$ là hoàn tất."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [],
+      "points": [
+        "Ở ý đầu, đếm trực tiếp các tam giác không chung cạnh nào với đa giác $20$ đỉnh dễ gây nhầm lẫn khi xét các đỉnh cách nhau ít nhất $2$ bước trên vòng tròn.",
+        "Hướng gọn hơn hẳn là đếm phần bù: lấy tổng số tam giác $C_{20}^3$, trừ đi hai loại rời nhau là tam giác có đúng $2$ cạnh chung với đa giác (chọn $3$ đỉnh liên tiếp, có $20$ tam giác) và tam giác có đúng $1$ cạnh chung với đa giác (chọn $1$ cạnh trong $20$ cạnh, rồi chọn đỉnh thứ ba trong $20 - 4 = 16$ đỉnh không kề với hai đầu mút cạnh đó).",
+        "Sang ý thứ hai với hai hộp bi độc lập, ta chia rõ các trường hợp màu sắc giữa hộp I và hộp II để cộng xác suất."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Số học chính phương",
+      "theories": [],
+      "points": [
+        "Để tìm số nguyên dương $n$ sao cho tam thức bậc hai $n^2 + 3n + 19$ là số chính phương $k^2$, kỹ thuật chuẩn là nhân hai vế với $4$ để khử hệ số lẻ của $n$ khi gom bình phương.",
+        "Ta thu được $(2n + 3)^2 + 67 = (2k)^2$, đưa về phương trình ước số $(2k - 2n - 3)(2k + 2n + 3) = 67$.",
+        "Vì $67$ là số nguyên tố và $2k + 2n + 3 > 2k - 2n - 3 > 0$, ta chỉ có đúng một hệ phương trình bậc nhất duy nhất, tìm ra $n$ trong tích tắc."
+      ]
+    }
+  ]
+}

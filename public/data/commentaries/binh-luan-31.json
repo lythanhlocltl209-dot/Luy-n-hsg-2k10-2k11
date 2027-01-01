@@ -1,0 +1,122 @@
+{
+  "examNumber": 31,
+  "title": "Đề minh họa số 31",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-31",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 31 bám sát cấu trúc cơ bản và phân hóa vừa phải của kỳ thi cấp tỉnh.",
+    "Điểm đáng chú ý nhất nằm ở Câu 2 dùng đạo hàm cấp hai để khẳng định tính lồi của hàm mũ đối xứng, và Câu 9a xử lý bài toán hoán vị lặp trên chuỗi ký tự địa danh quen thuộc."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác chứa mẫu thức",
+      "theories": [],
+      "points": [
+        "Gặp phương trình phân thức lượng giác, phản xạ đầu tiên là đặt điều kiện mẫu khác $0$ ngay từ dòng đầu tiên để tránh nhận nhầm nghiệm ngoại lai ở bước cuối.",
+        "Trên tử thức, cặp $\\cos 3x + \\cos x$ gợi ý công thức biến đổi tổng thành tích $2\\cos 2x \\cos x$, lập tức tạo ra nhân tử chung $2\\cos x$ với hạng tử $-2\\cos^2 x$.",
+        "Sau khi tách được $\\cos x(\\cos 2x - \\cos x) = 0$, ta giải hai phương trình cơ bản rồi đối chiếu cẩn thận trên đường tròn lượng giác để loại họ nghiệm làm $2\\sin x - 1 = 0$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình mũ đối xứng qua đạo hàm cấp hai",
+      "theories": [
+        "dao_ham_cap_hai_ham_loi"
+      ],
+      "points": [
+        "Nhìn thấy biểu thức $x - 1$ lặp lại đồng bộ ở cả hai số mũ lẫn bình phương vế phải, ta đặt $t = x - 1$ để đưa về dạng chẵn $f(t) = e^t + e^{-t} - t^2 - 2 = 0$.",
+        "Nếu học sinh chỉ dùng AM-GM sơ cấp thì chỉ chặn được $e^t + e^{-t} \\ge 2$, chưa đủ để đối đầu với $2 + t^2$.",
+        "Lúc này kiến thức cốt lõi buộc phải dùng là xét dấu đạo hàm cấp hai của hàm lồi: $f''(t) = e^t + e^{-t} - 2 \\ge 0$ với mọi $t \\in \\mathbb{R}$, suy ra $f'(t)$ đồng biến trên $\\mathbb{R}$ và đổi dấu từ âm sang dương tại đúng $t = 0$.",
+        "Từ đó $f(t) \\ge f(0) = 0$, dấu bằng chỉ xảy ra tại $t = 0$, tức $x = 1$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số căn thức đơn điệu và giới hạn",
+      "theories": [],
+      "points": [
+        "Dãy truy hồi $u_{n+1} = \\sqrt{2 + u_n}$ là dạng kinh điển để kiểm tra kỹ năng quy nạp kết hợp định lý Weierstrass (đã phân tích ở Câu 3 Đề 4).",
+        "Học sinh cần nháp trước phương trình giới hạn $L = \\sqrt{2 + L}$ để biết điểm chặn trên là $2$, từ đó phát biểu mệnh đề quy nạp $0 < u_n < 2$ thật gọn.",
+        "Để chứng minh dãy tăng, xét hiệu $u_{n+1} - u_n$ bằng cách trục căn hoặc so sánh trực tiếp $u_{n+1}^2 - u_n^2 = 2 + u_n - u_n^2 = (2 - u_n)(u_n + 1) > 0$ sẽ ngắn và sạch hơn hẳn."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình đối xứng loại một",
+      "theories": [],
+      "points": [
+        "Cả hai phương trình đều giữ nguyên khi hoán vị $x$ và $y$, nên đặt $S = x + y$, $P = xy$ là hướng đi thẳng nhất.",
+        "Sau khi biến đổi $x^2 + y^2 = S^2 - 2P$, ta rút $P = 11 - S$ từ phương trình thứ hai thế lên phương trình đầu để tìm được hai cặp $(S; P)$.",
+        "Một lỗi nhỏ học sinh hay mắc ở bài dễ này là quên kiểm tra điều kiện tồn tại nghiệm thực $S^2 \\ge 4P$ trước khi giải phương trình bậc hai $t^2 - St + P = 0$."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Tối ưu hình học thực tế bằng hàm bậc hai",
+      "theories": [],
+      "points": [
+        "Chiều dài $24\\text{ m}$ của tấm tôn là hằng số, nên thể tích nước chảy qua máng lớn nhất khi và chỉ khi diện tích mặt cắt ngang hình chữ nhật lớn nhất.",
+        "Ta biểu diễn mặt cắt theo chiều cao thành máng $x$ là $S(x) = x(1 - 2x)$ với miền xác định chặt $0 < x < 0{,}5$.",
+        "Đến đây chỉ cần tìm đỉnh parabol hoặc dùng AM-GM cho hai số dương $2x$ và $1 - 2x$ là chốt ngay $x = 0{,}25\\text{ m}$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức phân thức với tổng bình phương cố định",
+      "theories": [],
+      "points": [
+        "Tổng ba phân thức có tử số đều là $1$ và tổng ba mẫu thức $(a^2 + 2) + (b^2 + 2) + (c^2 + 2) = 9$ lại là hằng số nhờ giả thiết $a^2 + b^2 + c^2 = 3$.",
+        "Cấu trúc này gọi thẳng tên bất đẳng thức Cauchy-Schwarz dạng Engel (đã nêu chi tiết ở Đề 27).",
+        "Áp dụng một dòng cho ba phân thức ta thu ngay vế trái không nhỏ hơn $\\frac{(1 + 1 + 1)^2}{9} = 1$, dấu bằng xảy ra khi $a = b = c = 1$.",
+        "Cần nhắc học sinh tránh sa đà quy đồng khử mẫu vì sẽ kéo bài toán thành bậc sáu rất cồng kềnh."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Trực tâm tam giác và các đường tròn đường kính",
+      "theories": [],
+      "points": [
+        "Hai góc vuông tại $E$ và $F$ cho ngay hai bộ bốn điểm đồng viên cơ bản: $A, F, H, E$ thuộc đường tròn tâm $I$ đường kính $AH$, và $B, F, E, C$ thuộc đường tròn tâm $M$ đường kính $BC$.",
+        "Từ đó $IE = IF = IA$ và $ME = MF = MB$, nên $IM$ là đường trung trực của $EF$.",
+        "Khi nối $IE$ và $ME$, việc cộng hai góc cân $\\widehat{IEA} = \\widehat{IAE}$ và $\\widehat{MEC} = \\widehat{MCE}$ giúp ta chứng minh nhanh $IE \\perp ME$, tức $ME$ là tiếp tuyến của đường tròn đường kính $AH$."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Vị trí tương đối giữa đường thẳng và đường tròn trong Oxy",
+      "theories": [],
+      "points": [
+        "Đưa phương trình đường tròn về dạng chính tắc $(x - 2)^2 + (y + 1)^2 = 9$ cho ngay tâm $I(2; -1)$ và bán kính $R = 3$.",
+        "Thay tọa độ $I$ vào công thức khoảng cách đến $d: 3x - 4y = 0$, ta được $d(I; d) = 2 < R$, khẳng định $d$ cắt $(C)$ tại hai điểm phân biệt.",
+        "Để tính độ dài dây cung hoặc diện tích tam giác tạo bởi giao điểm, ta luôn dùng định lý Pythagoras $AB = 2\\sqrt{R^2 - d^2}$ thay vì giải hệ tọa độ giao điểm có căn thức rườm rà."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Xác suất với hoán vị lặp trên chuỗi ký tự",
+      "theories": [
+        "hoan_vi_lap"
+      ],
+      "points": [
+        "Điểm then chốt của câu a là nhận ra $7$ chữ cái của từ ANGIANG có các ký tự giống hệt nhau (hai chữ A, hai chữ N, hai chữ G và một chữ I).",
+        "Nếu lấy không gian mẫu là $7!$ mà không chia cho các giai thừa lặp, hoặc xử lý biến cố thuận lợi không đồng nhất quy ước phân biệt, học sinh rất dễ tính sai.",
+        "Kiến thức bắt buộc ở đây là công thức hoán vị lặp: số cách xếp $n$ phần tử gồm các nhóm giống nhau cỡ $n_1, n_2, \\dots, n_k$ là $\\frac{n!}{n_1! n_2! \\cdots n_k!}$.",
+        "Khi cố định hai đầu theo yêu cầu, ta chỉ việc áp dụng đúng công thức này cho $5$ chữ cái còn lại ở giữa."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Bộ ba số nguyên tố liên tiếp và chia hết",
+      "theories": [],
+      "points": [
+        "Ở ý a, gặp bộ ba $p, p + 2, p + 4$, phản xạ quen thuộc là xét số dư khi chia cho $3$, vì ba số này lập thành hệ thặng dư đầy đủ theo modulo $3$.",
+        "Do đó buộc phải có đúng một số chia hết cho $3$, ép $p = 3$ là nghiệm duy nhất.",
+        "Ở ý b, tách $n^3 + 5n = (n^3 - n) + 6n = (n - 1)n(n + 1) + 6n$ làm hiện ra tích ba số nguyên liên tiếp luôn chia hết cho $6$, xử lý trọn vẹn bài toán trong hai dòng."
+      ]
+    }
+  ]
+}

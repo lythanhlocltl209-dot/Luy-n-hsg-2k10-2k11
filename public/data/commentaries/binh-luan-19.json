@@ -1,0 +1,107 @@
+{
+  "examNumber": 19,
+  "title": "Đề minh họa số 19",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-19",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 19 tổng ôn các kỹ thuật cơ bản và trung cấp: dãy phân tuyến tính, biến đổi bất đẳng thức bằng cách lấy 1 trừ từng phân thức để đảo chiều, và bài toán tọa độ dùng phép đối xứng qua phân giác."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Nhóm $\\sin 4x + \\sin 2x = 2\\sin 3x\\cos x$, tử thức lập tức rút được nhân tử chung $2\\cos x(\\sin 3x - 1)$.",
+        "Lưu ý kiểm tra điều kiện mẫu $2\\sin x - 1 \\ne 0$ đối với họ nghiệm $\\sin 3x = 1$, vì trong ba điểm biểu diễn trên đường tròn lượng giác của $x = \\frac{\\pi}{6} + \\frac{k2\\pi}{3}$, điểm ứng với $k = 0$ ($x = \\frac{\\pi}{6}$) và $k = 1$ ($x = \\frac{5\\pi}{6}$) đều bị loại, chỉ còn duy nhất nhánh $x = -\\frac{\\pi}{2} + k2\\pi$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Giải tam giác thực tế",
+      "theories": [],
+      "points": [
+        "Bài đo độ cao khinh khí cầu từ hai điểm $A, B$ thẳng hàng với hình chiếu $H$ lặp lại hoàn toàn Câu 6 Đề 3 và Câu 2 Đề 18."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số phân tuyến tính",
+      "theories": [
+        "day_phan_tuyen_tinh"
+      ],
+      "points": [
+        "Dãy $u_{n+1} = \\frac{2u_n + 3}{u_n + 4}$ thuộc họ dãy phân tuyến tính (tương tự Câu 2 Đề 5).",
+        "Ta giải phương trình điểm bất động $x = \\frac{2x + 3}{x + 4}$ thu hai nghiệm $x = 1$ và $x = -3$.",
+        "Lập tỷ số $v_n = \\frac{u_n - 1}{u_n + 3}$, ta được cấp số nhân $v_{n+1} = \\frac{1}{5}v_n$, từ đó rút ngay công thức đóng của $u_n$ và suy ra $\\lim u_n = 1$."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Phương trình đầu thực chất là hiệu hai lập phương $(x + 1)^3 - (y + 1)^3 = 0$, kéo theo ngay $x = y$ mà thậm chí không cần dùng đạo hàm.",
+        "Thế $y = x$ vào phương trình thứ hai $\\sqrt{x + 2} + \\sqrt{6 - x} = x^2 - 4x + 8$, ta lại gặp đúng cấu trúc đánh giá hai đầu như Câu 3 Đề 4: vế trái $\\le 4$ còn vế phải $(x - 2)^2 + 4 \\ge 4$, nên dấu bằng xảy ra duy nhất tại $x = y = 2$."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [],
+      "points": [
+        "Bất đẳng thức $\\sum \\frac{1}{a^2 + 2} \\le 1$ có dấu $\\le$, rất khó dùng đánh giá trực tiếp trên mẫu.",
+        "Kỹ thuật quen thuộc là nhân hai vế với $2$ rồi lấy $3$ trừ đi để đổi chiều thành $\\sum \\frac{a^2}{a^2 + 2} \\ge 1$.",
+        "Lúc này, tương tự bước đánh giá ở Câu 5 Đề 14, ta áp dụng bất đẳng thức cộng mẫu cho ba phân thức trên để thu được $\\frac{(a + b + c)^2}{a^2 + b^2 + c^2 + 6}$.",
+        "Thay $6 = 2(ab + bc + ca)$ vào mẫu số, mẫu số khớp chính xác với $(a + b + c)^2$ và tỷ số bằng đúng $1$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất phương trình logarit",
+      "theories": [],
+      "points": [
+        "Đổi $\\log_{\\frac{1}{2}}(x^2 - 6x + 8) = -\\log_2(x^2 - 6x + 8)$ và chuyển vế, bất phương trình quy về so sánh $(x - 1)^2 \\ge x^2 - 6x + 8$ trên miền xác định $x \\in (1; 2) \\cup (4; +\\infty)$.",
+        "Lỗi hay gặp duy nhất là quên giao tập nghiệm $x \\ge \\frac{7}{4}$ với miền xác định hai khoảng rời nhau kia."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Bài toán này lặp lại hoàn toàn Câu 7 trong Đề 9 (chỉ đổi tên trung điểm $M, N$ cho nhau).",
+        "Hai tam giác vuông chung cạnh huyền $BC$ và $AH$ cho $NE = NF$ và $ME = MF$, suy ra $MN$ là đường trung trực của $EF$."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Tìm tọa độ $A, C$ của tam giác vuông tại $A$ khi biết $B$, phân giác trong $d$ và đường thẳng $\\Delta$ chứa $C$ có nét rất gọn: lấy đối xứng $B$ qua phân giác $d$ ta được $B' \\in AC$.",
+        "Đồng thời vì $\\triangle ABC$ vuông tại $A$, đường phân giác trong $d$ hợp với $AB$ và $AC$ góc $45^\\circ$, hoặc ta chỉ cần tham số hóa $A$ trên $d$, viết phương trình $AB'$ (tức $AC$) đi qua $A$ và $B'$ rồi ép $\\overrightarrow{AB}\\cdot\\overrightarrow{AB'} = 0$ để tìm ra ngay tọa độ $A$."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [],
+      "points": [
+        "Ý đầu đếm tam giác tù lập từ đa giác đều $20$ đỉnh đơn giản hơn một bậc so với Câu 9a Đề 12 vì không có điều kiện tránh cạnh đa giác: chọn đỉnh đầu tiên có $20$ cách, hai đỉnh còn lại chọn tùy ý trong $9$ đỉnh nằm cùng một nửa đường tròn kế tiếp có $C_9^2$ cách, cho ngay $20 \\cdot C_9^2$ tam giác tù."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Số học nguyên tố",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 10 trong Đề 9.",
+        "Ngoài cách xét chia hết cho $3$ như Đề 9, đáp án lần này còn chỉ ra một hướng rất đẹp là phân tích $(p - 1)(p + 1) = 2q^2$ rồi dùng tính chẵn lẻ của hai số chẵn liên tiếp $p - 1$ và $p + 1$ để suy ra một số chia hết cho $4$, từ đó chặn $q = 2$."
+      ]
+    }
+  ]
+}

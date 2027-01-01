@@ -1,0 +1,119 @@
+{
+  "examNumber": 20,
+  "title": "Đề minh họa số 20",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-20",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 20 đẩy mạnh độ khó rõ rệt so với giai đoạn đầu: dãy số đòi hỏi ước lượng tốc độ tăng bậc ba bằng định lý Stolz-Cesàro, phương trình tham số dùng phép tịnh tiến làm lộ tính lẻ và bài tọa độ Oxy khai thác trực tiếp phép vị tự đường tròn chín điểm Euler."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Dãy số và tốc độ tăng",
+      "theories": [
+        "stolz_cesaro_toc_do_tang"
+      ],
+      "points": [
+        "Với dãy $u_{n+1} = u_n + \\frac{1}{u_n^2}$, ý đầu chứng minh dãy tăng ra $+\\infty$ tương tự Câu 2 Đề 4.",
+        "Điểm đắt giá nằm ở ý sau khi tìm giới hạn dạng $\\lim \\frac{u_n}{\\sqrt[3]{n}}$.",
+        "Muốn tìm tốc độ tăng của $u_n$, kiến thức cốt lõi cần dùng là kỹ thuật nâng lũy thừa phù hợp kết hợp định lý Stolz-Cesàro: ta lập phương hai vế hệ thức truy hồi để có $u_{n+1}^3 - u_n^3 = 3 + \\frac{3}{u_n^3} + \\frac{1}{u_n^6}$.",
+        "Vì $\\lim u_n = +\\infty$, hiệu sai phân $u_{n+1}^3 - u_n^3$ hội tụ về đúng $3$.",
+        "Theo định lý Stolz-Cesàro, $\\lim \\frac{u_n^3}{n} = \\lim (u_{n+1}^3 - u_n^3) = 3$, suy ra $\\lim \\frac{u_n}{\\sqrt[3]{n}} = \\sqrt[3]{3}$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình chứa tham số",
+      "theories": [
+        "tinh_tien_truc_doi_xung"
+      ],
+      "points": [
+        "Nhìn đa thức $x^3 - 3x^2 - 2x + 4$ đi kèm căn thức $\\sqrt{x^2 - 2x + 2}$, ta thấy cả hai đều có tâm đối xứng tại $x = 1$ (vì $x^2 - 2x + 2 = (x - 1)^2 + 1$ và điểm uốn của hàm bậc ba là $x = 1$).",
+        "Kỹ thuật tịnh tiến trục $u = x - 1$ lập tức biến phương trình thành $u^3 - 5u = m\\sqrt{u^2 + 1}$.",
+        "Lúc này $g(u) = \\frac{u^3 - 5u}{\\sqrt{u^2 + 1}}$ là hàm lẻ trên $\\mathbb{R}$, nên đồ thị đối xứng qua gốc tọa độ $O$, giúp việc khảo sát biến thiên và biện luận số nghiệm cắt đường thẳng $y = m$ trở nên gọn và sáng hơn rất nhiều."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [],
+      "points": [
+        "Bài toán là bước nâng bậc tự nhiên của Câu 8 Đề 8 (thay $2b^2$ ở mẫu thành $2b^3$).",
+        "Ta vẫn áp dụng đúng kỹ thuật tách $\\frac{a^2}{a + 2b^3} = a - \\frac{2ab^3}{a + 2b^3}$ rồi dùng AM-GM ba số $a + b^3 + b^3 \\ge 3\\sqrt[3]{ab^6} = 3a^{1/3}b^2$ để khử sạch $b^2$ ở tử và mẫu, đưa phần bị trừ về $\\frac{2}{3}a^{2/3}b$ rồi đánh giá tiếp về $ab$."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Chuyển $\\cot x - \\tan x = \\frac{\\cos 2x}{\\sin x\\cos x} = 2\\cot 2x = \\frac{2\\cos 2x}{\\sin 2x}$, toàn bộ phương trình quy về cùng một góc $2x$ duy nhất: $2\\cos 2x + 4\\sin^2 2x = 2$.",
+        "Thay $\\sin^2 2x = 1 - \\cos^2 2x$, ta nhận ngay phương trình bậc hai theo $\\cos 2x$."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Tối ưu góc nhìn thực tế",
+      "theories": [],
+      "points": [
+        "Bài toán tìm vị trí đứng để góc nhìn bảng điện tử lớn nhất trùng khớp về mô hình với Câu 6 trong Đề 5 (bài toán góc nhìn Regiomontanus), chỉ thay số cụ thể $a = 4\\text{ m}$ và $b = 5\\text{ m}$ để ra ngay $x = \\sqrt{4(4 + 5)} = 6\\text{ m}$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Cấu trúc tam giác nhọn với trực tâm $H$, trung điểm $M$ và giao điểm $K = EF \\cap BC$ lặp lại trực tiếp Câu 7 Đề 2 và Câu 7 Đề 11.",
+        "Đẳng thức phương tích $KE \\cdot KF = KB \\cdot KC$ suy thẳng từ tứ giác $BCEF$ nội tiếp, làm cầu nối chứng minh $MH \\perp AK$."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [
+        "duong_tron_euler_vi_tu"
+      ],
+      "points": [
+        "Bài toán khai thác một trong những kết quả đẹp nhất của hình học phẳng trong hệ tọa độ: đường tròn chín điểm Euler $(C_9)$.",
+        "Kiến thức cốt lõi ở đây là phép vị tự tâm $G$ (trọng tâm $\\triangle ABC$) tỉ số $k = -\\frac{1}{2}$ biến ba đỉnh $A, B, C$ thành ba trung điểm $M, N, P$, do đó biến đường tròn ngoại tiếp $(C)$ tâm $I$ bán kính $R$ thành đường tròn $(C_9)$ đi qua $M, N, P$ có bán kính $\\frac{R}{2}$.",
+        "Đồng thời, vì $\\overrightarrow{IH} = 3\\overrightarrow{IG}$, tâm của $(C_9)$ chính là trung điểm đoạn $IH$.",
+        "Nhờ tính chất này, ta viết ngay được phương trình $(C_9)$ chỉ từ tâm $I(1; 2)$, bán kính $R = 5$ và trực tâm $H(-1; 3)$ mà không cần biết tọa độ ba đỉnh $A, B, C$."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Hệ phương trình mũ logarit",
+      "theories": [],
+      "points": [
+        "Phương trình đầu $3^{x^2 + 1} + x^2 + 1 = 3^{2x + y} + 2x + y$ có sẵn dạng hàm đồng biến $f(t) = 3^t + t$, suy ra ngay $y = x^2 - 2x + 1 = (x - 1)^2$.",
+        "Thế vào phương trình logarit thứ hai, ta đổi về tích $(x + 3)[(x - 1)^2 + 4] = 16$, nhân bung ra phương trình bậc ba có nghiệm nguyên đẹp rồi kiểm tra điều kiện $x > -3$."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [
+        "phep_dich_chi_so_to_hop"
+      ],
+      "points": [
+        "Bài toán nâng cấp từ Câu 9a Đề 10 (nay đã đủ khoảng cách để khai thác lại phép dịch chỉ số): vẫn đặt $b_i = a_i - (i - 1)$ để chuyển điều kiện không kề nhau thành $1 \\le b_1 < b_2 < b_3 < b_4 \\le 12$.",
+        "Điểm mới là ràng buộc tổng $a_1 + a_2 + a_3 + a_4$ chẵn.",
+        "Khi đổi sang $b_i$, ta có $\\sum a_i = \\sum b_i + (0 + 1 + 2 + 3) = \\sum b_i + 6$, nên tổng $a_i$ chẵn khi và chỉ khi tổng $b_i$ chẵn!",
+        "Vậy ta chỉ cần đếm số tập con $4$ phần tử của $\\{1; \\dots; 12\\}$ có tổng chẵn (chia ba trường hợp: $4$ chẵn, $2$ chẵn $2$ lẻ, hoặc $4$ lẻ)."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 10 trong Đề 4.",
+        "Cộng thêm $xy$ vào hai vế để đưa về $(x + y)^2 = xy(xy + 1)$, rồi dùng tính chất tích hai số nguyên liên tiếp là số chính phương để kết luận $xy = 0$ hoặc $xy = -1$."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "examNumber": 14,
+  "title": "Đề minh họa số 14",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-14",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 14 giới thiệu loạt kiến thức cốt lõi rất giàu giá trị thực chiến: đường thẳng Simson trong hình học phẳng, phương trình đường đối cực nối hai tiếp điểm trong Oxy, đếm đường đi trên lưới ô vuông và phương pháp biệt thức Delta cho phương trình nghiệm nguyên bậc hai."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Tử số $\\cos 3x - \\cos x + \\sin 2x$ trùng khớp hoàn toàn với phương trình ở Câu 1 Đề 1, biến đổi ngay thành $\\sin 2x(1 - 2\\sin x)$.",
+        "Điểm mới duy nhất là mẫu số $\\sin 2x + 2\\sin x = 2\\sin x(\\cos x + 1) \\ne 0$, rút gọn gọn thành điều kiện $\\sin x \\ne 0$ (tức $x \\ne k\\pi$).",
+        "Do đó họ nghiệm $\\sin 2x = 0$ bị loại hết một nửa (chỉ giữ lại $\\cos x = 0$)."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Quy hoạch tuyến tính thực tế",
+      "theories": [],
+      "points": [
+        "Bài toán phân bổ diện tích trồng hai giống lúa $A$ và $B$ lặp lại đúng quy trình của Câu 4 Đề 2 và Câu 5 Đề 9.",
+        "Ta rút gọn hệ bất phương trình ràng buộc, xác định đúng các đỉnh của đa giác lồi miền nghiệm và đối chiếu giá trị hàm mục tiêu tại các đỉnh."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số và giới hạn tổng",
+      "theories": [],
+      "points": [
+        "Dãy Sylvester $u_{n+1} = u_n^2 - u_n + 1$ với $u_1 = 2$ là ví dụ kinh điển nhất cho kỹ thuật khử sai phân tổng nghịch đảo đã gặp ở Câu 2 Đề 3.",
+        "Ta viết $u_{n+1} - 1 = u_n(u_n - 1)$, lấy nghịch đảo hai vế suy ra ngay $\\frac{1}{u_n} = \\frac{1}{u_n - 1} - \\frac{1}{u_{n+1} - 1}$.",
+        "Nhờ vậy tổng $S_n = \\sum_{k=1}^n \\frac{1}{u_k} = 1 - \\frac{1}{u_{n+1} - 1}$ hội tụ đúng về $1$."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Phương trình vô tỉ",
+      "theories": [],
+      "points": [
+        "Phương trình $x^2 + 3x + 1 = (x + 3)\\sqrt{x^2 + 1}$ có biểu thức $x^2 + 1$ xuất hiện ở cả hai vế.",
+        "Thay vì bình phương hai vế lên bậc bốn, ta đặt ẩn phụ không hoàn toàn $t = \\sqrt{x^2 + 1} \\ge 1$ và thay $x^2 + 1 = t^2$, giữ nguyên $x$ như một tham số.",
+        "Phương trình trở thành bậc hai theo $t$: $t^2 - (x + 3)t + 3x = 0$, tách nhân tử đẹp mắt thành $(t - 3)(t - x) = 0$.",
+        "Kỹ thuật coi $x$ là tham số này giúp giải quyết gọn gàng nhiều phương trình vô tỉ tưởng như bế tắc."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [
+        "cauchy_schwarz_engel"
+      ],
+      "points": [
+        "Với giả thiết $a^2 + b^2 + c^2 = 3$ và vế trái là $\\sum \\frac{a^3}{b + c}$, ta muốn sử dụng bất đẳng thức Cauchy-Schwarz dạng Engel để làm xuất hiện $(a^2 + b^2 + c^2)^2$ ngay trên tử số.",
+        "Muốn vậy, chỉ cần nhân cả tử và mẫu của mỗi phân thức với $a, b, c$ tương ứng để biến thành $\\sum \\frac{a^4}{ab + ac}$.",
+        "Áp dụng Cauchy-Schwarz cộng mẫu ta được vế trái $\\ge \\frac{(a^2 + b^2 + c^2)^2}{2(ab + bc + ca)}$.",
+        "Cuối cùng dùng đánh giá quen thuộc $ab + bc + ca \\le a^2 + b^2 + c^2 = 3$ là thu ngay cận dưới $\\frac{3}{2}$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Phương trình logarit chứa tham số",
+      "theories": [],
+      "points": [
+        "Tương tự Câu 5 Đề 10 và Câu 6 Đề 12, từ $\\log_2(4^x - m) = x + 1$ ta đổi về $4^x - m = 2^{x + 1}$.",
+        "Chi tiết tinh tế ở đây là điều kiện xác định $4^x - m > 0$ tự động được thỏa mãn nhờ $2^{x + 1} > 0$, nên ta không bị ràng buộc thêm điều kiện nào khác ngoài việc phương trình bậc hai $t^2 - 2t - m = 0$ (với $t = 2^x$) có hai nghiệm dương phân biệt."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [
+        "duong_thang_simson"
+      ],
+      "points": [
+        "Ý đầu yêu cầu chứng minh ba hình chiếu vuông góc $D, E, F$ của điểm $M$ thuộc đường tròn ngoại tiếp $(O)$ lên ba cạnh tam giác $ABC$ thẳng hàng.",
+        "Đây chính là định lý đường thẳng Simson kinh điển.",
+        "Chứng minh chuẩn mực dựa hoàn toàn vào tứ giác nội tiếp: các tứ giác $AFME$, $BDMF$ và $CDME$ đều có hai góc đối vuông nên nội tiếp, kết hợp tứ giác $ABMC$ nội tiếp $(O)$ cho phép chuyền góc $\\widehat{MFE} = \\widehat{MAE} = \\widehat{MCB} = \\widehat{MFD}$ (hoặc bù nhau tùy vị trí $M$), suy ra $D, E, F$ thẳng hàng.",
+        "Ở ý sau, tính chất đường thẳng Simson đi qua trung điểm đoạn $MH$ là mở rộng tự nhiên của định lý này."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Đường tròn trong Oxy",
+      "theories": [
+        "duong_doi_cuc_tiep_diem"
+      ],
+      "points": [
+        "Bài toán yêu cầu viết phương trình đường thẳng đi qua hai tiếp điểm $A, B$ kẻ từ $M(7; 10)$ đến đường tròn $(C)$.",
+        "Thay vì tìm tọa độ từng tiếp điểm $A, B$ rồi mới viết đường thẳng $AB$ (rất dài và dễ dính căn thức xấu), kiến thức nên dùng ở đây là phương trình đường thẳng nối hai tiếp điểm (đường đối cực của $M$ đối với $(C)$): vì $\\widehat{IAM} = \\widehat{IBM} = 90^\\circ$, cả $A$ và $B$ cùng thuộc đường tròn $(C')$ đường kính $IM$.",
+        "Lấy phương trình $(C)$ trừ phương trình $(C')$ theo vế, các hạng tử $x^2, y^2$ triệt tiêu sạch sẽ, cho thẳng phương trình bậc nhất của đường thẳng $AB$."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [
+        "duong_di_luoi_o_vuong"
+      ],
+      "points": [
+        "Ý đầu đưa ra bài toán con kiến đi ngắn nhất trên lưới ô vuông kích thước $4 \\times 5$ từ $A(0; 0)$ đến $B(4; 5)$.",
+        "Kiến thức cốt lõi ở đây là mô hình hóa đường đi ngắn nhất trên lưới thành xâu nhị phân: mỗi lộ trình ngắn nhất gồm đúng $4$ bước sang phải và $5$ bước lên trên (tổng $9$ bước), nên số lộ trình là $C_9^4$.",
+        "Khi đề bài thêm điều kiện đi qua một điểm trung gian $M(p; q)$ hoặc tránh một điểm cấm, ta chỉ cần tách lộ trình thành hai chặng nối tiếp $A \\to M \\to B$ rồi áp dụng quy tắc nhân hoặc đếm phần bù."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên",
+      "theories": [
+        "biet_thuc_delta_nghiem_nguyen"
+      ],
+      "points": [
+        "Phương trình bậc hai hai ẩn $x^2 + 2y^2 + 2xy + 3x + 3y - 2 = 0$ không tách được thành tích hai nhân tử bậc nhất.",
+        "Kiến thức cốt lõi cho dạng phương trình bậc hai có dạng toàn phương xác định dương này là phương pháp biệt thức $\\Delta$: coi phương trình là bậc hai theo ẩn $x$ với tham số $y$, tính $\\Delta = (2y + 3)^2 - 4(2y^2 + 3y - 2) = 17 - 4y^2$.",
+        "Để có nghiệm thực $x$, bắt buộc $\\Delta \\ge 0 \\iff 4y^2 \\le 17$, tức $y \\in \\{-2; -1; 0; 1; 2\\}$.",
+        "Thử đúng năm giá trị nguyên của $y$ để xem khi nào $\\Delta$ là số chính phương là tìm trọn bộ nghiệm."
+      ]
+    }
+  ]
+}

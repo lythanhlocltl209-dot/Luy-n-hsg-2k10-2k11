@@ -1,0 +1,105 @@
+{
+  "examNumber": 28,
+  "title": "Đề minh họa số 28",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-28",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 28 củng cố các kỹ thuật đại số và số học nền tảng: tách hằng đẳng thức bậc bốn $x^4 + y^4 + x^2y^2$, phương trình ước số tuyến tính và định lý Fermat nhỏ cho tính chia hết $n^5 - n$."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Tử thức $\\cos 2x + \\sqrt{3}\\sin 2x = -1$ là phương trình bậc nhất kinh điển theo $\\sin 2x, \\cos 2x$: chia hai vế cho $2$ để đưa về $\\cos(2x - \\frac{\\pi}{3}) = -\\frac{1}{2}$.",
+        "Chú ý loại các nghiệm vi phạm $\\sin x \\ne 0$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình mũ",
+      "theories": [],
+      "points": [
+        "Tương tự Câu 2 Đề 24 và Câu 2 Đề 26, đặt $t = 3^x > 0$ thu phương trình bậc hai tách nhân tử $(t - 1)(t - 2x - 1) = 0$.",
+        "Nhánh $3^x = 1$ cho $x = 0$; nhánh $3^x = 2x + 1$ dùng tính lồi của $g(x) = 3^x - 2x - 1$ (có $g''(x) = 3^x\\ln^2 3 > 0$, nên phương trình có tối đa $2$ nghiệm, nhẩm ngay $x = 0$ và $x = 1$)."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số truy hồi",
+      "theories": [],
+      "points": [
+        "Dãy $u_{n+1} = \\frac{1}{2}(u_n + \\frac{4}{u_n})$ là dãy lặp Newton xấp xỉ $\\sqrt{4} = 2$, lặp lại hoàn toàn Câu 2 Đề 7 và Câu 3 Đề 24.",
+        "Đặt $v_n = \\frac{u_n - 2}{u_n + 2}$ cho $v_{n+1} = v_n^2$, giải ra công thức đóng và giới hạn $\\lim u_n = 2$."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Hằng đẳng thức đáng nhớ ở đây là $x^4 + y^4 + x^2y^2 = (x^2 + y^2)^2 - x^2y^2 = (x^2 + y^2 + xy)(x^2 + y^2 - xy)$.",
+        "Thế phương trình đầu $x^2 + y^2 + xy = 7$ vào phương trình sau, ta nhận ngay $x^2 + y^2 - xy = 3$.",
+        "Cộng và trừ hai phương trình này lập tức cho $x^2 + y^2 = 5$ và $xy = 2$, quy về hệ đối xứng cơ bản."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Tối ưu kinh tế thực tế",
+      "theories": [],
+      "points": [
+        "Xây dựng hàm lợi nhuận $L(x) = x \\cdot p(x) - C(x) = -2x^2 + 120x - 400$ trên đoạn $[10; 100]$.",
+        "Đây là tam thức bậc hai hệ số $a = -2 < 0$ có đỉnh $x = 30 \\in [10; 100]$, cho ngay sản lượng tối ưu và lợi nhuận cực đại."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 8 Đề 7, Câu 5 Đề 13 và Câu 6 Đề 25."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Cấu hình hai tiếp tuyến $AB, AC$ và cát tuyến $ADE$ lặp lại cốt lõi của Câu 7 Đề 16 và Câu 7 Đề 22: tứ giác $ABOC$ nội tiếp, kết hợp hệ thức lượng $AH \\cdot AO = AB^2 = AD \\cdot AE$ để suy ra tứ giác $DHOE$ nội tiếp và các góc bằng nhau."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Đường tròn trong Oxy",
+      "theories": [],
+      "points": [
+        "Kiểm tra $IM^2 = R^2$ khẳng định $M$ nằm trên đường tròn $(C)$, do đó tiếp tuyến tại $M$ nhận ngay $\\overrightarrow{IM}$ làm vectơ pháp tuyến.",
+        "Bài toán kiểm tra kỹ năng viết phương trình đường thẳng và tính khoảng cách cơ bản trong tọa độ phẳng."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [],
+      "points": [
+        "Một tam giác nội tiếp đa giác đều $12$ đỉnh là tam giác vuông khi và chỉ khi một cạnh của nó là đường kính của đường tròn ngoại tiếp.",
+        "Đa giác $12$ đỉnh có $6$ đường kính; với mỗi đường kính, đỉnh thứ ba chọn từ $10$ đỉnh còn lại, nên có $6 \\cdot 10 = 60$ tam giác vuông."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Số học",
+      "theories": [
+        "fermat_nho_tich_lien_tiep"
+      ],
+      "points": [
+        "Ý đầu đưa phương trình $xy - 2x - 3y + 1 = 0$ về dạng tích $(x - 3)(y - 2) = 5$ để giải theo ước của $5$.",
+        "Ở ý thứ hai chứng minh $n^5 - n$ chia hết cho $30$, ta có hai cách đều ngắn: hoặc dùng định lý Fermat nhỏ cho $p = 2, 3, 5$ để suy ra $n^5 - n$ chia hết đồng thời cho $2, 3, 5$ (đôi một nguyên tố cùng nhau nên chia hết cho $30$); hoặc phân tích $n^5 - n = n(n - 1)(n + 1)(n^2 + 1)$, tích ba số liên tiếp chia hết cho $6$, còn chia hết cho $5$ kiểm tra qua $n^2 + 1 = (n^2 - 4) + 5$."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "examNumber": 23,
+  "title": "Đề minh họa số 23",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-23",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 23 đưa vào kỹ thuật lượng giác hóa dãy số bằng công thức chia đôi góc tang, đồng thời giới thiệu bài toán tối ưu thời gian di chuyển kết hợp chèo thuyền và chạy bộ trên nửa đường tròn."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 1 trong Đề 19.",
+        "Nhóm $\\sin 4x + \\sin 2x = 2\\sin 3x\\cos x$ để rút nhân tử $2\\cos x$, rồi đối chiếu chặt với điều kiện mẫu $2\\sin x - 1 \\ne 0$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình mũ logarit",
+      "theories": [],
+      "points": [
+        "Tương tự Câu 6 Đề 11 và Câu 2 Đề 22, tách logarit của thương và chuyển vế lập tức cho $f(x^2 + 4x + 5) = f(3x + 7)$ với hàm đồng biến $f(t) = \\log_5 t + 5^t$, quy về phương trình bậc hai $x^2 + x - 2 = 0$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số lượng giác hóa",
+      "theories": [
+        "luong_giac_hoa_day_so"
+      ],
+      "points": [
+        "Nhìn hệ thức $u_{n+1} = \\frac{u_n}{1 + \\sqrt{1 + u_n^2}}$ kèm $u_1 = \\frac{1}{\\sqrt{3}} = \\tan\\frac{\\pi}{6}$, ta phải nhận ra ngay kỹ thuật lượng giác hóa dãy số.",
+        "Công thức lượng giác bắt buộc nhớ ở đây là đồng nhất thức chia đôi góc: với $\\alpha \\in (0; \\frac{\\pi}{2})$, ta có $\\frac{\\tan\\alpha}{1 + \\sqrt{1 + \\tan^2\\alpha}} = \\frac{\\sin\\alpha}{\\cos\\alpha + 1} = \\tan\\frac{\\alpha}{2}$.",
+        "Nhờ đó, mỗi bước truy hồi chỉ đơn giản là chia đôi góc, cho công thức đóng $u_n = \\tan\\frac{\\pi}{3 \\cdot 2^n}$ bằng quy nạp.",
+        "Khi đã có công thức đóng, giới hạn dạng $\\lim 2^n u_n$ tính trực tiếp bằng giới hạn cơ bản $\\lim_{t \\to 0} \\frac{\\tan t}{t} = 1$."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Phương trình thứ nhất trùng hoàn toàn với Câu 4 Đề 15, phân tích thành $(2x - y + 1)(x - y + 1) = 0$.",
+        "Thế hai quan hệ tuyến tính của $y$ theo $x$ vào phương trình căn thứ hai ta đều nhận được hàm đồng biến theo $x$, nhẩm nghiệm và chứng minh duy nhất rất gọn."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Tối ưu thực tế bằng đạo hàm",
+      "theories": [],
+      "points": [
+        "Khi vận động viên đi từ $A$ đến $C$ trên nửa đường tròn đường kính $AB = 4\\text{ km}$ rồi chạy dọc cung tròn $CB$, biến tự nhiên nhất là góc nội tiếp $\\alpha = \\widehat{CAB} \\in [0; \\frac{\\pi}{2}]$.",
+        "Khi đó dây cung $AC = 4\\cos\\alpha$, còn cung tròn $CB$ có góc ở tâm $2\\alpha$ nên độ dài cung là $R \\cdot 2\\alpha = 4\\alpha$.",
+        "Hàm thời gian $T(\\alpha) = \\cos\\alpha + \\frac{4\\alpha}{v_{\\text{chạy}}}$ cực kỳ đơn giản để lấy đạo hàm; điểm cần lưu ý là khi đạo hàm đổi dấu từ dương sang âm hoặc âm sang dương, ta phải so sánh thêm giá trị tại hai đầu mút $\\alpha = 0$ (chèo thẳng $A \\to B$) và $\\alpha = \\frac{\\pi}{2}$ (chạy bộ hoàn toàn)."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 8 trong Đề 10.",
+        "Ta hạ bậc mẫu $a^2 + 2b^2 + 3 \\ge 2(ab + b + 1)$ rồi dùng đẳng thức hoán vị $\\sum \\frac{1}{ab + b + 1} = 1$."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 7 trong Đề 8 (chỉ đổi tên điểm $P$ thành $E$).",
+        "Ngoài hướng lượng giác hóa góc nội tiếp như ở Đề 8, đáp án còn gợi mở hướng thuần hình học qua trung điểm $H$ của $BC$ và phép chiếu vuông góc từ $O$."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Biết phương trình cạnh $AB$, cạnh $BC$ và đường cao $d_B$ kẻ từ $B$, ta tìm ngay đỉnh $B = AB \\cap BC$.",
+        "Vì $AC \\perp d_B$, phương trình đường thẳng $AC$ có dạng $3x + 4y + c = 0$.",
+        "Ta biểu diễn tọa độ giao điểm $A = AB \\cap AC$ và $C = BC \\cap AC$ theo một tham số $c$ duy nhất, rồi đặt diện tích $\\triangle ABC$ bằng $10$ để giải ra $c$ (kèm điều kiện hoành độ $C$ để lọc nghiệm)."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [],
+      "points": [
+        "Ý đầu trùng khớp hoàn toàn với Câu 9a trong Đề 12: chọn đỉnh đầu theo chiều kim đồng hồ có $20$ cách rồi chọn $2$ đỉnh không kề nhau và không kề đỉnh đầu trong nửa đường tròn kế tiếp."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 10 Đề 4 và Câu 10 Đề 20.",
+        "Tách trường hợp $xy = 0$ hoặc đưa về $(x + y)^2 = xy(xy + 1)$."
+      ]
+    }
+  ]
+}

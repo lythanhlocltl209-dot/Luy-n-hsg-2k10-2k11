@@ -1,0 +1,111 @@
+{
+  "examNumber": 17,
+  "title": "Đề minh họa số 17",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-17",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 17 ôn lại nhiều cấu trúc trọng tâm như dãy lặp bình phương, hệ phương trình chia ẩn, phương trình logarit đưa về tích bậc hai và kỹ thuật phân tích tổng bình phương cho phương trình nghiệm nguyên."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Tử thức trùng hoàn toàn với Câu 1 Đề 12, nhưng mẫu số đổi thành $2\\cos 2x - 1 \\ne 0$ (tức $\\sin x \\ne \\pm\\frac{1}{2}$).",
+        "Vì vậy ta vẫn phân tích tử giống Câu 1 Đề 12 rồi chú ý loại thêm các nghiệm ứng với $\\sin x = -\\frac{1}{2}$ nếu có."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Giải tam giác thực tế",
+      "theories": [],
+      "points": [
+        "Bài toán tàu chạy thẳng về phía chân vách đá mang hải đăng có cấu trúc hình học tương tự Câu 6 Đề 3 và Câu 2 Đề 15.",
+        "Ta lập hai hệ thức cạnh góc vuông theo $\\cot$ các góc nâng tại hai vị trí của tàu để tính chiều cao vách đá và hải đăng."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số truy hồi",
+      "theories": [],
+      "points": [
+        "Hệ thức $u_{n+1} = \\frac{u_n^2 + 2}{2u_n - 1}$ tương tự Câu 2 Đề 7.",
+        "Tìm điểm bất động từ $x = \\frac{x^2 + 2}{2x - 1}$ ra hai nghiệm $x = 2$ và $x = -1$.",
+        "Do đó ta tính $u_{n+1} - 2 = \\frac{(u_n - 2)^2}{2u_n - 1}$ và $u_{n+1} + 1 = \\frac{(u_n + 1)^2}{2u_n - 1}$, lập tỷ số $v_n = \\frac{u_n - 2}{u_n + 1}$ sẽ thu ngay $v_{n+1} = v_n^2$, mở ra công thức tổng quát và giới hạn $\\lim u_n = 2$."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Cấu trúc của hệ có $y$ đứng riêng ở nhiều hạng tử giống hệt tinh thần của Câu 3 Đề 3.",
+        "Sau khi kiểm tra $y = 0$ không là nghiệm, ta chia cả hai phương trình cho $y$ thì lập tức xuất hiện đúng hai khối lặp lại là $u = x + y$ và $v = \\frac{x^2 + 1}{y}$.",
+        "Hệ mới chỉ còn là hệ bậc hai một ẩn theo $u$ và $v$, giải ra ngay hai cặp nghiệm đẹp."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 8 Đề 7 và Câu 5 Đề 13.",
+        "Ta đổi biến nghịch đảo $x = \\frac{1}{a}, y = \\frac{1}{b}, z = \\frac{1}{c}$ rồi đánh giá tổng $\\sum \\frac{x^2}{y + z}$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Phương trình logarit",
+      "theories": [],
+      "points": [
+        "Hai tam thức trong logarit đều tách được thành tích hai nhị thức bậc nhất liên tiếp: $(x + 1)(x + 2)$ và $(x + 3)(x + 4)$.",
+        "Nhờ đó tích của chúng $(x + 1)(x + 2)(x + 3)(x + 4) = 24$ chính là dạng phương trình bậc bốn hồi quy quen thuộc: ghép cặp $(x + 1)(x + 4) = x^2 + 5x + 4$ với $(x + 2)(x + 3) = x^2 + 5x + 6$ rồi đặt ẩn phụ $t = x^2 + 5x + 4$ để giải phương trình bậc hai."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Bài toán này lặp lại hoàn toàn Câu 7 trong Đề 7.",
+        "Kẻ đường kính $AG$ của đường tròn $(O)$, ta chứng minh $BHCG$ là hình bình hành để $H, M, G$ thẳng hàng, rồi dùng hai góc vuông $\\widehat{AKH} = \\widehat{AKG} = 90^\\circ$ để suy ra $K, H, M$ thẳng hàng."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Trong hình chữ nhật $ABCD$ có tâm $I$ và trung điểm $M$ của $BC$, đường thẳng $IM$ song song với $AB$ và vuông góc với $BC$, đồng thời $IM = \\frac{1}{2}AB$.",
+        "Vì đề cho $AB = 2BC$ nên ta suy ra ngay $BC = IM = 2\\sqrt{5}$, tức $MB = MC = \\sqrt{5}$.",
+        "Do đường thẳng $BC$ đi qua $M$ và nhận $\\overrightarrow{IM}$ làm vectơ pháp tuyến, ta tìm ngay được hai đỉnh $B, C$ trên đường thẳng đó, rồi dùng tâm đối xứng $I$ để suy ra $D, A$ và lọc bằng điều kiện $A \\in d$."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [],
+      "points": [
+        "Ý đầu kết hợp điều kiện số chẵn (chữ số cuối thuộc $\\{0; 2; 4; 6\\}$) với điều kiện hai chữ số $1$ và $2$ đứng kề nhau.",
+        "Ta buộc khối $(1, 2)$ lại (có $2!$ cách hoán vị trong khối), nhưng phải đặc biệt cẩn thận khi chữ số cuối là $2$: lúc đó chữ số $1$ buộc phải đứng ở vị trí thứ tư (ngay trước $2$).",
+        "Vì vậy ta chia ba trường hợp rõ rệt theo chữ số tận cùng: bằng $0$, bằng $2$, và thuộc $\\{4; 6\\}$ để không bao giờ đếm nhầm."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên",
+      "theories": [
+        "phan_tich_tong_binh_phuong"
+      ],
+      "points": [
+        "Với $x, y$ nguyên dương, ta chia hai vế của $(x + y)(x^2 - xy + y^2) = (x + y)^2$ cho $x + y > 0$ để hạ xuống bậc hai $x^2 - xy + y^2 = x + y$.",
+        "Thay vì dùng biệt thức $\\Delta$, kiến thức gọn đẹp hơn ở đây là kỹ thuật nhân $2$ và phân tích thành tổng các bình phương: $2x^2 - 2xy + 2y^2 - 2x - 2y = 0 \\iff (x - y)^2 + (x - 1)^2 + (y - 1)^2 = 2$.",
+        "Tổng ba bình phương số nguyên bằng $2$ chỉ có thể là $1 + 1 + 0$, cho phép liệt kê trọn vẹn các cặp $(x; y)$ trong vài dòng."
+      ]
+    }
+  ]
+}

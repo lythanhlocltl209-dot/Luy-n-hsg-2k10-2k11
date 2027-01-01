@@ -1,0 +1,128 @@
+{
+  "examNumber": 6,
+  "title": "Đề minh họa số 06",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-06",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 6 đưa vào hai kỹ thuật quan trọng bậc nhất của chương trình HSG là phương trình đặc trưng cho dãy tuyến tính cấp hai và kỹ thuật Cauchy ngược dấu cho bất đẳng thức phân thức.",
+    "Các câu còn lại rèn tính chặt chẽ khi đặt ẩn phụ và phân hoạch số dư."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Phương trình $\\cos^2 x + \\cos^2 2x + \\cos^2 3x = 1$ có ba bình phương cosin theo cấp số cộng góc $x, 2x, 3x$.",
+        "Ta không nên hạ bậc cả ba rồi chuyển hết sang $\\cos 2x$, vì làm vậy sẽ tạo ra phương trình bậc ba.",
+        "Giữ nguyên $\\cos^2 2x$ ở giữa và chỉ hạ bậc hai số hạng ngoài biên $\\cos^2 x$ và $\\cos^2 3x$: hằng số $\\frac{1}{2} + \\frac{1}{2} = 1$ lập tức triệt tiêu vế phải, còn tổng $\\cos 2x + \\cos 6x$ đổi thành $2\\cos 4x\\cos 2x$, làm xuất hiện nhân tử chung $\\cos 2x$ ngay lập tức."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Dãy số tuyến tính cấp hai",
+      "theories": [
+        "phuong_trinh_dac_trung_cap_2"
+      ],
+      "points": [
+        "Hệ thức truy hồi $u_{n+2} = 5u_{n+1} - 6u_n + 4^n$ đòi hỏi lý thuyết phương trình đặc trưng cho dãy tuyến tính cấp hai.",
+        "Phần thuần nhất $u_{n+2} - 5u_{n+1} + 6u_n = 0$ có phương trình đặc trưng $r^2 - 5r + 6 = 0$ với hai nghiệm phân biệt $r = 2$ và $r = 3$, nên nghiệm thuần nhất có dạng $A \\cdot 2^n + B \\cdot 3^n$.",
+        "Vì cơ số $4$ ở vế phải không trùng nghiệm đặc trưng nào, ta tìm nghiệm riêng dạng $C \\cdot 4^n$, thay vào hệ thức truy hồi ra ngay $C = \\frac{1}{2}$.",
+        "Sau khi dùng $u_1, u_2$ tìm $A, B$, giới hạn $\\lim \\frac{u_n}{4^n}$ đọc ngay được bằng chính hệ số $C = \\frac{1}{2}$ do $2^n, 3^n$ tăng chậm hơn hẳn $4^n$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Bất phương trình chứa tham số",
+      "theories": [],
+      "points": [
+        "Quan sát biểu thức trong căn ở vế phải $-x^2 + 6x - 5 = (x - 1)(5 - x)$, ta thấy ngay tổng hai biểu thức dưới căn ở vế trái là $(x - 1) + (5 - x) = 4$, một hằng số.",
+        "Nhờ mối liên hệ tổng bằng hằng số này, phép đặt $t = \\sqrt{(x - 1)(5 - x)}$ cho phép biểu diễn vế trái thành $\\sqrt{4 + 2t}$.",
+        "Điều quan trọng học sinh hay sơ suất là tìm miền giá trị chính xác của $t$: trên $[1; 5]$ ta có $0 \\le t \\le 2$.",
+        "Lúc này bất phương trình quy về tìm giá trị lớn nhất của $g(t) = \\sqrt{4 + 2t} - t$ trên $[0; 2]$, chỉ cần khảo sát hàm một biến gọn gàng."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Đề cho đỉnh $A$, phân giác trong góc $A$, đường cao $BH$ và đường thẳng $d$ chứa $C$.",
+        "Thứ tự gỡ bài rất mạch lạc: đường cao $BH$ vuông góc với $AC$ nên ta viết ngay được phương trình đường thẳng $AC$ đi qua $A$, từ đó lấy giao với $d$ để tìm tọa độ $C$.",
+        "Để chuyển từ cạnh $AC$ sang cạnh $AB$ khi biết đường phân giác trong $d_A$, ta dùng tính chất đối xứng: lấy điểm $C'$ đối xứng với $C$ qua phân giác $d_A$ thì $C'$ bắt buộc nằm trên đường thẳng $AB$.",
+        "Viết đường thẳng $AC'$ rồi lấy giao với đường cao $BH$ sẽ chốt được đỉnh $B$ tránh hoàn toàn phương trình góc lượng giác phức tạp."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Hình học không gian cơ bản",
+      "theories": [],
+      "points": [
+        "Từ hình thoi cạnh $a$ góc $60^\\circ$ kết hợp $SA = SB = SD = a$, ta nhận ra ngay khối $S.ABD$ là tứ diện đều cạnh $a$.",
+        "Khi tính khoảng cách giữa hai cạnh đối diện $SA$ và $BD$ trong một tứ diện đều, ta không cần dựng mặt phẳng song song rườm rà.",
+        "Gọi $M$ là trung điểm $BD$, hai tam giác đều $ABD$ và $SBD$ cho $BD \\perp AM$ và $BD \\perp SM$, nên $BD \\perp (SAM)$.",
+        "Đoạn vuông góc chung chính là đường cao $MN$ kẻ từ $M$ xuống $SA$ trong tam giác cân $SAM$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Giải tam giác thực tế",
+      "theories": [],
+      "points": [
+        "Cấu trúc bài đo chiều cao tháp quan sát này lặp lại hoàn toàn mô hình hai mặt phẳng của Câu 6 Đề 2.",
+        "Ta giải tam giác nằm ngang $HAB$ bằng định lý Sin để tìm $HA$ (hoặc $HB$), rồi dùng tam giác vuông đứng $SHA$ tính $h$.",
+        "Điểm cần cẩn thận duy nhất là vì không dùng máy tính cầm tay, ta phải tách chính xác $\\sin 75^\\circ = \\sin(45^\\circ + 30^\\circ) = \\frac{\\sqrt{6} + \\sqrt{2}}{4}$ rồi trục căn thức ở mẫu cho sạch."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Để chứng minh $ME$ là tiếp tuyến của đường tròn ngoại tiếp $\\triangle AEF$ (tâm $I$ là trung điểm $AH$), ta cần chứng minh $\\widehat{IEM} = 90^\\circ$, hay $\\widehat{IEH} + \\widehat{HEM} = 90^\\circ$.",
+        "Cấu trúc hai tam giác vuông $AEH$ và $BEC$ cho ta sẵn hai tam giác cân $IAE$ (cân tại $I$) và $MEC$ (cân tại $M$, vì $ME$ là trung tuyến ứng với cạnh huyền $BC$).",
+        "Chuyển góc qua hai tam giác cân này: $\\widehat{IEM}$ bù với tổng $\\widehat{IAE} + \\widehat{MCE}$ trong tam giác vuông $ADC$ (hoặc trực tiếp thấy $\\widehat{IEA} = \\widehat{IAE}$ và $\\widehat{MEC} = \\widehat{MCE}$).",
+        "Tổng hai góc nhọn $\\widehat{EAH} + \\widehat{ECB} = 90^\\circ$ lập tức cho $\\widehat{IEM} = 90^\\circ$."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [
+        "cauchy_nguoc_dau"
+      ],
+      "points": [
+        "Bất đẳng thức $\\sum \\frac{a}{1 + b^2} \\ge \\frac{3}{2}$ với $a + b + c = 3$ là ví dụ mẫu mực cho kỹ thuật Cauchy ngược dấu.",
+        "Nếu thử dùng Cauchy-Schwarz trực tiếp sẽ gặp mẫu số bậc hai $a + ab^2$ rất khó xử lý với giả thiết $a + b + c = 3$.",
+        "Thay vì đánh giá trực tiếp phân thức có dấu $\\ge$, ta viết $\\frac{a}{1 + b^2} = a - \\frac{ab^2}{1 + b^2}$.",
+        "Nhờ dấu trừ phía trước, chiều bất đẳng thức đảo lại và ta được phép áp dụng AM-GM cho mẫu số $1 + b^2 \\ge 2b$ để rút gọn bậc tử: $\\frac{ab^2}{1 + b^2} \\le \\frac{ab}{2}$.",
+        "Cộng ba vế rồi dùng đánh giá quen thuộc $ab + bc + ca \\le \\frac{(a+b+c)^2}{3} = 3$, bài toán được giải quyết trọn vẹn."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [],
+      "points": [
+        "Ở ý đầu, mẹo tiết kiệm đến nửa công sức là thay vì chọn $5$ chữ số có tổng chia hết cho $3$ từ $7$ chữ số của $X$, ta nhìn vào $2$ chữ số bị bỏ đi.",
+        "Vì tổng cả $7$ chữ số là $21$ chia hết cho $3$, tập $5$ chữ số được chọn chia hết cho $3$ khi và chỉ khi tổng $2$ chữ số bị loại chia hết cho $3$.",
+        "Phân hoạch $X$ theo ba lớp số dư mod $3$ giúp ta liệt kê cực nhanh các cặp bị loại, đồng thời nhớ tách riêng trường hợp bộ $5$ chữ số có chứa chữ số $0$ hay không để tránh lỗi chữ số đầu bằng $0$.",
+        "Ý thứ hai là bài toán chọn bi cổ điển, ta dùng biến cố đối hoặc đếm trực tiếp theo màu."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên mũ",
+      "theories": [],
+      "points": [
+        "Bài toán $3^x + 1 = 2^y$ đi theo đúng tinh thần của Câu 10 Đề 5.",
+        "Sau khi thử riêng các giá trị nhỏ $x = 0$ và $x = 1$, ta xét $x \\ge 2$ thì $2^y \\ge 10$ kéo theo $y \\ge 4$, nên $2^y$ chia hết cho $8$.",
+        "Lúc này chỉ cần xem xét số dư của $3^x + 1$ khi chia cho $8$: với $x$ chẵn thì $3^x \\equiv 1 \\pmod 8$ nên $3^x + 1 \\equiv 2$, còn với $x$ lẻ thì $3^x \\equiv 3 \\pmod 8$ nên $3^x + 1 \\equiv 4$.",
+        "Cả hai trường hợp đều không thể chia hết cho $8$, chứng tỏ không còn nghiệm nào khác."
+      ]
+    }
+  ]
+}

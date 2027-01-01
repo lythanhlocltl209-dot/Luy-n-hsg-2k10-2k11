@@ -1,0 +1,123 @@
+{
+  "examNumber": 21,
+  "title": "Đề minh họa số 21",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-21",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 21 có nhiều điểm sáng về kỹ thuật: bất đẳng thức đánh giá tổng lập phương gắn với $abc = 1$, phương trình mũ logarit dùng đa thức bậc hai làm cầu nối trung gian và bài toán chia kẹo có chặn trên."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Dãy số và tốc độ hội tụ",
+      "theories": [],
+      "points": [
+        "Dãy $u_{n+1} = \\frac{u_n}{1 + u_n^2}$ có thể xem là phiên bản nghịch đảo của Câu 1 Đề 20.",
+        "Ý đầu chứng minh dãy dương giảm về $0$ làm trực tiếp bằng hiệu $u_{n+1} - u_n < 0$ và chuyển qua giới hạn.",
+        "Ở ý sau nếu yêu cầu tìm giới hạn dạng $\\lim u_n\\sqrt{n}$, ta bình phương nghịch đảo hai vế để thấy $\\frac{1}{u_{n+1}^2} - \\frac{1}{u_n^2} = 2 + u_n^2 \\to 2$, từ đó áp dụng cùng mạch suy luận với Câu 1 Đề 20 để rút ra $\\lim \\frac{1}{n u_n^2} = 2$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Biện luận nghiệm bằng khảo sát hàm",
+      "theories": [],
+      "points": [
+        "Phương trình đã cô lập sẵn tham số $m$ ở vế phải, nên ta khảo sát trực tiếp $f(x) = 2\\ln(x + 1) - x^2 + 2x$ trên đoạn $[0; 3]$.",
+        "Đạo hàm $f'(x) = \\frac{2(2 - x^2)}{x + 1}$ có duy nhất một nghiệm $x = \\sqrt{2} \\in (0; 3)$, giúp lập bảng biến thiên cực gọn.",
+        "Điều cần cẩn trọng duy nhất là so sánh đúng hai giá trị biên $f(0) = 0$ và $f(3) = 4\\ln 2 - 3$ (nhận thấy $4\\ln 2 = \\ln 16 < \\ln e^3 = 3$ do $16 < 20{,}08 < e^3$, tức $f(3) < 0 = f(0)$) để xác định chính xác khoảng $m$ có hai nghiệm phân biệt."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [
+        "danh_gia_tong_lap_phuong"
+      ],
+      "points": [
+        "Bất đẳng thức $\\sum \\frac{1}{a^3 + b^3 + 1} \\le 1$ với $abc = 1$ là bài toán rất hay gặp và phụ thuộc hoàn toàn vào đánh giá tổng lập phương $a^3 + b^3 \\ge ab(a + b)$ (suy từ $(a + b)(a - b)^2 \\ge 0$).",
+        "Thay $1 = abc$ vào mẫu số, ta có $a^3 + b^3 + abc \\ge ab(a + b + c)$.",
+        "Sau khi nghịch đảo và nhân tử mẫu với $c$ (lợi dụng $abc = 1$), mỗi phân thức được chặn trên bởi $\\frac{c}{a + b + c}$.",
+        "Cộng ba phân thức lại ta thu ngay tổng bằng đúng $1$."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Phương trình lượng giác thuần nhất",
+      "theories": [],
+      "points": [
+        "Quan sát thấy vế trái chứa $4\\sin^3 x + 3\\cos^3 x - \\sin^2 x\\cos x$ đều bậc ba, chỉ riêng hạng tử $-3\\sin x$ có bậc nhất.",
+        "Chỉ cần thay $-3\\sin x = -3\\sin x(\\sin^2 x + \\cos^2 x)$, toàn bộ phương trình trở thành phương trình thuần nhất bậc ba theo $\\sin x$ và $\\cos x$.",
+        "Xét riêng $\\cos x = 0$ rồi chia hai vế cho $\\cos^3 x$, ta thu được phương trình bậc ba theo $\\tan x$ có nghiệm nguyên đẹp."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Quy hoạch tuyến tính thực tế",
+      "theories": [],
+      "points": [
+        "Mô hình sản xuất hai loại linh kiện $A, B$ lặp lại hoàn toàn phương pháp của Câu 4 Đề 2 và Câu 5 Đề 9: xác định tọa độ các đỉnh của tứ giác lồi miền nghiệm rồi kiểm tra giá trị hàm mục tiêu tại từng đỉnh."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Hình học phẳng",
+      "theories": [
+        "doi_xung_truc_tam_qua_canh"
+      ],
+      "points": [
+        "Tính chất điểm đối xứng $A'$ của trực tâm $H$ qua cạnh $BC$ nằm trên đường tròn ngoại tiếp $(O)$ là một mảnh ghép quan trọng song hành với điểm đối xứng qua trung điểm $M$ ở Câu 7 Đề 1.",
+        "Cách chứng minh rất gọn bằng so sánh góc: cùng phụ với $\\widehat{ACB}$ nên $\\widehat{HBD} = \\widehat{CAD}$, mà $\\widehat{CAD} = \\widehat{CBA'}$ (cùng chắn cung $CA'$ trên $(O)$), suy ra $BC$ là phân giác góc $\\widehat{HBA'}$ đồng thời là đường cao nên $\\triangle HBA'$ cân tại $B$, kéo theo $DH = DA'$.",
+        "Từ đó phương tích của điểm $D$ đối với $(O)$ cho ngay $DB \\cdot DC = DA \\cdot DA' = DA \\cdot DH$."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Với hình chữ nhật có diện tích $ab = 30$, tâm $I(2; 1)$, $BC$ đi qua $O(0; 0)$ và $A \\in d: 2x + y = 0$, ta để ý rằng đường thẳng $d$ đi qua gốc $O(0; 0)$ và $d(I, BC) = \\frac{a}{2}$.",
+        "Đặt ẩn khoảng cách hoặc tham số hóa $A(t; -2t)$ ($t < 0$) giúp tính được độ dài $IA$ theo $t$, đồng thời dùng công thức diện tích $S = 2 S_{\\triangle IAB}$ hoặc hệ thức $IA^2 = \\frac{a^2 + b^2}{4}$ để nối trực tiếp với $ab = 30$."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Phương trình mũ logarit",
+      "theories": [
+        "cau_noi_da_thuc_mu_log"
+      ],
+      "points": [
+        "Đặt $t = x - 1$, phương trình quy về $e^t + e^{-t} = 2 + \\ln(1 + t^2)$.",
+        "Cả hai vế đều là hàm chẵn và dễ thấy $t = 0$ là nghiệm, nhưng đạo hàm trực tiếp hiệu hai vế sẽ khá rối để xét dấu.",
+        "Kiến thức sắc bén ở đây là dùng một đa thức trung gian làm cầu nối đánh giá hai vế: ta chứng minh $e^t + e^{-t} \\ge 2 + t^2$ với mọi $t \\in \\mathbb{R}$ (bằng cách đạo hàm hai lần hàm $h(t) = e^t + e^{-t} - t^2 - 2$) và $\\ln(1 + t^2) \\le t^2$ (từ bất đẳng thức cơ bản $\\ln(1 + u) \\le u$ với $u \\ge 0$).",
+        "Nhờ cầu nối $2 + t^2$, ta kẹp chặt vế trái $\\ge 2 + t^2 \\ge$ vế phải, chốt ngay nghiệm duy nhất $t = 0$ tức $x = 1$."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [
+        "chia_keo_euler"
+      ],
+      "points": [
+        "Bài toán kết hợp công thức chia kẹo Euler với biến cố đối để xử lý cận trên $x, y, z \\le 9$.",
+        "Không gian mẫu là số nghiệm nguyên dương của $x + y + z = 21$, bằng $C_{20}^2 = 190$.",
+        "Biến cố đối là tồn tại ít nhất một ẩn lớn hơn hoặc bằng $10$.",
+        "Vì tổng chỉ bằng $21$, không thể có hai ẩn cùng $\\ge 10$ (nếu vậy hai ẩn đó chiếm ít nhất $20$, ẩn còn lại chỉ còn $1$, vẫn xảy ra khi $(10; 10; 1)$!",
+        "Ta phải kiểm tra cẩn thận trường hợp hai ẩn cùng $\\ge 10$ bằng nguyên lý bù trừ, trừ đi $3 \\cdot C_{11}^2$ rồi cộng lại $3 \\cdot C_2^2 = 3$).",
+        "Điểm dễ sai nhất ở câu này chính là bỏ quên trường hợp hai ẩn cùng đạt $10$."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên tố",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 10 trong Đề 11.",
+        "Ta xét đồng dư theo modulo $3$ để loại trường hợp cả $p$ và $q$ đều khác $3$, rồi thử trực tiếp $p = 3$ và $q = 3$."
+      ]
+    }
+  ]
+}

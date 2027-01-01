@@ -1,0 +1,120 @@
+{
+  "examNumber": 32,
+  "title": "Đề minh họa số 32",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-32",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 32 tập trung kiểm tra khả năng nhận diện cấu trúc nhóm nhân tử trong đại số và số học, kết hợp dãy truy hồi tuyến tính cấp hai.",
+    "Câu 6 là biến thể bất đẳng thức quen thuộc từng gặp ở Đề 10 và Đề 23, giúp học sinh rèn phản xạ tái sử dụng đánh giá mẫu thức."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác phân thức đưa về nhân tử",
+      "theories": [],
+      "points": [
+        "Trước hết ta đặt điều kiện $2\\cos x - 1 \\neq 0$.",
+        "Trên tử thức, thấy xuất hiện cả $\\sin 2x$, $\\cos 2x$ lẫn bậc nhất $\\sin x$, $\\cos x$, ta dùng công thức nhân đôi $\\sin 2x = 2\\sin x\\cos x$ và chọn dạng $\\cos 2x = 1 - 2\\sin^2 x$ để gom theo $\\cos x$.",
+        "Lúc đó nhóm $2\\sin x\\cos x - \\cos x = \\cos x(2\\sin x - 1)$ khớp nhịp ngay với phần còn lại $2\\sin^2 x + 3\\sin x - 2 = (2\\sin x - 1)(\\sin x + 2)$.",
+        "Nhờ nhân tử chung $2\\sin x - 1$, phương trình hạ bậc gọn gàng và chỉ còn bước đối chiếu điều kiện loại nghiệm."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình mũ đặt nhân tử chung theo số mũ",
+      "theories": [],
+      "points": [
+        "Quan sát ba số mũ $x^2 - 3x$, $x + 3$ và $x^2 - 2x + 3$, học sinh cần lập tức thấy mối liên hệ cộng: $(x^2 - 3x) + (x + 3) = x^2 - 2x + 3$.",
+        "Hễ thấy cấu trúc $a^u + a^v = a^{u+v} + 1$, ta chuyển toàn bộ sang một vế để phân tích thành $(a^u - 1)(a^v - 1) = 0$.",
+        "Ý tưởng này tương tự cách nhìn tổng hai số mũ ở nhiều phương trình mũ cơ bản, giúp tìm thẳng các nghiệm thực mà không cần đặt ẩn phụ phức tạp."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy truy hồi tuyến tính cấp hai thuần nhất",
+      "theories": [
+        "phuong_trinh_dac_trung_cap_2"
+      ],
+      "points": [
+        "Hệ thức $u_{n+2} = 5u_{n+1} - 6u_n$ là mẫu chuẩn mực của dãy truy hồi tuyến tính cấp hai hệ số hằng.",
+        "Để viết được công thức số hạng tổng quát mà không cần đoán mò quy nạp, học sinh cần nắm phương pháp phương trình đặc trưng: từ $r^2 - 5r + 6 = 0$ có hai nghiệm phân biệt $r_1 = 2, r_2 = 3$, nghiệm tổng quát có dạng $u_n = A \\cdot 2^n + B \\cdot 3^n$.",
+        "Giải hệ hai ẩn từ $u_1 = 2, u_2 = 5$ cho ra ngay $A, B$, từ đó giải quyết nhẹ nhàng các câu hỏi phụ về tính tổng hay tìm giới hạn tỉ số."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ đối xứng loại một chứa cả bậc hai và bậc nhất",
+      "theories": [],
+      "points": [
+        "Ý tưởng xử lý tương tự Câu 4 Đề 31: đặt $S = x + y$, $P = xy$ với điều kiện $S^2 \\ge 4P$.",
+        "Hệ chuyển thành $S^2 - 2P + S = 8$ và $S + P = 5$.",
+        "Rút $P = 5 - S$ thế vào phương trình đầu thu được $S^2 + 3S - 18 = 0$, cho hai giá trị $S = 3$ và $S = -6$.",
+        "Học sinh nhớ kiểm tra cả hai cặp $(3; 2)$ và $(-6; 11)$ với điều kiện $S^2 \\ge 4P$ để không bỏ sót nghiệm thực."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Bài toán tối ưu doanh thu bằng hàm bậc hai",
+      "theories": [],
+      "points": [
+        "Bẫy duy nhất ở bài toán mô hình hóa này là đơn vị tỷ lệ tăng giảm: cứ tăng $10$ nghìn đồng thì giảm $25$ vé, nghĩa là tăng $x$ nghìn đồng thì giảm $2{,}5x$ vé.",
+        "Thiết lập đúng hàm doanh thu $R(x) = (80 + x)(500 - 2{,}5x)$ trên miền $0 \\le x \\le 200$, ta tìm đỉnh parabol $x = 60$ để kết luận giá vé tối ưu là $140$ nghìn đồng.",
+        "Học sinh cần đọc kỹ câu hỏi xem đề hỏi mức tăng $x$ hay giá vé mới $80 + x$ để tránh mất điểm kết luận."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức ba biến với tích bằng một",
+      "theories": [],
+      "points": [
+        "Bài toán $\\sum \\frac{1}{a^2 + 2b^2 + 3} \\le \\frac{1}{2}$ với $abc = 1$ hoàn toàn tương tự Câu 8 Đề 10 và Câu 6 Đề 23.",
+        "Cốt lõi là tách $a^2 + 2b^2 + 3 = (a^2 + b^2) + (b^2 + 1) + 2 \\ge 2(ab + b + 1)$ bằng AM-GM, rồi sử dụng đẳng thức hoán vị quen thuộc $\\frac{1}{ab + b + 1} + \\frac{1}{bc + c + 1} + \\frac{1}{ca + a + 1} = 1$ khi $abc = 1$.",
+        "Khi gặp lại mẫu quen này trong phòng thi, ta triển khai thẳng mà không tốn thời gian thử bất đẳng thức khác."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hệ thức lượng trong tam giác vuông và hình chữ nhật nội tiếp",
+      "theories": [],
+      "points": [
+        "Tứ giác $ADHE$ có ba góc vuông nên là hình chữ nhật, kéo theo $DE = AH$ và $DE$ cắt $AH$ tại trung điểm mỗi đường.",
+        "Để chứng minh $AD \\cdot AB = AE \\cdot AC$, ta gắn cả hai tích vào cùng đại lượng trung gian $AH^2$ nhờ hệ thức lượng trong hai tam giác vuông $AHB$ và $AHC$.",
+        "Hệ quả trực tiếp từ đẳng thức tích này là $\\triangle ADE \\sim \\triangle ACB$, mở đường cho mọi ý phụ về tứ giác nội tiếp $BDEC$ hay đường vuông góc với $DE$."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Hình chiếu vuông góc và khoảng cách trong mặt phẳng tọa độ",
+      "theories": [],
+      "points": [
+        "Để tìm hình chiếu vuông góc $H$ của $A(2; 1)$ lên $d: x - 2y + 5 = 0$, ta viết phương trình đường thẳng $AH$ nhận vectơ chỉ phương của $d$ làm vectơ pháp tuyến, tức $2x + y - 5 = 0$, rồi giải hệ giao điểm với $d$.",
+        "Một cách kiểm tra chéo rất nhanh sau khi tìm ra $H$ là tính độ dài $AH$ và đối chiếu với công thức khoảng cách $d(A; d) = \\frac{|2 - 2 + 5|}{\\sqrt{5}} = \\sqrt{5}$; nếu hai kết quả trùng khớp thì tọa độ $H$ chắc chắn đúng."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Xác suất dùng biến cố đối cho bài toán ít nhất một",
+      "theories": [],
+      "points": [
+        "Cụm từ có ít nhất một viên bi xanh là tín hiệu rõ ràng để tính qua biến cố đối: chọn cả $4$ viên bi từ $7$ viên khác màu xanh (gồm $4$ đỏ và $3$ vàng).",
+        "Thay vì chia $4$ trường hợp từ $1$ đến $4$ bi xanh dễ cộng nhầm, ta chỉ cần một phép trừ $1 - \\frac{C_7^4}{C_{12}^4}$ là ra ngay kết quả chính xác."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên đưa về tích và tính không chia hết",
+      "theories": [
+        "phuong_trinh_nghiem_nguyen_tich"
+      ],
+      "points": [
+        "Ở ý a, phương trình $2xy + x - 2y = 5$ chứa tích $xy$ và bậc nhất hai ẩn.",
+        "Để nhóm nhân tử không bị phân số, kỹ thuật chuẩn là nhân hai vế với hệ số của $xy$ (ở đây nhân $2$) rồi thêm bớt hằng số để viết về dạng tích $(x - 1)(2y + 1) = 4$.",
+        "Vì $2y + 1$ luôn lẻ, số trường hợp ước của $4$ giảm xuống chỉ còn $2y + 1 \\in \\{1; -1\\}$, giúp giải cực gọn.",
+        "Ở ý b, để chứng minh $n^2 + n + 1$ không chia hết cho $4$ và $9$, ta xét riêng từng modulo: $n(n + 1)$ luôn chẵn nên $n^2 + n + 1$ luôn lẻ (không chia hết cho $4$); còn với modulo $9$, viết $n^2 + n + 1 = (n - 1)^2 + 3n$ hoặc xét $n = 3k, 3k + 1, 3k + 2$ thấy nếu chia hết cho $3$ thì buộc $n = 3k + 1$, khi đó $n^2 + n + 1 = 9k^2 + 9k + 3$ không bao giờ chia hết cho $9$."
+      ]
+    }
+  ]
+}

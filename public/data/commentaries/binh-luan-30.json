@@ -1,0 +1,101 @@
+{
+  "examNumber": 30,
+  "title": "Đề minh họa số 30",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-30",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 30 là bài kiểm tra tổng hợp độ chắc tay ở các kỹ thuật cơ bản và trung cấp, khép lại giai đoạn rèn nền trước khi bước sang 10 đề cuối có độ phân hóa cao hơn."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Thay $\\cos 2x = 2\\cos^2 x - 1$, tử số thành phương trình bậc hai $4\\cos^2 x - 8\\cos x + 3 = 0$, giải ra $\\cos x = \\frac{1}{2}$ (loại $\\cos x = \\frac{3}{2}$).",
+        "Cái bẫy duy nhất nằm ở mẫu $2\\sin x - \\sqrt{3} \\ne 0$: nghiệm $\\cos x = \\frac{1}{2}$ cho hai điểm $x = \\pm\\frac{\\pi}{3} + k2\\pi$, trong đó nhánh $+\\frac{\\pi}{3}$ bị loại sạch vì làm $\\sin x = \\frac{\\sqrt{3}}{2}$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình logarit",
+      "theories": [],
+      "points": [
+        "Phương trình lặp lại trực tiếp Câu 2 Đề 27 với hàm đồng biến $f(t) = \\log_3 t + t$, cho ngay $x^2 + 4x + 5 = 6x + 8$ trên miền $x > -\\frac{4}{3}$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số truy hồi",
+      "theories": [],
+      "points": [
+        "Dãy tuyến tính bậc nhất $u_{n+1} = 2u_n + 3$ là trường hợp đơn giản nhất của Câu 2 Đề 1: cộng $3$ vào hai vế để được $u_{n+1} + 3 = 2(u_n + 3)$, thu ngay cấp số nhân và công thức đóng $u_n = 2^{n+1} - 3$."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình đối xứng",
+      "theories": [],
+      "points": [
+        "Hệ đối xứng loại hai cơ bản: trừ hai phương trình theo vế cho $(x - y)(x + y - 2) = 0$, tách hai nhánh $y = x$ và $y = 2 - x$ thế lại vào phương trình đầu để giải hai phương trình bậc hai."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Tối ưu thực tế",
+      "theories": [],
+      "points": [
+        "Từ diện tích $xy = 200$, biểu diễn hàm chi phí $T(x) = 400x + \\frac{40\\,000}{x}$ theo một biến $x > 0$.",
+        "Áp dụng ngay AM-GM cho hai số dương ở vế phải ta tìm được chi phí nhỏ nhất tại $x = 10\\text{ m}$ mà không cần lấy đạo hàm."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức Nesbitt",
+      "theories": [],
+      "points": [
+        "Bất đẳng thức Nesbitt kinh điển $\\frac{a}{b + c} + \\frac{b}{c + a} + \\frac{c}{a + b} \\ge \\frac{3}{2}$ có hàng chục cách chứng minh, nhưng gọn nhất trong phòng thi vẫn là hướng nhân tử mẫu từng phân thức với $a, b, c$ để đưa về $\\sum \\frac{a^2}{ab + ac}$ rồi cộng mẫu như Câu 6 Đề 27, sau đó dùng $(a + b + c)^2 \\ge 3(ab + bc + ca)$."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Cấu hình dây cung $BC$ cố định và trực tâm $H$ nối tiếp Câu 7 Đề 21 và Câu 7 Đề 29: tứ giác $AEHF$ nội tiếp đường tròn đường kính $AH$, kết hợp cặp tam giác đồng dạng $\\triangle AEB \\sim \\triangle AFC$ để suy ra các hệ thức độ dài không đổi."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Giao điểm hai đường thẳng vuông góc $d_1, d_2$ tìm trực tiếp từ hệ bậc nhất và tích vô hướng hai vectơ pháp tuyến bằng $0$.",
+        "Nhờ $d_1 \\perp d_2$, mọi bài toán liên quan đến tam giác vuông hay đường tròn tiếp xúc với hai đường thẳng này ở ý sau đều chuyển gọn về công thức khoảng cách."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [
+        "ky_thuat_bo_khoi"
+      ],
+      "points": [
+        "Để các cuốn sách cùng môn luôn đứng kề nhau, ta dùng kỹ thuật bó khối: bó $3$ cuốn Toán thành $1$ khối, $3$ cuốn Lí thành $1$ khối và $2$ cuốn Hóa thành $1$ khối.",
+        "Xếp $3$ khối này lên kệ có $3!$ cách, rồi nhân thêm số hoán vị nội bộ trong từng khối là $3! \\cdot 3! \\cdot 2!$."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Số học",
+      "theories": [],
+      "points": [
+        "Ý đầu phân tích hiệu hai bình phương $(x - y)(x + y) = 15$ và giải đủ $8$ cặp ước (cả ước âm) của $15$.",
+        "Ý thứ hai viết $7^{2n} - 1 = 49^n - 1 = (49 - 1)(\\dots)$ nên luôn chia hết cho $48$ (hoặc chứng minh nhanh bằng quy nạp)."
+      ]
+    }
+  ]
+}

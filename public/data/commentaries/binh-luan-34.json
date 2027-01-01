@@ -1,0 +1,118 @@
+{
+  "examNumber": 34,
+  "title": "Đề minh họa số 34",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-34",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 34 là một đề luyện phản xạ tốt với bài toán tối ưu kéo dây cáp qua sông theo mô hình khúc xạ ở Câu 5 và dãy truy hồi tuyến tính không thuần nhất ở Câu 3.",
+    "Nhiều câu còn lại (Câu 4, Câu 6) tái hiện cấu trúc quen thuộc từ Đề 6 và Đề 27 để học sinh rèn tốc độ làm bài chuẩn xác."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác phân thức tách nhân tử",
+      "theories": [],
+      "points": [
+        "Điều kiện xác định là $\\sin x + \\cos x \\neq 0$, tương đương $x \\neq -\\frac{\\pi}{4} + k\\pi$.",
+        "Trên tử thức, nhóm $\\sin 3x - \\sin x = 2\\cos 2x \\sin x$ và nhận ra $2\\cos^2 x - 1 = \\cos 2x$ làm lộ ngay nhân tử chung $\\cos 2x$.",
+        "Phương trình tách thành $\\cos 2x(2\\sin x + 1) = 0$.",
+        "Điểm cần cảnh giác ở bước đối chiếu điều kiện là nghiệm $\\cos 2x = 0$ bao gồm đúng hai họ $\\frac{\\pi}{4} + k\\pi$ và $-\\frac{\\pi}{4} + k\\pi$, trong đó họ thứ hai bị loại hoàn toàn."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình logarit khác cơ số phân tích thành tích",
+      "theories": [],
+      "points": [
+        "Thấy hai cơ số khác nhau là $2$ và $5$, học sinh có xu hướng đổi về cùng cơ số ngay, nhưng làm vậy sẽ dài không cần thiết.",
+        "Chỉ cần chuyển hết về một vế, cấu trúc $uv - 2u - v + 2 = (u - 1)(v - 2)$ hiện ra rõ mồn một với $u = \\log_2 x$ và $v = \\log_5 x$.",
+        "Giải hai phương trình cơ bản $\\log_2 x = 1$ và $\\log_5 x = 2$ cho ngay hai nghiệm $x = 2$ và $x = 25$ thỏa mãn $x > 0$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy truy hồi tuyến tính bậc nhất không thuần nhất",
+      "theories": [
+        "sai_phan_tuyen_tinh_bac_1"
+      ],
+      "points": [
+        "Dãy $u_{n+1} = 2u_n + n - 1$ có phần tự do là đa thức bậc nhất theo $n$.",
+        "Kiến thức cần nắm là tìm đa thức hiệu chỉnh $P(n) = an + b$ sao cho dãy $v_n = u_n + P(n)$ thỏa mãn $v_{n+1} = 2v_n$.",
+        "Đồng nhất hệ số $a(n + 1) + b - 2(an + b) = n - 1$ cho ngay $a = 1, b = 0$, tức $v_n = u_n + n$ là cấp số nhân công bội $2$.",
+        "Từ công thức tổng quát $u_n = 2^{n+1} - n$, mọi yêu cầu tính tổng hay kiểm tra tính chia hết đều trở nên đơn giản."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình đối xứng loại một",
+      "theories": [],
+      "points": [
+        "Hệ này hoàn toàn tương tự Câu 4 Đề 27.",
+        "Đặt $S = x + y$, $P = xy$ ($S^2 \\ge 4P$), ta đưa về $S^2 - P = 7$ và $S + P = 5$.",
+        "Cộng vế theo vế hai phương trình để khử $P$ ngay lập tức cho $S^2 + S - 12 = 0$, thu được $S = 3, P = 2$ và $S = -4, P = 9$ (loại do $(-4)^2 < 4 \\cdot 9$)."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Bài toán tối ưu kéo dây cáp qua sông",
+      "theories": [
+        "toi_uu_hoa_snell"
+      ],
+      "points": [
+        "Đặt khoảng cách $HM = x \\in [0; 8]$, tổng chi phí có dạng $C(x) = c_1\\sqrt{x^2 + 16} + c_2(8 - x)$, đây là mô hình toán học của định luật khúc xạ ánh sáng Snell.",
+        "Kiến thức cốt lõi khi khảo sát hàm dạng này là kiểm tra xem nghiệm của $C'(x) = 0$ (tức $\\frac{c_1 x}{\\sqrt{x^2 + 16}} = c_2$, hay $\\sin\\theta = \\frac{c_2}{c_1}$) có rơi vào đoạn $[0; 8]$ hay không.",
+        "Nếu $c_2 \\ge c_1$ hoặc nghiệm vượt quá $8$, cực tiểu sẽ nằm ở đầu mút biên chứ không nằm tại điểm dừng; luôn so sánh giá trị hàm trên bảng biến thiên để kết luận chắc chắn."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức hoán vị ba biến dùng Cauchy ngược dấu",
+      "theories": [],
+      "points": [
+        "Bài toán $\\sum \\frac{a}{1 + b^2} \\ge \\frac{3}{2}$ với $a + b + c = 3$ là bài toán quen thuộc đã giải ở Câu 8 Đề 6.",
+        "Ta viết $\\frac{a}{1 + b^2} = a - \\frac{ab^2}{1 + b^2} \\ge a - \\frac{ab}{2}$ nhờ $1 + b^2 \\ge 2b$, rồi cộng ba vế và dùng đánh giá cơ bản $ab + bc + ca \\le \\frac{(a + b + c)^2}{3} = 3$ để hoàn tất."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình chữ nhật nội tiếp tam giác vuông trong nửa đường tròn",
+      "theories": [],
+      "points": [
+        "Điểm $C$ nằm trên nửa đường tròn đường kính $AB$ cho ngay $\\widehat{ACB} = 90^\\circ$, từ đó bài toán quay về đúng mô hình tam giác vuông $ABC$ có đường cao $CH$ và hình chữ nhật $CDHE$ tương tự Câu 7 Đề 32.",
+        "Các hệ thức $CD \\cdot CA = CH^2 = CE \\cdot CB$ và $DE = CH$ là chìa khóa cho toàn bộ các ý chứng minh tiếp tuyến hay tìm vị trí $C$ để diện tích $CDHE$ lớn nhất."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Đường tròn tiếp xúc đường thẳng trong mặt phẳng tọa độ",
+      "theories": [],
+      "points": [
+        "Điều kiện để đường tròn tâm $M(1; 2)$ tiếp xúc với đường thẳng $d: 3x - 4y + 10 = 0$ là bán kính bằng đúng khoảng cách $R = d(M; d) = 1$.",
+        "Sau khi viết được phương trình $(x - 1)^2 + (y - 2)^2 = 1$, nếu đề hỏi tọa độ tiếp điểm thì tìm hình chiếu vuông góc của $M$ lên $d$ tương tự Câu 8 Đề 32."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Xác suất phân chia trường hợp theo số bi đỏ",
+      "theories": [],
+      "points": [
+        "Trong $4$ viên bi lấy ra từ $5$ đỏ và $7$ xanh, để số bi đỏ nhiều hơn số bi xanh thì chỉ có hai trường hợp rời nhau là $(3\\text{ đỏ}, 1\\text{ xanh})$ hoặc $(4\\text{ đỏ}, 0\\text{ xanh})$.",
+        "Ta tính trực tiếp số cách của từng trường hợp bằng tổ hợp $C_5^3 C_7^1 + C_5^4$ rồi chia cho $C_{12}^4 = 495$.",
+        "Cách chia trực tiếp này gọn hơn hẳn dùng biến cố đối vì số trường hợp thuận lợi ít hơn."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên phân thức và chia hết lũy thừa",
+      "theories": [],
+      "points": [
+        "Ở ý a, quy đồng phương trình $\\frac{1}{x} + \\frac{1}{y} = \\frac{1}{3}$ và đưa về dạng tích $(x - 3)(y - 3) = 9$ (cùng kỹ thuật với Câu 10a Đề 32).",
+        "Vì $x, y$ nguyên dương nên $x - 3 > -3$ và $y - 3 > -3$, giúp loại ngay các cặp ước âm $-1, -9$ hay $-3, -3$ và chỉ cần xét các ước dương của $9$.",
+        "Ở ý b, khai triển $9^n - 1 = (9 - 1)(9^{n-1} + \\dots + 1)$ cho ngay tính chia hết cho $8$ (hoặc dùng hằng đẳng thức $a^n - b^n$ tương ứng với số chia đề yêu cầu)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "examNumber": 24,
+  "title": "Đề minh họa số 24",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-24",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 24 mang lại ba điểm nhấn rất đáng học: đặt ẩn phụ không hoàn toàn cho phương trình mũ có Delta chính phương, bài toán tối ưu thanh thép qua hành lang chữ L và kỹ thuật đặt hiệu $x - y = k$ để chặn nghiệm nguyên bậc ba."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Tử thức $\\cos 3x - \\cos 2x + \\cos x - 1$ nhóm thành $(\\cos 3x + \\cos x) - (\\cos 2x + 1) = 2\\cos 2x\\cos x - 2\\cos^2 x$, rút gọn ngay nhân tử $2\\cos x(\\cos 2x - \\cos x)$.",
+        "Chú ý điều kiện mẫu $\\sin 2x - \\sqrt{3}\\cos x \\ne 0$ loại sạch toàn bộ họ nghiệm $\\cos x = 0$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình mũ",
+      "theories": [
+        "an_phu_khong_hoan_toan_mu"
+      ],
+      "points": [
+        "Phương trình $9^x - 2(x + 1)3^x + 6x - 3 = 0$ trộn lẫn lũy thừa $3^x$ và biến đại số $x$, nên không thể quy về một hàm đơn điệu ngay.",
+        "Kỹ thuật đặc trưng ở đây là đặt ẩn phụ không hoàn toàn $t = 3^x > 0$ và xem $x$ như một tham số trong phương trình bậc hai $t^2 - 2(x + 1)t + 6x - 3 = 0$.",
+        "Tính biệt thức $\\Delta' = (x + 1)^2 - (6x - 3) = (x - 2)^2$ là bình phương đúng!",
+        "Nhờ đó ta tách được thành hai phương trình cơ bản $3^x = 3$ và $3^x = 2x - 1$, trong đó phương trình thứ hai giải gọn bằng khảo sát hàm lồi $g(x) = 3^x - 2x + 1$ (có hai nghiệm $x = 1$ và một nghiệm khác cần kiểm tra kỹ đạo hàm)."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số truy hồi",
+      "theories": [],
+      "points": [
+        "Hệ thức $u_{n+1} = \\frac{u_n^2 + 1}{2u_n}$ hoàn toàn tương tự Câu 2 Đề 7 và Câu 3 Đề 17.",
+        "Lập tỷ số $v_n = \\frac{u_n - 1}{u_n + 1}$ cho ngay $v_{n+1} = v_n^2$, từ đó rút công thức tổng quát của $u_n$ và tính giới hạn."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Phương trình đầu viết lại thành $x^3 + 3x^2 + 4x = y^3 + 3y^2 + 4y$, lặp lại trực tiếp Câu 3 Đề 4 để suy ra $x = y$.",
+        "Thế vào phương trình căn thứ hai $\\sqrt{x + 3} + \\sqrt{5 - x} = \\sqrt{14}$, ta chỉ cần bình phương hai vế một lần vì tổng hai biểu thức trong căn $(x + 3) + (5 - x) = 8$ tự triệt tiêu ẩn $x$, cho ngay phương trình bậc hai cơ bản."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Tối ưu hình học thực tế",
+      "theories": [
+        "toi_uu_hanh_lang_chu_L"
+      ],
+      "points": [
+        "Bài toán đưa thanh thép dài nhất đi qua góc cua hành lang chữ $L$ bề rộng $a = 8\\text{ m}$ và $b = 1\\text{ m}$ có một bẫy nhận thức kinh điển: thanh dài nhất có thể đi qua lại chính là đoạn thẳng ngắn nhất trong số các đoạn thẳng đi qua góc trong $I$ và tựa lên hai bức tường ngoài!",
+        "Biểu diễn độ dài đoạn tựa theo góc nghiêng $\\alpha \\in (0; \\frac{\\pi}{2})$ ta có $l(\\alpha) = \\frac{8}{\\sin\\alpha} + \\frac{1}{\\cos\\alpha}$.",
+        "Lấy đạo hàm $l'(\\alpha) = 0$ dẫn tới $\\tan^3\\alpha = 8 \\iff \\tan\\alpha = 2$, cho phép tính chính xác $\\sin\\alpha, \\cos\\alpha$ và giá trị nhỏ nhất $l_{\\min} = (8^{2/3} + 1^{2/3})^{3/2} = 5\\sqrt{5}\\text{ m}$ (cũng có thể dùng bất đẳng thức Holder chỉ trong hai dòng)."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 8 Đề 6 và Câu 5 Đề 12."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 7 trong Đề 1 (chứng minh $H$ là trung điểm $PQ$ khi $PQ \\perp HM$)."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Biết cạnh $AB$ và điểm $N \\in BC$, do $BC \\perp AB$ ta viết ngay được phương trình đường thẳng $BC$ và tìm được giao điểm $B = AB \\cap BC$.",
+        "Tham số hóa tâm $I(t; 2t + 3)$ theo đường thẳng $d$, ta có ngay hai nửa kích thước của hình chữ nhật là $d(I, AB) = \\frac{BC}{2}$ và $d(I, BC) = \\frac{AB}{2}$.",
+        "Từ giả thiết diện tích $AB \\cdot BC = 40$, tích hai khoảng cách $d(I, AB) \\cdot d(I, BC) = 10$ cho phương trình bậc hai giải thẳng ra tọa độ tâm $I$, rồi suy nốt các đỉnh."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [],
+      "points": [
+        "Tương tự Câu 9a Đề 17, không gian mẫu lập số $5$ chữ số đôi một khác nhau từ $8$ chữ số $\\{0; \\dots; 7\\}$ là $7 \\cdot A_7^4 = 5\\,880$.",
+        "Khi đếm biến cố thuận lợi, ta tách trường hợp rõ ràng theo chữ số $0$ và chữ số tận cùng để không đếm trùng."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên",
+      "theories": [
+        "dat_hieu_chan_nghiem_nguyen"
+      ],
+      "points": [
+        "Phương trình $x^3 - y^3 = xy + 61$ với $x, y$ nguyên dương không có nhân tử chung trực tiếp.",
+        "Vì vế phải dương nên $x > y \\ge 1$.",
+        "Kỹ thuật rất mạnh cho hiệu hai lập phương là đặt hiệu $x - y = k$ ($k \\in \\mathbb{Z}^+$) rồi thay $x = y + k$ vào phương trình.",
+        "Khi đó ta thu được phương trình bậc hai theo $y$: $(3k - 1)y^2 + k(3k - 1)y + (k^3 - 61) = 0$.",
+        "Nhờ $3k - 1 > 0$ và $y \\ge 1$, hai số hạng đầu đều dương, buộc $k^3 - 61 < 0$, tức $k \\in \\{1; 2; 3\\}$.",
+        "Việc chặn được đúng ba giá trị nguyên nhỏ của $k$ khiến bài toán giải quyết hoàn toàn gọn gàng."
+      ]
+    }
+  ]
+}

@@ -193,15 +193,38 @@ export function validateAndNormalizeExamJson(
         errors.push(`${label}: Thiếu trường nội dung đề bài ("content" hoặc "stem").`);
       }
 
-      // Support both "solutionSteps" (array) and "solution" (newline-separated string)
+      // Support both "solutionSteps" (array) and "solution" (newline-separated string),
+      // keeping multiline <svg>...</svg> blocks intact as a single step.
       let solutionSteps: string[] = [];
       if (Array.isArray(q.solutionSteps) && q.solutionSteps.length > 0) {
         solutionSteps = q.solutionSteps.map((s: any) => String(s).trim()).filter(Boolean);
       } else if (typeof q.solution === 'string' && q.solution.trim()) {
-        solutionSteps = q.solution
-          .split('\n')
-          .map((s: string) => s.replace(/^[-•]\s*/, '').trim())
-          .filter(Boolean);
+        const rawSol = q.solution;
+        const svgBlockRegex = /<svg\b[^>]*>[\s\S]*?<\/svg>/gi;
+        let lastIdx = 0;
+        let svgMatch: RegExpExecArray | null;
+        while ((svgMatch = svgBlockRegex.exec(rawSol)) !== null) {
+          const before = rawSol.slice(lastIdx, svgMatch.index);
+          if (before.trim()) {
+            solutionSteps.push(
+              ...before
+                .split('\n')
+                .map((s: string) => s.replace(/^[-•]\s*/, '').trim())
+                .filter(Boolean)
+            );
+          }
+          solutionSteps.push(svgMatch[0].trim());
+          lastIdx = svgBlockRegex.lastIndex;
+        }
+        const tail = rawSol.slice(lastIdx);
+        if (tail.trim()) {
+          solutionSteps.push(
+            ...tail
+              .split('\n')
+              .map((s: string) => s.replace(/^[-•]\s*/, '').trim())
+              .filter(Boolean)
+          );
+        }
       } else {
         errors.push(`${label}: Thiếu trường lời giải ("solutionSteps" hoặc "solution").`);
       }
@@ -213,6 +236,10 @@ export function validateAndNormalizeExamJson(
 
       const method = typeof q.method === 'string' && q.method.trim() ? q.method.trim() : undefined;
       const idea = typeof q.idea === 'string' && q.idea.trim() ? q.idea.trim() : undefined;
+      const strategy =
+        typeof q.strategy === 'string' && q.strategy.trim()
+          ? q.strategy.trim()
+          : undefined;
 
       let hint = '';
       if (typeof q.hint === 'string' && q.hint.trim()) {
@@ -298,6 +325,7 @@ export function validateAndNormalizeExamJson(
         hint,
         finalAnswer,
         solutionSteps,
+        strategy,
         rubric,
         extensionOrPitfall,
       });

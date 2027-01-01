@@ -1,0 +1,108 @@
+{
+  "examNumber": 26,
+  "title": "Đề minh họa số 26",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-26",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 26 mang đến bất đẳng thức Schur bậc ba cho ba số dương, cùng bài toán tối ưu quãng đường cứu hộ (nguyên lý Fermat về khúc xạ ánh sáng) và bài đếm tích chia hết cho 4 dùng biến cố đối."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Thay $2\\sin^2 x = 1 - \\cos 2x$, tử số biến thành $\\cos 4x - 2\\cos 2x + 1 = 2\\cos^2 2x - 2\\cos 2x = 2\\cos 2x(\\cos 2x - 1)$.",
+        "Cách hạ bậc gọn nhẹ này giải ngay hai nhánh cơ bản, chỉ cần đối chiếu kỹ điều kiện mẫu $\\sin x \\ne \\frac{\\sqrt{2}}{2}$ (loại nhánh $\\cos 2x = 0$ ứng với $\\sin x = \\frac{\\sqrt{2}}{2}$)."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình mũ",
+      "theories": [],
+      "points": [
+        "Tương tự Câu 2 Đề 24, đặt $t = 2^x > 0$ thu ngay phương trình bậc hai tách nhân tử $(t - 2)(t - x) = 0$.",
+        "Nhánh đầu cho $x = 1$.",
+        "Với nhánh $2^x = x$, ta chỉ ra hàm $g(x) = 2^x - x$ có giá trị nhỏ nhất dương (dễ thấy với $x \\le 0$ thì $2^x > 0 \\ge x$, còn với $x > 0$ thì $g'(x) = 2^x\\ln 2 - 1$ đổi dấu một lần tại $x_0 = \\log_2\\frac{1}{\\ln 2}$ và $g(x_0) > 0$), nên phương trình $2^x = x$ vô nghiệm."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số phân tuyến tính",
+      "theories": [],
+      "points": [
+        "Cấu trúc dãy $u_{n+1} = \\frac{2u_n + 3}{u_n + 2}$ lặp lại trực tiếp Câu 2 Đề 5 và Câu 3 Đề 19, chỉ khác điểm bất động ở đây là hai số vô tỉ $\\pm\\sqrt{3}$.",
+        "Đặt $v_n = \\frac{u_n - \\sqrt{3}}{u_n + \\sqrt{3}}$ cho cấp số nhân công bội $\\frac{2 - \\sqrt{3}}{2 + \\sqrt{3}} = (2 - \\sqrt{3})^2$, từ đó suy ra ngay giới hạn $\\lim u_n = \\sqrt{3}$."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Phương trình đầu gom khít thành $(x - y)^2 + (x - y) - 2 = 0$, giải trực tiếp ra $x - y = 1$ hoặc $x - y = -2$.",
+        "Thay từng giá trị của $x - y$ vào phương trình thứ hai $(x - y)(x + y) = 3$, ta thu ngay giá trị của $x + y$ và giải hệ tổng hiệu trong hai dòng."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Tối ưu thực tế bằng đạo hàm",
+      "theories": [],
+      "points": [
+        "Bài toán nhân viên cứu hộ chạy trên cát với vận tốc $v_1 = 5\\text{ m/s}$ rồi bơi dưới nước với vận tốc $v_2$ là mô hình thực tế của định luật khúc xạ ánh sáng Snell.",
+        "Gọi $x = AC \\in [0; 100]$, tổng thời gian là $T(x) = \\frac{x}{5} + \\frac{\\sqrt{(100 - x)^2 + 60^2}}{v_2}$.",
+        "Lấy đạo hàm $T'(x) = 0$ dẫn đến phương trình đơn giản theo tỷ số $\\sin$ góc tới, giải ra ngay vị trí xuống nước tối ưu."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [
+        "bat_dang_thuc_schur_bac_3"
+      ],
+      "points": [
+        "Bất đẳng thức $a^3 + b^3 + c^3 + 6abc \\ge 9$ với $ab + bc + ca = 3$ rất khó xử lý nếu chỉ dùng AM-GM thuần túy, vì vế trái có bậc ba chứa $abc$ còn giả thiết là $ab + bc + ca = 3$.",
+        "Công cụ quyết định ở đây là bất đẳng thức Schur bậc ba: $a^3 + b^3 + c^3 + 3abc \\ge ab(a + b) + bc(b + c) + ca(c + a)$.",
+        "Cộng thêm $3abc$ vào hai vế, vế phải trở thành $(a + b + c)(ab + bc + ca) = 3(a + b + c)$.",
+        "Cuối cùng dùng đánh giá quen thuộc $a + b + c \\ge \\sqrt{3(ab + bc + ca)} = 3$, ta thu ngay cận dưới $9$ chỉ trong ba dòng."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Ý đầu chứng minh $OA \\perp EF$ trùng khớp với Câu 7a Đề 12 và Câu 7 Đề 4 (kẻ tiếp tuyến $Ax$ tại $A$ rồi chỉ ra $Ax \\parallel EF$).",
+        "Do $OA \\perp PQ$ nên $A$ là điểm chính giữa cung $PQ$ trên $(O)$, tức $AP = AQ$, mở đường trực tiếp cho các ý phụ phía sau."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Đường tròn trong Oxy",
+      "theories": [],
+      "points": [
+        "Bài toán viết phương trình đường thẳng nối hai tiếp điểm $BC$ lặp lại hoàn toàn Câu 8 Đề 14 và Câu 8 Đề 18 (trừ phương trình đường tròn $(C)$ và đường tròn đường kính $IA$, rồi thay đường thẳng $BC$ vào $(C)$ để tìm tọa độ hai tiếp điểm $B, C$)."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [],
+      "points": [
+        "Để tích $4$ số chọn từ $\\{1; \\dots; 12\\}$ chia hết cho $4$, đếm trực tiếp rất dễ nhầm giữa việc có ít nhất một bội của $4$ và có ít nhất hai số chẵn không chia hết cho $4$.",
+        "Dùng biến cố đối sẽ gọn hơn hẳn: tích $4$ số không chia hết cho $4$ chỉ xảy ra trong đúng hai trường hợp rời nhau là cả $4$ số đều lẻ ($C_6^4$), hoặc $3$ số lẻ kèm $1$ số chia hết cho $2$ nhưng không chia hết cho $4$ ($C_6^3 \\cdot 3$)."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Số học nguyên tố",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 10 Đề 9 và Câu 10 Đề 19."
+      ]
+    }
+  ]
+}

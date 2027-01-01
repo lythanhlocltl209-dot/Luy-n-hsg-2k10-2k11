@@ -4,8 +4,10 @@ import {
   ArrowLeft,
   BookOpenCheck,
   CheckCircle2,
+  ChevronDown,
   ChevronLeft,
   ChevronRight,
+  ChevronUp,
   Clock,
   EyeOff,
   FileText,
@@ -16,6 +18,7 @@ import {
   Loader2,
   Lock,
   LogOut,
+  MessageSquareText,
   Moon,
   Pause,
   Play,
@@ -30,13 +33,16 @@ import {
 import {
   BRAND_NAME,
   computeExamSelfScore,
+  ExamCommentary,
   ExamPaper,
   PrintLayoutMode,
+  QuestionCommentaryItem,
   StudentExamProgress,
   ThemeMode,
   UnderstandingLevel,
   UserAccount,
 } from '../types';
+import { extractExamNumber, fetchExamCommentary } from '../services/dataCatalog';
 import {
   capRemainingBySchedule,
   formatCountdownVi,
@@ -44,6 +50,7 @@ import {
   getExamScheduleState,
 } from '../utils/schedule';
 import { BrandMark } from './BrandMark';
+import { MathText } from './MathText';
 import { OfficialHeaderBlock } from './OfficialHeaderBlock';
 import { QuestionCard } from './QuestionCard';
 
@@ -108,6 +115,10 @@ export const ExamWorkspace: React.FC<ExamWorkspaceProps> = ({
     activeItem.headerMeta.showOfficialHeader
   );
   const [tabWarning, setTabWarning] = useState<string | null>(null);
+  const [commentary, setCommentary] = useState<ExamCommentary | null>(null);
+  const [commentaryLoading, setCommentaryLoading] = useState<boolean>(false);
+  const [commentaryError, setCommentaryError] = useState<string | null>(null);
+  const [overviewOpen, setOverviewOpen] = useState<boolean>(false);
 
   const remainingSecondsRef = useRef<number>(remainingSeconds);
   const progressRef = useRef<StudentExamProgress>(progress);
@@ -162,6 +173,48 @@ export const ExamWorkspace: React.FC<ExamWorkspaceProps> = ({
     setShowOfficialHeader(activeItem.headerMeta.showOfficialHeader);
     setTabWarning(null);
   }, [activeItem.id, activeItem.headerMeta.showOfficialHeader]);
+
+  const activeExamNumber = useMemo(
+    () => (isPracticeSet ? null : extractExamNumber(activeItem)),
+    [isPracticeSet, activeItem]
+  );
+
+  useEffect(() => {
+    setOverviewOpen(canViewPostSubmit);
+  }, [activeItem.id, canViewPostSubmit]);
+
+  useEffect(() => {
+    if (isPracticeSet || !activeExamNumber) {
+      setCommentary(null);
+      setCommentaryError(null);
+      setCommentaryLoading(false);
+      return;
+    }
+
+    let cancelled = false;
+    setCommentaryLoading(true);
+    setCommentaryError(null);
+
+    fetchExamCommentary(activeExamNumber).then((result) => {
+      if (cancelled) return;
+      setCommentary(result.data);
+      setCommentaryError(result.error ?? null);
+      setCommentaryLoading(false);
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [isPracticeSet, activeExamNumber]);
+
+  const commentaryByNumber = useMemo(() => {
+    const map = new Map<number, QuestionCommentaryItem>();
+    if (!commentary) return map;
+    for (const item of commentary.commentaries) {
+      map.set(item.number, item);
+    }
+    return map;
+  }, [commentary]);
 
   // Keep local timer aligned (and capped to schedule endTime for students)
   useEffect(() => {
@@ -944,6 +997,65 @@ export const ExamWorkspace: React.FC<ExamWorkspaceProps> = ({
             </div>
           )}
 
+          {!isPracticeSet &&
+            !isLoading &&
+            !loadError &&
+            !isBlockedUpcoming &&
+            !solutionsLocked && (
+              <div className="rounded-lg overflow-hidden border border-[#A0E9F8]/80 dark:border-sky-400/25 bg-[#E0F8FA]/50 dark:bg-[#111C30]/80">
+                <button
+                  type="button"
+                  onClick={() => setOverviewOpen((prev) => !prev)}
+                  className="w-full px-4 sm:px-5 py-3 flex items-center justify-between gap-3 text-left font-sans hover:bg-[#E0F8FA]/80 dark:hover:bg-sky-900/35 transition-colors cursor-pointer"
+                  aria-expanded={overviewOpen}
+                >
+                  <span className="inline-flex items-center gap-2 min-w-0">
+                    <MessageSquareText className="w-4 h-4 text-[#0079BC] dark:text-[#38BDF8] shrink-0" />
+                    <span className="text-xs sm:text-[13px] font-bold text-[#003D8E] dark:text-[#7DD3FC]">
+                      Nhận xét tổng quan
+                    </span>
+                    {commentary?.author && (
+                      <span className="hidden sm:inline text-[11px] font-medium text-[#334155]/80 dark:text-slate-400 truncate">
+                        · {commentary.author}
+                      </span>
+                    )}
+                  </span>
+                  {overviewOpen ? (
+                    <ChevronUp className="w-4 h-4 text-[#0079BC] dark:text-[#38BDF8] shrink-0" />
+                  ) : (
+                    <ChevronDown className="w-4 h-4 text-[#0079BC] dark:text-[#38BDF8] shrink-0" />
+                  )}
+                </button>
+                {overviewOpen && (
+                  <div className="px-4 sm:px-5 py-3.5 border-t border-[#A0E9F8]/70 dark:border-sky-400/20 bg-white/70 dark:bg-slate-900/55">
+                    {commentaryLoading ? (
+                      <p className="text-xs font-sans text-[#334155] dark:text-slate-300">
+                        Đang tải nhận xét tổng quan...
+                      </p>
+                    ) : commentary && commentary.overview.length > 0 ? (
+                      <ul className="space-y-2.5 text-[14.5px] leading-[1.7] font-serif text-[#334155] dark:text-slate-200">
+                        {commentary.overview.map((item, idx) => (
+                          <li key={idx} className="flex items-start gap-2.5">
+                            <span
+                              aria-hidden="true"
+                              className="mt-[0.62em] h-1.5 w-1.5 rounded-full bg-[#0079BC] dark:bg-[#38BDF8] shrink-0"
+                            />
+                            <div className="min-w-0 flex-1">
+                              <MathText text={item} />
+                            </div>
+                          </li>
+                        ))}
+                      </ul>
+                    ) : (
+                      <p className="text-xs font-sans text-[#334155] dark:text-slate-400">
+                        {commentaryError || 'Chưa có nhận xét tổng quan cho đề này.'}
+                      </p>
+                    )}
+                  </div>
+                )}
+              </div>
+            )}
+
           {isLoading ? (
             <div className="ltl-card rounded-lg p-12 flex flex-col items-center justify-center gap-3 text-center">
               <Loader2 className="w-7 h-7 animate-spin text-[#0079BC] dark:text-[#38BDF8]" />
@@ -1015,6 +1127,10 @@ export const ExamWorkspace: React.FC<ExamWorkspaceProps> = ({
                   setAllRubricItems(currentQuestion.number, indices)
                 }
                 onRequestSubmit={() => setShowSubmitConfirm(true)}
+                showCommentarySection={!isPracticeSet}
+                commentary={commentaryByNumber.get(currentQuestion.number) ?? null}
+                commentaryLoading={commentaryLoading}
+                commentaryError={commentaryError}
               />
 
               {/* Prev / Next question navigation (desktop & tablet) */}
@@ -1075,6 +1191,10 @@ export const ExamWorkspace: React.FC<ExamWorkspaceProps> = ({
                     setAllRubricItems(q.number, indices)
                   }
                   onRequestSubmit={() => setShowSubmitConfirm(true)}
+                  showCommentarySection={!isPracticeSet}
+                  commentary={commentaryByNumber.get(q.number) ?? null}
+                  commentaryLoading={commentaryLoading}
+                  commentaryError={commentaryError}
                 />
               ))}
             </div>

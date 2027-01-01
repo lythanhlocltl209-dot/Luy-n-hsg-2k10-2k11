@@ -1,0 +1,129 @@
+{
+  "examNumber": 10,
+  "title": "Đề minh họa số 10",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-10",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 10 khép lại cụm 10 đề đầu tiên bằng loạt kỹ thuật mang đậm màu sắc Olympic: dãy số dạng $a + 1/a$, đường đối trung trong tam giác, hằng đẳng thức hoán vị với điều kiện $abc = 1$, phép dịch chỉ số chọn phần tử không kề nhau và hằng đẳng thức Sophie Germain."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Cũng như Câu 1 Đề 6, tổng bốn bình phương $\\sin^2 x + \\sin^2 2x + \\sin^2 3x + \\sin^2 4x = 2$ có tổng các hằng số sau khi hạ bậc là $4 \\cdot \\frac{1}{2} = 2$, triệt tiêu sạch vế phải.",
+        "Phần còn lại là $\\cos 2x + \\cos 4x + \\cos 6x + \\cos 8x = 0$.",
+        "Khi thấy tổng bốn cosin có các góc lập thành cấp số cộng, ta luôn ghép cặp đối xứng đầu với cuối ($8x$ với $2x$, $6x$ với $4x$) để sinh ngay nhân tử chung $\\cos 5x$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Dãy số và giới hạn tổng",
+      "theories": [
+        "day_chebyshev_a_cong_nghich_dao"
+      ],
+      "points": [
+        "Hệ thức $u_{n+1} = u_n^2 - 2$ với số hạng đầu $u_1 = \\frac{5}{2} = 2 + \\frac{1}{2}$ là dấu hiệu kinh điển của dãy dạng $a + \\frac{1}{a}$ (dãy Chebyshev).",
+        "Kiến thức cần nắm là nếu $u_1 = a + \\frac{1}{a}$ ($a > 1$) thì phép bình phương trừ $2$ sẽ nhân đôi số mũ sau mỗi bước, cho công thức tổng quát $u_n = a^{2^{n-1}} + a^{-2^{n-1}}$.",
+        "Nhờ công thức này, căn thức $\\sqrt{u_k^2 - 4}$ thoát căn gọn gàng thành $a^{2^{k-1}} - a^{-2^{k-1}}$.",
+        "Sang phần tính tổng nghịch đảo, ta tách $\\frac{1}{t - t^{-1}} = \\frac{1}{t - 1} - \\frac{1}{t^2 - 1}$ (với $t = 2^{2^{k-1}}$) để khử dây chuyền toàn bộ tổng $S_n$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Thấy ngay hai ẩn $x, y$ không âm và xuất hiện tổng $\\sqrt{x} + \\sqrt{y} = 4$, nhiều học sinh sẽ rút $\\sqrt{y} = 4 - \\sqrt{x}$ thế vào phương trình đầu rồi bình phương, dẫn tới phương trình bậc cao rất rối.",
+        "Hướng đi sắc hơn là đánh giá trực tiếp vế trái của phương trình đầu bằng bất đẳng thức: ta có $\\sqrt{x^2 + y^2} \\ge \\frac{x + y}{\\sqrt{2}}$.",
+        "Thay $x + y = 16 - 2\\sqrt{xy}$ từ phương trình thứ hai vào, hạng tử $\\sqrt{2xy}$ tự triệt tiêu sạch sẽ, để lại vế trái $\\ge \\frac{16}{\\sqrt{2}} = 8\\sqrt{2}$, đúng bằng vế phải.",
+        "Dấu bằng xảy ra buộc $x = y$, giải ra ngay nghiệm duy nhất."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Bài toán tìm đỉnh tam giác khi biết một đỉnh, một đường cao và một trung tuyến đi theo trình tự rất chuẩn: từ đường cao $CH$ vuông góc $AB$, ta viết ngay phương trình đường thẳng $AB$ đi qua $A$, rồi lấy giao với trung tuyến $BM$ để tìm đỉnh $B$.",
+        "Để tìm $C$, ta tham số hóa $C$ theo đường cao $CH$, biểu diễn tọa độ trung điểm $M$ của $AC$ theo tham số đó rồi ép $M$ thuộc đường thẳng $BM$.",
+        "Chỉ một phương trình bậc nhất là chốt được tọa độ $C$."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Phương trình mũ chứa tham số",
+      "theories": [],
+      "points": [
+        "Đặt $t = 2^x > 0$ đưa bài toán về phương trình bậc hai $t^2 - 2(m + 1)t + 8m - 8 = 0$.",
+        "Điểm hay của bài này là biệt thức $\\Delta' = (m - 3)^2$ là số chính phương, nên ta thậm chí tính được tường minh hai nghiệm $t_1 = 4$ và $t_2 = 2m - 2$ mà không cần dùng định lý Viète vòng vo.",
+        "Điều kiện $|x_1 - x_2| = 1$ chuyển sang ẩn $t$ thành tỷ số $\\frac{t_1}{t_2} = 2$ hoặc $\\frac{t_2}{t_1} = 2$, giải cực nhanh và nhớ kiểm tra điều kiện hai nghiệm dương phân biệt ($m > 1, m \\ne 3$)."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Giải tam giác thực tế",
+      "theories": [],
+      "points": [
+        "Cấu trúc bài đo chiều cao hải đăng này hoàn toàn tương tự Câu 6 Đề 2 và Câu 6 Đề 6.",
+        "Ta giải tam giác ngang $HAB$ bằng định lý Sin với $\\sin 105^\\circ = \\sin(60^\\circ + 45^\\circ) = \\frac{\\sqrt{6} + \\sqrt{2}}{4}$, rồi chuyển sang tam giác vuông đứng để tính chiều cao $h$."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [
+        "duong_doi_trung"
+      ],
+      "points": [
+        "Đề bài thực chất yêu cầu chứng minh đường thẳng $AP$ (nối đỉnh $A$ với giao điểm hai tiếp tuyến tại $B$ và $C$) chính là đường đối trung của tam giác $ABC$, tức là $\\widehat{BAD} = \\widehat{CAM}$.",
+        "Kiến thức nền tảng ở đây là tính chất cơ bản của đường đối trung và tứ giác điều hòa $ABDC$.",
+        "Theo hướng chứng minh sơ cấp trong đáp án, ta dùng hai cặp tam giác đồng dạng $\\triangle PBD \\sim \\triangle PAB$ và $\\triangle PCD \\sim \\triangle PAC$ để suy ra $AB \\cdot CD = AC \\cdot BD$.",
+        "Sau đó sử dụng định lý Sin hoặc dựng tam giác đồng dạng (chứng minh $\\triangle ABD$ và $\\triangle AMC$ có tỷ số cạnh kẹp góc bằng nhau sau khi biến đổi) để suy ra trực tiếp hai góc $\\widehat{BAD}$ và $\\widehat{CAM}$ bằng nhau."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [
+        "dang_thuc_hoan_vi_abc_1"
+      ],
+      "points": [
+        "Nhìn mẫu số $a^2 + 2b^2 + 3$ kèm điều kiện $abc = 1$, ta cần hạ bậc mẫu về dạng tuyến tính để tận dụng đẳng thức hoán vị quen thuộc.",
+        "Tách $a^2 + 2b^2 + 3 = (a^2 + b^2) + (b^2 + 1) + 2 \\ge 2(ab + b + 1)$, toàn bộ vế trái được chặn trên bởi $\\frac{1}{2}\\left(\\frac{1}{ab + b + 1} + \\frac{1}{bc + c + 1} + \\frac{1}{ca + a + 1}\\right)$.",
+        "Kiến thức bắt buộc cần nhận ra ở bước kết thúc là đẳng thức hoán vị: với mọi số thực dương thỏa mãn $abc = 1$, tổng ba phân thức $\\frac{1}{ab + b + 1} + \\frac{1}{bc + c + 1} + \\frac{1}{ca + a + 1}$ luôn bằng đúng $1$ (chứng minh bằng cách quy đồng về cùng mẫu $ab + b + 1$ nhờ thay $1 = abc$)."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [
+        "phep_dich_chi_so_to_hop"
+      ],
+      "points": [
+        "Ý đầu hỏi số cách chọn $4$ số phân biệt từ $\\{1; \\dots; 15\\}$ sao cho không có hai số nào liên tiếp.",
+        "Kiến thức cốt lõi cho lớp bài toán chọn phần tử có khoảng cách tối thiểu là phép dịch chỉ số tạo song ánh: xếp $4$ số tăng dần $1 \\le a_1 < a_2 < a_3 < a_4 \\le 15$ với $a_{i+1} - a_i \\ge 2$, rồi đặt $b_i = a_i - (i - 1)$.",
+        "Khi đó điều kiện cách nhau ít nhất $2$ đơn vị biến thành thứ tự tăng ngặt thông thường $1 \\le b_1 < b_2 < b_3 < b_4 \\le 12$, cho ngay kết quả $C_{12}^4$ chỉ trong ba dòng.",
+        "Sang ý thứ hai về ba xạ thủ bắn độc lập, ta dùng quy tắc nhân cho các biến cố độc lập và xét biến cố đối khi cần."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Số học nguyên tố",
+      "theories": [
+        "sophie_germain"
+      ],
+      "points": [
+        "Với $n$ chẵn ($n \\ge 2$), $n^4 + 4^n$ hiển nhiên là số chẵn lớn hơn $2$ nên là hợp số.",
+        "Điểm khó duy nhất nằm ở trường hợp $n$ lẻ ($n = 2k + 1 \\ge 3$), khi mà $4^n = 4 \\cdot (2^k)^4$.",
+        "Kiến thức bắt buộc phải biết để giải câu này là hằng đẳng thức Sophie Germain: $a^4 + 4b^4 = (a^2 + 2b^2 - 2ab)(a^2 + 2b^2 + 2ab)$.",
+        "Đặt $a = n$ và $b = 2^k$, ta phân tích ngay được $n^4 + 4^n$ thành tích hai thừa số nguyên dương, rồi chứng minh thừa số nhỏ hơn $(n - 2^k)^2 + 2^{2k} > 1$ với mọi $k \\ge 1$.",
+        "Từ đó khẳng định $n = 1$ là nghiệm duy nhất."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "examNumber": 38,
+  "title": "Đề minh họa số 38",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-38",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 38 nhấn mạnh các kỹ thuật giải tích và dãy số sâu hơn: xử lý nghiệm riêng cộng hưởng ở Câu 1, tìm tốc độ tăng dãy số bằng định lý Stolz-Cesàro ở Câu 2, kết hợp với phép dịch chỉ số tổ hợp ở Câu 9 và bất biến chẵn lẻ ở Câu 10."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Dãy truy hồi cấp hai không thuần nhất có nghiệm cộng hưởng",
+      "theories": [
+        "nghiem_rieng_cong_huong"
+      ],
+      "points": [
+        "Phương trình đặc trưng của phần thuần nhất $\\lambda^2 - 4\\lambda + 3 = 0$ có hai nghiệm $\\lambda_1 = 1$ và $\\lambda_2 = 3$.",
+        "Bẫy lớn nhất khiến đa số học sinh làm sai ở câu này là thử nghiệm riêng dưới dạng đa thức bậc nhất $an + b$ theo vế phải $6n + 2$, rồi bị triệt tiêu sạch hệ số $b$.",
+        "Nguyên nhân là $\\lambda_1 = 1$ trùng đúng với cơ số $1^n$ của phần đa thức tự do (hiện tượng cộng hưởng bậc $1$).",
+        "Kiến thức bắt buộc là nhân thêm $n$ vào dạng nghiệm riêng, tức thử $u_n^* = n(an + b) = an^2 + bn$; đồng nhất hệ số cho ngay $a, b$, sau đó ghép với $C_1 + C_2 \\cdot 3^n$ để xác định hằng số từ $u_1, u_2$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Tốc độ tăng dãy số bằng định lý Stolz-Cesàro",
+      "theories": [
+        "stolz_cesaro_toc_do_tang"
+      ],
+      "points": [
+        "Dãy tăng $x_{n+1} = x_n + \\frac{2}{x_n^2}$ dễ chứng minh tiến ra $+\\infty$ bằng phản chứng (nếu hội tụ về $L > 0$ thì $L = L + \\frac{2}{L^2}$, vô lý).",
+        "Để tìm giới hạn của $\\frac{x_n^3}{n}$ (hoặc $\\frac{x_n}{\\sqrt[3]{n}}$), ta nâng lũy thừa $x_{n+1}^3 - x_n^3 = \\left(x_n + \\frac{2}{x_n^2}\\right)^3 - x_n^3 = 6 + \\frac{12}{x_n^3} + \\frac{8}{x_n^6} \\to 6$.",
+        "Áp dụng định lý Stolz-Cesàro dạng $\\frac{\\infty}{\\infty}$ cho tử số $x_n^3$ và mẫu số $n$, ta kết luận ngay $\\lim \\frac{x_n^3}{n} = 6$.",
+        "Đây là khuôn mẫu rất hiệu quả cho mọi dãy tăng chậm dạng $x_{n+1} = x_n + c x_n^{-\\alpha}$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Phương trình lượng giác quy về ẩn phụ góc nhân đôi",
+      "theories": [],
+      "points": [
+        "Đặt điều kiện $\\sin 2x \\neq 0$, rồi quy đồng hai phân thức đầu thu được $\\frac{\\sin^4 x + \\cos^4 x}{\\sin x\\cos x} = \\frac{1 - \\frac{1}{2}\\sin^2 2x}{\\frac{1}{2}\\sin 2x} = \\frac{2 - \\sin^2 2x}{\\sin 2x}$.",
+        "Toàn bộ phương trình lập tức chỉ còn duy nhất ẩn $t = \\sin 2x$ ($0 < |t| \\le 1$): $\\frac{2 - t^2}{t} + 3t = 4$, hay $2t^2 - 4t + 2 = 0$.",
+        "Nghiệm kép $t = 1$ cho ngay $\\sin 2x = 1$, thỏa mãn điều kiện xác định."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Bài toán khấu hao theo hàm số mũ",
+      "theories": [],
+      "points": [
+        "Giá trị còn lại giảm $12\\%$ mỗi năm tương ứng với cấp số nhân công bội $0{,}88$, tức $V_n = 2500 \\cdot 0{,}88^n$.",
+        "Bất phương trình $V_n < M$ được giải trực tiếp bằng cách lấy logarit hai vế; chú ý vì cơ số $0{,}88 < 1$ nên khi lấy $\\log_{0{,}88}$ hoặc chia cho $\\ln(0{,}88) < 0$, chiều bất đẳng thức bắt buộc phải đảo ngược.",
+        "Đây là lỗi dấu rất thường gặp khi làm bài không dùng máy tính cầm tay."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Tương giao đồ thị bậc ba tách nghiệm cố định",
+      "theories": [],
+      "points": [
+        "Phương trình hoành độ giao điểm $x^3 - 3x^2 + 4 = m(x - 2)$ có sẵn điểm cố định tại $x = 2$, vì $2^3 - 3\\cdot 2^2 + 4 = 0$.",
+        "Phân tích ngay thành $(x - 2)(x^2 - x - 2 - m) = 0$, yêu cầu cắt tại ba điểm phân biệt tương đương tam thức bậc hai $g(x) = x^2 - x - 2 - m = 0$ có hai nghiệm phân biệt khác $2$ (tức $\\Delta > 0$ và $g(2) \\neq 0$).",
+        "Học sinh rất hay quên điều kiện $g(2) \\neq 0$ dẫn đến lấy nhầm giá trị $m = 0$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức phân thức ba biến dùng Cauchy-Schwarz dạng Engel",
+      "theories": [],
+      "points": [
+        "Tư duy hoàn toàn tương tự Câu 9 Đề 36: nhân tử và mẫu từng phân thức với $a, b, c$ để tạo tử số $a^4, b^4, c^4$ rồi áp dụng bất đẳng thức Cauchy-Schwarz dạng Engel.",
+        "Ta được vế trái không nhỏ hơn $\\frac{(a^2 + b^2 + c^2)^2}{\\sum ab(a + b) + 3abc}$.",
+        "Nhờ đánh giá đối xứng quen thuộc $(a^2 + b^2 + c^2)(a + b + c) \\ge \\sum ab(a + b) + 3abc$ (tương đương $a^3 + b^3 + c^3 \\ge 3abc$, hiển nhiên đúng theo AM-GM), vế phải lập tức được chặn dưới bởi $\\frac{a + b + c}{3}$."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Tính tỉ số đoạn thẳng bằng Ceva và Menelaus",
+      "theories": [],
+      "points": [
+        "Tương tự mạch suy luận ở Câu 8 Đề 35, ba đường thẳng $AD, BE, CK$ đồng quy tại $F$ cho phép dùng ngay định lý Ceva trên $\\triangle ABC$ để tính $\\frac{AK}{KB}$ chỉ trong một dòng.",
+        "Để tính tiếp $\\frac{AF}{FD}$, ta áp dụng định lý Menelaus cho $\\triangle ADC$ bị cắt bởi đường thẳng $BFE$ (đi qua $B$ trên tia đối $DC$, $F$ trên $AD$ và $E$ trên $AC$).",
+        "Nếu học sinh chọn nhầm tam giác áp dụng Menelaus thì sẽ vướng thêm tỉ số chưa biết; luôn chọn tam giác chứa đúng đoạn cần tính và hai tỉ số đã biết."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Cực và đối cực trong mặt phẳng tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Bài toán tìm điểm cố định của dây cung tiếp điểm khi $M$ chạy trên đường thẳng $\\Delta$ ngoài đường tròn $(C)$ là phiên bản tọa độ của Câu 8 Đề 36.",
+        "Sau khi kiểm tra $d(I; \\Delta) > R$, cách làm nhanh nhất trong hệ $Oxy$ là viết phương trình đường thẳng nối hai tiếp điểm kẻ từ $M(x_0; y_0)$ dưới dạng cực đối cực $(x_0 - 1)(x - 1) + (y_0 - 2)(y - 2) = 5$, rồi thế ràng buộc $x_0 = 15 - 2y_0$ và nhóm theo tham số $y_0$ để tìm ngay tọa độ điểm cố định."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Chọn thẻ không liên tiếp bằng phép dịch chỉ số tổ hợp",
+      "theories": [
+        "phep_dich_chi_so_to_hop"
+      ],
+      "points": [
+        "Gọi $4$ số trên thẻ theo thứ tự tăng dần là $1 \\le x_1 < x_2 < x_3 < x_4 \\le 20$ với ràng buộc $x_{i+1} - x_i \\ge 2$.",
+        "Kiến thức nền tảng giúp chuyển bài toán có khoảng cách thành tổ hợp cơ bản là phép dịch chỉ số: đặt $y_1 = x_1, y_2 = x_2 - 1, y_3 = x_3 - 2, y_4 = x_4 - 3$.",
+        "Khi đó $1 \\le y_1 < y_2 < y_3 < y_4 \\le 17$ là một song ánh hoàn toàn với các bộ $(x_1, x_2, x_3, x_4)$ thỏa đề, nên số cách chọn bằng đúng $C_{17}^4$."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Bất biến tính chẵn lẻ trên tập số nguyên dương",
+      "theories": [
+        "bat_bien_tinh_chan_le"
+      ],
+      "points": [
+        "Mỗi bước ta xóa hai số $a, b$ và thay bằng $|a - b|$, làm tổng các số trên bảng giảm đi $a + b - |a - b| = 2\\min(a, b)$, luôn là một số chẵn.",
+        "Từ đó tính chẵn lẻ của tổng toàn bảng là đại lượng bất biến suốt quá trình.",
+        "Ban đầu tổng $T_0 = \\frac{2027 \\cdot 2028}{2} = 2027 \\cdot 1014$ là số chẵn, nên số cuối cùng $S$ còn lại trên bảng chắc chắn phải là số chẵn.",
+        "Nếu đề hỏi thêm giá trị lớn nhất hay nhỏ nhất của $S$, ta ghép cặp $(2k, 2k + 1)$ tạo hiệu $1$ để chỉ ra cấu hình đạt cận."
+      ]
+    }
+  ]
+}

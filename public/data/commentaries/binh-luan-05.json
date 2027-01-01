@@ -1,0 +1,138 @@
+{
+  "examNumber": 5,
+  "title": "Đề minh họa số 05",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-05",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 5 mở rộng biên độ kỹ thuật với sai phân lượng giác, dãy phân tuyến tính, phương trình hàm tuần hoàn, nguyên lý bù trừ và đồng dư modulo cho phương trình mũ nghiệm nguyên."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [
+        "sai_phan_luong_giac"
+      ],
+      "points": [
+        "Tổng ba phân thức $\\frac{1}{\\sin x} + \\frac{1}{\\sin 2x} + \\frac{1}{\\sin 4x}$ có các góc tăng gấp đôi liên tiếp, kèm theo $\\cot\\frac{x}{2}$ ở vế phải.",
+        "Nếu quy đồng mẫu chung $\\sin 4x$, ta sẽ gặp đa thức bậc cao theo $\\cos x$ cực kỳ nặng.",
+        "Kiến thức đặc trưng cần nhớ ở đây là đồng nhất thức sai phân lượng giác $\\frac{1}{\\sin 2t} = \\cot t - \\cot 2t$.",
+        "Áp dụng liên tiếp cho $t = \\frac{x}{2}, x, 2x$, toàn bộ vế trái rút gọn dây chuyền thành $\\cot\\frac{x}{2} - \\cot 4x$.",
+        "Hạng tử $\\cot\\frac{x}{2}$ ở hai vế tự triệt tiêu, chỉ còn đúng phương trình cơ bản $\\cot 4x = -\\sqrt{3}$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Dãy số phân tuyến tính",
+      "theories": [
+        "day_phan_tuyen_tinh"
+      ],
+      "points": [
+        "Hệ thức $u_{n+1} = \\frac{5u_n - 6}{u_n}$ thuộc họ dãy phân tuyến tính $u_{n+1} = \\frac{au_n + b}{cu_n + d}$.",
+        "Để tìm số hạng tổng quát mà không đoán mò, ta dùng phương pháp điểm bất động: giải phương trình đặc trưng $x = \\frac{5x - 6}{x}$ thu được hai nghiệm phân biệt $x_1 = 3$ và $x_2 = 2$.",
+        "Khi đó phép đổi biến $v_n = \\frac{u_n - 3}{u_n - 2}$ luôn biến dãy đã cho thành một cấp số nhân (ở đây $v_{n+1} = \\frac{2}{3}v_n$).",
+        "Từ công thức tường minh của $u_n$, cả giới hạn lẫn bất đẳng thức đánh giá tốc độ hội tụ $3 < u_n \\le 3 + 2(\\frac{2}{3})^{n-1}$ đều suy ra trực tiếp."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Hệ có cấu trúc đối xứng rất rõ giữa $x$ và $y$, nhưng chứa căn bậc ba ở mẫu số nên việc trừ hai phương trình dễ tạo ra biểu thức cồng kềnh.",
+        "Quan sát tinh ý hai căn bậc ba: $x^2 - 2x + 9 = (x - 1)^2 + 8 \\ge 8$, nên mỗi mẫu số đều lớn hơn hoặc bằng $2$.",
+        "Do đó, nếu ta cộng hai phương trình theo vế, các hạng tử $x, y$ tự triệt tiêu và để lại $\\frac{2xy}{\\sqrt[3]{x^2-2x+9}} + \\frac{2xy}{\\sqrt[3]{y^2-2y+9}} = x^2 + y^2$.",
+        "Dùng đánh giá mẫu số $\\ge 2$ kết hợp $2xy \\le x^2 + y^2$, ta thấy ngay dấu bằng chỉ xảy ra khi $x = y = 1$ (cùng trường hợp $x = y = 0$ khi $xy \\le 0$ cần xét cẩn thận)."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Giống như Câu 4 Đề 3, chìa khóa của bài tọa độ này nằm ở việc khai thác tỷ lệ hình chữ nhật $AB = 2AD$ trước khi tính toán.",
+        "Vì $M$ là trung điểm $CD$ nên $AD = DM$, kéo theo $\\triangle ADM$ vuông cân tại $D$ và hình chiếu $H$ chính là trung điểm $AM$.",
+        "Khi $H$ là trung điểm $AM$ và $N$ là trung điểm $BC$, đoạn $HN$ trở thành đường trung bình của hình thang vuông $ABCM$, suy ra $HN \\perp BC$ và $HB = HC$.",
+        "Nhờ tính chất $\\triangle HBC$ cân tại $H$, hình chiếu của $H$ lên $BC$ cho ta trung điểm $N$, từ $B$ và $N$ suy ra ngay $C$, rồi giải nốt $A$ và $D$ rất gọn."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Phương trình hàm",
+      "theories": [
+        "phuong_trinh_ham_tuan_hoan"
+      ],
+      "points": [
+        "Phương trình $f(x) + f(\\frac{1}{1-x}) = x$ chỉ có một biến tự do và chứa hàm hợp $g(x) = \\frac{1}{1-x}$.",
+        "Đây là dạng điển hình của phương trình hàm sinh bởi phép biến đổi tuần hoàn (nhóm hữu hạn).",
+        "Ta tính liên tiếp $g(g(x)) = \\frac{x-1}{x}$ và $g(g(g(x))) = x$, tức là phép thế $x \\mapsto \\frac{1}{1-x}$ lặp lại đúng $3$ lần thì quay về $x$.",
+        "Thực hiện hai lần thay biến liên tiếp vào phương trình gốc, ta thu được hệ ba phương trình bậc nhất đối với ba ẩn $f(x)$, $f(\\frac{1}{1-x})$ và $f(\\frac{x-1}{x})$.",
+        "Cộng hai phương trình rồi trừ phương trình còn lại sẽ cô lập được $f(x)$ duy nhất; cuối cùng đừng quên thử lại nghiệm."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Tối ưu góc nhìn thực tế",
+      "theories": [],
+      "points": [
+        "Bài toán tìm vị trí đứng $x = OM$ để góc nhìn tượng đài $\\theta = \\widehat{AMB}$ lớn nhất là bài toán kinh điển về góc nhìn Regiomontanus.",
+        "Biểu diễn $\\theta = \\alpha - \\beta$ rồi dùng công thức $\\tan(\\alpha - \\beta)$, ta đưa $\\tan\\theta$ về dạng $\\frac{b}{x + \\frac{a(a+b)}{x}}$.",
+        "Vì $\\theta \\in (0^\\circ; 90^\\circ)$ nên $\\theta$ lớn nhất khi và chỉ khi $\\tan\\theta$ lớn nhất, tức mẫu số nhỏ nhất.",
+        "Chỉ cần áp dụng AM-GM cho hai số dương ở mẫu số là tìm được ngay $x = \\sqrt{a(a+b)}$ mà không cần đụng đến đạo hàm."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Đề bài cho đường tròn nội tiếp $(I)$ tiếp xúc ba cạnh tại $D, E, F$ và yêu cầu chứng minh $KD$ là phân giác góc $\\widehat{BKC}$ với $K$ là hình chiếu của $D$ lên $EF$.",
+        "Vì $K$ gắn liền với đường thẳng $EF$, ta nên kéo toàn bộ các điểm $B, C$ về đường thẳng $EF$ bằng cách kẻ hai đường cao $BX, CY$ vuông góc với $EF$.",
+        "Nhờ $\\triangle AEF$ cân tại $A$, hai tam giác vuông $BFX$ và $CEY$ đồng dạng, cho tỷ số $\\frac{BX}{CY} = \\frac{BF}{CE} = \\frac{BD}{CD}$.",
+        "Mặt khác theo định lý Thales cho ba đường song song $BX, DK, CY$, tỷ số $\\frac{BD}{CD}$ lại bằng đúng $\\frac{KX}{KY}$.",
+        "Hai tam giác vuông $KXB$ và $KYC$ đồng dạng lập tức kéo theo $\\widehat{BKX} = \\widehat{CKY}$, hay $KD$ là tia phân giác góc $\\widehat{BKC}$."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [],
+      "points": [
+        "Mẫu số $a^2 + 2b + 3$ vừa chứa bậc hai $a^2$ vừa chứa bậc nhất $b$ và hằng số $3$, rất khó đánh giá thẳng bằng một bước.",
+        "Phản xạ tự nhiên là hạ bậc $a^2$ xuống bậc nhất sao cho trùng điểm rơi $a = 1$: ta dùng $a^2 + 1 \\ge 2a$ để kéo mẫu số về $2(a + b + 1)$.",
+        "Sau bước này, bài toán quy về chứng minh $\\sum \\frac{a}{a + b + 1} \\le 1$ với điều kiện $a^2 + b^2 + c^2 = 3$.",
+        "Lúc này ta biến đổi $1 - \\frac{a}{a+b+1} = \\frac{b+1}{a+b+1}$ rồi dùng Cauchy-Schwarz dạng phân thức để khai thác giả thiết $a^2 + b^2 + c^2 = 3$."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [
+        "nguyen_ly_bu_tru"
+      ],
+      "points": [
+        "Ý đầu yêu cầu đếm các số có $6$ chữ số lập từ $\\{1; 2; 3; 4\\}$ sao cho cả bốn chữ số đều xuất hiện ít nhất một lần.",
+        "Nếu chia trường hợp theo số lần xuất hiện của từng chữ số (dạng $3-1-1-1$ và $2-2-1-1$) vẫn làm được nhưng dễ đếm sót hoán vị khi số lượng chữ số lớn lên.",
+        "Công cụ nền tảng nên dùng ở đây là nguyên lý bù trừ: lấy tổng số dãy $4^6$, trừ đi các dãy thiếu ít nhất $1$ chữ số ($C_4^1 \\cdot 3^6$), cộng lại các dãy thiếu ít nhất $2$ chữ số ($C_4^2 \\cdot 2^6$), rồi trừ các dãy thiếu $3$ chữ số ($C_4^3 \\cdot 1^6$).",
+        "Sang ý thứ hai về tam giác lập từ đa giác đều $24$ đỉnh, ta đếm theo vị trí của các đỉnh so với tâm đường tròn ngoại tiếp để phân loại tam giác nhọn, vuông hay tù."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên mũ",
+      "theories": [
+        "dong_du_modulo"
+      ],
+      "points": [
+        "Với phương trình mũ $3^x + 7 = 2^y$, hai lũy thừa có cơ số khác nhau nên ta không thể đặt ẩn phụ hay phân tích trực tiếp ngay.",
+        "Kiến thức cốt lõi bắt buộc dùng ở đây là phương pháp đồng dư modulo chọn lọc để ép tính chẵn lẻ của số mũ.",
+        "Khi $x \\ge 1$, xét theo modulo $3$ cho $2^y \\equiv 7 \\equiv 1 \\pmod 3$, suy ra $y$ phải là số chẵn ($y = 2k$).",
+        "Ngay khi biết $y = 2k$, ta xét tiếp modulo $4$ hoặc chuyển $7$ sang để đưa về hiệu hai bình phương (hoặc xét modulo $8$ với $y \\ge 4$): cụ thể $3^x + 7 = 2^{2k}$ xét mod $4$ cho $(-1)^x + 3 \\equiv 0 \\pmod 4$, kéo theo $x$ cũng lẻ hoặc chẵn tương ứng.",
+        "Chặn tính chẵn lẻ bằng đồng dư luôn là bước mở khóa chuẩn mực cho phương trình Diophantine dạng mũ."
+      ]
+    }
+  ]
+}

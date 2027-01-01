@@ -1,0 +1,142 @@
+{
+  "examNumber": 39,
+  "title": "Đề minh họa số 39",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc (Mức độ Quốc gia)",
+  "tag": "LTL-39",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 39 được xây dựng ở mức độ chọn đội tuyển Quốc gia (VMO) với độ phân hóa rất cao trên cả năm phân môn.",
+    "Những điểm sáng lớn nhất của đề là kỹ thuật cân bằng đối số và bẫy hàm ghép ở Câu 2, động lực học nghiệm phức ở Câu 4, cấu hình tứ giác điều hòa ở Câu 7 và đếm hai cách kiểu Mantel-Goodman ở Câu 10."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Dãy truy hồi hyperbolic đại số hóa",
+      "theories": [
+        "day_chebyshev_a_cong_nghich_dao"
+      ],
+      "points": [
+        "Công thức truy hồi $x_{n+1} = 2x_n^2 - 1$ giống hệt Câu 5 Đề 37, nhưng số hạng đầu $x_1 = 2 > 1$ không còn nằm trong $[-1; 1]$ nên không thể đặt $x_1 = \\cos\\alpha$.",
+        "Thay vào đó, ta đại số hóa hàm hyperbolic bằng cách giải phương trình $t + t^{-1} = 2x_1 = 4$, chọn $t = 2 + \\sqrt{3}$.",
+        "Nhờ đồng nhất thức $2\\left(\\frac{u + u^{-1}}{2}\\right)^2 - 1 = \\frac{u^2 + u^{-2}}{2}$, quy nạp cho ngay $x_n = \\frac{1}{2}(t^{2^{n-1}} + t^{-2^{n-1}})$.",
+        "Công thức đóng này cũng mở đường rút gọn các biểu thức chứa căn $\\sqrt{x_n^2 - 1} = \\frac{1}{2}(t^{2^{n-1}} - t^{-2^{n-1}})$ ở ý b."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình hàm bằng cân bằng đối số và xử lý bẫy hàm ghép",
+      "theories": [
+        "can_bang_doi_so_pt_ham"
+      ],
+      "points": [
+        "Trong phương trình $f(f(x) + y) = f(x^2 - y) + 4f(x)y$, ta có hai biểu thức chứa $f$ nằm hai vế và một biến tự do $y$.",
+        "Phản xạ VMO quan trọng nhất là cân bằng hai đối số trong $f$: chọn $y = \\frac{x^2 - f(x)}{2}$ để $f(x) + y = x^2 - y$.",
+        "Hai giá trị $f(\\cdot)$ lập tức triệt tiêu nhau, ép ra $2f(x)(x^2 - f(x)) = 0$, tức với mọi $x \\in \\mathbb{R}$ ta có $f(x) = 0$ hoặc $f(x) = x^2$.",
+        "Bẫy kinh điển khiến thí sinh mất nửa số điểm là kết luận vội hai hàm này mà không chứng minh không tồn tại hàm ghép (tồn tại $a \\neq 0$ sao cho $f(a) = a^2$ và $b \\neq 0$ sao cho $f(b) = 0$).",
+        "Ta thế chính cặp $(x; y) = (a; b)$ thích hợp để đưa $a^2 - y$ và $a^2 + y$ về mâu thuẫn, loại hoàn toàn khả năng trộn nghiệm."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Rút gọn và cực trị biểu thức lượng giác bậc ba",
+      "theories": [],
+      "points": [
+        "Ở ý a, ta rút gọn $\\cos^3 x \\cos 3x + \\sin^3 x \\sin 3x = \\cos^3 2x$ bằng đúng kỹ thuật hạ bậc ba như Câu 1 Đề 36.",
+        "Nhờ đó $P(x) = \\cos^3 2x + \\sin^3 2x$, quay về hàm đối xứng theo ẩn phụ $t = \\sin 2x + \\cos 2x \\in [-\\sqrt{2}; \\sqrt{2}]$ tương tự Câu 1 Đề 35.",
+        "Khảo sát hàm bậc ba $g(t) = \\frac{t(3 - t^2)}{2}$ trên $[-\\sqrt{2}; \\sqrt{2}]$ cho ngay giá trị lớn nhất và nhỏ nhất cùng điểm rơi tại $t = \\pm 1$."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Phương trình đa thức bằng động lực học nghiệm phức",
+      "theories": [
+        "dong_luc_hoc_nghiem_phuc"
+      ],
+      "points": [
+        "Xét đồng nhất thức $P(x)P(x + 1) = P(x^2 + x + 1)$.",
+        "Sau khi xét các đa thức hằng ($P \\equiv 0$ hoặc $P \\equiv 1$), với đa thức khác hằng ta phải mở rộng sang tập nghiệm phức vì đa thức hệ số thực chưa chắc có nghiệm thực.",
+        "Kiến thức cốt lõi ở đây là động lực học nghiệm phức: nếu $z \\in \\mathbb{C}$ là một nghiệm của $P$, thì cả $z^2 + z + 1$ lẫn $(z - 1)^2 + (z - 1) + 1 = z^2 - z + 1$ đều là nghiệm của $P$.",
+        "Gọi $z_0$ là nghiệm có mô-đun lớn nhất; từ $|z_0^2 + z_0 + 1| \\le |z_0|$ và $|z_0^2 - z_0 + 1| \\le |z_0|$, áp dụng bất đẳng thức hình bình hành $|u + v|^2 + |u - v|^2 = 2(|u|^2 + |v|^2)$ cho $u = z_0^2 + 1$ và $v = z_0$ sẽ ép $|z_0^2 + 1| = 0$, tức mọi nghiệm của $P$ chỉ có thể thuộc $\\{i; -i\\}$.",
+        "Từ đó $P(x) = (x^2 + 1)^k$."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Định lý giá trị trung bình Lagrange và Cauchy qua điểm chia trung gian",
+      "theories": [
+        "dinh_ly_lagrange_cauchy_mvt"
+      ],
+      "points": [
+        "Cả hai ý đều cho giả thiết tối giản $f(0) = 0, f(1) = 1$ và yêu cầu tìm hai điểm phân biệt $a, b \\in (0; 1)$ thỏa hệ thức giữa $f'(a)$ và $f'(b)$.",
+        "Để khống chế cùng lúc hai đạo hàm, chiến thuật chuẩn là tìm một điểm chia trung gian $c \\in (0; 1)$ sao cho $f(c)$ đạt một giá trị cân bằng (thường là $f(c) = \\frac{1}{2}$ hoặc $f(c) = 1 - c$, đảm bảo tồn tại bằng định lý giá trị trung gian IVT).",
+        "Sau đó áp dụng định lý Lagrange (ở ý a) hoặc định lý Cauchy cho cặp hàm $f(x)$ và $g(x)$ thích hợp (ở ý b) trên từng đoạn con $[0; c]$ và $[c; 1]$ rồi ghép hai đẳng thức lại sẽ triệt tiêu gọn tham số $c$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức ba biến qua bổ đề tổng bình phương và tích",
+      "theories": [
+        "bo_de_x2_y2_z2_xyz_dirichlet"
+      ],
+      "points": [
+        "Khác với Câu 6 Đề 31 có giả thiết $\\sum a^2 = 3$ và chiều $\\ge 1$, ở đây giả thiết là $ab + bc + ca = 3$ còn chiều lại là $\\le 1$, nên Cauchy-Schwarz sẽ đi ngược chiều ngay.",
+        "Bước biến đổi then chốt là quy đồng khử mẫu hoàn toàn bất đẳng thức $\\sum \\frac{1}{a^2 + 2} \\le 1$, sau khi rút gọn bằng $ab + bc + ca = 3$ ta thu được bất đẳng thức tương đương theo bộ ẩn phụ $x = ab, y = bc, z = ca$ ($x + y + z = 3$): $x^2 + y^2 + z^2 + xyz \\ge 4$.",
+        "Để chứng minh bổ đề kinh điển này mà không cần khai triển cồng kềnh, ta dùng nguyên lý Dirichlet: trong ba số $x - 1, y - 1, z - 1$ luôn có hai số cùng dấu, giả sử $(x - 1)(y - 1) \\ge 0$, suy ra $xy \\ge x + y - 1 = 2 - z$.",
+        "Kết hợp với $x^2 + y^2 \\ge \\frac{(x + y)^2}{2} = \\frac{(3 - z)^2}{2}$, bài toán thu về bất đẳng thức một biến $(z - 1)^2(z + 2) \\ge 0$, hiển nhiên đúng."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Tứ giác điều hòa và đường đối trung của tam giác",
+      "theories": [
+        "tu_giac_dieu_hoa_duong_doi_trung"
+      ],
+      "points": [
+        "Hai tiếp tuyến tại $B, C$ cắt nhau tại $T$ và $AT$ cắt lại $(O)$ tại $D$ định nghĩa đúng một tứ giác điều hòa $ABDC$, đồng thời $AD$ chính là đường đối trung xuất phát từ $A$ của $\\triangle ABC$.",
+        "Ở ý a, dùng hai cặp tam giác đồng dạng từ góc tạo bởi tiếp tuyến và dây cung ($\\triangle TAB \\sim \\triangle TBD$ và $\\triangle TAC \\sim \\triangle TCD$) kết hợp $TB = TC$ cho ngay hệ thức tỷ lệ $AB \\cdot CD = AC \\cdot BD$ và đẳng thức góc $\\widehat{BAD} = \\widehat{CAM}$.",
+        "Ở ý b, khai thác tiếp các cặp tam giác đồng dạng có chung góc này giúp chứng minh các tính chất tiếp tuyến hay đồng quy mà không cần mượn định lý xạ ảnh ngoài chương trình."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Tham số hóa parabol trong bài toán dây cung qua tiêu điểm",
+      "theories": [
+        "tham_so_hoa_parabol"
+      ],
+      "points": [
+        "Nếu giải bài toán dây cung qua tiêu điểm $F(1; 0)$ của parabol $y^2 = 4x$ bằng cách đặt đường thẳng $d$ theo hệ số góc rồi dùng Viète, biểu thức tọa độ hai tiếp tuyến và giao điểm sẽ khá cồng kềnh.",
+        "Kỹ thuật mạnh nhất cho hình giải tích parabol là tham số hóa trực tiếp hai điểm trên $(P)$ dưới dạng $A(a^2; 2a)$ và $B(b^2; 2b)$.",
+        "Khi đó điều kiện $A, F, B$ thẳng hàng rút gọn ngay về một phương trình duy nhất $ab = -1$.",
+        "Mọi hệ quả kinh điển như hai tiếp tuyến tại $A, B$ vuông góc với nhau và cắt nhau ngay trên đường chuẩn $x = -1$, hay đường tròn đường kính $AB$ tiếp xúc với đường chuẩn, đều chỉ còn ba dòng đại số sơ cấp."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Phương trình Mordell và Bổ đề nâng lũy thừa LTE",
+      "theories": [
+        "bo_de_nang_luy_thua_lte"
+      ],
+      "points": [
+        "Ý a trùng hoàn toàn với Câu 10a Đề 35 ($x^2 - y^3 = 7$ vô nghiệm bằng bổ đề ước nguyên tố $4k + 3$).",
+        "Ở ý b, bài toán tìm số nguyên dương thỏa điều kiện chia hết lũy thừa của $2$ (hoặc tìm số mũ $v_2$) đòi hỏi kiến thức trụ cột của số học VMO là Bổ đề nâng lũy thừa (LTE).",
+        "Đặc biệt cần ghi nhớ dạng riêng cho $p = 2$: với $x, y$ lẻ và $n$ chẵn, $v_2(x^n - y^n) = v_2(x - y) + v_2(x + y) + v_2(n) - 1$; quên mất điều kiện $p = 2$ có thêm thừa số $x + y$ và $-1$ là sai lầm phổ biến nhất khi dùng LTE."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Đếm tam giác trên đồ thị bằng phương pháp đếm hai cách và chặn Goodman",
+      "theories": [
+        "dem_hai_cach_dinh_ly_mantel_goodman"
+      ],
+      "points": [
+        "Mô hình hóa giải đấu thành đồ thị đơn $G$ gồm $2n$ đỉnh và $e = n^2 + 1$ cạnh.",
+        "Bài toán yêu cầu chứng minh tồn tại tam giác (định lý Mantel) và đánh giá số tam giác tối thiểu $T \\ge n$.",
+        "Kiến thức cốt lõi ở đây là đếm hai cách cặp (cạnh, tam giác): mỗi cạnh $uv$ thuộc vào đúng số tam giác bằng số láng giềng chung của $u$ và $v$, ít nhất là $d(u) + d(v) - 2n$.",
+        "Cộng trên toàn bộ $e$ cạnh, mỗi tam giác bị đếm đúng $3$ lần, nên $3T \\ge \\sum_{uv \\in E} (d(u) + d(v) - 2n) = \\sum_{v \\in V} d(v)^2 - 2ne$.",
+        "Áp dụng Cauchy-Schwarz $\\sum d(v)^2 \\ge \\frac{(2e)^2}{2n} = \\frac{2e^2}{n}$, thế $e = n^2 + 1$ ta thu ngay $3T \\ge \\frac{2(n^2 + 1)(n^2 + 1 - n^2)}{n} > 2n$, và nếu cần chặn chặt $T \\ge n$ ta kiểm tra thêm tính chẵn lẻ hoặc dùng quy nạp tách cạnh."
+      ]
+    }
+  ]
+}

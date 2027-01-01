@@ -1,0 +1,132 @@
+{
+  "examNumber": 2,
+  "title": "Đề minh họa số 02",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-02",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 2 đẩy mạnh chiều sâu ở ba mảng: dãy số có thêm thành phần mũ, hình học phẳng đòi hỏi trục đẳng phương và bài toán số học kết hợp hàm đặc trưng.",
+    "Trọng tâm luyện tập ở đề này là biết tách bài toán phức tạp về một khuôn mẫu quen thuộc."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Vế trái đã được đặt sẵn nhân tử $(2\\sin x - 1)$, vì vậy đừng vội nhân bung toàn bộ biểu thức ra thành bậc ba theo $\\sin x$.",
+        "Phản xạ đúng là kiểm tra xem vế phải $3 - 4\\cos^2 x$ có chứa nhân tử $2\\sin x - 1$ hay không.",
+        "Đưa $\\cos^2 x = 1 - \\sin^2 x$, vế phải biến thành $4\\sin^2 x - 1 = (2\\sin x - 1)(2\\sin x + 1)$.",
+        "Khi gom chung nhân tử $2\\sin x - 1$, phần còn lại trong ngoặc tự động triệt tiêu hết $2\\sin x + 1$ và chỉ còn đúng $2\\cos 2x$, giúp lời giải ngắn gọn bất ngờ."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Dãy số truy hồi",
+      "theories": [],
+      "points": [
+        "Ý tưởng xử lý ở đây tương tự Câu 2 trong Đề 1, chỉ mở rộng thêm một hạng tử mũ $3^n$ ở vế tự do.",
+        "Vì cơ số $3$ khác với hệ số $2$ của $u_n$, ta tách riêng việc khử từng phần theo nguyên lý chồng chất: phần mũ $3^n$ cần nghiệm riêng dạng $c \\cdot 3^n$, còn phần đa thức $-2n + 1$ cần dạng $an + b$.",
+        "Tìm được $c = 1, a = 2, b = 1$ thì phép đặt $v_n = u_n - 3^n - 2n - 1$ lập tức đưa dãy về cấp số nhân công bội $2$.",
+        "Lưu ý nhỏ khi trình bày là ta nên thử lại với $n = 1, 2$ ngay trên nháp để chắc chắn không nhầm dấu hằng số tự do."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Cấu trúc hệ cho thấy hai khối $u = x + y$ và $v = \\sqrt{x^2 - y^2}$ xuất hiện đúng dưới dạng tổng và tích.",
+        "Nếu bình phương ngay từ đầu để khử căn, hệ sẽ bị kéo lên bậc bốn rất nặng.",
+        "Chỉ cần đặt ẩn phụ theo tổng $u + v = 18$ và tích $uv = 72$, ta giải ngay được hai cặp $(u; v)$ bằng phương trình bậc hai.",
+        "Điểm cần chú ý là điều kiện $v \\ge 0$ và từ $v^2 = (x + y)(x - y) = u(x - y)$ ta suy ra trực tiếp $x - y = v^2 / u$, biến hệ gốc thành hệ bậc nhất siêu đơn giản theo $x, y$."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Quy hoạch tuyến tính thực tế",
+      "theories": [],
+      "points": [
+        "Mô hình tối ưu lợi nhuận trồng lúa và khóm là bài toán quy hoạch tuyến tính hai biến tiêu chuẩn.",
+        "Bước dễ mất điểm nhất lại nằm ở khâu lập miền nghiệm: học sinh hay quên rút gọn các bất phương trình ràng buộc trước khi vẽ, dẫn đến tính nhầm giao điểm các đường biên.",
+        "Sau khi rút gọn thành $x + y \\le 10$, $2x + 3y \\le 24$ và $3x + y \\le 24$, ta xác định đúng đa giác lồi miền nghiệm (kiểm tra xem từng giao điểm có thỏa mãn tất cả các ràng buộc còn lại hay không) rồi thay tọa độ các đỉnh vào hàm mục tiêu $F(x; y)$ để kết luận."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Hình học không gian cơ bản",
+      "theories": [],
+      "points": [
+        "Mặt bên $SAB$ là tam giác đều nằm trong mặt phẳng vuông góc với đáy $ABCD$ cho ngay chân đường cao của hình chóp chính là trung điểm $H$ của $AB$.",
+        "Do bài hỏi khoảng cách từ chính chân đường cao $H$ đến mặt bên $(SCD)$, ta nên dựng mặt phẳng phụ qua $H$ vuông góc với giao tuyến $CD$.",
+        "Gọi $K$ là trung điểm $CD$, ta có $CD \\perp (SHK)$, nên đoạn vuông góc kẻ từ $H$ xuống $SK$ chính là khoảng cách cần tìm.",
+        "Toàn bộ bài toán rút gọn về tính đường cao trong tam giác vuông $SHK$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Giải tam giác thực tế",
+      "theories": [],
+      "points": [
+        "So với Câu 6 Đề 1, bài đo chiều cao tháp truyền hình này đã cho sẵn hai điểm mốc $B, C$ dưới mặt đất nhưng lại yêu cầu nối liền hai mặt phẳng: mặt phẳng nằm ngang $(HBC)$ và mặt phẳng thẳng đứng $(AHB)$.",
+        "Chiến lược là giải dứt điểm tam giác ngang $HBC$ trước bằng định lý Sin để lấy cạnh $HB$, sau đó chuyển sang tam giác vuông đứng $AHB$ để tính $h = HB\\tan\\widehat{ABH}$.",
+        "Vì không dùng máy tính cầm tay, ta cần để ý các góc đặc biệt $75^\\circ, 45^\\circ, 60^\\circ$ để giữ nguyên biểu thức căn thức chính xác."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [
+        "truc_dang_phuong"
+      ],
+      "points": [
+        "Đây là một kết quả kinh điển của tam giác nhọn: đường nối trực tâm $H$ với trung điểm $M$ của $BC$ luôn vuông góc với đường nối $A$ với giao điểm $K = EF \\cap BC$.",
+        "Nếu chỉ đuổi góc thông thường quanh $K$, ta sẽ rất nhanh rơi vào bế tắc vì $K$ nằm xa cấu hình trực tâm.",
+        "Công cụ bắt buộc để mở khóa bài toán này là trục đẳng phương và tâm đẳng phương của ba đường tròn.",
+        "Ta gọi $T$ là giao điểm thứ hai của đường tròn $(O)$ với đường tròn đường kính $AH$ (đi qua $A, E, H, F$).",
+        "Khi đó ba đường tròn $(O)$, $(AEHF)$ và đường tròn đường kính $BC$ (đi qua $B, C, E, F$) có ba trục đẳng phương là $AT$, $EF$ và $BC$, nên chúng đồng quy tại $K$.",
+        "Tức là $A, T, K$ thẳng hàng.",
+        "Kết hợp tính chất $T, H, M$ thẳng hàng (qua điểm đối xứng trực tâm ở Câu 7 Đề 1), góc $\\widehat{ATH} = 90^\\circ$ cho ngay $MH \\perp AK$."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Nhị thức Newton mở rộng",
+      "theories": [],
+      "points": [
+        "Đẳng thức tìm $n$ có tổng các hệ số gắn với lũy thừa $2^k$, lập tức gợi nhớ đến việc thay $x = 2$ vào khai triển $(1 + x)^n$ để nhận ra $3^n = 6561 = 3^8$.",
+        "Sang phần tìm hệ số của $x^6$ trong $(1 + x - 2x^2)^8$, nhiều học sinh hay khai triển hai tầng bằng cách nhóm $1 + (x - 2x^2)$ rồi viết công thức tổng hai chỉ số $k, i$.",
+        "Cách đó hoàn toàn chuẩn, nhưng ta nhớ khống chế chặt điều kiện $0 \\le i \\le k \\le 8$ cùng phương trình $k + i = 6$ để không bỏ sót cặp $(k; i)$ nào."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [
+        "chia_keo_euler"
+      ],
+      "points": [
+        "Ý đầu tiên hỏi xác suất chọn nghiệm nguyên dương của phương trình $x + y + z + t = 15$ có ràng buộc cận dưới $x \\ge 2, y \\ge 3$.",
+        "Kiến thức cốt lõi ở đây là bài toán chia kẹo Euler: số nghiệm nguyên dương của $x_1 + \\dots + x_k = n$ là $C_{n-1}^{k-1}$.",
+        "Để xử lý cận dưới $x \\ge 2, y \\ge 3$, ta chỉ việc đổi biến tịnh tiến $x' = x - 1, y' = y - 2$ để đưa về bài toán tìm nghiệm nguyên dương chuẩn với tổng mới $15 - 3 = 12$.",
+        "Ý thứ hai chọn ba số từ tập $\\{1; \\dots; 15\\}$ thường yêu cầu điều kiện chia hết hoặc tạo cấp số cộng; ta phân hoạch tập gốc theo số dư rồi đếm theo từng trường hợp rời nhau."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình mũ logarit nghiệm nguyên",
+      "theories": [
+        "ham_dac_trung_don_dieu"
+      ],
+      "points": [
+        "Một phương trình trộn lẫn $\\log_3$, hàm mũ $3^{|y|}$ và đa thức bậc hai theo $x$ gần như không thể giải bằng cách khử ẩn đại số.",
+        "Dấu hiệu nhận diện nằm ở biểu thức trong logarit: $3x^2 - 6x + 9 = 3[(x - 1)^2 + 2]$, tách được hằng số $1$ ra ngoài để ghép với phần đa thức bên vế phải.",
+        "Kiến thức quyết định ở đây là phương pháp hàm đặc trưng đơn điệu: ta biến đổi hai vế về cùng dạng $f(u) = f(v)$ với $f(t) = \\log_3 t + t$ đồng biến trên $(0; +\\infty)$.",
+        "Từ đó phương trình sụp đổ hoàn toàn thành $(x - 1)^2 + 2 = 3^{|y|}$.",
+        "Cuối cùng, nhờ chặn $-8 \\le x \\le 10$, ta chặn được khoảng giá trị của $3^{|y|}$ và thử từng giá trị nguyên của $|y|$ để liệt kê đủ các cặp nghiệm."
+      ]
+    }
+  ]
+}

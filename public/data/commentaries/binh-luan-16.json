@@ -1,0 +1,111 @@
+{
+  "examNumber": 16,
+  "title": "Đề minh họa số 16",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-16",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 16 bổ sung hai kỹ thuật thực chiến cực kỳ hữu dụng trong phòng thi: nhân lượng liên hợp kết hợp đánh giá phần nhân tử còn lại dương cho phương trình vô tỉ, và quy tắc vách ngăn để xếp hàng không đứng cạnh nhau."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Phương trình cơ bản nhưng cài bẫy ở mẫu số $\\sin 2x - \\sqrt{3}\\cos x = \\cos x(2\\sin x - \\sqrt{3}) \\ne 0$.",
+        "Khi giải tử số $2\\cos^2 x + \\cos x - 1 = 0$ ra $\\cos x = -1$ hoặc $\\cos x = \\frac{1}{2}$, lưu ý rằng $\\cos x = \\frac{1}{2}$ kéo theo $\\sin x = \\pm\\frac{\\sqrt{3}}{2}$, nên nhánh $x = \\frac{\\pi}{3} + k2\\pi$ bị loại hoàn toàn bởi điều kiện mẫu."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Giải tam giác thực tế",
+      "theories": [],
+      "points": [
+        "Bài đo chiều cao tháp truyền hình trên sườn dốc nghiêng $15^\\circ$ kết hợp mô hình hai điểm thẳng hàng ở Câu 6 Đề 3 với lưu ý trừ góc nghiêng mặt dốc của Câu 6 Đề 8.",
+        "Khi đã trừ góc nghiêng $15^\\circ$ để tìm đúng các góc trong tam giác $ABD$ và $BCD$, ta dùng định lý Sin tính cạnh trung gian $BD$ rồi suy ra chiều cao $CD$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số truy hồi",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 2 trong Đề 9.",
+        "Phép đặt $v_n = \\frac{u_n - 1}{u_n + 1}$ cho ngay $v_{n+1} = v_n^3$, từ đó rút công thức tổng quát và giới hạn."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Phương trình vô tỉ",
+      "theories": [
+        "nhan_luong_lien_hop"
+      ],
+      "points": [
+        "Phương trình $\\sqrt{3x + 1} - \\sqrt{6 - x} + 3x^2 - 14x - 8 = 0$ kết hợp hai căn thức không cùng hệ số với một tam thức bậc hai, nên bình phương trực tiếp sẽ lên bậc bốn rất nặng.",
+        "Kiến thức thực chiến quan trọng ở đây là kỹ thuật đoán nghiệm kết hợp nhân lượng liên hợp: thử nhẩm trên miền $[-\\frac{1}{3}; 6]$ thấy ngay $x = 5$ là nghiệm (vì $\\sqrt{16} - \\sqrt{1} + 75 - 70 - 8 = 0$).",
+        "Ta tách từng căn trừ đi giá trị tại $x = 5$, còn tam thức bậc hai cũng tách nhân tử $(x - 5)(3x + 1)$.",
+        "Sau khi rút nhân tử chung $(x - 5)$, phần trong ngoặc là tổng của ba đại lượng đều dương trên $[-\\frac{1}{3}; 6]$, khẳng định ngay $x = 5$ là nghiệm duy nhất."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [],
+      "points": [
+        "Để xử lý $\\sum \\frac{a}{\\sqrt{b + c}} \\ge \\frac{3}{\\sqrt{2}}$ khi $a + b + c = 3$, ta có hai hướng đều đẹp: hoặc dùng AM-GM khử căn ở mẫu $\\sqrt{2(b + c)} \\le \\frac{b + c + 2}{2} = \\frac{5 - a}{2}$ để đưa về bất đẳng thức tách biến $\\sum \\frac{2a}{5 - a} \\ge \\frac{3}{2}$ rồi đánh giá trực tiếp (tương tự Câu 8 Đề 9); hoặc dùng bất đẳng thức Holder.",
+        "Cách AM-GM đưa về $\\frac{2a}{5 - a}$ gọn nhẹ và dễ kiểm soát dấu bằng hơn trong phòng thi."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất phương trình mũ logarit",
+      "theories": [],
+      "points": [
+        "Ý tưởng giải lặp lại Câu 6 Đề 13.",
+        "Đổi $\\log_{\\frac{1}{3}}(x + 3) = -\\log_3(x + 3)$ rồi chuyển vế, bất phương trình có ngay dạng $f(x^2 + 4x + 5) \\ge f(x + 3)$ với hàm đồng biến $f(t) = \\log_3 t + 3^t$, thu gọn thành bất phương trình bậc hai quen thuộc."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Ý đầu chứng minh năm điểm $A, B, O, M, C$ cùng thuộc đường tròn đường kính $AO$ lặp lại chính xác bước mở đầu của Câu 7 Đề 3.",
+        "Nhờ năm điểm đồng viên này, các góc nội tiếp cùng chắn cung $OB, OC$ lập tức mở ra chuỗi tỷ số đồng dạng và tính chất phân giác cho ý sau."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Bài toán tìm bốn đỉnh của hình thoi có tâm $I$, cạnh $AB$ và $AC = 2BD$ lặp lại hoàn toàn phương pháp của Câu 4 Đề 8: tính đường cao $h = d(I, AB)$, giải $IB, IA$ bằng hệ thức lượng trong tam giác vuông $IAB$, rồi lấy giao của đường thẳng $AB$ với đường tròn tâm $I$ bán kính $IA$."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [
+        "quy_tac_vach_ngan"
+      ],
+      "points": [
+        "Ý đầu vừa yêu cầu $3$ học sinh lớp 11B đứng cạnh nhau (kỹ thuật buộc khối thành $1$ phần tử $X$), vừa yêu cầu không có hai học sinh nào lớp 11A đứng cạnh nhau.",
+        "Kiến thức cốt lõi ở đây là quy tắc vách ngăn: trước hết xếp $3$ học sinh lớp 11C và khối $X$ (tổng $4$ đối tượng, tạo ra $4! \\cdot 3!$ cách).",
+        "Bốn đối tượng này tạo thành $5$ khe trống (gồm hai đầu hàng và ba khe giữa).",
+        "Để không có hai học sinh lớp 11A nào đứng kề nhau, ta chỉ việc chọn $4$ khe trong $5$ khe trống đó rồi xếp $4$ học sinh lớp 11A vào, có $A_5^4$ cách."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên mũ",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 10 trong Đề 5 (chỉ khác điều kiện tìm nghiệm nguyên dương nên loại nghiệm $(0; 3)$).",
+        "Ta vẫn xét theo modulo $3$ để suy ra $y$ chẵn rồi chuyển vế phân tích thành tích ước số."
+      ]
+    }
+  ]
+}

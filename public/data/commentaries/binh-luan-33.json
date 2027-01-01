@@ -1,0 +1,117 @@
+{
+  "examNumber": 33,
+  "title": "Đề minh họa số 33",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-33",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 33 nhấn mạnh kỹ năng đổi cơ số linh hoạt trong phương trình mũ logarit ở Câu 2 và biến đổi phân tuyến tính trong dãy số ở Câu 3.",
+    "Các câu bất đẳng thức, tổ hợp và số học (Câu 6, Câu 9a, Câu 10b) có cấu trúc gần với những đề trước, tạo điều kiện cho học sinh kiểm tra độ thành thục phản xạ."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác đưa về bậc hai theo sin",
+      "theories": [],
+      "points": [
+        "Đặt điều kiện $2\\cos x - \\sqrt{3} \\neq 0$ trước khi khử mẫu.",
+        "Trên tử thức, thay $\\cos 2x = 1 - 2\\sin^2 x$ lập tức đưa về phương trình bậc hai $-2\\sin^2 x + 3\\sin x - 1 = 0$ có hai nghiệm $\\sin x = 1$ và $\\sin x = \\frac{1}{2}$.",
+        "Bẫy điểm rơi nằm ngay ở nghiệm $\\sin x = \\frac{1}{2}$: họ nghiệm $x = \\frac{\\pi}{6} + k2\\pi$ làm $\\cos x = \\frac{\\sqrt{3}}{2}$ nên phải loại, chỉ giữ lại $x = \\frac{5\\pi}{6} + k2\\pi$ và $x = \\frac{\\pi}{2} + k2\\pi$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình mũ logarit dùng đẳng thức đổi vai trò cơ số",
+      "theories": [
+        "doi_co_so_mu_logarit"
+      ],
+      "points": [
+        "Nhìn vào $9^{\\log_2 x} - 10x^{\\log_2 3} + 9 = 0$, học sinh dễ lúng túng vì biến $x$ vừa nằm ở số mũ vừa nằm ở cơ số.",
+        "Chốt chặn lý thuyết bắt buộc phải nhớ là đẳng thức hoán đổi $a^{\\log_c b} = b^{\\log_c a}$ (với $a, b, c > 0, c \\neq 1$), chứng minh nhanh bằng cách viết $a = c^{\\log_c a}$.",
+        "Áp dụng ngay $x^{\\log_2 3} = 3^{\\log_2 x}$ và $9^{\\log_2 x} = (3^{\\log_2 x})^2$, đặt $t = 3^{\\log_2 x} > 0$, phương trình trở thành $t^2 - 10t + 9 = 0$, tìm được $t = 1$ hoặc $t = 9$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số phân tuyến tính đưa về cấp số nhân",
+      "theories": [
+        "day_phan_tuyen_tinh"
+      ],
+      "points": [
+        "Hệ thức $u_{n+1} = \\frac{3u_n + 1}{u_n + 3}$ có hai điểm bất động là $x = 1$ và $x = -1$ (giải từ $x = \\frac{3x + 1}{x + 3}$).",
+        "Với dãy phân tuyến tính $u_{n+1} = \\frac{au_n + b}{cu_n + d}$ có hai điểm bất động phân biệt $\\alpha, \\beta$, kiến thức nền tảng cần dùng là lập tỉ số $v_n = \\frac{u_n - \\alpha}{u_n - \\beta}$ để biến dãy thành một cấp số nhân.",
+        "Ở đây xét $v_n = \\frac{u_n - 1}{u_n + 1}$, ta có ngay $v_{n+1} = \\frac{1}{2}v_n$, suy ra công thức tổng quát $u_n$ và giới hạn $1$ cực kỳ tường minh."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình đa thức tách nhân tử hiệu",
+      "theories": [],
+      "points": [
+        "Phương trình đầu $x^3 - y^3 = 7(x - y)$ đã lộ sẵn nhân tử chung $x - y$, nên ta chuyển vế phân tích ngay thành $(x - y)(x^2 + xy + y^2 - 7) = 0$.",
+        "Trường hợp $x = y$ thế thẳng vào $x^2 + y^2 = 5$ cho hai nghiệm.",
+        "Trường hợp $x^2 + xy + y^2 = 7$, kết hợp với $x^2 + y^2 = 5$ cho ngay $xy = 2$, từ đó tính được $(x + y)^2 = 9$ và giải hệ tổng tích rất nhanh."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Tối ưu chi phí vật liệu hình trụ kín",
+      "theories": [],
+      "points": [
+        "Từ thể tích $V = \\pi r^2 h = 256\\pi$, ta rút $h = \\frac{256}{r^2}$ để biểu diễn tổng chi phí theo duy nhất bán kính $r$: $C(r) = 2(2\\pi r^2) + 1(2\\pi rh) = 4\\pi r^2 + \\frac{512\\pi}{r}$.",
+        "Học sinh có thể lấy đạo hàm $C'(r) = 0$ hoặc tách $\\frac{512\\pi}{r} = \\frac{256\\pi}{r} + \\frac{256\\pi}{r}$ rồi dùng AM-GM ba số, đều cho cùng điểm tối ưu $r = 4\\text{ cm}$.",
+        "Lưu ý nhân đúng đơn giá $2$ nghìn đồng cho cả hai đáy $2\\pi r^2$ kẻo nhầm thành $2\\pi r^2$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức hoán vị dùng Cauchy ngược dấu",
+      "theories": [],
+      "points": [
+        "Bài toán $\\sum \\frac{a^2}{a + 2b^2} \\ge 1$ với $a + b + c = 3$ lặp lại ý tưởng của Câu 8 Đề 8 (kỹ thuật Cauchy ngược dấu đã trình bày ở Đề 6).",
+        "Ta tách $\\frac{a^2}{a + 2b^2} = a - \\frac{2ab^2}{a + 2b^2}$, sau đó đánh giá mẫu bằng AM-GM ba số $a + b^2 + b^2 \\ge 3\\sqrt[3]{ab^4}$ để triệt tiêu phần bậc cao, đưa tổng phần trừ về đánh giá theo $a + b + c$.",
+        "Lưu ý chiều bất đẳng thức khi có dấu trừ phía trước để không viết ngược dấu."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Tứ giác nội tiếp từ hai đường cao và tam giác đồng dạng",
+      "theories": [],
+      "points": [
+        "Bốn điểm $B, C, E, F$ cùng thuộc đường tròn đường kính $BC$ do $\\widehat{BEC} = \\widehat{BFC} = 90^\\circ$.",
+        "Từ tính chất góc ngoài bằng góc trong đối diện của tứ giác nội tiếp, ta thu được ngay $\\triangle AEF \\sim \\triangle ABC$ theo trường hợp góc góc, kéo theo đẳng thức tích $AE \\cdot AC = AF \\cdot AB$.",
+        "Đây là cặp tam giác đồng dạng nền tảng nhất của mô hình trực tâm, thường dùng làm bàn đạp cho các ý về bán kính ngoại tiếp hay tiếp tuyến tại $A$."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Đường tròn ngoại tiếp tam giác trong mặt phẳng Oxy",
+      "theories": [],
+      "points": [
+        "Thay tọa độ ba điểm $A, B, C$ vào phương trình khai triển $x^2 + y^2 - 2ax - 2by + c = 0$ luôn cho hệ bậc nhất ba ẩn giải rất nhanh.",
+        "Riêng bài này hai điểm $B(-1; 0)$ và $C(5; 0)$ cùng nằm trên trục $Ox$, nên ta có thể nhẩm ngay hoành độ tâm đường tròn ngoại tiếp là hoành độ trung điểm $BC$, tức $a = 2$, giảm hệ xuống còn hai ẩn và tránh sai số tính toán."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Xác suất sắp xếp không kề nhau bằng vách ngăn",
+      "theories": [],
+      "points": [
+        "Câu 9a xếp $6$ bạn nam và $4$ bạn nữ sao cho không có hai bạn nữ nào đứng cạnh nhau tương tự hoàn toàn Câu 9a Đề 27.",
+        "Ta xếp $6$ bạn nam trước tạo ra $7$ khe trống, sau đó chọn có thứ tự $4$ khe cho $4$ bạn nữ bằng $A_7^4$, rồi chia cho không gian mẫu $10!$.",
+        "Cẩn thận đừng dùng tổ hợp $C_7^4$ mà quên nhân thêm $4!$ vì $4$ bạn nữ là phân biệt."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên hiệu bình phương và chia hết cho 121",
+      "theories": [],
+      "points": [
+        "Ở ý a, gom bình phương đủ theo từng biến đưa $x^2 - y^2 + 2x - 4y = 8$ về $(x + 1)^2 - (y + 2)^2 = 5$, rồi phân tích thành tích hai thừa số nguyên $(x - y - 1)(x + y + 3) = 5$ để xét $4$ cặp ước của $5$.",
+        "Ý b chứng minh $n^2 + 3n + 5$ không chia hết cho $121$ tương tự Câu 10 Đề 13: nhân $4$ tạo $(2n + 3)^2 + 11$, nhận xét nếu chia hết cho $11$ thì $2n + 3 \\vdots 11$, kéo theo $(2n + 3)^2 \\vdots 121$ nên tổng chỉ chia hết cho $11$ chứ không thể chia hết cho $121$."
+      ]
+    }
+  ]
+}

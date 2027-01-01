@@ -1,0 +1,132 @@
+{
+  "examNumber": 1,
+  "title": "Đề minh họa số 01",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-01",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề mở đầu bộ đề minh họa với cấu trúc cân bằng giữa đại số, dãy số, hình học phẳng và tổ hợp.",
+    "Nhìn chung, các câu đầu tập trung rèn phản xạ nhận diện cấu trúc quen thuộc trước khi bước vào những kỹ thuật tách hạng tử và biến đổi hình học ở nửa sau."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Khi gặp phương trình chứa đồng thời $\\cos 3x$, $\\sin 2x$ và $\\cos x$, phản xạ đầu tiên của nhiều học sinh là khai triển $\\cos 3x = 4\\cos^3 x - 3\\cos x$ rồi kéo theo cả $\\sin 2x = 2\\sin x\\cos x$.",
+        "Đi theo hướng đó sẽ khiến phương trình phình to và lẫn cả $\\sin x$ lẫn $\\cos x$ bậc cao rất khó gom.",
+        "Thay vào đó, ta quan sát cặp cung $3x$ và $x$ có trung bình cộng đúng bằng $2x$, trùng khớp với cung của $\\sin 2x$.",
+        "Ghép $\\cos 3x - \\cos x$ bằng công thức tổng thành tích sẽ lập tức làm lộ nhân tử chung $\\sin 2x$, đưa bài toán về phương trình tích gọn gàng mà không cần bất kỳ phép biến đổi rườm rà nào."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Dãy số truy hồi",
+      "theories": [
+        "sai_phan_tuyen_tinh_bac_1"
+      ],
+      "points": [
+        "Hệ thức truy hồi $u_{n+1} = 3u_n - 4n + 2$ thuộc lớp dãy tuyến tính cấp một không thuần nhất có vế tự do là đa thức bậc nhất theo $n$.",
+        "Nếu chỉ tính vài số hạng đầu để đoán công thức rồi quy nạp, ta rất dễ nhầm hệ số hoặc mất nhiều thời gian thử sai trong phòng thi.",
+        "Kiến thức bắt buộc cần nắm ở đây là phương pháp sai phân tuyến tính bậc nhất: với hệ số $3 \\ne 1$, ta luôn tìm được một đa thức bậc nhất $an + b$ sao cho dãy phụ $v_n = u_n - (an + b)$ trở thành cấp số nhân công bội $3$.",
+        "Đồng nhất hệ số hai vế cho ngay $a = 2, b = 0$, từ đó $v_n = u_n - 2n$ và công thức tổng quát hiện ra trực tiếp."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Hệ phương trình đại số",
+      "theories": [
+        "dong_bac_hoa"
+      ],
+      "points": [
+        "Nhìn lướt qua, phương trình thứ nhất có bậc ba lẫn bậc nhất, còn phương trình thứ hai là bậc hai bằng hằng số $1$.",
+        "Phép thế trực tiếp $x = \\pm\\sqrt{1 + 3y^2}$ sẽ sinh căn thức nặng nề và khó kiểm soát dấu.",
+        "Điểm mấu chốt nằm ở kỹ thuật đồng bậc hóa: thay số $1$ ở các hạng tử bậc nhất của phương trình đầu bằng $x^2 - 3y^2$, ta thu được một phương trình thuần nhất bậc ba theo $x$ và $y$.",
+        "Khi đã đưa về dạng thuần nhất $3x^3 - x^2y - 12xy^2 + 4y^3 = 0$, ta chỉ việc kiểm tra nghiệm tỷ số $x/y$ để phân tích thành tích ba nhân tử bậc nhất, rồi thế ngược từng tỷ số vào phương trình bậc hai."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Ứng dụng tọa độ hóa thực tế",
+      "theories": [],
+      "points": [
+        "Bài toán thực tế về hồ sen trong khu đất tam giác vuông sẽ trở nên rối rắm nếu ta cố giữ hình vẽ thuần túy để tính khoảng cách đến một cung parabol.",
+        "Cách xử lý tự nhiên nhất là đặt hệ trục $Oxy$ trùng ngay với hai cạnh góc vuông $AC$ và $AB$ để gốc $A(0;0)$ triệt tiêu tối đa các tham số.",
+        "Khi phương trình parabol $(P)$ và đường thẳng $BC$ đã tường minh, bài toán tìm điểm $K$ gần $BC$ nhất quy về tìm điểm trên $(P)$ có tiếp tuyến song song với $BC$, tức là dùng trực tiếp ý nghĩa hình học của đạo hàm hoặc điều kiện tiếp xúc bậc hai."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Vectơ và tích vô hướng",
+      "theories": [],
+      "points": [
+        "Giả thiết cho hai đẳng thức tích vô hướng đều bằng $0$, nhưng lại không hề cho độ dài cụ thể của $\\vec{a}$ hay $\\vec{b}$.",
+        "Điều này gợi ý rằng mọi đại lượng đều chỉ phụ thuộc vào tỷ số giữa $|\\vec{a}|$, $|\\vec{b}|$ và $\\vec{a}\\cdot\\vec{b}$.",
+        "Khai triển cả hai tích vô hướng, ta thu được một hệ hai phương trình tuyến tính thuần nhất theo ba ẩn $|\\vec{a}|^2$, $|\\vec{b}|^2$ và $\\vec{a}\\cdot\\vec{b}$.",
+        "Chỉ cần trừ hai phương trình để khử $|\\vec{a}|^2$, ta biểu diễn được ngay $\\vec{a}\\cdot\\vec{b}$ và $|\\vec{a}|^2$ theo $|\\vec{b}|^2$, từ đó tỷ số $\\cos(\\vec{a}, \\vec{b})$ tự động rút gọn hết $|\\vec{b}|$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Giải tam giác thực tế",
+      "theories": [],
+      "points": [
+        "Yêu cầu đo khoảng cách $BC$ ngoài khơi khi không thể rời khỏi bờ là bài toán kinh điển về thiết kế phương án đo đạc.",
+        "Nhiều học sinh hay mắc lỗi chỉ đứng tại một điểm $A$ rồi đo góc $\\widehat{BAC}$, dẫn đến thiếu hoàn toàn dữ kiện độ dài.",
+        "Ta buộc phải lấy thêm một điểm mốc thứ hai $D$ trên bờ tạo thành đoạn đáy $AD$ đo được trực tiếp bằng thước dây.",
+        "Từ hai tam giác $ABD$ và $ACD$ đã biết một cạnh và hai góc kề, định lý Sin cho phép tính lần lượt $AB$ và $AC$, sau đó khép lại bằng định lý Cosin trong tam giác $ABC$."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [
+        "diem_doi_xung_truc_tam"
+      ],
+      "points": [
+        "Đề bài xuất hiện đồng thời trực tâm $H$, trung điểm $M$ của cạnh $BC$ và một đường thẳng qua $H$ vuông góc với $HM$.",
+        "Đây là dấu hiệu rất rõ của cấu hình đối xứng trực tâm trong đường tròn ngoại tiếp $(O)$.",
+        "Kiến thức cần thiết để giải gọn bài này là tính chất điểm đối xứng của trực tâm qua trung điểm cạnh: nếu kẻ đường kính $AK$ của $(O)$ thì $BHCK$ là hình bình hành, suy ra $H, M, K$ thẳng hàng và $M$ là trung điểm $HK$.",
+        "Nhờ vậy, giả thiết $PQ \\perp HM$ chuyển ngay thành $PQ \\perp HK$, kéo theo hai tứ giác $PHBK$ và $QHCK$ nội tiếp.",
+        "Việc so sánh góc để chứng minh $\\triangle KPH = \\triangle KQH$ (hoặc $\\triangle KPB$ và $\\triangle KQC$) sau đó diễn ra hoàn toàn tự nhiên."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Nhị thức Newton",
+      "theories": [
+        "dang_thuc_pascal_hockey_stick"
+      ],
+      "points": [
+        "Bài toán gồm hai chặng rõ rệt: tìm $n$ từ đẳng thức tổ hợp rồi rút hệ số của $x^5$ trong một tổng các nhị thức.",
+        "Ở chặng đầu, công thức Pascal $C_n^2 + C_n^3 = C_{n+1}^3$ giúp tránh việc khai triển đa thức bậc ba cồng kềnh.",
+        "Sang chặng hai, hệ số của $x^5$ là tổng $C_5^5 + C_6^5 + \\dots + C_{10}^5$.",
+        "Học sinh nào không nhớ đẳng thức gậy khúc côn cầu $\\sum_{k=r}^{n} C_k^r = C_{n+1}^{r+1}$ vẫn có thể cộng tay sáu số hạng, nhưng việc nắm vững đẳng thức này (chứng minh bằng cách thay $C_5^5 = C_6^6$ rồi gom dần theo quy tắc Pascal) vừa chống sai sót tính nhẩm vừa là công cụ nền tảng cho nhiều bài tổ hợp lớn hơn."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [],
+      "points": [
+        "Ở ý đầu, mấu chốt là chuyển đối tượng hình học thành phép đếm rời rạc: mỗi hình chữ nhật nội tiếp đa giác đều $24$ đỉnh tương ứng duy nhất với một cặp đường kính, nên có $C_{12}^2$ hình chữ nhật; trong đó hình vuông ứng với cặp đường kính vuông góc, chỉ có $12/2 = 6$ hình.",
+        "Lỗi phổ biến là quên loại hình vuông hoặc đếm lặp mỗi cặp đường kính hai lần.",
+        "Sang ý thứ hai, ta đọc kỹ cấu trúc chọn ngẫu nhiên rồi dùng biến cố đối hoặc phân hoạch theo các trường hợp xung khắc để tính xác suất thay vì liệt kê thủ công từng bộ."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Số học chia hết",
+      "theories": [],
+      "points": [
+        "Khi tử số $2x + 5$ có bậc thấp hơn mẫu số $x^2 + 2$, ta không thể chia đa thức trực tiếp như các bài thông thường.",
+        "Hướng đi tự nhiên là nhân thêm một biểu thức thích hợp để nâng bậc tử lên bằng bậc mẫu rồi khử $x^2$.",
+        "Cụ thể, nhân $2x + 5$ với $2x - 5$ tạo ra $4x^2 - 25 = 4(x^2 + 2) - 33$, ép $x^2 + 2$ phải là ước dương của $33$.",
+        "Một điểm học sinh rất hay quên là phép nhân thêm $2x - 5$ chỉ là điều kiện cần, nên sau khi tìm ra các giá trị nguyên $x$ ứng với ước của $33$, ta bắt buộc phải thử ngược lại điều kiện chia hết ban đầu để loại nghiệm ngoại lai."
+      ]
+    }
+  ]
+}

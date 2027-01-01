@@ -1,0 +1,116 @@
+{
+  "examNumber": 11,
+  "title": "Đề minh họa số 11",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-11",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 11 bắt đầu nhóm đề chuẩn cấu trúc An Giang mới với câu hình học phẳng tích hợp trực tâm và điểm Miquel, cùng câu số học nguyên tố đòi hỏi xét chia hết cho 3 theo số mũ lẻ."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Gặp phân thức có tử là $\\sin 3x + \\sin x - \\sin 2x$, ta ưu tiên nhóm $\\sin 3x + \\sin x = 2\\sin 2x\\cos x$ để lập tức rút nhân tử chung $\\sin 2x$, tránh khai triển bậc ba theo $\\sin x$.",
+        "Khi nhân chéo với $\\tan x = \\frac{\\sin x}{\\cos x}$, bài toán dễ mắc bẫy mất điều kiện mẫu $\\cos 2x + \\cos x = (2\\cos x - 1)(\\cos x + 1) \\ne 0$.",
+        "Ta phải giải điều kiện mẫu ngay từ dòng đầu rồi đối chiếu kỹ từng họ nghiệm ở bước cuối."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Giải tam giác thực tế",
+      "theories": [],
+      "points": [
+        "Cách thiết kế phương án đo đạc và lập công thức tính chiều cao tháp phát thanh $CD$ từ hai điểm $A, B$ thẳng hàng với chân tháp $C$ lặp lại hoàn toàn Câu 6 Đề 3.",
+        "Điểm cần lưu ý khi trình bày ý thiết kế phương án ngoài thực địa là nêu rõ dụng cụ (giác kế đứng, thước dây, cọc tiêu) và nhấn mạnh thao tác ngắm thẳng hàng ba điểm $A, B, C$ trước khi đo hai góc nâng."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số và giới hạn tổng",
+      "theories": [],
+      "points": [
+        "Ý tưởng xử lý dãy $u_{n+1} = \\frac{u_n^2 + 2u_n - 1}{u_n + 1}$ tương tự Câu 2 Đề 3 và Câu 2 Đề 4.",
+        "Ở ý đầu, ta quy nạp $u_n > 1$, chỉ ra $u_{n+1} - u_n = \\frac{u_n - 1}{u_n + 1} > 0$ rồi dùng phản chứng để suy ra $\\lim u_n = +\\infty$.",
+        "Sang ý tính tổng nghịch đảo $S_n$, ta biến đổi $u_{n+1} - 1 = \\frac{(u_n - 1)(u_n + 2)}{u_n + 1}$ rồi nghịch đảo hai vế để tách mỗi số hạng thành hiệu hai phân thức kế tiếp, từ đó rút gọn dây chuyền toàn bộ tổng."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Phương trình thứ nhất của hệ có dạng gần như đối xứng lệch tâm: $x^3 - 3x^2 + 4x - 2 = y^3 + 3y^2 + 4y + 2$.",
+        "Nhìn các hệ số $1, -3, 4, -2$ và $1, 3, 4, 2$, ta gom lập phương đúng $(x - 1)^3 + (x - 1) = (y + 1)^3 + (y + 1)$.",
+        "Từ đây mạch suy luận giống hệt Câu 3 Đề 4: hàm $f(t) = t^3 + t$ đồng biến trên $\\mathbb{R}$ ép $x - 1 = y + 1$, tức $y = x - 2$.",
+        "Thế vào phương trình chứa căn thứ hai thu được $\\sqrt{3x - 3} + \\sqrt{x} = 5$, giải gọn bằng tính đồng biến của vế trái (nghiệm duy nhất $x = 4$)."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 8 trong Đề 3.",
+        "Ta vẫn dùng phép thế $b^2 + 3 = (b + a)(b + c)$ từ giả thiết $ab + bc + ca = 3$, sau đó áp dụng AM-GM ba số cho $\\frac{a^3}{(a+b)(b+c)}$, $\\frac{a+b}{8}$ và $\\frac{b+c}{8}$ để hạ bậc tử và khử mẫu, rồi chốt bằng $a + b + c \\ge 3$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Phương trình mũ logarit",
+      "theories": [],
+      "points": [
+        "Phương trình kết hợp logarit cơ số $2$ của phân thức $\\frac{x^2 - 3x + 4}{x + 1}$ với hiệu hai lũy thừa cơ số $2$.",
+        "Nhìn thấy $4 \\cdot 2^{x - 1} = 2^{x + 1}$, ta tách ngay $\\log_2\\frac{x^2 - 3x + 4}{x + 1} = \\log_2(x^2 - 3x + 4) - \\log_2(x + 1)$ và chuyển vế để hai vế có cùng cấu trúc $\\log_2 t + 2^t$.",
+        "Hướng giải này lặp lại trực tiếp ý tưởng của Câu 10 Đề 2 và Câu 3 Đề 8, đưa ngay về phương trình bậc hai $x^2 - 3x + 4 = x + 1$."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Câu hình học này tổng hợp trực tiếp kết quả của Câu 7 Đề 1, Câu 7 Đề 2 và Câu 7 Đề 7.",
+        "Kẻ đường kính $AA'$ của đường tròn $(O)$ cho hình bình hành $BHCA'$, kéo theo $H, M, A'$ thẳng hàng; kết hợp $\\widehat{APH} = \\widehat{APA'} = 90^\\circ$ ta được $P, H, M$ thẳng hàng.",
+        "Tiếp theo, xét ba đường tròn $(O)$, $(AEHF)$ và đường tròn đường kính $BC$ cho ba đường thẳng $AP, EF, BC$ đồng quy tại $K$, suy ra $K, P, A$ thẳng hàng và $MH \\perp AK$."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Bài toán tương tự Câu 4 Đề 4 nhưng đổi dữ kiện: thay vì cho tâm $O$, đề cho trực tâm $H$, trung điểm $M$ của $BC$, bán kính $R = 5$ và đường thẳng $d$ chứa $A$.",
+        "Ta tham số hóa $A(t; 2t - 2)$ theo đường thẳng $d$, dùng hệ thức $\\overrightarrow{AH} = 2\\overrightarrow{OM}$ để biểu diễn tọa độ tâm $O$ theo $t$, rồi áp dụng điều kiện $OA = R = 5$ để giải phương trình bậc hai tìm nghiệm nguyên $t$."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [],
+      "points": [
+        "Ở ý đầu, tìm xác suất lập số tự nhiên $6$ chữ số đôi một khác nhau từ $8$ chữ số $\\{0; 1; \\dots; 7\\}$ thỏa điều kiện chia hết (như chia hết cho $5$ hoặc số chẵn) đòi hỏi tách riêng trường hợp chữ số tận cùng bằng $0$ và khác $0$, tương tự Câu 9a Đề 9.",
+        "Sang ý thứ hai, ta chú ý phân tích rõ cấu trúc bài toán tổ hợp rời rạc để tránh đếm trùng."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên tố",
+      "theories": [
+        "dong_du_modulo"
+      ],
+      "points": [
+        "Phương trình $p^3 - q^5 = (p + q)^2$ có bậc cao không đều ở hai ẩn nguyên tố $p, q$, khiến việc phân tích nhân tử trực tiếp trở nên bất khả thi.",
+        "Kiến thức cốt lõi cần dùng là xét đồng dư modulo $3$ (kết hợp thử các số nguyên tố nhỏ).",
+        "Ta kiểm tra riêng trường hợp $p = 3$ hoặc $q = 3$ trước.",
+        "Khi cả $p$ và $q$ đều khác $3$, ta dễ thấy $p + q$ phải chia hết cho $3$ hay không: nếu $p \\equiv q \\pmod 3$ thì vế trái $p^3 - q^5 \\equiv p - q \\equiv 0 \\pmod 3$, trong khi vế phải $(p + q)^2 \\equiv (2p)^2 \\equiv 1 \\pmod 3$, vô lý.",
+        "Ngược lại nếu $p \\equiv -q \\pmod 3$ thì vế phải chia hết cho $3$, còn vế trái $p^3 - q^5 \\equiv 2p \\not\\equiv 0 \\pmod 3$, cũng vô lý.",
+        "Nhờ lập luận chia hết cho $3$ sắc gọn này, ta buộc một trong hai số phải bằng $3$, từ đó chốt nghiệm duy nhất."
+      ]
+    }
+  ]
+}

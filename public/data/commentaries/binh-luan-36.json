@@ -1,0 +1,131 @@
+{
+  "examNumber": 36,
+  "title": "Đề minh họa số 36",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-36",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 36 có độ bao phủ chuyên đề rất đẹp: bổ đề Kaplansky trên đa giác đều ở Câu 7, ánh xạ co cho dãy dao động ở Câu 5, cực đối cực sơ cấp ở Câu 8 và bài toán chia kẹo có chặn trên bằng nguyên lý bù trừ ở Câu 3."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác dùng công thức hạ bậc ba",
+      "theories": [],
+      "points": [
+        "Nhìn thấy sự ghép đôi chặt chẽ giữa $\\cos 3x$ với $\\cos^3 x$ và $\\sin 3x$ với $\\sin^3 x$, phản xạ đầu tiên là hạ bậc ba bằng $\\cos^3 x = \\frac{3\\cos x + \\cos 3x}{4}$ và $\\sin^3 x = \\frac{3\\sin x - \\sin 3x}{4}$.",
+        "Khi nhân bung ra, ta thu được $\\frac{3(\\cos 3x\\cos x + \\sin 3x\\sin x) + (\\cos^2 3x - \\sin^2 3x)}{4} = \\frac{3\\cos 2x + \\cos 6x}{4}$, trùng khít với công thức của $\\cos^3 2x$.",
+        "Toàn bộ vế trái rút gọn thần kỳ về $\\cos^3 2x = \\frac{3\\sqrt{3}}{8}$, tức $\\cos 2x = \\frac{\\sqrt{3}}{2}$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình mũ tách thành tổng hai bình phương",
+      "theories": [],
+      "points": [
+        "Phương trình $4^x - 2^{x+1}(x + 1) + 2x^2 + 2 = 0$ trộn lẫn hàm mũ và đa thức bậc hai, nên không thể đặt ẩn phụ thông thường.",
+        "Dấu hiệu nhận diện là hệ số của $2^x$ là $-2(x + 1)$, gợi ý gom $(2^x)^2 - 2\\cdot 2^x(x + 1) + (x + 1)^2 = (2^x - x - 1)^2$.",
+        "Phần dư còn lại của $2x^2 + 2$ sau khi trừ đi $(x + 1)^2$ vừa khít là $(x - 1)^2$.",
+        "Tổng hai bình phương bằng $0$ ép đồng thời $x = 1$ và $2^x = x + 1$, kiểm tra thấy thỏa mãn."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Chia kẹo Euler có chặn trên bằng nguyên lý bù trừ",
+      "theories": [
+        "chia_keo_euler",
+        "nguyen_ly_bu_tru"
+      ],
+      "points": [
+        "Bài toán quy về đếm nghiệm nguyên của $x_1 + x_2 + x_3 + x_4 = 12$ với $1 \\le x_i \\le 4$.",
+        "Trước hết ta biết số nghiệm nguyên dương không bị chặn trên theo bài toán chia kẹo Euler là $C_{11}^3$.",
+        "Để xử lý điều kiện chặn trên $x_i \\le 4$, kiến thức bắt buộc phải phối hợp là nguyên lý bao hàm và loại trừ: đặt $A_i$ là tập nghiệm vi phạm $x_i \\ge 5$ (đổi biến $y_i = x_i - 4 \\ge 1$ làm giảm tổng đi $4$ đơn vị cho mỗi biến vi phạm).",
+        "Với tổng $12$, tối đa chỉ có hai biến cùng vi phạm ($5 + 5 + 1 + 1 = 12$), nên công thức bù trừ chỉ cần ba số hạng $C_{11}^3 - C_4^1 C_7^3 + C_4^2 C_3^3$, tính tay cực gọn."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Giới hạn mũ tách bậc hai và định lý dây cung liên tục",
+      "theories": [],
+      "points": [
+        "Ở ý a, tách tử số thành $(e^x - 1)^2 + (e^x - 1 - x)$ rồi chia cả tử và mẫu cho $x^2$, ta dùng giới hạn cơ bản $\\lim_{x \\to 0}\\frac{e^x - 1}{x} = 1$, $\\lim_{x \\to 0}\\frac{\\sin x}{x} = 1$ và $\\lim_{x \\to 0}\\frac{e^x - 1 - x}{x^2} = \\frac{1}{2}$ (chứng minh bằng L'Hôpital hoặc kẹp bất đẳng thức $e^x$).",
+        "Ở ý b, gặp giả thiết $f(0) = f(1)$ yêu cầu tìm $c$ sao cho $f(c + \\frac{1}{2}) = f(c)$ (hoặc độ dài $\\frac{1}{n}$), ta xét hàm phụ $g(x) = f(x + \\frac{1}{2}) - f(x)$ trên $[0; \\frac{1}{2}]$.",
+        "Nhận thấy $g(0) + g(\\frac{1}{2}) = f(1) - f(0) = 0$, nên hai đầu mút trái dấu hoặc cùng bằng $0$, suy ra ngay nghiệm theo định lý giá trị trung gian."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Dãy số dao động hội tụ bằng nguyên lý ánh xạ co",
+      "theories": [
+        "anh_xa_co_banach"
+      ],
+      "points": [
+        "Dãy $u_{n+1} = \\frac{6}{1 + u_n}$ có hàm lặp $f(x) = \\frac{6}{1 + x}$ nghịch biến trên $(0; +\\infty)$, do đó dãy không đơn điệu mà dao động qua lại quanh giới hạn $L = 2$.",
+        "Thay vì tách hai dãy con chẵn lẻ rất dài, kiến thức cốt lõi nên dùng là nguyên lý ánh xạ co: trước hết chặn miền $u_n \\ge \\frac{3}{2}$ với mọi $n \\ge 2$, rồi đánh giá trực tiếp $|u_{n+1} - 2| = \\frac{2|u_n - 2|}{1 + u_n} \\le \\frac{4}{5}|u_n - 2|$.",
+        "Nhân dồn bất đẳng thức tạo ra cấp số nhân công bội $\\frac{4}{5} < 1$, dùng định lý kẹp lập tức suy ra $\\lim u_n = 2$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Tối ưu kéo cáp từ bờ biển ra đảo",
+      "theories": [],
+      "points": [
+        "Bài toán đặt trạm trung chuyển $C$ trên bờ biển nối $A$ đến đảo $B$ có cùng mô hình đại số với Câu 5 Đề 34.",
+        "Đặt $HC = x \\in [0; 10]$, hàm tổng chi phí là $C(x) = c_1\\sqrt{x^2 + 36} + c_2(10 - x)$.",
+        "Học sinh giải $C'(x) = 0$, kiểm tra nghiệm nằm trong $[0; 10]$ và lập bảng biến thiên để khẳng định giá trị nhỏ nhất."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Chọn đỉnh không kề nhau trên đa giác đều bằng bổ đề Kaplansky",
+      "theories": [
+        "bo_de_kaplansky_vong_tron"
+      ],
+      "points": [
+        "Đếm số cách chọn $k$ đỉnh không kề nhau trên đường tròn $n$ đỉnh khác với trên hàng thẳng vì đỉnh $1$ và đỉnh $n$ lại kề nhau.",
+        "Kiến thức bắt buộc để xử lý gọn bài toán này là bổ đề Kaplansky trên vòng tròn: chia hai trường hợp rời nhau theo đỉnh số $1$.",
+        "Nếu chọn đỉnh $1$, ta loại đỉnh $2$ và đỉnh $16$, còn lại chọn $3$ đỉnh không kề nhau trên đoạn thẳng $13$ đỉnh (có $C_{13 - 3 + 1}^3 = C_{11}^3$ cách).",
+        "Nếu không chọn đỉnh $1$, ta chọn $4$ đỉnh không kề nhau trên đoạn thẳng $15$ đỉnh còn lại (có $C_{15 - 4 + 1}^4 = C_{12}^4$ cách).",
+        "Cộng hai trường hợp cho công thức tổng quát $\\frac{n}{n - k}C_{n - k}^k$, tránh hoàn toàn lỗi đếm lặp."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Cực và đối cực sơ cấp qua cặp tiếp tuyến",
+      "theories": [
+        "duong_doi_cuc_so_cap"
+      ],
+      "points": [
+        "Từ điểm $M$ di động trên đường thẳng $d$ kẻ hai tiếp tuyến $MA, MB$ đến $(O)$, dây cung $AB$ luôn đi qua một điểm cố định $I$ trên đoạn $OH$.",
+        "Bản chất đằng sau là quan hệ cực và đối cực: khi $M$ chạy trên đường thẳng $d$, đường đối cực $AB$ của $M$ luôn đi qua cực $I$ của $d$.",
+        "Để chứng minh hoàn toàn sơ cấp trong phòng thi, ta gọi $K = OM \\cap AB$ và $I = AB \\cap OH$, dùng hệ thức lượng $OK \\cdot OM = OA^2 = R^2$ kết hợp hai tam giác vuông đồng dạng $\\triangle OKI \\sim \\triangle OHM$ để rút ra $OI \\cdot OH = R^2$.",
+        "Vì $O, H, R$ cố định nên $I$ cố định."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Bất đẳng thức bậc ba dùng Cauchy-Schwarz dạng Engel",
+      "theories": [
+        "cauchy_schwarz_engel"
+      ],
+      "points": [
+        "Ta cần chứng minh $\\sum \\frac{a^3}{b + 2c} \\ge 1$ với $ab + bc + ca = 3$.",
+        "Tử số đang là bậc ba lẻ, nên ta nhân cả tử và mẫu từng phân thức với $a, b, c$ tương ứng để tạo bình phương hoàn hảo $(a^2)^2$ trên tử và đưa mẫu về bậc hai đồng bậc $ab + 2ca$.",
+        "Áp dụng bất đẳng thức Cauchy-Schwarz dạng Engel, vế trái không nhỏ hơn $\\frac{(a^2 + b^2 + c^2)^2}{3(ab + bc + ca)}$.",
+        "Cuối cùng dùng đánh giá quen thuộc $a^2 + b^2 + c^2 \\ge ab + bc + ca = 3$, ta thu ngay $\\frac{3^2}{3 \\cdot 3} = 1$."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên bằng kẹp chính phương và bất biến trên bảng",
+      "theories": [],
+      "points": [
+        "Ở ý a, quan sát $x^4 + x^2 + 1$ nằm ngay giữa hai số chính phương liên tiếp $(x^2)^2$ và $(x^2 + 1)^2$ khi $x \\neq 0$ (ý tưởng kẹp chính phương đã nêu ở Đề 3).",
+        "Từ đó $x^4 + x^2 + 1 = y^2$ chỉ có thể xảy ra tại dấu bằng $x = 0$, kéo theo $y = \\pm 1$.",
+        "Ở ý b, với thao tác xóa hai số trên bảng và thay bằng biểu thức cho trước, ta tìm một đại lượng bất biến (chẳng hạn tính chẵn lẻ của tổng, hoặc tích $\\prod (a_i + c)$) không thay đổi sau mỗi lượt để suy thẳng giá trị hoặc tính chất của số cuối cùng."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "examNumber": 3,
+  "title": "Đề minh họa số 03",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-03",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 3 nhấn mạnh khả năng biến đổi tinh tế để thu gọn biểu thức: từ đồng nhất thức lượng giác, kỹ thuật tách sai phân trong tổng dãy số cho đến bất đẳng thức phân thức cần tách mẫu và phương trình nghiệm nguyên dùng đánh giá kẹp."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Biểu thức có vẻ cồng kềnh vì vừa có $2\\cos 3x\\cos x - \\cos 4x$ vừa có tích $\\tan\\frac{x}{2}\\tan x$.",
+        "Trước khi quy đồng mù quáng, ta xử lý từng cụm riêng rẽ.",
+        "Cụm đầu dùng tích thành tổng cho $2\\cos 3x\\cos x = \\cos 4x + \\cos 2x$, triệt tiêu gọn gàng $\\cos 4x$ và chỉ còn $\\cos 2x$.",
+        "Cụm thứ hai đổi $\\tan\\frac{x}{2}\\tan x$ về $\\sin, \\cos$ rồi dùng công thức $\\cos(a - b)$ hoặc $\\cos 2t$ sẽ rút gọn đẹp theo $\\cos x$.",
+        "Mấu chốt để tránh mất điểm là đặt đủ điều kiện xác định của cả $\\tan\\frac{x}{2}$ và $\\tan x$ rồi đối chiếu nghiệm cẩn thận."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Dãy số và giới hạn tổng",
+      "theories": [
+        "sai_phan_tong_nghich_dao"
+      ],
+      "points": [
+        "Với hệ thức truy hồi bậc hai $u_{n+1} = u_n^2 - 7u_n + 16$, ta không thể tìm công thức tổng quát tường minh của $u_n$.",
+        "Do đó, để tính giới hạn tổng $S_n = \\sum_{k=1}^n \\frac{1}{u_k - 3}$, công cụ bắt buộc là kỹ thuật khử sai phân tổng nghịch đảo (biến đổi mỗi số hạng thành hiệu $g(u_k) - g(u_{k+1})$).",
+        "Cách tìm $g$ rất trực tiếp: ta viết $u_{n+1} - 4 = (u_n - 3)(u_n - 4)$.",
+        "Đảo ngược hai vế rồi phân tách phân thức $\\frac{1}{u_{n+1} - 4} = \\frac{1}{u_n - 4} - \\frac{1}{u_n - 3}$, ta lập tức rút ra $\\frac{1}{u_n - 3} = \\frac{1}{u_n - 4} - \\frac{1}{u_{n+1} - 4}$.",
+        "Khi cộng dồn từ $1$ đến $n$, mọi hạng tử giữa triệt tiêu hết, chỉ còn việc chứng minh $\\lim u_n = +\\infty$ để kết luận giới hạn."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Quan sát bậc của $x$ và $y$ ở hai phương trình, ta thấy vế phải lần lượt là $10x$ và $28x^2$, gợi ý rất mạnh cho phép chia phương trình thứ nhất cho $x$ và phương trình thứ hai cho $x^2$ (sau khi xét riêng trường hợp $x = 0$).",
+        "Ngay sau bước chia này, cả hai phương trình đều lộ rõ cặp ẩn mới $u = 2y$ và $v = \\frac{1}{x}$ dưới dạng đối xứng $u + v + \\frac{uv}{2} = 10$ và $u^2 + v^2 + uv = 28$.",
+        "Từ đây bài toán quay về hệ đối xứng loại một quen thuộc theo tổng và tích."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Trong hình học giải tích phẳng, bài toán cho hình thang vuông có tỷ lệ cạnh đặc biệt $CD = 2AB = 2AD$ thường ẩn giấu một tính chất hình học phẳng trước khi tính tọa độ.",
+        "Gọi $E$ là trung điểm $CD$, ta tách hình thang thành hình vuông $ABED$ và tam giác vuông cân $BEC$, từ đó trung tuyến $BE = \\frac{1}{2}CD$ lập tức chứng minh $BD \\perp BC$.",
+        "Khi đã có $BD \\perp BC$ và phương trình $BC$ cùng điểm $P \\in BD$, ta viết ngay được phương trình đường thẳng $BD$, tìm giao điểm $B$, rồi tận dụng góc $\\widehat{ABD} = 45^\\circ$ để xác định đường thẳng $AB$ và các đỉnh còn lại."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Đường tròn trong Oxy",
+      "theories": [],
+      "points": [
+        "Góc giữa hai tiếp tuyến $\\widehat{AMB} = 90^\\circ$ biến tứ giác $IAMB$ thành hình vuông cạnh bằng bán kính $R = \\sqrt{10}$.",
+        "Điều này chuyển toàn bộ yêu cầu hình học thành một phương trình khoảng cách duy nhất $IM = R\\sqrt{2} = 2\\sqrt{5}$.",
+        "Ta chỉ cần tham số hóa điểm $M$ theo đường thẳng $d$ và giải phương trình bậc hai cho $IM^2 = 20$, tránh hoàn toàn việc phải viết phương trình tiếp tuyến."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Giải tam giác thực tế",
+      "theories": [],
+      "points": [
+        "Bài toán đo chiều cao cột cờ khi tiến thẳng về phía chân cột có cấu trúc tam giác vuông lồng nhau.",
+        "Thay vì viết $\\tan\\alpha, \\tan\\beta$ rồi phải nghịch đảo phân thức, ta biểu diễn trực tiếp $BC = h\\cot\\alpha$ và $BD = h\\cot\\beta$.",
+        "Khi lấy hiệu $CD = BC - BD = h(\\cot\\alpha - \\cot\\beta)$, mẫu số biến đổi gọn thành $\\frac{\\sin(\\beta - \\alpha)}{\\sin\\alpha\\sin\\beta}$, cho công thức tính $h$ rất sạch và dễ tính tay với các góc đặc biệt."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Khi bài toán có hai tiếp tuyến $SA, SD$ của $(O)$ và trung điểm $M$ của dây cung $BC$, phản xạ chuẩn mực là nhìn thấy năm điểm $S, A, O, M, D$ cùng nằm trên đường tròn đường kính $SO$ (vì $A, M, D$ đều nhìn $SO$ dưới góc vuông).",
+        "Để chứng minh $AE \\parallel BC$, ta nhắm tới việc chứng minh hai góc so le trong hoặc đồng vị bằng nhau, chẳng hạn $\\widehat{AED} = \\widehat{DMS}$.",
+        "Nhờ năm điểm đồng viên kia, $\\widehat{DMS} = \\widehat{DAS}$ (cùng chắn cung $SD$), còn trong đường tròn $(O)$ thì $\\widehat{DAS} = \\widehat{AED}$ (góc tiếp tuyến dây cung và góc nội tiếp cùng chắn cung $AD$).",
+        "Lời giải khép lại chỉ qua đúng hai bước chuyển góc."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [
+        "chon_diem_roi_amgm"
+      ],
+      "points": [
+        "Nhìn mẫu số $b^2 + 3$ kèm điều kiện $ab + bc + ca = 3$, ta phải nhận ra ngay phép thế quen thuộc $b^2 + 3 = (b + a)(b + c)$.",
+        "Sau khi phân tích mẫu, mỗi số hạng có dạng bậc ba trên bậc hai $\\frac{a^3}{(a+b)(b+c)}$.",
+        "Kiến thức cốt lõi ở đây là kỹ thuật chọn điểm rơi trong bất đẳng thức AM-GM ba số để hạ bậc và khử mẫu: dự đoán dấu bằng tại $a = b = c = 1$, lúc đó $\\frac{a^3}{(a+b)(b+c)} = \\frac{1}{4}$, còn $a + b = b + c = 2$, nên ta ghép $\\frac{a^3}{(a+b)(b+c)} + \\frac{a+b}{8} + \\frac{b+c}{8} \\ge \\frac{3}{4}a$.",
+        "Cộng ba đánh giá hoán vị và dùng hệ quả $a + b + c \\ge \\sqrt{3(ab + bc + ca)} = 3$, bất đẳng thức được chứng minh trọn vẹn."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [
+        "truy_hoi_to_mau_vong_tron"
+      ],
+      "points": [
+        "Đếm số cách tô màu $5$ ô trên vòng tròn bằng $4$ màu sao cho hai ô kề nhau khác màu là bài toán rất dễ đếm sót nếu ta cố chia trường hợp thủ công theo ô $1$ và ô $4$ giống hay khác màu.",
+        "Cách tổng quát và an toàn hơn là thiết lập công thức truy hồi cho vòng tròn $n$ ô: gọi $a_n$ là số cách tô $n$ ô vòng tròn bằng $k$ màu.",
+        "Nếu bỏ điều kiện ô $n$ khác ô $1$, số cách tô là $k(k-1)^{n-1}$; những cách bị vi phạm (ô $n$ trùng màu ô $1$) khi gộp hai ô này lại tương ứng đúng với $a_{n-1}$ cách tô vòng $n - 1$ ô.",
+        "Vậy ta có hệ thức truy hồi $a_n + a_{n-1} = k(k-1)^{n-1}$, từ $a_3 = 24$ tính hai bước ra ngay $a_5$ mà không sợ trùng lặp."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên",
+      "theories": [
+        "kep_luy_thua_lien_tiep"
+      ],
+      "points": [
+        "Phương trình $y^3 = x^3 + 2x^2 + 3x + 2$ có vế phải là đa thức bậc ba có hệ số cao nhất bằng $1$, rất sát với $x^3$.",
+        "Kiến thức đặc trưng cần dùng ở đây là phương pháp kẹp giữa hai lũy thừa liên tiếp.",
+        "Ta so sánh vế phải với $x^3$ và $(x + 1)^3$ (hoặc $(x + 2)^3$).",
+        "Dễ thấy $y^3 - x^3 = 2x^2 + 3x + 2 > 0$ với mọi $x$, nên $y^3 > x^3$.",
+        "Mặt khác $(x + 1)^3 - y^3 = x^2 - 1$, biểu thức này dương với mọi $x$ nằm ngoài đoạn $[-1; 1]$.",
+        "Nhờ đó, ngoài các giá trị $x \\in \\{-1; 0; 1\\}$, ta bị kẹp chặt $x^3 < y^3 < (x + 1)^3$, vô nghiệm nguyên.",
+        "Bài toán thu gọn về kiểm tra đúng ba giá trị nguyên nhỏ."
+      ]
+    }
+  ]
+}

@@ -11,14 +11,17 @@ import {
   ListChecks,
   Check,
   PenLine,
+  MessageSquareText,
 } from 'lucide-react';
 import {
   computeQuestionRubricMax,
   computeQuestionSelfScore,
+  QuestionCommentaryItem,
   QuestionItem,
   UnderstandingLevel,
 } from '../types';
 import { formatVnScore } from '../utils/examParser';
+import { formatTheoryLabel } from '../utils/theoryLabels';
 import { MathText } from './MathText';
 
 interface QuestionCardProps {
@@ -41,9 +44,19 @@ interface QuestionCardProps {
   onSetAllRubricItems: (indices: number[]) => void;
   onRequestSubmit?: () => void;
   defaultExpandAll?: boolean;
+  showCommentarySection?: boolean;
+  commentary?: QuestionCommentaryItem | null;
+  commentaryLoading?: boolean;
+  commentaryError?: string | null;
 }
 
-type SectionKey = 'hint' | 'answer' | 'solution' | 'rubric' | 'extension';
+type SectionKey =
+  | 'hint'
+  | 'answer'
+  | 'solution'
+  | 'commentary'
+  | 'rubric'
+  | 'extension';
 
 export const QuestionCard: React.FC<QuestionCardProps> = ({
   question,
@@ -65,11 +78,16 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
   onSetAllRubricItems,
   onRequestSubmit,
   defaultExpandAll = false,
+  showCommentarySection = false,
+  commentary = null,
+  commentaryLoading = false,
+  commentaryError = null,
 }) => {
   const [openSections, setOpenSections] = useState<Record<SectionKey, boolean>>({
     hint: defaultExpandAll,
     answer: defaultExpandAll,
     solution: defaultExpandAll,
+    commentary: defaultExpandAll,
     rubric: defaultExpandAll,
     extension: defaultExpandAll,
   });
@@ -355,6 +373,17 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
               onToggle={() => toggleSection('solution')}
             >
               <div className="space-y-2.5 text-[15px] leading-[1.75] font-serif text-[#0F172A] dark:text-slate-100">
+                {question.strategy && (
+                  <div className="mb-3 rounded-lg border border-sky-200 dark:border-sky-500/35 bg-sky-50/90 dark:bg-sky-950/45 px-4 py-3">
+                    <div className="flex items-center gap-1.5 font-sans text-xs font-bold text-[#003D8E] dark:text-[#7DD3FC] mb-1">
+                      <Lightbulb className="w-3.5 h-3.5 text-[#0079BC] dark:text-[#38BDF8] shrink-0" />
+                      <span>Định hướng giải</span>
+                    </div>
+                    <div className="text-[14.5px] leading-[1.7] text-[#1E3A5F] dark:text-sky-100">
+                      <MathText text={question.strategy} />
+                    </div>
+                  </div>
+                )}
                 {question.solutionSteps.map((step, idx) => (
                   <div
                     key={idx}
@@ -381,7 +410,73 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
               </div>
             </AccordionItem>
 
-            {/* 4. Biểu điểm chi tiết — Self-Grading Checklist */}
+            {/* 4. Bình luận & Định hướng (only for exam papers) */}
+            {showCommentarySection && (
+              <AccordionItem
+                title="4. Bình luận"
+                icon={
+                  <MessageSquareText className="w-4 h-4 text-[#0079BC] dark:text-[#38BDF8]" />
+                }
+                open={openSections.commentary}
+                onToggle={() => toggleSection('commentary')}
+              >
+                {commentaryLoading ? (
+                  <p className="text-xs font-sans text-[#334155] dark:text-slate-300">
+                    Đang tải bình luận...
+                  </p>
+                ) : commentary ? (
+                  <div className="space-y-3.5">
+                    {(commentary.topic || commentary.theories.length > 0) && (
+                      <div className="flex flex-wrap items-center gap-2 pb-2.5 border-b border-[#A0E9F8]/70 dark:border-sky-400/20 font-sans">
+                        {commentary.topic && (
+                          <span className="text-xs font-bold text-[#003D8E] dark:text-[#7DD3FC]">
+                            {commentary.topic}
+                          </span>
+                        )}
+                        {commentary.theories.length > 0 && (
+                          <div className="flex flex-wrap items-center gap-1.5">
+                            {commentary.theories.map((theoryKey) => (
+                              <span
+                                key={theoryKey}
+                                className="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-medium bg-[#A0E9F8]/45 dark:bg-sky-900/50 border border-[#90DDF2] dark:border-sky-400/30 text-[#334155] dark:text-sky-100"
+                              >
+                                {formatTheoryLabel(theoryKey)}
+                              </span>
+                            ))}
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    {commentary.points.length > 0 ? (
+                      <ul className="space-y-3 text-[15px] leading-[1.72] font-serif text-[#0F172A] dark:text-slate-100">
+                        {commentary.points.map((pt, idx) => (
+                          <li key={idx} className="flex items-start gap-2.5">
+                            <span
+                              aria-hidden="true"
+                              className="mt-[0.62em] h-1.5 w-1.5 rounded-full bg-[#0079BC] dark:bg-[#38BDF8] shrink-0"
+                            />
+                            <div className="min-w-0 flex-1">
+                              <MathText text={pt} />
+                            </div>
+                          </li>
+                        ))}
+                      </ul>
+                    ) : (
+                      <p className="text-xs font-sans text-[#334155] dark:text-slate-400">
+                        Chưa có nhận xét chi tiết cho câu hỏi này.
+                      </p>
+                    )}
+                  </div>
+                ) : (
+                  <p className="text-xs font-sans text-[#334155] dark:text-slate-400">
+                    {commentaryError || 'Chưa có bình luận cho câu hỏi này.'}
+                  </p>
+                )}
+              </AccordionItem>
+            )}
+
+            {/* 5. Biểu điểm chi tiết — Self-Grading Checklist */}
             <AccordionItem
               title={`Biểu điểm chi tiết & Tự chấm (${selfScore.toFixed(2).replace('.', ',')} / ${rubricSum.toFixed(2).replace('.', ',')} điểm)`}
               icon={<ListChecks className="w-4 h-4 text-[#0079BC] dark:text-[#38BDF8]" />}

@@ -1,0 +1,131 @@
+{
+  "examNumber": 4,
+  "title": "Đề minh họa số 04",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-04",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 4 đưa vào định lý giá trị trung gian cho đa thức, phép thử Bernoulli trong xác suất và một bài toán tìm tọa độ tam giác xoay quanh đường thẳng Euler.",
+    "Nhiều câu ở đề này kế thừa trực tiếp tư duy của ba đề đầu nhưng đổi ngữ cảnh."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Xuất hiện nhân tử $(\\sin x + \\cos x)$ ở vế phải và $(1 + \\tan x)$ ở vế trái là tín hiệu rõ ràng rằng ta nên rút nhân tử chung $(\\sin x + \\cos x)$ thay vì quy đồng toàn bộ về $\\tan x$.",
+        "Thật vậy, $1 + \\tan x = \\frac{\\sin x + \\cos x}{\\cos x}$, còn $\\sin 2x + \\cos 2x + 1 = 2\\cos x(\\sin x + \\cos x)$.",
+        "Mẫu số $\\cos x$ tự triệt tiêu sạch sẽ sau khi đặt điều kiện $\\cos x \\ne 0$, đưa phương trình về dạng tích rất gọn."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Dãy số và giới hạn",
+      "theories": [
+        "dinh_ly_weierstrass"
+      ],
+      "points": [
+        "Ở ý đầu, muốn chứng minh một dãy tăng có giới hạn $+\\infty$, kiến thức nền tảng không thể thiếu là định lý Weierstrass về dãy đơn điệu bị chặn kết hợp phản chứng.",
+        "Ta chứng minh $u_n > 1$ và $u_{n+1} - u_n = \\frac{u_n - 1}{u_n} > 0$ nên dãy tăng ngặt.",
+        "Giả sử dãy bị chặn trên thì nó phải hội tụ về giới hạn hữu hạn $L > 1$; chuyển qua giới hạn ở hệ thức truy hồi cho $L = \\frac{L^2 + L - 1}{L}$, dẫn đến $L = 1$, mâu thuẫn.",
+        "Sang ý thứ hai, hướng tính tổng nghịch đảo $S_n$ lặp lại đúng mạch tư duy của Câu 2 Đề 3: biến đổi $u_{n+1} - 1 = \\frac{u_n^2 - 1}{u_n}$ để tách $\\frac{1}{u_n^2 - 1}$ thành hiệu hai phân thức liên tiếp rồi rút gọn dây chuyền."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Phương trình thứ nhất của hệ có cấu trúc hai vế giống hệt nhau $x^3 + 3x^2 + 4x = y^3 + 3y^2 + 4y$, lặp lại trực tiếp ý tưởng của Câu 10 Đề 2.",
+        "Xét đạo hàm $f'(t) = 3(t + 1)^2 + 1 > 0$ suy ra ngay $x = y$.",
+        "Khi thế $y = x$ vào phương trình thứ hai $\\sqrt{2x + 2} + \\sqrt{6 - 2x} = x^2 - 2x + 5$, đừng vội bình phương hai vế vì sẽ lên bậc bốn.",
+        "Ta thử đánh giá hai vế bằng bất đẳng thức: vế trái đạt cực đại bằng $4$ tại $x = 1$ (theo Cauchy-Schwarz), trong khi vế phải $(x - 1)^2 + 4 \\ge 4$ đạt cực tiểu bằng $4$ cũng tại $x = 1$.",
+        "Cách đánh giá hai đầu này giải dứt điểm phương trình chỉ trong vài dòng."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Biết tâm ngoại tiếp $O$, trực tâm $H$ và phương trình cạnh $BC$, nếu học sinh gọi tọa độ $A, B, C$ rồi lập hệ khoảng cách $OA = OB = OC$ thì phép tính sẽ cực kỳ rối.",
+        "Mấu chốt nằm ở tính chất trực tâm đã khai thác tại Câu 7 Đề 1: kẻ đường kính $AK$ ta có $BHCK$ là hình bình hành, nên $OM$ là đường trung bình của $\\triangle AHK$, tức là $\\overrightarrow{AH} = 2\\overrightarrow{OM}$.",
+        "Vì $M$ là hình chiếu của $O$ lên $BC$, ta tìm được tọa độ $M$ ngay lập tức, từ đó suy ra tọa độ $A$ mà không cần phương trình bậc hai nào.",
+        "Có $A$ và $O$, ta có bán kính $R = OA$, rồi lấy giao của đường tròn $(O; R)$ với đường thẳng $BC$ để tìm $B, C$."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Hàm số liên tục",
+      "theories": [
+        "dinh_ly_bolzano"
+      ],
+      "points": [
+        "Bài toán chứng minh phương trình bậc hai có nghiệm thuộc đoạn $[0; \\frac{5}{6}]$ từ một ràng buộc tuyến tính $5a + 6b + 8c = 0$ đòi hỏi định lý giá trị trung gian Bolzano cho hàm liên tục.",
+        "Nhiều bạn thử tính trực tiếp $f(0) \\cdot f(\\frac{5}{6})$ nhưng thấy hệ số $a, b, c$ không khử được theo tỷ lệ $5 : 6 : 8$.",
+        "Mẹo chuẩn ở đây là chọn thêm một điểm trung gian $x_0$ bên trong đoạn $[0; \\frac{5}{6}]$ hoặc tìm tổ hợp tuyến tính dương $\\alpha f(0) + \\beta f(\\frac{5}{6}) = 0$ (hoặc $\\alpha f(0) + \\beta f(x_0) = 0$).",
+        "Ta chỉ cần chọn điểm $x_0$ sao cho tỷ số $x_0^2 : x_0 = 5 : 6$, tức là $x_0 = \\frac{5}{6}$ rồi kiểm tra tổ hợp $36f(\\frac{5}{6}) + \\dots$ hoặc viết $f(\\frac{5}{6})$ theo $c$: ta thấy $f(\\frac{5}{6}) = \\frac{5}{36}(5a + 6b) + c = \\frac{5}{36}(-8c) + c = -\\frac{1}{9}c = -\\frac{1}{9}f(0)$.",
+        "Tích $f(0)f(\\frac{5}{6}) = -\\frac{1}{9}c^2 \\le 0$ khép lại bài toán gọn gàng."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Giải tam giác thực tế",
+      "theories": [],
+      "points": [
+        "Hướng thiết kế phương án đo đạc ở đây tương tự Câu 6 Đề 1 khi ta vẫn phải chọn thêm điểm $D$ trên bờ tạo đoạn đáy $AD$ để tính được $AB, AC$ và $BC$.",
+        "Điểm phát triển thêm là câu hỏi yêu cầu tính khoảng cách ngắn nhất từ $A$ đến tuyến đê $BC$, tức là đường cao $h_A$ của tam giác $ABC$.",
+        "Sau khi đã có ba cạnh $AB, AC, BC$ (hoặc hai cạnh $AB, AC$ và góc xen giữa $\\widehat{BAC}$), ta chỉ việc dùng công thức diện tích $h_A = \\frac{AB \\cdot AC \\sin\\widehat{BAC}}{BC}$ để tránh phải tính thêm góc $\\widehat{B}$ hay $\\widehat{C}$."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Đây là cấu hình rất quen thuộc của đường cao $AD$ và hai hình chiếu $E, F$ lên hai cạnh bên.",
+        "Từ hệ thức lượng trong hai tam giác vuông $ABD$ và $ACD$, đẳng thức $AE \\cdot AB = AD^2 = AF \\cdot AC$ lập tức cho $\\triangle AEF \\sim \\triangle ACB$, kéo theo tứ giác $BEFC$ nội tiếp.",
+        "Để chứng minh $OA \\perp EF$, cách sáng nhất là kẻ tiếp tuyến $Ax$ của đường tròn $(O)$ tại $A$ rồi chứng minh $Ax \\parallel EF$ thông qua cặp góc so le trong $\\widehat{xAB} = \\widehat{ACB} = \\widehat{AEF}$.",
+        "Kẻ thêm tiếp tuyến tại $A$ là thủ pháp ngắn gọn giúp tránh phải nối thêm bán kính $OB, OC$."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [],
+      "points": [
+        "Cách phá mẫu ở bài này lặp lại đúng tinh thần của Câu 8 Đề 3.",
+        "Nhìn điều kiện $xy + yz + zx = xyz$, ta nhân cả tử và mẫu của $\\frac{x^2}{x + yz}$ với $x$ để làm xuất hiện tích $xyz$ ở mẫu, từ đó biến $x^2 + xyz = (x + y)(x + z)$.",
+        "Khi bất đẳng thức đã đưa về $\\sum \\frac{x^3}{(x+y)(x+z)} \\ge \\frac{9}{4}$, ta áp dụng đúng kỹ thuật ghép ba số như Câu 8 Đề 3 (chú ý dấu bằng tại $x = y = z = 3$ để chọn mẫu số ghép là $12$ thay vì $8$, tức là ghép với $\\frac{x+y}{12}$ và $\\frac{x+z}{12}$, rồi dùng $x + y + z \\ge 9$)."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [
+        "cong_thuc_bernoulli"
+      ],
+      "points": [
+        "Ý đầu mô tả $5$ phát bắn độc lập có cùng xác suất trúng $p = 0{,}6$, nên công cụ chuẩn xác nhất là công thức Bernoulli cho dãy phép thử lặp: xác suất thành công đúng $k$ lần trong $n$ phép thử là $C_n^k p^k (1-p)^{n-k}$.",
+        "Biến cố trúng ít nhất $4$ phát tách thành hai trường hợp xung khắc là trúng đúng $4$ phát và trúng cả $5$ phát.",
+        "Sang ý thứ hai về gieo xúc xắc, ta đọc kỹ không gian mẫu và lưu ý tính độc lập giữa các lần gieo để tránh cộng nhầm xác suất."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên",
+      "theories": [
+        "tich_hai_so_lien_tiep_chinh_phuong"
+      ],
+      "points": [
+        "Phương trình đối xứng $x^2 + xy + y^2 = x^2y^2$ nếu đặt ẩn $S = x + y, P = xy$ sẽ dẫn ngay tới $S^2 - P = P^2$, tức là $(x + y)^2 = xy(xy + 1)$.",
+        "Kiến thức quyết định ở đây là tính chất hai số nguyên liên tiếp $t$ và $t + 1$ chỉ có thể cho tích là số chính phương khi $t(t + 1) = 0$ (tức $t = 0$ hoặc $t = -1$).",
+        "Thực chất tính chất này cũng đến từ việc kẹp giữa $t^2$ và $(t + 1)^2$ khi $t > 0$, hoặc $(t+1)^2$ và $t^2$ khi $t < -1$.",
+        "Từ $xy = 0$ hoặc $xy = -1$ kèm $x + y = 0$, ta liệt kê trọn vẹn các cặp nghiệm nguyên mà không bỏ sót nghiệm âm."
+      ]
+    }
+  ]
+}

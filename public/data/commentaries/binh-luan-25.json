@@ -1,0 +1,103 @@
+{
+  "examNumber": 25,
+  "title": "Đề minh họa số 25",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-25",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 25 tập trung rèn kỹ năng biến đổi linh hoạt: kết hợp hàm lượng giác góc $3x$ với góc $x$, hàm đặc trưng không có phần mũ, hệ phương trình biểu diễn hai ẩn theo một tham số căn thức và bài toán tối ưu hình học cơ bản."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Cụm $\\sin 3x - \\sqrt{3}\\cos 3x$ có hệ số $(1; -\\sqrt{3})$ gợi ý ngay việc chia hai vế cho $2$ để gom về $\\sin(3x - \\frac{\\pi}{3})$.",
+        "Phương trình tử số trở thành $\\sin(3x - \\frac{\\pi}{3}) + \\sin x = 0$, tức là $\\sin(3x - \\frac{\\pi}{3}) = \\sin(-x)$, giải trực tiếp mà không cần khai triển cung $3x$.",
+        "Nhớ loại nghiệm làm mẫu $2\\cos x + 1 = 0$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình logarit",
+      "theories": [],
+      "points": [
+        "Phương trình $\\log_3\\frac{x^2 + 2x + 3}{2x^2 + 1} = x^2 - 2x - 2$ có vế phải đúng bằng $(2x^2 + 1) - (x^2 + 2x + 3)$.",
+        "Nhận ra sự khớp nhau hoàn toàn này, ta chuyển vế để đưa về $\\log_3(x^2 + 2x + 3) + (x^2 + 2x + 3) = \\log_3(2x^2 + 1) + (2x^2 + 1)$, lặp lại trực tiếp ý tưởng hàm đồng biến $f(t) = \\log_3 t + t$ ở Câu 10 Đề 2 và Câu 3 Đề 8."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số và giới hạn tổng",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 3 trong Đề 14 (dãy Sylvester $u_{n+1} = u_n^2 - u_n + 1$ với $u_1 = 2$)."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Khác nhẹ với Câu 3 Đề 2 (khi tích là $(x + y)\\sqrt{x^2 - y^2}$), ở đây phương trình thứ hai chỉ có $y\\sqrt{x^2 - y^2} = 12$.",
+        "Cách gỡ gọn nhất là đặt $t = \\sqrt{x^2 - y^2} > 0$, từ đó rút trực tiếp cả hai ẩn $y = \\frac{12}{t}$ và $x = 12 - t - \\frac{12}{t}$.",
+        "Thế ngược vào đồng nhất thức $x^2 - y^2 = t^2$ sẽ khử sạch bình phương của $\\frac{12}{t}$ và cho phương trình bậc hai cực đẹp theo $t$."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Tối ưu thực tế",
+      "theories": [],
+      "points": [
+        "Cắt dây dài $20\\text{ m}$ thành đoạn $x$ uốn hình vuông (diện tích $\\frac{x^2}{16}$) và đoạn $20 - x$ uốn đường tròn (bán kính $\\frac{20 - x}{2\\pi}$, diện tích $\\frac{(20 - x)^2}{4\\pi}$).",
+        "Tổng diện tích $S(x)$ là một hàm bậc hai theo $x$ có hệ số bậc hai dương, nên ta tìm giá trị nhỏ nhất tại đỉnh parabol $x_0 = \\frac{80}{\\pi + 4} \\in (0; 20)$ và giá trị lớn nhất tại một trong hai đầu mút $x = 0$ hoặc $x = 20$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 8 Đề 7, Câu 5 Đề 13 và Câu 5 Đề 17."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 7 trong Đề 2 (chứng minh $AK \\perp HM$ bằng tâm đẳng phương của ba đường tròn)."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Trình tự giải tương tự Câu 4 Đề 6: từ đường cao $CH$ vuông góc $AB$, ta viết phương trình cạnh $AB$ đi qua $A(1; 3)$, rồi lấy giao với phân giác trong góc $B$ để chốt tọa độ $B$.",
+        "Sau đó lấy đối xứng $A$ qua phân giác góc $B$ để được điểm $A' \\in BC$, viết đường thẳng $BA'$ rồi lấy giao với $CH$ là tìm xong đỉnh $C$."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [],
+      "points": [
+        "Ở ý đầu, chọn $3$ số từ $\\{1; \\dots; 15\\}$ có tổng chia hết cho $3$ giải cực nhanh bằng cách phân hoạch thành ba tập $A_0, A_1, A_2$ (mỗi tập $5$ phần tử).",
+        "Tổng $3$ số chia hết cho $3$ khi và chỉ khi cả $3$ số thuộc cùng một tập ($3 \\cdot C_5^3$) hoặc mỗi tập lấy đúng $1$ số ($5^3$)."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên",
+      "theories": [],
+      "points": [
+        "Tương tự Câu 10 Đề 14, coi phương trình $x^2 - (y + 1)x + (y^2 - y - 2) = 0$ là bậc hai theo $x$ rồi tính biệt thức $\\Delta = -3y^2 + 6y + 9 \\ge 0 \\iff -1 \\le y \\le 3$.",
+        "Thử đúng năm giá trị nguyên của $y$ để xem khi nào $\\Delta$ là số chính phương là xong."
+      ]
+    }
+  ]
+}

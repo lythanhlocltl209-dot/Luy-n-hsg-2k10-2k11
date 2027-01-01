@@ -1,0 +1,126 @@
+{
+  "examNumber": 35,
+  "title": "Đề minh họa số 35",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-35",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Từ Đề số 35 trở đi, hàm lượng tư duy HSG cấp tỉnh nâng lên rõ rệt.",
+    "Đề quy tụ nhiều mảng kiến thức hay: đếm tam giác vuông cân trên lưới điểm bằng vectơ quay $90^\\circ$ (Câu 3), bước đi ngẫu nhiên trên ngũ giác (Câu 7), cấu hình hàng điểm điều hòa và Brokard (Câu 8) cùng bổ đề ước nguyên tố $4k + 3$ ở Câu 10a."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác đối xứng theo tổng sin và cos",
+      "theories": [],
+      "points": [
+        "Quan sát thấy phương trình chỉ chứa $\\sin^3 x + \\cos^3 x$, $\\sin 2x$ và $\\sin x + \\cos x$, tất cả đều biểu diễn gọn qua ẩn phụ đối xứng $t = \\sin x + \\cos x$ với điều kiện chặt $|t| \\le \\sqrt{2}$.",
+        "Sử dụng $\\sin 2x = t^2 - 1$ và $\\sin^3 x + \\cos^3 x = t(1 - \\frac{t^2 - 1}{2}) = \\frac{t(3 - t^2)}{2}$, phương trình hạ xuống bậc ba theo $t$ có nghiệm đẹp.",
+        "Lưu ý kiểm tra điều kiện $|t| \\le \\sqrt{2}$ trước khi giải lại ra $x$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình mũ logarit bằng hàm đặc trưng kết hợp Viète",
+      "theories": [],
+      "points": [
+        "Hai vế có cùng dạng $\\log_2 u + 2^u$, nên ta xét hàm đặc trưng $f(t) = \\log_2 t + 2^t$ đồng biến nghiêm ngặt trên $(0; +\\infty)$.",
+        "Nhờ tính đơn điệu, phương trình tương đương ngay với $x^2 + 4x + 5 = 2x + m$ kèm điều kiện $2x + m > 0$.",
+        "Điểm tinh tế ở đây là $x^2 + 4x + 5 = (x + 2)^2 + 1 > 0$ với mọi $x$, nên khi $x^2 + 4x + 5 = 2x + m$ thì điều kiện $2x + m > 0$ tự động thỏa mãn.",
+        "Ta chỉ cần giải điều kiện có hai nghiệm phân biệt của $x^2 + 2x + 5 - m = 0$ và thế định lý Viète vào $x_1^2 + x_2^2 = 14$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Đếm tam giác vuông cân trên lưới điểm nguyên",
+      "theories": [
+        "phep_quay_vecto_90_do"
+      ],
+      "points": [
+        "Nếu đếm thủ công từng cỡ tam giác vuông cân trên lưới $5 \\times 6$, học sinh gần như chắc chắn bỏ sót các tam giác có cạnh nghiêng (không song song trục tọa độ).",
+        "Kiến thức cốt lõi để đếm không sót và không trùng là biểu diễn góc vuông bằng phép quay vectơ $90^\\circ$: một tam giác vuông cân đỉnh góc vuông $A(x_0; y_0)$ được xác định duy nhất bởi vectơ $\\overrightarrow{AB} = (a; b) \\neq (0; 0)$ và vectơ quay ngược chiều kim đồng hồ $\\overrightarrow{AC} = (-b; a)$.",
+        "Từ điều kiện ba điểm $A, B, C$ cùng nằm trong hình chữ nhật $[1; 5] \\times [1; 6]$, ta tính được số vị trí của $A$ ứng với từng cặp $(a; b)$ theo độ rộng bao hình chiếu trên hai trục, rồi cộng tổng gọn gàng."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Giới hạn thêm bớt tuyến tính và định lý Bolzano",
+      "theories": [],
+      "points": [
+        "Ở ý a, dạng vô định $\\frac{0}{0}$ có mẫu $x^2$ nên thêm bớt hằng số $1$ là chưa đủ khử hết bậc nhất của $x$.",
+        "Ta nhẩm khai triển bậc nhất quanh $0$: $\\sqrt[3]{1 + 3x} \\approx 1 + x$ và $\\sqrt{1 + 2x} \\approx 1 + x$, do đó thêm bớt đúng đại lượng tuyến tính $1 + x$ cho từng căn rồi nhân lượng liên hợp sẽ tách ra nhân tử $x^2$ triệt tiêu mẫu.",
+        "Ở ý b, với đa thức bậc lẻ chứa tham số $m \\in [-1; 1]$, ta chọn các mốc $x$ cố định làm triệt tiêu hoặc cố định dấu của $m$ (chẳng hạn $x = -2, -1, 0, 1, 2$) rồi dùng định lý giá trị trung gian Bolzano để chỉ ra đủ các khoảng đổi dấu."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Dãy số truy hồi bậc hai dạng tổng hai lũy thừa nghịch đảo",
+      "theories": [],
+      "points": [
+        "Hệ thức $u_{n+1} = u_n^2 - 2$ với $u_1 = \\frac{5}{2} = 2 + \\frac{1}{2}$ lặp lại đúng cấu trúc của Câu 2 Đề 10.",
+        "Hằng đẳng thức $(a + a^{-1})^2 - 2 = a^2 + a^{-2}$ cho ngay công thức quy nạp $u_n = 2^{2^{n-1}} + 2^{-2^{n-1}}$.",
+        "Ở ý b, nếu yêu cầu tính tích hoặc tổng nghịch đảo, ta nhân thêm lượng liên hợp $2 - 2^{-1}$ để tạo hiệu bình phương rút gọn dây chuyền."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Cực trị hàm bậc ba và diện tích tam giác OAB",
+      "theories": [],
+      "points": [
+        "Thay vì tìm tọa độ tường minh hai điểm cực trị $A, B$ chứa căn thức phức tạp, học sinh nên viết phương trình đường thẳng $AB$ bằng cách lấy đa thức $y$ chia cho $y'$ giữ lại phần dư bậc nhất $y = ax + b$.",
+        "Khi đã có đường thẳng $AB$, khoảng cách $d(O; AB)$ và độ dài $AB = \\sqrt{(1 + a^2)[(x_1 + x_2)^2 - 4x_1 x_2]}$ đều biểu diễn sạch sẽ theo Viète của phương trình $y' = 0$, giúp tính $S_{OAB} = \\frac{1}{2} d(O; AB) \\cdot AB = 4$ mà không vướng sai số đại số."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Xác suất bước đi ngẫu nhiên trên ngũ giác đều bằng truy hồi",
+      "theories": [
+        "truy_hoi_buoc_di_ngau_nhien"
+      ],
+      "points": [
+        "Không gian mẫu có $2^8 = 256$ hành trình, nhưng liệt kê trực tiếp các đường đi quay về $A$ sau $8$ bước rất dễ nhầm.",
+        "Do tính đối xứng trục qua $A$ của ngũ giác đều $ABCDE$, hai đỉnh $B, E$ có vai trò như nhau và hai đỉnh $C, D$ cũng có vai trò như nhau.",
+        "Kiến thức bắt buộc ở đây là thiết lập hệ truy hồi theo nhóm đối xứng: gọi $a_n, b_n, c_n$ lần lượt là số đường đi dài $n$ bước kết thúc tại $A$, tại $\\{B, E\\}$ và tại $\\{C, D\\}$.",
+        "Ta có hệ tuyến tính ba dòng $a_{n+1} = b_n$, $b_{n+1} = 2a_n + c_n$, $c_{n+1} = b_n + c_n$ với trạng thái đầu $(1; 0; 0)$, chỉ cần lập bảng tính tay $8$ bước là ra đáp số tuyệt đối chính xác."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Định lý Ceva, Menelaus và hàng điểm điều hòa trong mô hình trực tâm",
+      "theories": [
+        "ceva_menelaus_hang_dieu_hoa"
+      ],
+      "points": [
+        "Cấu hình tam giác $ABC$ có ba đường cao $AD, BE, CF$ đồng quy tại $H$, đường thẳng $EF$ cắt $BC$ tại $K$ là mô hình kinh điển của hình học phẳng HSG.",
+        "Kiến thức nền tảng buộc phải có là sự kết hợp giữa định lý Ceva (cho ba đường đồng quy $AD, BE, CF$) và định lý Menelaus (cho cát tuyến $KEF$ cắt ba cạnh tam giác $ABC$), lập tức suy ra $(K, D; B, C) = -1$.",
+        "Từ hàng điểm điều hòa này cùng trung điểm $M$ của $BC$, áp dụng hệ thức Maclaurin hoặc Newton cho ngay $MD \\cdot MK = MB^2$ và suy ra $KH \\perp AM$ (bản chất của định lý Brokard trên tứ giác nội tiếp $BCEF$)."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Bất đẳng thức hoán vị ba biến dùng AM-GM ngược dấu",
+      "theories": [],
+      "points": [
+        "Bài toán $\\sum \\frac{a}{b^2 + 1} \\ge \\frac{3}{2}$ với $a + b + c = 3$ trùng hoàn toàn với Câu 8 Đề 6 và Câu 6 Đề 34.",
+        "Ta giữ nguyên mạch tách $\\frac{a}{b^2 + 1} = a - \\frac{ab^2}{b^2 + 1}$ rồi hạ mẫu bằng $b^2 + 1 \\ge 2b$ và chốt bằng $ab + bc + ca \\le 3$."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình Mordell bằng bổ đề ước nguyên tố 4k+3 và Dirichlet",
+      "theories": [
+        "uoc_nguyen_to_4k_cong_3",
+        "nguyen_ly_dirichlet_chia_cap"
+      ],
+      "points": [
+        "Ở ý a, để chứng minh $x^2 - y^3 = 7$ vô nghiệm nguyên, xét modulo $4$ trước giúp loại trường hợp $y$ chẵn (vì $x^2 \\equiv 3 \\pmod 4$ vô lý), nên $y$ phải lẻ.",
+        "Lúc này ta cộng thêm $1$ vào hai vế để biến đổi thành $x^2 + 1 = y^3 + 8 = (y + 2)(y^2 - 2y + 4)$.",
+        "Kiến thức số học bắt buộc phải dùng là bổ đề ước nguyên tố dạng $4k + 3$: nếu $p \\equiv 3 \\pmod 4$ là số nguyên tố chia hết $x^2 + 1$ thì vô lý (suy từ định lý Fermat nhỏ).",
+        "Do $y$ lẻ nên $y^2 - 2y + 4 = (y - 1)^2 + 3 \\equiv 3 \\pmod 4$ và lớn hơn $1$, chắc chắn tồn tại một ước nguyên tố $p \\equiv 3 \\pmod 4$ chia hết $x^2 + 1$, dẫn đến mâu thuẫn.",
+        "Ở ý b, chọn $2026$ số phân biệt không quá $4050$, kiến thức cần dùng là chia tập $\\{1; 2; \\dots; 4050\\}$ thành $2025$ nhóm theo quy tắc Dirichlet (chẳng hạn chia theo phần lẻ $2^k \\cdot m$ hoặc chia cặp tùy theo yêu cầu bội hay tổng) để buộc có hai số rơi vào cùng một nhóm."
+      ]
+    }
+  ]
+}

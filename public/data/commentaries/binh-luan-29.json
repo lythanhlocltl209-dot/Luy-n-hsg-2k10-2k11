@@ -1,0 +1,107 @@
+{
+  "examNumber": 29,
+  "title": "Đề minh họa số 29",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-29",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 29 đưa vào kỹ thuật tính tổng các số tự nhiên theo tính đối xứng vị trí chữ số và ứng dụng số dư chính phương theo modulo 3 để chứng minh phương trình Diophantine vô nghiệm."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Bung $\\sin 2x = 2\\sin x\\cos x$ và $\\cos 2x = 1 - 2\\sin^2 x$, phương trình gom được ngay nhân tử chung $(2\\sin x - 1)$: $\\cos x(2\\sin x - 1) - (2\\sin^2 x - 3\\sin x + 1) = (2\\sin x - 1)(\\cos x - \\sin x + 1) = 0$.",
+        "Nhánh còn lại $\\cos x - \\sin x = -1$ giải gọn bằng góc phụ $\\frac{\\pi}{4}$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình mũ",
+      "theories": [],
+      "points": [
+        "Phương trình $2^{x^2 - 1} + x^2 - 1 = 2^{x + 5} + x + 5$ lặp lại trực tiếp Câu 8 Đề 20: hàm $f(t) = 2^t + t$ đồng biến trên $\\mathbb{R}$ kéo theo $x^2 - 1 = x + 5$, giải ra $x = 3$ hoặc $x = -2$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số truy hồi",
+      "theories": [
+        "nghich_dao_truy_hoi"
+      ],
+      "points": [
+        "Dãy $u_{n+1} = \\frac{u_n}{2u_n + 1}$ có mẫu chứa $u_n$ còn tử chỉ có $u_n$, nên kỹ thuật lấy nghịch đảo hai vế (đã gặp ở Câu 3 Đề 18) lập tức biến hệ thức thành cấp số cộng $\\frac{1}{u_{n+1}} = \\frac{1}{u_n} + 2$.",
+        "Nhờ đó $\\frac{1}{u_n} = 2n$, suy ra $u_n = \\frac{1}{2n}$ và tính giới hạn cực nhanh."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Quan sát hai biểu thức $(x - 1)(y - 1) = 1$ và $x^2 + y^2 - 2x - 2y = (x - 1)^2 + (y - 1)^2 - 2$, ta tịnh tiến ẩn $u = x - 1, v = y - 1$ để hệ trở thành hệ đối xứng cơ bản $u^2 + v^2 = 4, uv = 1$."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Tối ưu thực tế bằng đạo hàm",
+      "theories": [],
+      "points": [
+        "Bài toán lắp đường ống cấp nước trên bờ và dưới nước có cấu trúc toán học hoàn toàn tương tự Câu 5 Đề 26 (cũng là mô hình tối ưu chi phí theo định luật khúc xạ), chỉ thay đơn giá $3$ và $5$ vào hàm $C(x) = 3(4 - x) + 5\\sqrt{x^2 + 9}$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 8 Đề 8, Câu 5 Đề 15 và Câu 6 Đề 22."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Cấu hình ba đường cao $AD, BE, CF$ cắt nhau tại trực tâm $H$ lặp lại các tứ giác nội tiếp kinh điển $AFHE, BFHD, CEHD$.",
+        "Từ đây ta dễ dàng suy ra $H$ là tâm đường tròn nội tiếp tam giác chân đường cao $DEF$ cùng các đẳng thức phương tích quanh $H$."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Với ba đỉnh $A, B, C$ đã cho tường minh tọa độ, ta viết ngay phương trình đường cao $AH$ nhận $\\overrightarrow{BC}$ làm vectơ pháp tuyến và tính diện tích nhanh bằng nửa trị tuyệt đối định thức tạo bởi $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [
+        "tong_cac_so_doi_xung_hang"
+      ],
+      "points": [
+        "Ở ý đầu, muốn tính tổng của tất cả $5! = 120$ số tự nhiên có $5$ chữ số đôi một khác nhau lập từ $\\{1; 2; 3; 4; 5\\}$, ta không bao giờ cộng từng số.",
+        "Kiến thức cần nhớ là tính đối xứng theo từng hàng đơn vị, chục, trăm, nghìn, chục nghìn: ở mỗi hàng bất kỳ, mỗi chữ số trong $\\{1; 2; 3; 4; 5\\}$ xuất hiện đúng $\\frac{120}{5} = 24$ lần.",
+        "Do đó tổng các chữ số ở mỗi hàng đều bằng $24(1 + 2 + 3 + 4 + 5) = 360$, nhân với $11\\,111$ sẽ ra ngay tổng toàn bộ $120$ số."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Số học",
+      "theories": [
+        "so_chinh_phuong_modulo_3"
+      ],
+      "points": [
+        "Ý đầu tách $n^2 + 3 = (n - 1)(n + 1) + 4$ để đưa về điều kiện $(n - 1) \\mid 4$.",
+        "Ý thứ hai chứng minh $x^2 - 3y^2 = 2$ vô nghiệm nguyên dựa trên tính chất cơ bản nhưng cực kỳ lợi hại: mọi số chính phương $x^2$ khi chia cho $3$ chỉ có thể dư $0$ hoặc $1$, không bao giờ dư $2$.",
+        "Trong khi đó từ phương trình ta có $x^2 = 3y^2 + 2 \\equiv 2 \\pmod 3$, dẫn ngay đến mâu thuẫn."
+      ]
+    }
+  ]
+}

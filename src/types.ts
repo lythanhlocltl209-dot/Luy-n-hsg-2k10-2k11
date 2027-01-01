@@ -48,6 +48,7 @@ export interface QuestionItem {
   hint: string;
   finalAnswer: string;
   solutionSteps: string[];
+  strategy?: string;
   rubric: RubricItem[];
   extensionOrPitfall: string;
 }
@@ -100,6 +101,25 @@ export interface ExamPaper {
   isStatic?: boolean;
   isLoaded?: boolean;
   solutionsLoaded?: boolean;
+}
+
+export interface QuestionCommentaryItem {
+  number: number;
+  topic: string;
+  theories: string[];
+  points: string[];
+}
+
+export interface ExamCommentary {
+  examNumber: number;
+  title: string;
+  subtitle: string;
+  tag: string;
+  type: 'commentary';
+  author?: string;
+  questionCount: number;
+  overview: string[];
+  commentaries: QuestionCommentaryItem[];
 }
 
 export interface SubmissionRecord {

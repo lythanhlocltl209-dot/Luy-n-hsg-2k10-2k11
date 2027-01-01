@@ -1,5 +1,6 @@
 import {
   ContentCategory,
+  ExamCommentary,
   ExamHeaderMeta,
   ExamPaper,
   ManifestEntry,
@@ -8,6 +9,7 @@ import {
 import { validateAndNormalizeExamJson } from '../utils/examParser';
 
 const paperCache = new Map<string, ExamPaper>();
+const commentaryCache = new Map<number, ExamCommentary | null>();
 let manifestCache: ManifestEntry[] | null = null;
 
 export function buildDefaultHeaderMeta(
@@ -270,4 +272,83 @@ export async function loadStaticPaper(stub: ExamPaper): Promise<ExamPaper> {
 
   paperCache.set(stub.id, fullPaper);
   return fullPaper;
+}
+
+export interface CommentaryFetchResult {
+  data: ExamCommentary | null;
+  error?: string;
+}
+
+export async function fetchExamCommentary(
+  examNumber: number
+): Promise<CommentaryFetchResult> {
+  if (!Number.isFinite(examNumber) || examNumber <= 0) {
+    return { data: null, error: 'Chưa xác định được số thứ tự đề.' };
+  }
+
+  if (commentaryCache.has(examNumber)) {
+    const cached = commentaryCache.get(examNumber) ?? null;
+    return cached
+      ? { data: cached }
+      : { data: null, error: `Chưa có file bình luận cho Đề ${String(examNumber).padStart(2, '0')}.` };
+  }
+
+  const padded = String(examNumber).padStart(2, '0');
+  const relativePath = `data/commentaries/binh-luan-${padded}.json`;
+
+  try {
+    const res = await fetch(resolveVersionedDataAsset(relativePath), {
+      cache: 'no-store',
+    });
+    if (!res.ok) {
+      commentaryCache.set(examNumber, null);
+      return {
+        data: null,
+        error:
+          res.status === 404
+            ? `Chưa có bình luận cho Đề số ${padded}.`
+            : `Không thể tải bình luận cho Đề số ${padded} (HTTP ${res.status}).`,
+      };
+    }
+    const raw = (await res.json()) as Partial<ExamCommentary>;
+    if (!raw || !Array.isArray(raw.commentaries)) {
+      commentaryCache.set(examNumber, null);
+      return {
+        data: null,
+        error: `Dữ liệu bình luận của Đề số ${padded} chưa đúng định dạng.`,
+      };
+    }
+    const normalized: ExamCommentary = {
+      examNumber: typeof raw.examNumber === 'number' ? raw.examNumber : examNumber,
+      title: typeof raw.title === 'string' ? raw.title : `Đề minh họa số ${padded}`,
+      subtitle: typeof raw.subtitle === 'string' ? raw.subtitle : '',
+      tag: typeof raw.tag === 'string' ? raw.tag : `LTL-${padded}`,
+      type: 'commentary',
+      author: typeof raw.author === 'string' ? raw.author : undefined,
+      questionCount:
+        typeof raw.questionCount === 'number'
+          ? raw.questionCount
+          : raw.commentaries.length,
+      overview: Array.isArray(raw.overview)
+        ? raw.overview.filter((item): item is string => typeof item === 'string')
+        : [],
+      commentaries: raw.commentaries.map((item) => ({
+        number: Number(item?.number ?? 0),
+        topic: typeof item?.topic === 'string' ? item.topic : '',
+        theories: Array.isArray(item?.theories)
+          ? item.theories.filter((t): t is string => typeof t === 'string')
+          : [],
+        points: Array.isArray(item?.points)
+          ? item.points.filter((p): p is string => typeof p === 'string')
+          : [],
+      })),
+    };
+    commentaryCache.set(examNumber, normalized);
+    return { data: normalized };
+  } catch {
+    return {
+      data: null,
+      error: `Không kết nối được để tải bình luận Đề số ${padded}.`,
+    };
+  }
 }

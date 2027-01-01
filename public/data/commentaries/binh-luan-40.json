@@ -1,0 +1,146 @@
+{
+  "examNumber": 40,
+  "title": "Đề minh họa số 40",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc (Mức độ Quốc gia)",
+  "tag": "LTL-40",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 40 khép lại bộ 40 đề ở tầm mức Quốc gia và Olympic với hàng loạt kỹ thuật kinh điển: phương trình hàm cộng tính không cần liên tục (Câu 2), lượng giác hóa hệ vòng quanh 27 nghiệm (Câu 3), toán tử sai phân hữu hạn (Câu 4), bất đẳng thức Hölder ba bộ số (Câu 6), bổ đề Iran (Câu 7), bước nhảy Viète (Câu 9) và đơn biến năng lượng dương (Câu 10)."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Dãy dao động hội tụ bằng nguyên lý ánh xạ co",
+      "theories": [],
+      "points": [
+        "Hàm lặp $f(x) = \\frac{3}{2 + x^2}$ nghịch biến trên $(0; +\\infty)$, tạo ra dãy dao động quanh điểm bất động $x = 1$, hoàn toàn tương tự cơ chế của Câu 5 Đề 36.",
+        "Sau khi chặn thô $x_n \\ge \\frac{1}{2}$ với mọi $n \\ge 1$, ta tính hiệu $|x_{n+1} - 1| = \\frac{|x_n^2 - 1|}{2 + x_n^2} = \\frac{x_n + 1}{2 + x_n^2} |x_n - 1|$.",
+        "Đánh giá hệ số co $\\frac{x + 1}{2 + x^2} \\le \\frac{3}{4}$ tương đương với tam thức dương $3x^2 - 4x + 2 > 0$ đúng với mọi số thực $x$, giúp chốt hệ số co $\\frac{3}{4}$ cực gọn mà không cần dùng đạo hàm hay tách hai dãy con."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình hàm cộng tính Cauchy không cần giả thiết liên tục",
+      "theories": [
+        "ham_cong_tinh_cauchy_khong_lien_tuc"
+      ],
+      "points": [
+        "Từ $f(x^2 - y^2) = xf(x) - yf(y)$, đặt $x = y = 0$ cho $f(0) = 0$; lần lượt đặt $y = 0$ và $x = 0$ thu được $f(x^2) = xf(x)$ và $f(-y^2) = -yf(y)$, suy ra $f$ là hàm lẻ và $f(x^2 - y^2) = f(x^2) + f(-y^2)$.",
+        "Vì mọi số thực đều viết được dưới dạng hiệu hai số không âm, ta chứng minh được $f$ cộng tính trên toàn $\\mathbb{R}$: $f(u + v) = f(u) + f(v)$.",
+        "Điểm cốt lõi làm nên độ khó VMO là từ tính cộng tính cộng thêm đẳng thức $f(x^2) = xf(x)$ ta phải suy ra $f(x) = cx$ mà không có giả thiết liên tục.",
+        "Cách khóa gọn nhất là tính $f((x + 1)^2)$ theo hai cách: một bên bằng $(x + 1)f(x + 1) = (x + 1)(f(x) + f(1))$, bên kia tách bằng tính cộng tính thành $f(x^2) + 2f(x) + f(1) = xf(x) + 2f(x) + f(1)$.",
+        "Rút gọn hai vế cho ngay $f(x) = f(1)x$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Hệ phương trình vòng quanh bậc ba bằng lượng giác hóa",
+      "theories": [
+        "luong_giac_hoa_he_vong_quanh"
+      ],
+      "points": [
+        "Hệ $x^3 - 3x = y$, $y^3 - 3y = z$, $z^3 - 3z = x$ có vẻ ngoài đối xứng vòng quanh nhưng nếu chứng minh $x = y = z$ sẽ bị sập bẫy mất nghiệm ngay, vì hàm $g(t) = t^3 - 3t$ không đơn điệu trên $\\mathbb{R}$.",
+        "Bước một phải chứng minh mọi nghiệm đều nằm trong $[-2; 2]$: nếu $|x| > 2$ thì $|y| = |x|(x^2 - 3) > |x| > 2$, suy ra $|x| < |y| < |z| < |x|$, vô lý.",
+        "Khi cả ba biến thuộc $[-2; 2]$, kiến thức cốt lõi là đặt $x = 2\\cos\\alpha$ ($\\alpha \\in [0; \\pi]$) nhờ nhận ra công thức nhân ba $2\\cos 3\\alpha = (2\\cos\\alpha)^3 - 3(2\\cos\\alpha)$.",
+        "Ba phương trình nối tiếp nhau ép ngay $\\cos 27\\alpha = \\cos\\alpha$, giải trên $[0; \\pi]$ cho đủ trọn vẹn $27$ nghiệm phân biệt của hệ bậc $27$."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Đa thức nội suy qua toán tử sai phân hữu hạn",
+      "theories": [
+        "toan_tu_sai_phan_huu_han"
+      ],
+      "points": [
+        "Bài toán cho giá trị của đa thức bậc $n$ tại $n + 1$ điểm nguyên liên tiếp $P(k) = 2^k$ ($k = 0, 1, \\dots, n$) và yêu cầu tính $P(n + 1)$ cùng $P(n + 2)$.",
+        "Nếu viết công thức nội suy Lagrange trực tiếp sẽ rất dài.",
+        "Công cụ chuẩn mực ở đây là toán tử sai phân hữu hạn: định nghĩa $\\Delta P(x) = P(x + 1) - P(x)$, mỗi lần lấy sai phân làm giảm bậc đa thức đi $1$, nên sai phân cấp $n + 1$ luôn triệt tiêu mọi đa thức bậc không quá $n$, tức $\\sum_{k=0}^{n+1} (-1)^{n+1-k} C_{n+1}^k P(a + k) = 0$.",
+        "Thay $a = 0$ rồi dùng nhị thức Newton $(2 - 1)^{n+1} = 1$, ta tính ra ngay $P(n + 1) = 2^{n+1} - 1$; lặp lại tại $a = 1$ thu ngay $P(n + 2)$."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Bất đẳng thức xấp xỉ hàm mũ trên miền có giá trị âm",
+      "theories": [
+        "xap_xi_taylor_ham_mu"
+      ],
+      "points": [
+        "Học sinh thường thuộc nằm lòng $e^t \\ge 1 + t + \\frac{t^2}{2}$ nhưng bất đẳng thức đó chỉ đúng khi $t \\ge 0$, còn trên $[-1; 0)$ thì sai.",
+        "Đề hạ hệ số xuống $\\frac{1}{3}$ để bất đẳng thức $e^t \\ge 1 + t + \\frac{t^2}{3}$ đúng trên toàn bộ $[-1; +\\infty)$.",
+        "Để chứng minh ý a thật chặt, xét $h(t) = e^t - 1 - t - \\frac{t^2}{3}$: đạo hàm cấp hai $h''(t) = e^t - \\frac{2}{3}$ đổi dấu tại $t_0 = \\ln\\frac{2}{3} \\in (-1; 0)$, nên ta kiểm tra trực tiếp $h'(-1) = e^{-1} - \\frac{1}{3} > 0$ (vì $e < 3$) và $h'(0) = 0$ để kết luận $h'(t)$ đổi dấu đúng một lần từ âm sang dương tại $t = 0$.",
+        "Sang ý b, áp dụng bất đẳng thức vừa chứng minh cho các biến $t_i = x_i - 1 \\ge -1$ (hoặc $\\ln x_i$) sẽ chuyển ngay bài toán hàm mũ về bất đẳng thức đại số bậc hai."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức chứa căn bậc hai bằng Hölder ba bộ số",
+      "theories": [
+        "bat_dang_thuc_holder_3_bo"
+      ],
+      "points": [
+        "Bất đẳng thức $\\sum \\frac{a}{\\sqrt{a^2 + 8bc}} \\ge 1$ (IMO 2001) nổi tiếng vì phép khử căn thông thường bằng AM-GM rất dễ bị lỏng dấu bằng hoặc ngược chiều.",
+        "Kiến thức nền tảng giải quyết gọn bài toán này là bất đẳng thức Hölder cho ba bộ số dương: đặt $S = \\sum \\frac{a}{\\sqrt{a^2 + 8bc}}$, ta ghép $S \\cdot S \\cdot \\sum a(a^2 + 8bc) \\ge (a + b + c)^3$.",
+        "Việc chọn đúng trọng số $a(a^2 + 8bc)$ vừa khử sạch căn thức vừa đưa bậc tử mẫu về cùng bậc ba đồng nhất.",
+        "Phần còn lại chỉ là kiểm chứng $(a + b + c)^3 \\ge a^3 + b^3 + c^3 + 24abc$, rút gọn thành $3(a + b)(b + c)(c + a) \\ge 24abc$, đúng ngay trong một dòng theo AM-GM."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Bổ đề Iran về góc vuông với tâm đường tròn nội tiếp",
+      "theories": [
+        "bo_de_iran_tam_noi_tiep"
+      ],
+      "points": [
+        "Điểm cốt lõi của toàn bộ bài hình là chứng minh $\\widehat{BPC} = \\widehat{BQC} = 90^\\circ$ (Bổ đề Iran kinh điển).",
+        "Học sinh mới gặp mô hình này thường cố chứng minh trực tiếp góc vuông qua đường tròn đường kính $BC$ nên bị tắc.",
+        "Hướng tiếp cận sáng nhất là nhìn vào tứ giác $C, E, I, P$: tính được $\\widehat{IPC} = \\frac{\\widehat{A}}{2} + \\frac{\\widehat{B}}{2}$ hay dễ hơn là tính trực tiếp $\\widehat{AIE} = 90^\\circ - \\frac{\\widehat{A}}{2}$ và đối chiếu góc ngoài tại $P$ của tam giác $BFP$ để suy ra $\\widehat{IPE} = \\widehat{ICE} = \\frac{\\widehat{C}}{2}$.",
+        "Nhờ đó tứ giác $CEIP$ nội tiếp, lập tức kéo theo $\\widehat{IPC} = \\widehat{IEC} = 90^\\circ$.",
+        "Khi đã có hai góc vuông tại $P$ và $Q$, trung điểm $M$ của $BC$ trở thành tâm ngoại tiếp của tứ giác $BCQP$, mở thẳng đường sang ý b."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Điều kiện tiếp xúc elip và đường tròn Monge",
+      "theories": [
+        "duong_tron_monge_elip"
+      ],
+      "points": [
+        "Ở ý a, thay phương trình đường thẳng $Ax + By + C = 0$ vào elip $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ rồi ép biệt thức $\\Delta = 0$ cho điều kiện tiếp xúc chuẩn $a^2 A^2 + b^2 B^2 = C^2$.",
+        "Sang ý b tìm quỹ tích điểm $M(x_0; y_0)$ kẻ được hai tiếp tuyến vuông góc tới elip, thay vì giải hệ số góc $k_1 k_2 = -1$ phải chia trường hợp tiếp tuyến thẳng đứng, ta viết hai tiếp tuyến vuông góc dưới dạng chuẩn hóa vectơ pháp tuyến đơn vị: $x\\cos\\varphi + y\\sin\\varphi = C_1$ và $-x\\sin\\varphi + y\\cos\\varphi = C_2$.",
+        "Áp dụng điều kiện tiếp xúc ở ý a rồi bình phương cộng vế theo vế hai phương trình đi qua $M(x_0; y_0)$, toàn bộ góc $\\varphi$ tự triệt tiêu sạch, để lại đúng phương trình đường tròn Monge $x_0^2 + y_0^2 = a^2 + b^2$."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Phương trình nghiệm nguyên bằng bước nhảy Viète",
+      "theories": [
+        "buoc_nhay_viete"
+      ],
+      "points": [
+        "Bài toán $k = \\frac{a^2 + b^2 + 1}{ab}$ là phiên bản chuẩn mực của kỹ thuật bước nhảy Viète (khởi nguồn từ IMO 1988 bài 6).",
+        "Để chứng minh $k = 3$, ta cố định giá trị nguyên dương $k$ thỏa đề và chọn cặp nghiệm nguyên dương $(a; b)$ có tổng $a + b$ nhỏ nhất (với giả sử $a \\ge b$).",
+        "Xem phương trình $x^2 - kbx + (b^2 + 1) = 0$ là phương trình bậc hai theo $x$ đã có một nghiệm $x_1 = a$, nghiệm thứ hai $x_2 = kb - a = \\frac{b^2 + 1}{a}$ vừa là số nguyên vừa dương.",
+        "Nhờ tính nhỏ nhất của $a + b$, ta bắt buộc có $x_2 \\ge a$, suy ra $\\frac{b^2 + 1}{a} \\ge a \\ge b$, tức $b^2 + 1 \\ge a^2 \\ge b^2$.",
+        "Từ đây ép ngay $a = b$ và chỉ còn $b = 1$, kéo theo $k = 3$.",
+        "Chìa khóa để không bị mất điểm trình bày là phải chứng minh đủ cả hai điều kiện: $x_2$ nguyên và $x_2 > 0$."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Bài toán quá trình kết thúc bằng đơn biến năng lượng dương",
+      "theories": [
+        "don_bien_nang_luong_duong"
+      ],
+      "points": [
+        "Đây là bài toán ngũ giác nổi tiếng IMO 1986 bài 3.",
+        "Tổng $S = \\sum a_i > 0$ hiển nhiên bất biến sau mỗi thao tác vì $-a_i + (a_{i-1} + a_i) + (a_{i+1} + a_i) = a_{i-1} + a_i + a_{i+1}$.",
+        "Tuy nhiên, nếu chỉ theo dõi tổng trị tuyệt đối $\\sum |a_i|$ thì đại lượng này có thể tăng lên, nên cần tìm một đơn biến chặt hơn (đơn biến năng lượng dương).",
+        "Ta xét tổng bình phương các đoạn tổng liên tiếp trên ngũ giác (cụ thể $M = \\sum_{i=1}^5 (a_i - a_{i+2})^2$ hoặc $M = \\sum_{i=1}^5 [a_i^2 + (a_i + a_{i+1})^2]$ theo dạng chuẩn của đáp án).",
+        "Khi thực hiện thao tác tại đỉnh $a_i < 0$, hiệu giữa giá trị mới và cũ rút gọn gọn gàng về đúng $2Sa_i = -2S|a_i| \\le -2$ (hoặc một bội âm của $S|a_i|$).",
+        "Vì $M$ luôn là số nguyên không âm và giảm thực sự ít nhất một số nguyên dương sau mỗi bước, quá trình bắt buộc phải dừng sau hữu hạn bước."
+      ]
+    }
+  ]
+}

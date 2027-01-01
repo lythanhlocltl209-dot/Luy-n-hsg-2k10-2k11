@@ -1,0 +1,130 @@
+{
+  "examNumber": 37,
+  "title": "Đề minh họa số 37",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-37",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 37 quy tụ loạt kỹ thuật đặc trưng của luyện thi HSG: hệ thức truy hồi Fibonacci-Lucas cho xâu nhị phân (Câu 3), lượng giác hóa dãy số (Câu 5), xác suất hình học (Câu 7), bất đẳng thức Schur bậc ba (Câu 9) và phương pháp lùi vô hạn kết hợp tô màu bàn cờ ở Câu 10."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác thuần nhất bậc ba",
+      "theories": [],
+      "points": [
+        "Tất cả các hạng tử trong phương trình đều có tổng bậc theo $\\sin x$ và $\\cos x$ bằng đúng $3$.",
+        "Phản xạ chuẩn cho phương trình thuần nhất là xét riêng trường hợp $\\cos x = 0$ trước (thay vào thấy $2\\sin^3 x = 0$, vô lý), rồi mới chia cả hai vế cho $\\cos^3 x$ để đưa về phương trình bậc ba $2\\tan^3 x - \\tan^2 x - 2\\tan x + 1 = 0$.",
+        "Nhóm nhân tử trực tiếp thu được $(\\tan x - 1)(\\tan x + 1)(2\\tan x - 1) = 0$, giải ra ba họ nghiệm gọn gàng."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Phương trình mũ với cặp cơ số liên hợp",
+      "theories": [],
+      "points": [
+        "Điểm mấu chốt để mở khóa phương trình là nhận ra $(\\sqrt{5} - 2)(\\sqrt{5} + 2) = 1$, nghĩa là hai cơ số là nghịch đảo của nhau.",
+        "Đặt $t = (\\sqrt{5} + 2)^{x^2 - 1} > 0$, phương trình lập tức thành $t + \\frac{1}{t} = 18$, giải ra $t = 9 \\pm 4\\sqrt{5}$.",
+        "Một chi tiết số học cần tinh mắt là nhận ra $9 + 4\\sqrt{5} = (\\sqrt{5} + 2)^2$ và $9 - 4\\sqrt{5} = (\\sqrt{5} + 2)^{-2}$, từ đó đưa thẳng về $x^2 - 1 = \\pm 2$ mà không cần dùng logarit cồng kềnh."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Đếm xâu nhị phân không có hai số 1 liền nhau trên đường thẳng và vòng tròn",
+      "theories": [
+        "truy_hoi_fibonacci_lucas"
+      ],
+      "points": [
+        "Gọi $a_n$ là số xâu nhị phân độ dài $n$ thỏa điều kiện trên hàng thẳng.",
+        "Phân loại theo ký tự cuối: nếu kết thúc bằng $0$ thì $n - 1$ ký tự đầu tùy ý thỏa điều kiện ($a_{n-1}$ xâu); nếu kết thúc bằng $1$ thì ký tự kế cuối buộc phải là $0$, còn lại $n - 2$ ký tự đầu ($a_{n-2}$ xâu).",
+        "Ta có ngay hệ thức Fibonacci $a_n = a_{n-1} + a_{n-2}$ với $a_1 = 2, a_2 = 3$.",
+        "Sang ý b trên vòng tròn, ta tách trường hợp ký tự thứ nhất là $0$ (còn $n - 1$ vị trí thẳng, có $a_{n-1}$ cách) hoặc là $1$ (hai vị trí kề hai bên buộc bằng $0$, còn $n - 3$ vị trí thẳng, có $a_{n-3}$ cách), tạo ra công thức dãy Lucas $b_n = a_{n-1} + a_{n-3}$ rất gọn."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Giới hạn dạng vô định 1 mũ vô cùng và định lý điểm bất động",
+      "theories": [
+        "dinh_ly_diem_bat_dong_ivt"
+      ],
+      "points": [
+        "Ở ý a, gặp dạng $1^\\infty$, ta viết cơ số thành $1 + \\frac{2x}{1 + x}$ rồi nhân chia số mũ theo mẫu $\\left(1 + u\\right)^{1/u} \\to e$ khi $u \\to 0$, phần mũ còn lại là $\\frac{2}{1 + x} \\cdot \\frac{x}{\\sin x} \\to 2$, suy ra ngay giới hạn $e^2$.",
+        "Ở ý b, chứng minh hàm liên tục $f: [0; 1] \\to [0; 1]$ có điểm bất động $f(c) = c$ là phiên bản một chiều của định lý Brouwer.",
+        "Ta dựng hàm hiệu $g(x) = f(x) - x$: do $f(0) \\ge 0$ và $f(1) \\le 1$ nên $g(0) \\ge 0 \\ge g(1)$.",
+        "Xét riêng hai đầu mút bằng $0$, còn lại dùng định lý giá trị trung gian để chốt tồn tại $c \\in (0; 1)$."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Lượng giác hóa dãy truy hồi bậc hai",
+      "theories": [
+        "luong_giac_hoa_day_so"
+      ],
+      "points": [
+        "Hệ thức $u_{n+1} = 2u_n^2 - 1$ mang đúng khuôn dạng công thức nhân đôi $\\cos 2\\alpha = 2\\cos^2 \\alpha - 1$, đồng thời số hạng đầu $u_1 = \\frac{1}{2} = \\cos\\frac{\\pi}{3}$ nằm gọn trong $[-1; 1]$.",
+        "Kiến thức cốt lõi ở đây là lượng giác hóa dãy số: bằng quy nạp ta chứng minh ngay $u_n = \\cos\\left(\\frac{2^{n-1}\\pi}{3}\\right)$.",
+        "Để tính $u_{2026}$, chỉ cần xác định số dư của $2^{2025}$ khi chia cho $6$ (vì chu kỳ của $\\cos$ là $2\\pi = \\frac{6\\pi}{3}$); do $2^{2025} \\equiv 2 \\pmod 6$ nên $u_{2026} = \\cos\\frac{2\\pi}{3} = -\\frac{1}{2}$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Tối ưu diện tích toàn phần hình trụ kín",
+      "theories": [],
+      "points": [
+        "Tương tự Câu 5 Đề 33 nhưng đơn giá mặt đáy và mặt xung quanh bằng nhau, ta biểu diễn diện tích toàn phần $S(r) = 2\\pi r^2 + \\frac{108\\pi}{r}$.",
+        "Tách $\\frac{108\\pi}{r} = \\frac{54\\pi}{r} + \\frac{54\\pi}{r}$ rồi dùng AM-GM ba số cho ngay $r = 3\\text{ dm}$ và $h = 6\\text{ dm}$, tức hình trụ có thiết diện qua trục là hình vuông ($h = 2r$) luôn tối ưu vật liệu nhất."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Bài toán gặp nhau bằng xác suất hình học",
+      "theories": [
+        "xac_suat_hinh_hoc"
+      ],
+      "points": [
+        "Vì thời điểm đến của An và Bình là biến liên tục trên đoạn $[0; 1]$ giờ, không gian mẫu không còn đếm được bằng tổ hợp rời rạc mà phải mô hình hóa bằng xác suất hình học.",
+        "Biểu diễn cặp thời điểm $(x; y)$ trong hình vuông đơn vị $[0; 1]^2$ có diện tích $1$, điều kiện hai bạn gặp được nhau là $|x - y| \\le \\frac{1}{4}$ (ứng với $15$ phút).",
+        "Miền thỏa mãn là phần hình vuông bỏ đi hai tam giác vuông cân ở hai góc có cạnh góc vuông $\\frac{3}{4}$, nên xác suất bằng ngay $1 - \\left(\\frac{3}{4}\\right)^2 = \\frac{7}{16}$."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Trục đẳng phương và tâm đẳng phương trong mô hình trực tâm",
+      "theories": [
+        "truc_dang_phuong"
+      ],
+      "points": [
+        "Hai tứ giác nội tiếp $BFEC$ (đường tròn $(O_1)$ đường kính $BC$) và $AEHF$ (đường tròn $(O_2)$ đường kính $AH$) cắt nhau tại $E, F$, nên $EF$ chính là trục đẳng phương của $(O_1)$ và $(O_2)$.",
+        "Khi $M = EF \\cap BC$, ta có $M$ thuộc cả trục đẳng phương $EF$ lẫn đường thẳng $BC$ (trục đẳng phương của $(O)$ và $(O_1)$).",
+        "Theo định lý về tâm đẳng phương, $M$ có cùng phương tích đối với cả ba đường tròn $(O)$, $(O_1)$ và $(O_2)$, kéo theo $M$ nằm trên trục đẳng phương của $(O)$ và $(O_2)$, từ đó suy ra ngay các quan hệ đồng quy và vuông góc ở ý sau."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Bất đẳng thức đối xứng ba biến bằng Schur bậc ba",
+      "theories": [
+        "bat_dang_thuc_schur_bac_3"
+      ],
+      "points": [
+        "Biểu thức $4(ab + bc + ca) - 9abc \\le 1$ với $a + b + c = 1$ có hai trường hợp dấu bằng rất đặc trưng: tại tâm $(1/3; 1/3; 1/3)$ và tại biên $(1/2; 1/2; 0)$.",
+        "Bất kỳ bất đẳng thức đối xứng bậc ba nào đạt dấu bằng tại cả hai vị trí này đều dẫn thẳng về bất đẳng thức Schur bậc ba: $p^3 - 4pq + 9r \\ge 0$ (trong đó $p = a + b + c, q = ab + bc + ca, r = abc$).",
+        "Chỉ cần thay $p = 1$ vào dạng khai triển của Schur là thu ngay điều phải chứng minh, đồng thời học sinh có thể chứng minh lại Schur bằng cách giả sử $a \\ge b \\ge c$ rồi nhóm $(a - b)^2(a + b - c) + c(a - c)(b - c) \\ge 0$ để bài làm tự đứng vững."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương pháp lùi vô hạn và bất biến tô màu bàn cờ",
+      "theories": [
+        "phuong_phap_lui_vo_han",
+        "bat_bien_to_mau_ban_co"
+      ],
+      "points": [
+        "Ở ý a, phương trình thuần nhất $x^3 + 2y^3 + 4z^3 = 0$ không thể chặn nghiệm bằng bất đẳng thức vì các biến có thể mang dấu âm dương tùy ý.",
+        "Công cụ bắt buộc ở đây là phương pháp lùi vô hạn (Fermat): giả sử tồn tại nghiệm nguyên khác $(0; 0; 0)$, lần lượt chia hết cho $2$ kéo theo $x = 2x_1$, $y = 2y_1$, $z = 2z_1$ lại lập thành nghiệm nguyên mới có tổng trị tuyệt đối nhỏ hơn một nửa, vô lý vì số nguyên dương không thể giảm mãi.",
+        "Ở ý b, câu hỏi phủ quân domino $1 \\times 2$ lên bàn cờ $8 \\times 8$ khoét hai góc đối diện giải dứt điểm bằng tô màu đen trắng xen kẽ: mỗi quân domino luôn che đúng một ô đen và một ô trắng, trong khi hai góc đối diện cùng màu nên phần bàn cờ còn lại bị lệch đúng $2$ ô giữa hai màu, không thể phủ kín."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "examNumber": 13,
+  "title": "Đề minh họa số 13",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-13",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 13 nổi bật với bổ đề điểm chính giữa cung trong tam giác (tâm nội tiếp và đường tròn ngoại tiếp) cùng câu số học chứng minh vô nghiệm chia hết cho bình phương số nguyên tố 121."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Tử số $2\\sin 2x - 2\\sin x - 2\\cos x + 1$ nếu bung $\\sin 2x = 2\\sin x\\cos x$ sẽ tách thành $4\\sin x\\cos x - 2\\sin x - 2\\cos x + 1 = (2\\sin x - 1)(2\\cos x - 1)$.",
+        "Điểm hay của đề là mẫu số $\\cos 2x - \\sin x = -(2\\sin x - 1)(\\sin x + 1)$ cũng chứa đúng nhân tử $(2\\sin x - 1)$, nên nghiệm từ $2\\sin x - 1 = 0$ bị loại sạch, chỉ còn lại nhánh $2\\cos x - 1 = 0$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Giải tam giác thực tế",
+      "theories": [],
+      "points": [
+        "Bài toán đo chiều cao ngọn núi từ hai điểm $A, B$ không thẳng hàng với chân núi $H$ lặp lại hoàn toàn mô hình hai mặt phẳng của Câu 6 Đề 2 và Câu 6 Đề 6.",
+        "Ta giải tam giác ngang $HAB$ bằng định lý Sin để tìm $HA$ (hoặc $HB$), sau đó dùng tam giác vuông đứng tính chiều cao $h$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số tuyến tính cấp hai",
+      "theories": [
+        "phuong_trinh_dac_trung_cap_2"
+      ],
+      "points": [
+        "Phần thuần nhất $u_{n+2} = 5u_{n+1} - 6u_n$ quen thuộc từ Câu 2 Đề 6 (nay đã đủ khoảng cách để nhắc lại công cụ): phương trình đặc trưng $\\lambda^2 - 5\\lambda + 6 = 0$ cho hai nghiệm $\\lambda = 2, 3$, nên $u_n = A \\cdot 2^n + B \\cdot 3^n$.",
+        "Giải từ $u_1 = 1, u_2 = 5$ ra ngay $u_n = 3^n - 2^n$.",
+        "Khi đã có công thức đóng của $u_n$, sang ý tính tổng $S_n$, ta thay $u_k = 3^k - 2^k$ để kiểm tra xem mỗi phân thức có tách được thành hiệu sai phân hay không."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình đối xứng",
+      "theories": [],
+      "points": [
+        "Hệ đối xứng loại hai $x^2 + y = \\sqrt{5y + 1} + 8$ và $y^2 + x = \\sqrt{5x + 1} + 8$ có một bẫy tâm lý quen thuộc: nếu trừ hai phương trình theo vế, ta được $(x - y)(x + y - 1) = \\frac{5(y - x)}{\\sqrt{5y+1} + \\sqrt{5x+1}}$, dẫn tới trường hợp $x + y - 1 + \\frac{5}{\\sqrt{5y+1} + \\sqrt{5x+1}} = 0$.",
+        "Muốn chứng minh nhân tử này vô nghiệm (luôn dương), ta phải dùng ngay đánh giá từ phương trình gốc: $x^2 + y \\ge 8$ và $y^2 + x \\ge 8$ kết hợp $x, y \\ge -\\frac{1}{5}$ để chứng tỏ $x + y > 1$ (hoặc xét trực tiếp dấu của $x, y$).",
+        "Khi đã chốt được $x = y$, phương trình một ẩn còn lại giải nhanh bằng lượng liên hợp hoặc đặt ẩn phụ."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 8 trong Đề 7.",
+        "Ta đặt ẩn nghịch đảo $x = \\frac{1}{a}, y = \\frac{1}{b}, z = \\frac{1}{c}$ ($xyz = 1$) để đưa vế trái về $\\sum \\frac{x^2}{y + z}$, sau đó dùng Cauchy-Schwarz cộng mẫu và AM-GM ba số."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất phương trình mũ logarit",
+      "theories": [],
+      "points": [
+        "Tương tự Câu 6 Đề 11, ta viết $8 \\cdot 2^x = 2^{x + 3}$ rồi tách logarit của thương thành hiệu hai logarit để đưa bất phương trình về dạng $f(x^2 - 2x + 3) \\le f(x + 3)$ với hàm đồng biến $f(t) = \\log_2 t + 2^t$.",
+        "Điểm lợi hại của phương pháp hàm đồng biến là bất phương trình bảo toàn hoàn toàn chiều bất đẳng thức thành $x^2 - 2x + 3 \\le x + 3$, giải ra $0 \\le x \\le 3$ (thỏa mãn điều kiện $x > -3$)."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [
+        "bo_de_diem_chinh_giua_cung_tam_noi_tiep"
+      ],
+      "points": [
+        "Đây là một trong những cấu hình nền tảng nhất của hình học phẳng HSG: tia phân giác trong $AI$ cắt đường tròn ngoại tiếp $(O)$ tại điểm chính giữa cung $BC$ là $D$, kéo theo $DB = DC = DI$.",
+        "Kiến thức cốt lõi (thường gọi là bổ đề tâm nội tiếp và điểm chính giữa cung) chứng minh rất gọn bằng cách tính hai góc $\\widehat{DIB} = \\frac{\\widehat{A} + \\widehat{B}}{2}$ (góc ngoài $\\triangle ABI$) và $\\widehat{DBI} = \\widehat{DBC} + \\widehat{CBI} = \\frac{\\widehat{A} + \\widehat{B}}{2}$, nên $\\triangle DBI$ cân tại $D$.",
+        "Tính chất $D$ là tâm đường tròn ngoại tiếp $\\triangle IBC$ này mở đường trực tiếp cho mọi ý phụ phía sau liên quan đến đường kính $DE$ và trực tâm $H$."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Hình học tọa độ Oxy",
+      "theories": [],
+      "points": [
+        "Tìm tọa độ các đỉnh của tam giác cân $ABC$ khi biết cạnh đáy $BC$, đường cao $BH$ và đường thẳng $d$ chứa đỉnh $A$ có trình tự rất rõ: giao điểm $BC \\cap BH$ cho ngay đỉnh $B$.",
+        "Do $BH \\perp AC$, đường thẳng $AC$ có vectơ pháp tuyến là vectơ chỉ phương của $BH$.",
+        "Để tìm $A$, ta tận dụng tính chất cân tại $A$: góc giữa $AB$ và $BC$ bằng góc giữa $AC$ và $BC$ (hoặc đơn giản hơn, tham số hóa $A \\in d$ rồi lập phương trình $d(A, \\dots)$ hoặc dùng tọa độ hình chiếu để ép $AB = AC$)."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [
+        "cong_thuc_bernoulli"
+      ],
+      "points": [
+        "Ý đầu mô tả hai xạ thủ bắn độc lập $3$ phát với xác suất trúng khác nhau ($p_A = \\frac{2}{3}$, $p_B = \\frac{1}{2}$), yêu cầu tính xác suất số phát trúng của $A$ lớn hơn của $B$.",
+        "Áp dụng công thức Bernoulli cho từng xạ thủ để lập bảng phân phối xác suất $P(X = k)$ và $P(Y = j)$ với $k, j \\in \\{0; 1; 2; 3\\}$.",
+        "Vì hai xạ thủ bắn độc lập nên $P(X > Y) = \\sum_{k > j} P(X = k)P(Y = j)$.",
+        "Viết gọn thành bảng $4 \\times 4$ hoặc cộng theo $k = 1, 2, 3$ giúp tính tay hoàn toàn không bị sót."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Số học chia hết",
+      "theories": [
+        "xet_chia_het_p_binh"
+      ],
+      "points": [
+        "Yêu cầu tìm $n$ sao cho $n^2 + 3n + 5$ chia hết cho $121 = 11^2$ là bài toán mẫu mực về kỹ thuật xét chia hết cho bình phương số nguyên tố $p^2$.",
+        "Muốn một biểu thức chia hết cho $11^2$, điều kiện cần trước hết là nó phải chia hết cho $11$.",
+        "Nhân $4$ để gom bình phương: $4(n^2 + 3n + 5) = (2n + 3)^2 + 11$.",
+        "Do biểu thức chia hết cho $11$ nên $(2n + 3)^2 \\vdots 11$, mà $11$ là số nguyên tố nên buộc $2n + 3 \\vdots 11$, kéo theo $(2n + 3)^2 \\vdots 121$.",
+        "Thế nhưng khi đó $(2n + 3)^2 + 11$ chỉ chia hết cho $11$ mà không thể chia hết cho $121$, mâu thuẫn.",
+        "Vậy không tồn tại số nguyên dương $n$ nào thỏa mãn."
+      ]
+    }
+  ]
+}

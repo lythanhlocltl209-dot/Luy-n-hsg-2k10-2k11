@@ -1,0 +1,106 @@
+{
+  "examNumber": 22,
+  "title": "Đề minh họa số 22",
+  "subtitle": "Định hướng tư duy, ý tưởng giải và kiến thức nền tảng chọn lọc",
+  "tag": "LTL-22",
+  "type": "commentary",
+  "author": "Lý Thành Lộc – LTL",
+  "questionCount": 10,
+  "overview": [
+    "Đề số 22 đánh dấu bộ đề chuẩn 4 file mới với cấu trúc cân đối giữa hàm đặc trưng, cực trị hàm bậc ba, hình học đường đối trung và tổ hợp chọn phần tử không kề nhau có ràng buộc chia hết cho 3."
+  ],
+  "commentaries": [
+    {
+      "number": 1,
+      "topic": "Phương trình lượng giác",
+      "theories": [],
+      "points": [
+        "Phương trình trùng khớp về bản chất với Câu 1 Đề 17: tử số tách thành $2\\sin x(\\cos 2x - \\sin x)$, sau đó loại nghiệm vi phạm mẫu $2\\cos 2x - 1 \\ne 0$."
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "Bất phương trình mũ logarit",
+      "theories": [],
+      "points": [
+        "Hướng giải lặp lại hoàn toàn Câu 6 Đề 13 và Câu 6 Đề 16.",
+        "Chuyển các hạng tử cùng biểu thức về một vế tạo ra $f(x^2 - 2x + 5) \\ge f(3x - 1)$ với hàm đồng biến $f(t) = \\log_2 t + 2^t$, đưa ngay về bất phương trình bậc hai trên miền $x > \\frac{1}{3}$."
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số và giới hạn tổng",
+      "theories": [],
+      "points": [
+        "Cấu trúc dãy $u_{n+1} = u_n^2 - 3u_n + 4$ tương tự Câu 2 Đề 3 và Câu 3 Đề 14.",
+        "Phân tích $u_{n+1} - 2 = (u_n - 1)(u_n - 2)$ cho thấy ngay dãy tăng ngặt lớn hơn $2$, đồng thời cung cấp đẳng thức sai phân $\\frac{1}{u_n - 1} = \\frac{1}{u_n - 2} - \\frac{1}{u_{n+1} - 2}$ để khử dây chuyền tổng nghịch đảo."
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình đại số",
+      "theories": [],
+      "points": [
+        "Phương trình thứ nhất của hệ viết gọn thành $(x - 1)^3 + 2(x - 1) = (\\sqrt{y + 1})^3 + 2\\sqrt{y + 1}$, lặp lại trực tiếp ý tưởng của Câu 4 Đề 11.",
+        "Từ tính đồng biến của $f(t) = t^3 + 2t$ suy ra $\\sqrt{y + 1} = x - 1$ (kéo theo điều kiện $x \\ge 1$ và $y = (x - 1)^2 - 1$).",
+        "Thế vào phương trình căn thứ hai ta thu được $\\sqrt{2x + 3} + \\sqrt{x^2 - 2x + 13} = 7$, vế trái đồng biến ngặt trên $[1; +\\infty)$ nên có nghiệm duy nhất nhẩm được ngay."
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Cực trị hàm bậc ba",
+      "theories": [],
+      "points": [
+        "Bài toán cực trị hàm bậc ba có đạo hàm $y' = 3[(x - m)^2 - 1]$ rất đẹp vì hai điểm cực trị luôn là $x_1 = m - 1$ và $x_2 = m + 1$ với mọi $m$.",
+        "Ta tính tường minh tọa độ $A(m - 1; m + 2)$ và $B(m + 1; m - 2)$ rồi dùng công thức diện tích tam giác theo tọa độ đỉnh gốc $O$: $S_{OAB} = \\frac{1}{2}|x_A y_B - x_B y_A|$.",
+        "Phép tính này tránh hoàn toàn việc phải viết phương trình đường thẳng $AB$ và tính khoảng cách từ $O$ đến $AB$."
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức đại số",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 8 Đề 8 và Câu 5 Đề 15.",
+        "Ta vẫn tách $\\frac{a^2}{a + 2b^2} = a - \\frac{2ab^2}{a + 2b^2}$ rồi đánh giá mẫu bằng AM-GM ba số $a + b^2 + b^2$."
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng",
+      "theories": [],
+      "points": [
+        "Cấu hình hai tiếp tuyến tại $B, C$ cắt nhau tại $T$ và cát tuyến $AT$ cắt $(O)$ tại $D$ lặp lại trực tiếp Câu 7 Đề 10.",
+        "Đẳng thức $AB \\cdot DC = AC \\cdot DB$ suy ngay từ hai cặp tam giác đồng dạng $\\triangle TBD \\sim \\triangle TAB$ và $\\triangle TCD \\sim \\triangle TAC$.",
+        "Để chứng minh $A, M, D, O$ đồng viên, ta dùng phương tích $TM \\cdot TO = TB^2 = TD \\cdot TA$ (với $TM \\cdot TO = TB^2$ là hệ thức lượng trong tam giác vuông $TBO$ có đường cao $BM$)."
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Đường tròn trong Oxy",
+      "theories": [],
+      "points": [
+        "Bài toán này lặp lại hoàn toàn Câu 5 trong Đề 3: góc giữa hai tiếp tuyến bằng $90^\\circ$ biến tứ giác $IBAC$ thành hình vuông cạnh $R = \\sqrt{10}$, nên chỉ cần giải điều kiện $IA = R\\sqrt{2} = 2\\sqrt{5}$ với $A \\in d$."
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp và xác suất",
+      "theories": [],
+      "points": [
+        "Ý đầu là phiên bản nâng cấp của Câu 9 Đề 20: thay điều kiện tổng chẵn bằng điều kiện tổng chia hết cho $3$.",
+        "Dùng cùng phép dịch chỉ số $b_i = a_i - (i - 1)$ như Câu 9 Đề 20, ta có $\\sum a_i = \\sum b_i + 6$, mà $6$ chia hết cho $3$ nên $\\sum a_i \\vdots 3 \\iff \\sum b_i \\vdots 3$.",
+        "Ta phân hoạch tập $\\{1; \\dots; 12\\}$ thành ba nhóm số dư mod $3$ (mỗi nhóm đúng $4$ phần tử) rồi đếm các bộ $4$ số có tổng chia hết cho $3$ theo cấu trúc số dư."
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Phương trình nghiệm nguyên tố",
+      "theories": [],
+      "points": [
+        "Bài toán này trùng khớp hoàn toàn với Câu 10 trong Đề 15.",
+        "Xét tính chẵn lẻ ép một trong hai số $p, q$ bằng $2$, đưa về $2^q + q^2 = r$ rồi xét chia hết cho $3$."
+      ]
+    }
+  ]
+}
