@@ -1,0 +1,112 @@
+{
+  "examNumber": 29,
+  "title": "Đề minh họa số 29",
+  "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+  "tag": "LTL",
+  "type": "essay",
+  "durationMinutes": 180,
+  "totalPoints": 20.0,
+  "questionCount": 10,
+  "questions": [
+    {
+      "number": 1,
+      "topic": "Lượng giác: Phương trình đa biến nhân tử hóa",
+      "skill": "Lượng giác: Phương trình đa biến nhân tử hóa",
+      "difficulty": "TH - VD",
+      "points": 2.0,
+      "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\sin2x+\\cos2x+3\\sin x-\\cos x-2=0.$$",
+      "solution": "Phân tích nhân tử (1,00 điểm): $\\left(2\\sin x-1\\right)\\left(\\cos x-\\sin x+1\\right)=0$.\nGiải (1,00 điểm): $x=\\frac{\\pi}{6}+k2\\pi;\\frac{5\\pi}{6}+k2\\pi;\\frac{\\pi}{2}+k2\\pi;\\pi +k2\\pi$ ($k\\in \\mathbb{Z}$).",
+      "finalAnswer": "Giải (1,00 điểm): $x=\\frac{\\pi}{6}+k2\\pi;\\frac{5\\pi}{6}+k2\\pi;\\frac{\\pi}{2}+k2\\pi;\\pi +k2\\pi$ ($k\\in \\mathbb{Z}$)"
+    },
+    {
+      "number": 2,
+      "topic": "Mũ - Logarit: Hàm đặc trưng f(t)=2ᵗ+t",
+      "skill": "Mũ - Logarit: Hàm đặc trưng f(t)=2ᵗ+t",
+      "difficulty": "VD",
+      "points": 2.0,
+      "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$2^{x^{2}-1}+x^{2}-1=2^{x+5}+x+5.$$",
+      "solution": "Hàm đặc trưng $f\\left(t\\right)=2^{t}+t$ đồng biến trên $\\mathbb{R}$. Suy ra $x^{2}-1=x+5\\Leftrightarrow x^{2}-x-6=0\\Leftrightarrow x=-2$ hoặc $x=3$.",
+      "finalAnswer": "Hàm đặc trưng $f\\left(t\\right)=2^{t}+t$ đồng biến trên $\\mathbb{R}$. Suy ra $x^{2}-1=x+5\\Leftrightarrow x^{2}-x-6=0\\Leftrightarrow x=-2$ hoặc $x=3$"
+    },
+    {
+      "number": 3,
+      "topic": "Dãy số & Giới hạn: Nghịch đảo truy hồi & tổng sai phân",
+      "skill": "Dãy số & Giới hạn: Nghịch đảo truy hồi & tổng sai phân",
+      "difficulty": "VD",
+      "points": 2.0,
+      "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=\\frac{1}{2}$ và\n$$u_{n+1}=\\frac{u_{n}}{2u_{n}+1}, \\forall n\\in \\mathbb{N}^*.$$\na) (1,0 điểm) Tìm công thức số hạng tổng quát của dãy số $\\left(u_{n}\\right)$.\nb) (1,0 điểm) Tính giới hạn $\\lim_{n\\to +\\infty}\\sum_{k=1}^{n}u_{k}u_{k+1}$.",
+      "solution": "a) (1,0 điểm): $\\frac{1}{u_{n+1}}=\\frac{1}{u_{n}}+2\\Rightarrow \\frac{1}{u_{n}}=2n\\Rightarrow u_{n}=\\frac{1}{2n}$.\nb) (1,0 điểm): $u_{k}u_{k+1}=\\frac{1}{4}\\left(\\frac{1}{k}-\\frac{1}{k+1}\\right)\\Rightarrow \\lim_{n\\to +\\infty}S_{n}=\\frac{1}{4}$.",
+      "finalAnswer": "b) (1,0 điểm): $u_{k}u_{k+1}=\\frac{1}{4}\\left(\\frac{1}{k}-\\frac{1}{k+1}\\right)\\Rightarrow \\lim_{n\\to +\\infty}S_{n}=\\frac{1}{4}$"
+    },
+    {
+      "number": 4,
+      "topic": "Hệ phương trình: Đối xứng theo biến tịnh tiến (x-1; y-1)",
+      "skill": "Hệ phương trình: Đối xứng theo biến tịnh tiến (x-1; y-1)",
+      "difficulty": "VD",
+      "points": 2.0,
+      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+y^{2}-2x-2y=2 \\\\ \\left(x-1\\right)\\left(y-1\\right)=1. \\end{cases}$$",
+      "solution": "Đặt $u=x-1,v=y-1$: $u^{2}+v^{2}=4,uv=1\\Rightarrow u+v=\\pm \\sqrt{6},u-v=\\pm \\sqrt{2}$.\nKết luận 4 nghiệm: $\\left(1\\pm \\frac{\\sqrt{6}+\\sqrt{2}}{2};1\\pm \\frac{\\sqrt{6}-\\sqrt{2}}{2}\\right)$ và các hoán vị tương ứng.",
+      "finalAnswer": "4 nghiệm: $\\left(1\\pm \\frac{\\sqrt{6}+\\sqrt{2}}{2};1\\pm \\frac{\\sqrt{6}-\\sqrt{2}}{2}\\right)$ và các hoán vị tương ứng"
+    },
+    {
+      "number": 5,
+      "topic": "Toán thực tế: Tối ưu chi phí đường ống (đạo hàm)",
+      "skill": "Toán thực tế: Tối ưu chi phí đường ống (đạo hàm)",
+      "difficulty": "VD",
+      "points": 2.0,
+      "stem": "Một nhà máy tại $A$ trên bờ sông thẳng cần nối đường ống đến trạm bơm $B$ cách bờ $BH=3$ km ($AH=4$ km). Chi phí trên bờ là $3$ tỷ đồng/km, dưới nước là $5$ tỷ đồng/km. Ống nối từ $A$ đến $M\\in AH$ ($HM=x$, $0\\le x\\le 4$) rồi nối thẳng đến $B$.\na) (1,0 điểm) Lập hàm số biểu thị tổng chi phí $C\\left(x\\right)$ (tỷ đồng) theo $x$.\nb) (1,0 điểm) Tìm $x$ để tổng chi phí lắp đặt nhỏ nhất và tính chi phí nhỏ nhất đó.",
+      "solution": "a) (1,0 điểm): $C\\left(x\\right)=3\\left(4-x\\right)+5\\sqrt{x^{2}+9}$, $x\\in [0;4]$.\nb) (1,0 điểm): $C'\\left(x\\right)=0\\Leftrightarrow x=\\frac{9}{4}=2,25$ km. Chi phí nhỏ nhất $C\\left(2,25\\right)=24$ tỷ đồng.",
+      "finalAnswer": "b) (1,0 điểm): $C'\\left(x\\right)=0\\Leftrightarrow x=\\frac{9}{4}=2,25$ km. Chi phí nhỏ nhất $C\\left(2,25\\right)=24$ tỷ đồng"
+    },
+    {
+      "number": 6,
+      "topic": "Bất đẳng thức: Kỹ thuật Cauchy ngược dấu (AM-GM)",
+      "skill": "Bất đẳng thức: Kỹ thuật Cauchy ngược dấu (AM-GM)",
+      "difficulty": "VDC",
+      "points": 2.0,
+      "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $a+b+c=3$. Chứng minh rằng:\n$$\\frac{a^{2}}{a+2b^{2}}+\\frac{b^{2}}{b+2c^{2}}+\\frac{c^{2}}{c+2a^{2}}\\ge 1.$$",
+      "solution": "Cauchy ngược dấu: $\\frac{a^{2}}{a+2b^{2}}=a-\\frac{2ab^{2}}{a+2b^{2}}\\ge a-\\frac{2}{3}\\sqrt[3]{a^{2}}\\ge a-\\frac{2}{9}\\left(a+b+ab\\right)$.\nCộng chu trình và dùng $ab+bc+ca\\le 3$ được $VT\\ge 3-\\frac{2}{9}\\left(6+3\\right)=1$. Dấu bằng khi $a=b=c=1$.",
+      "finalAnswer": "Cộng chu trình và dùng $ab+bc+ca\\le 3$ được $VT\\ge 3-\\frac{2}{9}\\left(6+3\\right)=1$. Dấu bằng khi $a=b=c=1$"
+    },
+    {
+      "number": 7,
+      "topic": "Hình học phẳng: Tâm nội tiếp tam giác trực tâm & đối xứng",
+      "skill": "Hình học phẳng: Tâm nội tiếp tam giác trực tâm & đối xứng",
+      "difficulty": "VD",
+      "points": 2.0,
+      "stem": "Cho tam giác nhọn $ABC$ nội tiếp $\\left(O\\right)$, chân các đường cao là $D,E,F$ và trực tâm là $H$.\na) (1,0 điểm) Chứng minh bốn điểm $A,F,H,E$ cùng thuộc một đường tròn và $H$ là tâm đường tròn nội tiếp $\\triangle DEF$.\nb) (1,0 điểm) Đường thẳng $AD$ cắt $\\left(O\\right)$ tại $K\\ne A$. Chứng minh $D$ là trung điểm của đoạn $HK$.",
+      "solution": "a) (1,0 điểm): $\\widehat{AFH}=\\widehat{AEH}=90^\\circ\\Rightarrow AFHE$ nội tiếp. Các tứ giác nội tiếp suy ra $\\widehat{HDF}=\\widehat{HDE}$, nên $H$ là tâm nội tiếp $\\triangle DEF$.\nb) (1,0 điểm): $\\widehat{CBK}=\\widehat{CAK}=\\widehat{CBH}$ và $BC\\perp HK\\Rightarrow D$ là trung điểm $HK$.",
+      "finalAnswer": "b) (1,0 điểm): $\\widehat{CBK}=\\widehat{CAK}=\\widehat{CBH}$ và $BC\\perp HK\\Rightarrow D$ là trung điểm $HK$"
+    },
+    {
+      "number": 8,
+      "topic": "Tọa độ Oxy: Đường cao, diện tích & trực tâm tam giác",
+      "skill": "Tọa độ Oxy: Đường cao, diện tích & trực tâm tam giác",
+      "difficulty": "VD",
+      "points": 2.0,
+      "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có $A\\left(1;1\\right)$, $B\\left(5;3\\right)$ và $C\\left(2;6\\right)$.\na) (1,0 điểm) Viết phương trình đường cao $AH$ của tam giác $ABC$ và tính diện tích tam giác $ABC$.\nb) (1,0 điểm) Tìm tọa độ trực tâm $H_{0}$ của tam giác $ABC$.",
+      "solution": "a) (1,0 điểm): $AH:x-y=0$; $S_{\\triangle ABC}=9$.\nb) (1,0 điểm): $BH:x+5y-20=0$. Giao $AH$ cho trực tâm $H_{0}\\left(\\frac{10}{3};\\frac{10}{3}\\right)$.",
+      "finalAnswer": "b) (1,0 điểm): $BH:x+5y-20=0$. Giao $AH$ cho trực tâm $H_{0}\\left(\\frac{10}{3};\\frac{10}{3}\\right)$"
+    },
+    {
+      "number": 9,
+      "topic": "Tổ hợp - Xác suất (TDM CĐ 03 & 15): Tổng số & hình chữ nhật",
+      "skill": "Tổ hợp - Xác suất (TDM CĐ 03 & 15): Tổng số & hình chữ nhật",
+      "difficulty": "VDC",
+      "points": 2.0,
+      "stem": "a) (1,0 điểm) Từ tập hợp $A={1;2;3;4;5}$, lập tất cả các số tự nhiên có $5$ chữ số đôi một khác nhau. Tính tổng tất cả các số lập được.\nb) (1,0 điểm) Cho đa giác đều $10$ đỉnh nội tiếp $\\left(O\\right)$. Chọn ngẫu nhiên $4$ đỉnh tạo thành một tứ giác. Tính xác suất để tứ giác là hình chữ nhật.",
+      "solution": "a) (1,0 điểm): $5!=120$ số; mỗi chữ số xuất hiện $4!=24$ lần mỗi hàng. Tổng $=24\\cdot 15\\cdot 11111=3999960$.\nb) (1,0 điểm): $n\\left(\\Omega\\right)=C_{10}^{4}=210$. Số hình chữ nhật $=C_{5}^{2}=10$. Xác suất $P=\\frac{1}{21}$.",
+      "finalAnswer": "b) (1,0 điểm): $n\\left(\\Omega\\right)=C_{10}^{4}=210$. Số hình chữ nhật $=C_{5}^{2}=10$. Xác suất $P=\\frac{1}{21}$"
+    },
+    {
+      "number": 10,
+      "topic": "Số học: Chia hết đa thức & đồng dư modulo 3",
+      "skill": "Số học: Chia hết đa thức & đồng dư modulo 3",
+      "difficulty": "VDC",
+      "points": 2.0,
+      "stem": "a) (1,0 điểm) Tìm tất cả các số nguyên dương $n$ sao cho $n^{2}+3$ chia hết cho $n-1$.\nb) (1,0 điểm) Chứng minh rằng phương trình $x^{2}-3y^{2}=2$ không có nghiệm nguyên $\\left(x;y\\right)$.\n--- HẾT ---\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Cán bộ coi thi không giải thích gì thêm.",
+      "solution": "a) (1,0 điểm): $n^{2}+3=\\left(n-1\\right)\\left(n+1\\right)+4\\Rightarrow \\left(n-1\\right)|4\\Rightarrow n\\in {2;3;5}$.\nb) (1,0 điểm): Xét modulo $3$: $x^{2}\\equiv 2 (\\mod 3)$ vô lí vì số chính phương chỉ đồng dư $0$ hoặc $1 (\\mod 3)$.",
+      "finalAnswer": "b) (1,0 điểm): Xét modulo $3$: $x^{2}\\equiv 2 (\\mod 3)$ vô lí vì số chính phương chỉ đồng dư $0$ hoặc $1 (\\mod 3)$"
+    }
+  ]
+}
