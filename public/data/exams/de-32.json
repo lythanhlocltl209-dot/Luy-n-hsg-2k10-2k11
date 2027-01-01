@@ -2,10 +2,11 @@
   "examNumber": 32,
   "title": "Đề minh họa số 32",
   "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+  "author": "Lý Thành Lộc",
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,9 +14,9 @@
       "topic": "Lượng giác: Phương trình đa biến nhân tử hóa",
       "skill": "Lượng giác: Phương trình đa biến nhân tử hóa",
       "difficulty": "TH - VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin2x-\\cos2x+3\\sin x-\\cos x-1}{2\\cos x-1}=0.$$",
-      "solution": "ĐK: $\\cos x\\ne \\frac{1}{2}$. Tử số: $\\left(2\\sin x-1\\right)\\left(\\cos x+\\sin x+2\\right)=0\\Rightarrow \\sin x=\\frac{1}{2}$. Nghiệm: $x=\\frac{\\pi}{6}+k2\\pi$ hoặc $x=\\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$).",
+      "solution": "- Điều kiện xác định (0,25 điểm): $2\\cos x - 1 \\neq 0 \\iff x \\neq \\pm\\dfrac{\\pi}{3} + k2\\pi\\ (k \\in \\mathbb{Z})$.\n- Biến đổi tử thức (0,75 điểm):\n$$\n\\begin{align*} \\sin 2x - \\cos 2x + 3\\sin x - \\cos x - 1 &= 2\\sin x\\cos x - (1 - 2\\sin^2 x) + 3\\sin x - \\cos x - 1 \\\\ &= \\cos x(2\\sin x - 1) + (2\\sin^2 x + 3\\sin x - 2) \\\\ &= (2\\sin x - 1)(\\cos x + \\sin x + 2) = 0. \\end{align*}\n$$\n\n- Giải phương trình (0,50 điểm): Vì $\\cos x + \\sin x \\ge -\\sqrt{2} > -2$, nên $\\cos x + \\sin x + 2 > 0$. Do đó $2\\sin x - 1 = 0 \\iff \\sin x = \\dfrac{1}{2} \\iff x = \\dfrac{\\pi}{6} + k2\\pi$ hoặc $x = \\dfrac{5\\pi}{6} + k2\\pi\\ (k \\in \\mathbb{Z})$.\n- Đối chiếu điều kiện và kết luận (0,50 điểm): Cả hai họ nghiệm đều thỏa mãn điều kiện xác định. Vậy $S = \\left\\{\\dfrac{\\pi}{6} + k2\\pi;\\ \\dfrac{5\\pi}{6} + k2\\pi \\;\\middle|\\; k \\in \\mathbb{Z}\\right\\}$.",
       "finalAnswer": "$x=\\frac{\\pi}{6}+k2\\pi$ hoặc $x=\\frac{5\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$)"
     },
     {
@@ -23,19 +24,19 @@
       "topic": "Mũ - Logarit: Phân tích nhân tử phương trình mũ",
       "skill": "Mũ - Logarit: Phân tích nhân tử phương trình mũ",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình mũ sau trên $\\mathbb{R}$:\n$$5^{x^{2}-3x}+5^{x+3}=5^{x^{2}-2x+3}+1.$$",
-      "solution": "Phân tích nhân tử: $\\left(5^{x^{2}-3x}-1\\right)\\left(1-5^{x+3}\\right)=0\\Rightarrow x\\in {-3;0;3}$.",
-      "finalAnswer": "Phân tích nhân tử: $\\left(5^{x^{2}-3x}-1\\right)\\left(1-5^{x+3}\\right)=0\\Rightarrow x\\in {-3;0;3}$"
+      "solution": "- Chuyển vế và phân tích nhân tử (1,00 điểm):\n$$\n5^{x^2 - 3x} - 5^{x^2 - 2x + 3} + 5^{x + 3} - 1 = 0 \\iff 5^{x^2 - 3x}\\left(1 - 5^{x + 3}\\right) - \\left(1 - 5^{x + 3}\\right) = 0\n$$\n\n$$\n\\iff \\left(5^{x^2 - 3x} - 1\\right)\\left(1 - 5^{x + 3}\\right) = 0.\n$$\n\n- Giải hai trường hợp (0,75 điểm):\n- $5^{x^2 - 3x} = 1 \\iff x^2 - 3x = 0 \\iff x = 0$ hoặc $x = 3$.\n- $5^{x + 3} = 1 \\iff x + 3 = 0 \\iff x = -3$.\n- Kết luận (0,25 điểm): Tập nghiệm là $S = \\{-3;\\ 0;\\ 3\\}$.",
+      "finalAnswer": "Phân tích nhân tử: $\\left(5^{x^{2}-3x}-1\\right)\\left(1-5^{x+3}\\right)=0\\Rightarrow x\\in \\{-3;0;3\\}$"
     },
     {
       "number": 3,
       "topic": "Dãy số & Giới hạn: Sai phân cấp 2 & giới hạn phân thức",
       "skill": "Dãy số & Giới hạn: Sai phân cấp 2 & giới hạn phân thức",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=2$, $u_{2}=5$ và $u_{n+2}=5u_{n+1}-6u_{n}$, $\\forall n\\in \\mathbb{N}^*$.\na) (1,0 điểm) Tìm công thức số hạng tổng quát của dãy số $\\left(u_{n}\\right)$.\nb) (1,0 điểm) Tính giới hạn $\\lim_{n\\to +\\infty}\\frac{u_{n+1}+u_{n}}{3^{n}}$.",
-      "solution": "a) $r^{2}-5r+6=0\\Rightarrow u_{n}=2^{n-1}+3^{n-1}$.\nb) $\\frac{u_{n+1}+u_{n}}{3^{n}}=\\frac{3}{2}\\left(\\frac{2}{3}\\right)^{n}+\\frac{4}{3}\\to \\frac{4}{3}$.",
+      "solution": "a) (1,0 điểm):\n- Phương trình đặc trưng: $r^2 - 5r + 6 = 0 \\iff r = 2$ hoặc $r = 3$. (0,25 điểm)\n- Nghiệm tổng quát: $u_n = A \\cdot 2^n + B \\cdot 3^n$. Từ $u_1 = 2, u_2 = 5$, ta có hệ:\n$$\n\\begin{cases} 2A + 3B = 2 \\\\ 4A + 9B = 5 \\end{cases} \\iff \\begin{cases} A = \\dfrac{1}{2} \\\\ B = \\dfrac{1}{3}. \\end{cases}\n$$\n\n- Vậy $u_n = 2^{n-1} + 3^{n-1}$ với mọi $n \\in \\mathbb{N}^*$. (0,75 điểm) b) (1,0 điểm):\n- Thay $u_{n+1} = 2^n + 3^n$ và $u_n = 2^{n-1} + 3^{n-1}$:\n$$\n\\frac{u_{n+1} + u_n}{3^n} = \\frac{3}{2}\\left(\\frac{2}{3}\\right)^n + 1 + \\frac{1}{3} = \\frac{3}{2}\\left(\\frac{2}{3}\\right)^n + \\frac{4}{3}. \\quad \\text{(0,50 điểm)}\n$$\n\n- Do $\\displaystyle\\lim_{n \\to +\\infty} \\left(\\frac{2}{3}\\right)^n = 0$, ta có $\\displaystyle\\lim_{n \\to +\\infty} \\frac{u_{n+1} + u_n}{3^n} = \\frac{4}{3}$. (0,50 điểm)",
       "finalAnswer": "b) $\\frac{u_{n+1}+u_{n}}{3^{n}}=\\frac{3}{2}\\left(\\frac{2}{3}\\right)^{n}+\\frac{4}{3}\\to \\frac{4}{3}$"
     },
     {
@@ -43,9 +44,9 @@
       "topic": "Hệ phương trình: Đối xứng loại 1, ẩn phụ (S; P)",
       "skill": "Hệ phương trình: Đối xứng loại 1, ẩn phụ (S; P)",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+y^{2}+x+y=8 \\\\ xy+x+y=5. \\end{cases}$$",
-      "solution": "Đặt $S=x+y,P=xy$: $S^{2}+3S-18=0\\Rightarrow S=3,P=2$ (nhận) hoặc $S=-6,P=11$ (loại). Nghiệm: $\\left(1;2\\right),\\left(2;1\\right)$.",
+      "solution": "- Đặt ẩn phụ (0,50 điểm): Đặt $S = x + y$, $P = xy$ ($S^2 \\ge 4P$). Hệ trở thành: $\\begin{cases} S^2 - 2P + S = 8 \\\\ S + P = 5. \\end{cases}$\n- Giải theo $S, P$ (0,75 điểm): Thế $P = 5 - S$: $S^2 + 3S - 18 = 0 \\iff S = 3$ hoặc $S = -6$.\n- $S = 3 \\implies P = 2$ ($S^2 - 4P = 1 > 0$, nhận).\n- $S = -6 \\implies P = 11$ ($S^2 - 4P = -8 < 0$, loại).\n- Kết luận (0,75 điểm): Với $S = 3, P = 2$, $t^2 - 3t + 2 = 0 \\iff t \\in \\{1; 2\\}$. Vậy $(x; y) \\in \\{(1; 2);\\ (2; 1)\\}$.",
       "finalAnswer": "$\\left(1;2\\right),\\left(2;1\\right)$"
     },
     {
@@ -53,9 +54,9 @@
       "topic": "Toán thực tế: Tối ưu doanh thu bán vé (đạo hàm)",
       "skill": "Toán thực tế: Tối ưu doanh thu bán vé (đạo hàm)",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một nhà hát có $500$ chỗ ngồi. Hiện tại với giá vé $80$ nghìn đồng/vé, mỗi buổi diễn bán hết $500$ vé. Cứ tăng giá thêm $10$ nghìn đồng thì số vé bán ra giảm $25$ vé.\na) (1,0 điểm) Gọi $x$ (nghìn đồng) là mức tăng giá vé ($x\\ge 0$). Lập hàm số doanh thu $R\\left(x\\right)$ theo $x$.\nb) (1,0 điểm) Xác định giá vé mới để doanh thu lớn nhất và tính doanh thu lớn nhất đó.",
-      "solution": "a) $R\\left(x\\right)=\\left(80+x\\right)\\left(500-2,5x\\right)=-2,5x^{2}+300x+40000$ ($0\\le x\\le 200$).\nb) Max tại $x=60$: giá vé mới $140$ nghìn đồng/vé, doanh thu $49$ triệu đồng.",
+      "solution": "a) (1,0 điểm):\n- Giá vé mới là $80 + x$ (nghìn đồng); số vé bán ra là $500 - \\dfrac{25}{10}x = 500 - 2{,}5x$ (vé). (0,50 điểm)\n- Tổng doanh thu: $R(x) = (80 + x)(500 - 2{,}5x) = -2{,}5x^2 + 300x + 40\\,000$, với $0 \\le x \\le 200$. (0,50 điểm) b) (1,0 điểm):\n- $R'(x) = -5x + 300 = 0 \\iff x = 60 \\in [0; 200]$. (0,50 điểm)\n- Giá vé mới để doanh thu lớn nhất là $80 + 60 = 140$ nghìn đồng/vé; doanh thu lớn nhất là $R(60) = 49\\,000$ nghìn đồng ($49$ triệu đồng). (0,50 điểm)",
       "finalAnswer": "b) Max tại $x=60$: giá vé mới $140$ nghìn đồng/vé, doanh thu $49$ triệu đồng"
     },
     {
@@ -63,9 +64,9 @@
       "topic": "Bất đẳng thức: AM-GM & đẳng thức phụ abc = 1",
       "skill": "Bất đẳng thức: AM-GM & đẳng thức phụ abc = 1",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $abc=1$. Chứng minh rằng:\n$$\\frac{1}{a^{2}+2b^{2}+3}+\\frac{1}{b^{2}+2c^{2}+3}+\\frac{1}{c^{2}+2a^{2}+3}\\le \\frac{1}{2}.$$",
-      "solution": "AM-GM: $a^{2}+2b^{2}+3\\ge 2\\left(ab+b+1\\right)$. Với $abc=1$, $\\sum \\frac{1}{ab+b+1}=1\\Rightarrow VT\\le \\frac{1}{2}$. Dấu bằng khi $a=b=c=1$.",
+      "solution": "- Áp dụng bất đẳng thức AM–GM cho mẫu thức (0,75 điểm):\n$$\na^2 + 2b^2 + 3 = (a^2 + b^2) + (b^2 + 1) + 2 \\ge 2ab + 2b + 2 = 2(ab + b + 1).\n$$\nTương tự cho hai phân thức còn lại, suy ra:\n$$\n\\text{VT} \\le \\frac{1}{2}\\left(\\frac{1}{ab + b + 1} + \\frac{1}{bc + c + 1} + \\frac{1}{ca + a + 1}\\right).\n$$\n\n- Chứng minh đẳng thức phụ với $abc = 1$ (1,00 điểm):\n$$\n\\frac{1}{ab + b + 1} + \\frac{1}{bc + c + 1} + \\frac{1}{ca + a + 1} = \\frac{1}{ab + b + 1} + \\frac{ab}{1 + ab + b} + \\frac{b}{b + 1 + ab} = 1.\n$$\n\n- Kết luận (0,25 điểm): Vậy $\\text{VT} \\le \\dfrac{1}{2}$. Dấu bằng xảy ra khi và chỉ khi $a = b = c = 1$.",
       "finalAnswer": "AM-GM: $a^{2}+2b^{2}+3\\ge 2\\left(ab+b+1\\right)$. Với $abc=1$, $\\sum \\frac{1}{ab+b+1}=1\\Rightarrow VT\\le \\frac{1}{2}$. Dấu bằng khi $a=b=c=1$"
     },
     {
@@ -73,9 +74,9 @@
       "topic": "Hình học phẳng: Hệ thức lượng & tứ giác nội tiếp BDEC",
       "skill": "Hình học phẳng: Hệ thức lượng & tứ giác nội tiếp BDEC",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác $ABC$ vuông tại $A$ ($AB<AC$), đường cao $AH$. Kẻ $HD\\perp AB$ tại $D$, $HE\\perp AC$ tại $E$.\na) (1,0 điểm) Chứng minh tứ giác $ADHE$ là hình chữ nhật và $AD\\cdot AB=AE\\cdot AC$.\nb) (1,0 điểm) Chứng minh tứ giác $BDEC$ nội tiếp và nếu tia $DE$ cắt tia $CB$ tại $M$ thì $MD\\cdot ME=MB\\cdot MC$.",
-      "solution": "a) $ADHE$ có 3 góc vuông nên là hình chữ nhật; $AD\\cdot AB=AH^{2}=AE\\cdot AC$.\nb) $\\triangle ADE∽\\triangle ACB\\Rightarrow BDEC$ nội tiếp. $\\triangle MDB∽\\triangle MCE\\Rightarrow MD\\cdot ME=MB\\cdot MC$.",
+      "solution": "a) (1,0 điểm):\n- Vì $\\widehat{DAE} = \\widehat{ADH} = \\widehat{AEH} = 90^\\circ$, nên tứ giác $ADHE$ là hình chữ nhật. (0,50 điểm)\n- Trong $\\triangle AHB$ vuông tại $H$ có đường cao $HD$: $AH^2 = AD \\cdot AB$. Tương tự trong $\\triangle AHC$: $AH^2 = AE \\cdot AC$. Suy ra $AD \\cdot AB = AE \\cdot AC$. (0,50 điểm) b) (1,0 điểm):\n- Từ $AD \\cdot AB = AE \\cdot AC \\implies \\dfrac{AD}{AC} = \\dfrac{AE}{AB}$, kết hợp góc chung $\\widehat{A}$, suy ra $\\triangle ADE \\backsim \\triangle ACB$ (c–g–c). Do đó $\\widehat{ADE} = \\widehat{ACB}$, kéo theo $\\widehat{BDE} + \\widehat{BCE} = 180^\\circ$, nên tứ giác $BDEC$ nội tiếp. (0,50 điểm)\n- Xét $\\triangle MDB$ và $\\triangle MCE$ có góc chung $\\widehat{M}$ và $\\widehat{MDB} = \\widehat{MCE}$ (do $BDEC$ nội tiếp), suy ra $\\triangle MDB \\backsim \\triangle MCE$ (g–g) $\\implies \\dfrac{MD}{MC} = \\dfrac{MB}{ME} \\implies MD \\cdot ME = MB \\cdot MC$. (0,50 điểm)",
       "finalAnswer": "b) $\\triangle ADE∽\\triangle ACB\\Rightarrow BDEC$ nội tiếp. $\\triangle MDB∽\\triangle MCE\\Rightarrow MD\\cdot ME=MB\\cdot MC$"
     },
     {
@@ -83,9 +84,9 @@
       "topic": "Tọa độ Oxy: Hình chiếu vuông góc, khoảng cách & đối xứng",
       "skill": "Tọa độ Oxy: Hình chiếu vuông góc, khoảng cách & đối xứng",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho điểm $A\\left(2;1\\right)$ và đường thẳng $d:x-2y+5=0$.\na) (1,0 điểm) Tìm tọa độ hình chiếu vuông góc $H$ của $A$ trên $d$ và tính khoảng cách từ $A$ đến $d$.\nb) (1,0 điểm) Tìm tọa độ điểm $A'$ đối xứng với $A$ qua $d$.",
-      "solution": "a) $AH:2x+y-5=0$. Giao $d$ được $H\\left(1;3\\right)$, $d\\left(A;d\\right)=\\sqrt{5}$.\nb) $H$ là trung điểm $AA'\\Rightarrow A'\\left(0;5\\right)$.",
+      "solution": "a) (1,0 điểm):\n- Đường thẳng $AH$ đi qua $A(2; 1)$ và vuông góc với $d: x - 2y + 5 = 0$ nên có phương trình $2x + y - 5 = 0$. (0,25 điểm)\n- Giao điểm $H$ là nghiệm hệ $\\begin{cases} x - 2y + 5 = 0 \\\\ 2x + y - 5 = 0 \\end{cases} \\iff \\begin{cases} x = 1 \\\\ y = 3. \\end{cases}$ Vậy $H(1; 3)$. (0,50 điểm)\n- Khoảng cách: $d(A; d) = AH = \\sqrt{(1 - 2)^2 + (3 - 1)^2} = \\sqrt{5}$. (0,25 điểm) b) (1,0 điểm):\n- Vì $A'$ đối xứng với $A$ qua $d$, nên $H$ là trung điểm của đoạn thẳng $AA'$. (0,50 điểm)\n- Do đó $x_{A'} = 2x_H - x_A = 2 \\cdot 1 - 2 = 0$ và $y_{A'} = 2y_H - y_A = 2 \\cdot 3 - 1 = 5$. Vậy $A'(0; 5)$. (0,50 điểm)",
       "finalAnswer": "b) $H$ là trung điểm $AA'\\Rightarrow A'\\left(0;5\\right)$"
     },
     {
@@ -93,9 +94,9 @@
       "topic": "Tổ hợp - Xác suất (TDM CĐ 07 & 11): Tập bù & chia quà",
       "skill": "Tổ hợp - Xác suất (TDM CĐ 07 & 11): Tập bù & chia quà",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "a) (1,0 điểm) Một hộp chứa $12$ viên bi khác nhau gồm $5$ xanh, $4$ đỏ, $3$ vàng. Lấy ngẫu nhiên $4$ viên. Tính xác suất có ít nhất $1$ viên bi xanh.\nb) (1,0 điểm) Chia $4$ phần quà khác nhau cho $3$ bạn học sinh sao cho bạn nào cũng nhận ít nhất $1$ phần quà. Có bao nhiêu cách chia?",
-      "solution": "a) Tập bù: $P=1-\\frac{C_{7}^{4}}{C_{12}^{4}}=1-\\frac{35}{495}=\\frac{92}{99}$.\nb) Chia đồ vật khác nhau cho người khác nhau: $3\\cdot C_{4}^{2}\\cdot 2!=36$ cách.",
+      "solution": "a) (1,0 điểm) — [TDM Chủ đề 07: Kĩ năng gián tiếp tương quan (tập bù)]:\n- Số phần tử không gian mẫu: $n(\\Omega) = C_{12}^4 = 495$. (0,25 điểm)\n- Biến cố đối $\\overline{A}$: không có viên bi xanh nào (chọn cả $4$ viên từ $7$ viên bi đỏ và vàng): $n(\\overline{A}) = C_7^4 = 35$. (0,50 điểm)\n- Xác suất cần tìm: $P(A) = 1 - \\dfrac{35}{495} = \\dfrac{460}{495} = \\dfrac{92}{99}$. (0,25 điểm) b) (1,0 điểm) — [TDM Chủ đề 11: Chia đồ vật khác nhau cho người khác nhau]:\n- Để mỗi bạn nhận ít nhất $1$ phần quà, bộ số lượng quà phân cho $3$ bạn chỉ có thể là $(2; 1; 1)$ (theo các hoán vị). (0,25 điểm)\n- Chọn $1$ bạn nhận $2$ phần quà: $3$ cách. Chọn $2$ phần quà cho bạn đó: $C_4^2 = 6$ cách. Chia $2$ phần quà còn lại cho $2$ bạn còn lại: $2! = 2$ cách. (0,50 điểm)\n- Tổng số cách chia là: $3 \\cdot 6 \\cdot 2 = 36$ (cách). *(Cách khác: bao hàm – loại trừ $3^4 - C_3^1 \\cdot 2^4 + C_3^2 \\cdot 1^4 = 81 - 48 + 3 = 36$ cách.)* (0,25 điểm)",
       "finalAnswer": "b) Chia đồ vật khác nhau cho người khác nhau: $3\\cdot C_{4}^{2}\\cdot 2!=36$ cách"
     },
     {
@@ -103,9 +104,9 @@
       "topic": "Số học: Phương trình ước số & đồng dư modulo 5",
       "skill": "Số học: Phương trình ước số & đồng dư modulo 5",
       "difficulty": "VD",
-      "points": 2.0,
-      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn $2xy+x-2y=5$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên $n$, biểu thức $B=n^{2}+n+1$ không chia hết cho $5$.\n--- HẾT ---\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Cán bộ coi thi không giải thích gì thêm.",
-      "solution": "a) $\\left(x-1\\right)\\left(2y+1\\right)=4$. Do $2y+1$ lẻ: $\\left(x;y\\right)\\in {\\left(-3;-1\\right);\\left(5;0\\right)}$.\nb) Xét modulo 5: $n^{2}+n+1\\equiv 1;2;3\\not\\equiv 0 (\\mod 5)$.",
+      "points": 2,
+      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn $2xy+x-2y=5$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên $n$, biểu thức $B=n^{2}+n+1$ không chia hết cho $5$.",
+      "solution": "a) (1,0 điểm):\n- Nhân hai vế với $2$ và đưa về dạng tích:\n$$\n4xy + 2x - 4y = 10 \\iff 2x(2y + 1) - 2(2y + 1) = 8 \\iff (x - 1)(2y + 1) = 4. \\quad \\text{(0,50 điểm)}\n$$\n\n- Vì $2y + 1$ là số nguyên lẻ nên $2y + 1 \\in \\{-1; 1\\}$:\n- $2y + 1 = 1 \\implies y = 0$ và $x - 1 = 4 \\implies x = 5$.\n- $2y + 1 = -1 \\implies y = -1$ và $x - 1 = -4 \\implies x = -3$.\n- Vậy tập nghiệm nguyên là $\\{(-3; -1);\\ (5; 0)\\}$. (0,50 điểm) b) (1,0 điểm):\n- Xét số dư của $n$ khi chia cho $5$ ($n \\equiv 0; 1; 2; 3; 4 \\pmod 5$): (0,50 điểm)\n- $n \\equiv 0 \\implies B \\equiv 1$; $n \\equiv 1 \\implies B \\equiv 3$; $n \\equiv 2 \\implies B \\equiv 2$; $n \\equiv 3 \\implies B \\equiv 3$; $n \\equiv 4 \\implies B \\equiv 1 \\pmod 5$.\n- Trong mọi trường hợp, $B$ không bao giờ đồng dư với $0 \\pmod 5$. Vậy $B = n^2 + n + 1$ không chia hết cho $5$ với mọi $n \\in \\mathbb{Z}$. (0,50 điểm) \\begin{tabularx}{\\linewidth}{|c|X|c|c|} Câu & Chuyên đề & Kỹ năng trọng tâm & Mức độ & Điểm \\\\ 1 & Lượng giác: Phương trình đa biến nhân tử hóa & Thông hiểu – Vận dụng & 2,0 \\\\ 2 & Mũ – Logarit: Phân tích nhân tử phương trình mũ & Vận dụng & 2,0 \\\\ 3 & Dãy số & Giới hạn: Sai phân cấp 2 & giới hạn phân thức & Vận dụng & 2,0 \\\\ 4 & Hệ phương trình: Đối xứng loại 1, ẩn phụ $(S; P)$ & Vận dụng & 2,0 \\\\ 5 & Toán thực tế: Tối ưu doanh thu bán vé (đạo hàm) & Vận dụng & 2,0 \\\\ 6 & Bất đẳng thức: AM–GM & đẳng thức phụ $abc = 1$ & Vận dụng cao & 2,0 \\\\ 7 & Hình học phẳng: Hệ thức lượng, tứ giác nội tiếp $BDEC$ & Vận dụng & 2,0 \\\\ 8 & Tọa độ $Oxy$: Hình chiếu vuông góc, khoảng cách & đối xứng & Vận dụng & 2,0 \\\\ 9 & Tổ hợp – Xác suất (TDM CĐ 07 & 11): Tập bù & chia quà & Vận dụng cao & 2,0 \\\\ 10 & Số học: Phương trình ước số & đồng dư modulo $5$ & Vận dụng & 2,0 \\\\ Tổng điểm & 20,0 \\\\ \\end{tabularx}",
       "finalAnswer": "b) Xét modulo 5: $n^{2}+n+1\\equiv 1;2;3\\not\\equiv 0 (\\mod 5)$"
     }
   ]

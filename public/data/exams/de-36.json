@@ -2,10 +2,11 @@
   "examNumber": 36,
   "title": "Đề minh họa số 36",
   "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+  "author": "Lý Thành Lộc",
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,100 +14,100 @@
       "topic": "Lượng giác",
       "skill": "Hạ bậc bậc ba kết hợp công thức nhân đôi - cộng góc",
       "difficulty": "Hiểu - VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\cos3x\\cdot \\cos^{3}x+\\sin3x\\cdot \\sin^{3}x=\\frac{3\\sqrt{3}}{8}.$$",
-      "solution": "Lượng giác (Hạ bậc bậc ba & biến đổi tích - tổng)\nÁp dụng hạ bậc $\\cos^{3}x=\\frac{3\\cos x+\\cos3x}{4}$ và $\\sin^{3}x=\\frac{3\\sin x-\\sin3x}{4}$. (0,50đ)\nThu gọn được $VT=\\frac{3\\cos2x+\\cos6x}{4}=\\cos^{3}2x$. (0,75đ)\nPhương trình $\\Leftrightarrow \\cos^{3}2x=\\left(\\frac{\\sqrt{3}}{2}\\right)^{3}\\Leftrightarrow \\cos2x=\\frac{\\sqrt{3}}{2}\\Leftrightarrow x=\\pm \\frac{\\pi}{12}+k\\pi$ ($k\\in \\mathbb{Z}$). (0,75đ)",
-      "finalAnswer": "Phương trình $\\Leftrightarrow \\cos^{3}2x=\\left(\\frac{\\sqrt{3}}{2}\\right)^{3}\\Leftrightarrow \\cos2x=\\frac{\\sqrt{3}}{2}\\Leftrightarrow x=\\pm \\frac{\\pi}{12}+k\\pi$ ($k\\in \\mathbb{Z}$). (0,75đ)"
+      "solution": "Áp dụng công thức hạ bậc $\\cos^3 x = \\dfrac{3\\cos x + \\cos 3x}{4}$ và $\\sin^3 x = \\dfrac{3\\sin x - \\sin 3x}{4}$:\n$$\n\\mathrm{VT} = \\cos 3x \\cdot \\frac{3\\cos x + \\cos 3x}{4} + \\sin 3x \\cdot \\frac{3\\sin x - \\sin 3x}{4}.\n$$\n(0,50đ) Thu gọn theo công thức nhân đôi và cộng góc:\n$$\n\\mathrm{VT} = \\frac{3(\\cos 3x\\cos x + \\sin 3x\\sin x) + (\\cos^2 3x - \\sin^2 3x)}{4} = \\frac{3\\cos 2x + \\cos 6x}{4}.\n$$\n(0,50đ) Lại áp dụng công thức hạ bậc ngược lại cho góc $2x$, ta được $\\dfrac{3\\cos 2x + \\cos 6x}{4} = \\cos^3 2x$. (0,25đ) Phương trình trở thành:\n$$\n\\cos^3 2x = \\frac{3\\sqrt{3}}{8} = \\left(\\frac{\\sqrt{3}}{2}\\right)^3 \\iff \\cos 2x = \\frac{\\sqrt{3}}{2} = \\cos\\frac{\\pi}{6}.\n$$\n(0,50đ) Giải ra $2x = \\pm\\dfrac{\\pi}{6} + k2\\pi \\iff x = \\pm\\dfrac{\\pi}{12} + k\\pi$ ($k \\in \\mathbb{Z}$). (0,25đ)",
+      "finalAnswer": "Phương trình $\\Leftrightarrow \\cos^{3}2x=\\left(\\frac{\\sqrt{3}}{2}\\right)^{3}\\Leftrightarrow \\cos2x=\\frac{\\sqrt{3}}{2}\\Leftrightarrow x=\\pm \\frac{\\pi}{12}+k\\pi$ ($k\\in \\mathbb{Z}$)."
     },
     {
       "number": 2,
       "topic": "Hàm số Mũ - Logarit",
       "skill": "Tách tổng hai bình phương bằng 0",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$4^{x}-2^{x+1}\\left(x+1\\right)+2x^{2}+2=0.$$",
-      "solution": "Mũ - Logarit (Tách tổng hai bình phương)\nViết $2x^{2}+2=\\left(x+1\\right)^{2}+\\left(x-1\\right)^{2}$. (0,50đ)\nPhương trình $\\Leftrightarrow \\left(2^{x}-x-1\\right)^{2}+\\left(x-1\\right)^{2}=0$. (0,75đ)\nSuy ra đồng thời $x-1=0$ và $2^{x}-x-1=0\\Leftrightarrow x=1$. Nghiệm duy nhất $x=1$. (0,75đ)",
-      "finalAnswer": "$x=1$. (0,75đ)"
+      "solution": "Nhận xét $4^x = (2^x)^2$ và $2x^2 + 2 = (x^2 + 2x + 1) + (x^2 - 2x + 1) = (x + 1)^2 + (x - 1)^2$. (0,50đ) Biến đổi phương trình đã cho:\n$$\n(2^x)^2 - 2 \\cdot 2^x(x + 1) + (x + 1)^2 + (x - 1)^2 = 0 \\iff \\bigl(2^x - x - 1\\bigr)^2 + (x - 1)^2 = 0.\n$$\n(0,75đ) Vì $\\bigl(2^x - x - 1\\bigr)^2 \\ge 0$ và $(x - 1)^2 \\ge 0$ với mọi $x \\in \\mathbb{R}$, đẳng thức xảy ra khi và chỉ khi:\n$$\n\\begin{cases} x - 1 = 0,\\\\ 2^x - x - 1 = 0 \\end{cases} \\iff \\begin{cases} x = 1,\\\\ 2^1 - 1 - 1 = 0 \\end{cases} \\iff x = 1.\n$$\n(0,50đ) Vậy phương trình có nghiệm duy nhất $x = 1$. (0,25đ)",
+      "finalAnswer": "$x=1$."
     },
     {
       "number": 3,
       "topic": "Tổ hợp & Đếm",
       "skill": "Chia kẹo Euler bị chặn & bao hàm - loại trừ (PIE)",
       "difficulty": "VD - VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Có bao nhiêu cách chia $12$ quyển vở giống hệt nhau cho $4$ học sinh phân biệt sao cho mỗi học sinh nhận được ít nhất $1$ quyển vở và không có học sinh nào nhận được quá $4$ quyển vở?",
-      "solution": "Tổ hợp & Đếm (Chia kẹo Euler & Bao hàm - loại trừ)\nĐặt $y_{i}=x_{i}-1$: đếm nghiệm $y_{1}+y_{2}+y_{3}+y_{4}=8$, $0\\le y_{i}\\le 3$. (0,50đ)\nSố nghiệm tổng quát $|U|=C_{11}^{3}=165$. (0,25đ)\nGọi $A_{i}={y_{i}\\ge 4}$: $\\sum |A_{i}|=4C_{7}^{3}=140$, $\\sum |A_{i}\\cap A_{j}|=C_{4}^{2}C_{3}^{3}=6$, giao 3 hoặc 4 tập bằng $\\varnothing$. (1,00đ)\nTheo PIE, số cách chia là $165-140+6=31$. (0,25đ)",
-      "finalAnswer": "$|U|=C_{11}^{3}=165$. (0,25đ)"
+      "solution": "Gọi $x_1, x_2, x_3, x_4$ lần lượt là số quyển vở của $4$ học sinh. Bài toán tương đương đếm số nghiệm nguyên của hệ:\n$$\nx_1 + x_2 + x_3 + x_4 = 12, \\quad 1 \\le x_i \\le 4 \\; (i = 1, 2, 3, 4).\n$$\nĐặt $y_i = x_i - 1$, ta có phương trình tương đương:\n$$\ny_1 + y_2 + y_3 + y_4 = 8, \\quad 0 \\le y_i \\le 3 \\; (i = 1, 2, 3, 4).\n$$\n(0,50đ) Số nghiệm nguyên không âm (bỏ qua ràng buộc trên) là $|U| = C_{8+4-1}^{4-1} = C_{11}^3 = 165$. (0,25đ) Gọi $A_i$ là tập hợp các nghiệm vi phạm $y_i \\ge 4$ ($i = 1, 2, 3, 4$):\n- $|A_i| = C_{(8-4)+4-1}^{3} = C_7^3 = 35$, suy ra $\\sum |A_i| = 4 \\cdot 35 = 140$. (0,50đ)\n- $|A_i \\cap A_j| = C_{(8-8)+4-1}^{3} = C_3^3 = 1$, suy ra $\\sum |A_i \\cap A_j| = C_4^2 \\cdot 1 = 6$. (0,25đ)\n- Giao của $3$ hoặc $4$ tập bằng $\\emptyset$ vì $3 \\cdot 4 = 12 > 8$. (0,25đ) Theo nguyên lí bao hàm – loại trừ, số cách chia thỏa mãn là:\n$$\n165 - 140 + 6 = 31 \\text{ (cách)}.\n$$\n(0,25đ)",
+      "finalAnswer": "$|U|=C_{11}^{3}=165$."
     },
     {
       "number": 4,
       "topic": "Giới hạn & Liên tục",
       "skill": "Khai triển (eˣ-1)/x; Định lí giá trị trung gian cho dây cung",
       "difficulty": "VD - VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "a) (1,0 điểm) Tính giới hạn\n$$L=\\lim_{x\\to 0}\\frac{e^{2x}-e^{x}-x}{\\sin^{2}x}.$$\nb) (1,0 điểm) Cho hàm số $f$ liên tục trên đoạn $[0;1]$ thỏa mãn $f\\left(0\\right)=f\\left(1\\right)$. Chứng minh rằng luôn tồn tại ít nhất một số thực $c\\in [0;\\frac{1}{2}]$ sao cho $f\\left(c+\\frac{1}{2}\\right)=f\\left(c\\right)$.",
-      "solution": "Giới hạn & Hàm số liên tục\na) (1,0 điểm). Tách tử $\\left(e^{x}-1\\right)^{2}+\\left(e^{x}-1-x\\right)$, chia cho $x^{2}$ và nhân $\\left(x/\\sin x\\right)^{2}$. (0,25đ)\nDùng $\\lim_{x\\to 0}\\frac{e^{x}-1}{x}=1$, $\\lim_{x\\to 0}\\frac{x}{\\sin x}=1$, và $\\lim_{x\\to 0}\\frac{e^{x}-1-x}{x^{2}}=\\frac{1}{2}$. (0,50đ)\nSuy ra $L=1^{2}\\left(1^{2}+\\frac{1}{2}\\right)=\\frac{3}{2}$. (0,25đ)\nb) (1,0 điểm). Xét hàm $h\\left(x\\right)=f\\left(x+\\frac{1}{2}\\right)-f\\left(x\\right)$ liên tục trên $[0;\\frac{1}{2}]$. (0,25đ)\nTa có $h\\left(0\\right)=f\\left(\\frac{1}{2}\\right)-f\\left(0\\right)$ và $h\\left(\\frac{1}{2}\\right)=f\\left(1\\right)-f\\left(\\frac{1}{2}\\right)=-h\\left(0\\right)$. (0,50đ)\nSuy ra $h\\left(0\\right)\\cdot h\\left(\\frac{1}{2}\\right)\\le 0$. Theo định lí giá trị trung gian tồn tại $c\\in [0;\\frac{1}{2}]$ sao cho $h\\left(c\\right)=0$. (0,25đ)",
-      "finalAnswer": "Suy ra $h\\left(0\\right)\\cdot h\\left(\\frac{1}{2}\\right)\\le 0$. Theo định lí giá trị trung gian tồn tại $c\\in [0;\\frac{1}{2}]$ sao cho $h\\left(c\\right)=0$. (0,25đ)"
+      "solution": "a) (1,0 điểm). Biến đổi tử số:\n$$\ne^{2x} - e^x - x = (e^{2x} - 2e^x + 1) + (e^x - 1 - x) = (e^x - 1)^2 + (e^x - 1 - x).\n$$\n(0,25đ) Chia cả tử và mẫu cho $x^2$:\n$$\n\\frac{e^{2x} - e^x - x}{\\sin^2 x} = \\left(\\frac{x}{\\sin x}\\right)^2 \\left[\\left(\\frac{e^x - 1}{x}\\right)^2 + \\frac{e^x - 1 - x}{x^2}\\right].\n$$\nTa có $\\lim_{x\\to 0}\\dfrac{x}{\\sin x} = 1$, $\\lim_{x\\to 0}\\dfrac{e^x - 1}{x} = 1$, và theo quy tắc L'Hôpital (hoặc khai triển Taylor $e^x = 1 + x + \\frac{x^2}{2} + o(x^2)$):\n$$\n\\lim_{x\\to 0}\\frac{e^x - 1 - x}{x^2} = \\lim_{x\\to 0}\\frac{e^x - 1}{2x} = \\frac{1}{2}.\n$$\n(0,50đ) Do đó $L = 1^2 \\cdot \\left(1^2 + \\dfrac{1}{2}\\right) = \\dfrac{3}{2}$. (0,25đ) b) (1,0 điểm). Xét hàm số phụ $h(x) = f\\!\\left(x + \\dfrac{1}{2}\\right) - f(x)$ trên đoạn $\\left[0;\\, \\dfrac{1}{2}\\right]$. Vì $f$ liên tục trên $[0;\\, 1]$ nên $h$ liên tục trên $\\left[0;\\, \\dfrac{1}{2}\\right]$. (0,25đ) Tính giá trị tại hai đầu mút:\n$$\nh(0) = f\\!\\left(\\frac{1}{2}\\right) - f(0), \\qquad h\\!\\left(\\frac{1}{2}\\right) = f(1) - f\\!\\left(\\frac{1}{2}\\right) = f(0) - f\\!\\left(\\frac{1}{2}\\right) = -h(0).\n$$\n(0,50đ) Suy ra $h(0)\\cdot h\\!\\left(\\dfrac{1}{2}\\right) = -\\bigl[h(0)\\bigr]^2 \\le 0$. Theo định lí giá trị trung gian (nếu $h(0) = 0$ chọn $c = 0$), luôn tồn tại $c \\in \\left[0;\\, \\dfrac{1}{2}\\right]$ sao cho $h(c) = 0$, tức là $f\\!\\left(c + \\dfrac{1}{2}\\right) = f(c)$. (0,25đ)",
+      "finalAnswer": "Suy ra $h\\left(0\\right)\\cdot h\\left(\\frac{1}{2}\\right)\\le 0$. Theo định lí giá trị trung gian tồn tại $c\\in [0;\\frac{1}{2}]$ sao cho $h\\left(c\\right)=0$."
     },
     {
       "number": 5,
       "topic": "Dãy số",
       "skill": "Ánh xạ co (định lí kẹp) cho dãy không đơn điệu (q = 4/5)",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=1$ và $u_{n+1}=\\frac{6}{1+u_{n}}$ với mọi số nguyên dương $n\\ge 1$.\na) (1,0 điểm) Chứng minh rằng $u_{n}\\ge \\frac{3}{2}$ với mọi $n\\ge 2$ và $|u_{n+1}-2|\\le \\frac{4}{5}|u_{n}-2|$ với mọi $n\\ge 2$.\nb) (1,0 điểm) Chứng minh dãy số $\\left(u_{n}\\right)$ có giới hạn hữu hạn và tìm giới hạn đó.",
-      "solution": "Dãy số (Ánh xạ co / Định lí kẹp)\na) (1,0 điểm). Quy nạp $u_{n}\\in [\\frac{3}{2};3]$ với mọi $n\\ge 2$ (vì $u_{2}=3$). (0,50đ)\nSuy ra $|u_{n+1}-2|=\\frac{2|u_{n}-2|}{1+u_{n}}\\le \\frac{4}{5}|u_{n}-2|$ với mọi $n\\ge 2$. (0,50đ)\nb) (1,0 điểm). Suy ra $0\\le |u_{n}-2|\\le \\left(\\frac{4}{5}\\right)^{n-2}|u_{2}-2|=\\left(\\frac{4}{5}\\right)^{n-2}$. (0,50đ)\nTheo định lí kẹp: $\\lim_{n\\to +\\infty}u_{n}=2$. (0,50đ)",
-      "finalAnswer": "Theo định lí kẹp: $\\lim_{n\\to +\\infty}u_{n}=2$. (0,50đ)"
+      "solution": "a) (1,0 điểm). Từ $u_1 = 1 > 0$ và công thức truy hồi, dễ dàng quy nạp được $u_n > 0$ với mọi $n \\ge 1$. Ta có $u_2 = \\dfrac{6}{1 + 1} = 3$. Từ $u_n \\le 3$ (vì nếu $u_n \\ge 1$ thì $u_{n+1} = \\dfrac{6}{1+u_n} \\le 3$), kiểm chứng bằng quy nạp:\n- $u_2 = 3 \\in \\left[\\dfrac{3}{2};\\, 3\\right]$ (đúng).\n- Nếu $u_k \\in \\left[\\dfrac{3}{2};\\, 3\\right]$ thì $1 + u_k \\in \\left[\\dfrac{5}{2};\\, 4\\right] \\implies u_{k+1} = \\dfrac{6}{1+u_k} \\in \\left[\\dfrac{3}{2};\\, \\dfrac{12}{5}\\right] \\subset \\left[\\dfrac{3}{2};\\, 3\\right]$. Vậy $u_n \\ge \\dfrac{3}{2}$ với mọi $n \\ge 2$. (0,50đ) Với mọi $n \\ge 2$:\n$$\n|u_{n+1} - 2| = \\left|\\frac{6}{1 + u_n} - 2\\right| = \\frac{2|u_n - 2|}{1 + u_n} \\le \\frac{2}{1 + \\frac{3}{2}}|u_n - 2| = \\frac{4}{5}|u_n - 2|.\n$$\n(0,50đ) b) (1,0 điểm). Áp dụng liên tiếp bất đẳng thức trên từ $n$ lùi về $2$:\n$$\n0 \\le |u_n - 2| \\le \\left(\\frac{4}{5}\\right)^{n-2} |u_2 - 2| = \\left(\\frac{4}{5}\\right)^{n-2}, \\quad \\forall n \\ge 2.\n$$\n(0,50đ) Vì $\\lim_{n\\to+\\infty}\\left(\\dfrac{4}{5}\\right)^{n-2} = 0$, theo định lí kẹp ta suy ra $\\lim_{n\\to+\\infty} |u_n - 2| = 0 \\implies \\lim_{n\\to+\\infty} u_n = 2$. (0,50đ)",
+      "finalAnswer": "Theo định lí kẹp: $\\lim_{n\\to +\\infty}u_{n}=2$."
     },
     {
       "number": 6,
       "topic": "Đạo hàm & Tối ưu thực tế",
       "skill": "Mô hình hóa chi phí lắp cáp bờ biển - đảo",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một trạm phát điện đặt tại điểm $A$ trên một bờ biển thẳng, và một hòn đảo $B$ nằm cách bờ biển một khoảng $BH=6$ km (trong đó $H$ là hình chiếu vuông góc của $B$ trên bờ biển), biết $AH=10$ km. Người ta cần kéo một đường dây cáp điện từ $A$ đến một điểm $C$ nằm trên đoạn thẳng $AH$, rồi từ $C$ kéo thẳng dưới đáy biển ra đảo $B$. Biết chi phí lắp đặt $1$ km đường dây trên bờ là $300$ triệu đồng và dưới đáy biển là $500$ triệu đồng. Hỏi phải chọn điểm $C$ cách $H$ bao nhiêu kilômét để tổng chi phí lắp đặt là nhỏ nhất, và tính giá trị nhỏ nhất đó?",
-      "solution": "Đạo hàm & Tối ưu thực tế (Đường dây cáp)\nĐặt $HC=x\\in [0;10]$ (km). Hàm chi phí $C\\left(x\\right)=300\\left(10-x\\right)+500\\sqrt{x^{2}+36}$ (triệu đồng). (0,50đ)\nGiải $C'\\left(x\\right)=-300+\\frac{500x}{\\sqrt{x^{2}+36}}=0\\Leftrightarrow x=4,5$ (thuộc $\\left(0;10\\right)$). (0,75đ)\nSo sánh $C\\left(0\\right)=6000$, $C\\left(4,5\\right)=5400$, $C\\left(10\\right)=500\\sqrt{136}>5800$. (0,50đ)\nVậy $HC=4,5$ km ($AC=5,5$ km), chi phí tối thiểu là $5400$ triệu đồng ($5,4$ tỉ đồng). (0,25đ)",
-      "finalAnswer": "$HC=4,5$ km ($AC=5,5$ km), chi phí tối thiểu là $5400$ triệu đồng ($5,4$ tỉ đồng). (0,25đ)"
+      "solution": "Đặt $HC = x$ (km), điều kiện $0 \\le x \\le 10$. Khi đó độ dài dây trên bờ là $AC = 10 - x$ và độ dài dây dưới biển là $BC = \\sqrt{x^2 + 36}$. (0,25đ) Hàm tổng chi phí (đơn vị: triệu đồng) là:\n$$\nC(x) = 300(10 - x) + 500\\sqrt{x^2 + 36}, \\quad x \\in [0;\\, 10].\n$$\n(0,25đ) Tính đạo hàm trên $(0;\\, 10)$:\n$$\nC'(x) = -300 + \\frac{500x}{\\sqrt{x^2 + 36}} = 0 \\iff 5x = 3\\sqrt{x^2 + 36} \\iff 25x^2 = 9x^2 + 324 \\iff 16x^2 = 324 \\iff x = \\frac{9}{2} = 4{,}5.\n$$\nGiá trị $x = 4{,}5$ thuộc khoảng $(0;\\, 10)$. (0,75đ) So sánh giá trị tại điểm tới hạn và hai đầu mút:\n$$\nC(0) = 6000, \\qquad C(4{,}5) = 300 \\cdot 5{,}5 + 500 \\cdot 7{,}5 = 1650 + 3750 = 5400, \\qquad C(10) = 500\\sqrt{136} > 5800.\n$$\n(0,50đ) Vậy để chi phí nhỏ nhất, cần chọn $C$ cách $H$ một khoảng $4{,}5\\text{ km}$ (cách $A$ một khoảng $5{,}5\\text{ km}$), với chi phí tối thiểu là $5\\,400$ triệu đồng ($5{,}4$ tỉ đồng). (0,25đ)",
+      "finalAnswer": "$HC=4,5$ km ($AC=5,5$ km), chi phí tối thiểu là $5400$ triệu đồng ($5,4$ tỉ đồng)."
     },
     {
       "number": 7,
       "topic": "Xác suất cổ điển",
       "skill": "Bổ đề Kaplansky trên vòng tròn (không dùng Bayes)",
       "difficulty": "VD - VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Chọn ngẫu nhiên $4$ đỉnh trong số $16$ đỉnh của một đa giác đều $16$ cạnh. Tính xác suất để $4$ đỉnh được chọn đôi một không kề nhau (không có hai đỉnh nào là hai đầu mút của cùng một cạnh đa giác).",
-      "solution": "Xác suất cổ điển (Bổ đề Kaplansky trên vòng tròn)\nKhông gian mẫu $n\\left(\\Omega\\right)=C_{16}^{4}=1820$. (0,25đ)\nTH1 (chọn đỉnh 1): chọn 3 đỉnh không kề từ 13 đỉnh thẳng hàng ${3,\\ldots,15}$ có $C_{11}^{3}=165$ cách. (0,50đ)\nTH2 (không chọn đỉnh 1): chọn 4 đỉnh không kề từ 15 đỉnh thẳng hàng ${2,\\ldots,16}$ có $C_{12}^{4}=495$ cách. (0,50đ)\nTổng $n\\left(A\\right)=165+495=660$. Xác suất $P\\left(A\\right)=\\frac{660}{1820}=\\frac{33}{91}$. (0,75đ)",
-      "finalAnswer": "$n\\left(A\\right)=165+495=660$. Xác suất $P\\left(A\\right)=\\frac{660}{1820}=\\frac{33}{91}$. (0,75đ)"
+      "solution": "Số phần tử của không gian mẫu: $n(\\Omega) = C_{16}^4 = 1820$. (0,25đ) Gọi $A$ là biến cố $4$ đỉnh được chọn đôi một không kề nhau. Đánh số các đỉnh theo vòng tròn từ $1$ đến $16$. Áp dụng bổ đề Kaplansky cho trường hợp vòng tròn (chia làm $2$ trường hợp hoặc dùng công thức $\\dfrac{n}{n-k}C_{n-k}^k$):\n- TH1: Đỉnh $1$ được chọn. Khi đó hai đỉnh kề là $2$ và $16$ không được chọn; cần chọn $3$ đỉnh đôi một không kề nhau từ $13$ đỉnh thẳng hàng $\\{3, 4, \\dots, 15\\}$. Theo bổ đề Kaplansky thẳng hàng, có $C_{13-3+1}^3 = C_{11}^3 = 165$ cách. (0,50đ)\n- TH2: Đỉnh $1$ không được chọn. Cần chọn $4$ đỉnh đôi một không kề nhau từ $15$ đỉnh thẳng hàng $\\{2, 3, \\dots, 16\\}$. Có $C_{15-4+1}^4 = C_{12}^4 = 495$ cách. (0,50đ) Vậy $n(A) = 165 + 495 = 660$. (0,25đ) Xác suất cần tìm là:\n$$\nP(A) = \\frac{660}{1820} = \\frac{33}{91}.\n$$\n(0,50đ)",
+      "finalAnswer": "$n\\left(A\\right)=165+495=660$. Xác suất $P\\left(A\\right)=\\frac{660}{1820}=\\frac{33}{91}$."
     },
     {
       "number": 8,
       "topic": "Hình học phẳng",
       "skill": "Cực - đối cực sơ cấp (OI$\\cdot$OH = R$^2$) & cực trị diện tích",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho đường tròn $\\left(O;R\\right)$ và một đường thẳng $d$ nằm ngoài $\\left(O\\right)$. Gọi $H$ là hình chiếu vuông góc của $O$ trên $d$. Từ một điểm $M$ bất kỳ trên $d$, kẻ hai tiếp tuyến $MA,MB$ đến đường tròn $\\left(O\\right)$ (với $A,B$ là các tiếp điểm). Đường thẳng $AB$ cắt đường thẳng $OH$ tại $I$.\na) (1,0 điểm) Chứng minh rằng điểm $I$ luôn cố định khi điểm $M$ di động trên $d$.\nb) (1,0 điểm) Giả sử $OH=2R$. Tìm vị trí của điểm $M$ trên $d$ để diện tích tam giác $OAB$ đạt giá trị lớn nhất, và tính giá trị lớn nhất đó theo $R$.",
-      "solution": "Hình học phẳng (Cực - đối cực sơ cấp & tối ưu diện tích)\na) (1,0 điểm). Gọi $K=OM\\cap AB$. Ta có $OM\\perp AB$ tại $K$ và $OK\\cdot OM=R^{2}$. (0,50đ)\nChứng minh $\\triangle OKI∽\\triangle OHM$ (g.g) $\\Rightarrow OI\\cdot OH=OK\\cdot OM=R^{2}\\Rightarrow OI=\\frac{R^{2}}{OH}$ cố định. (0,50đ)\nb) (1,0 điểm). Đặt $OM=x\\ge 2R$. Tính $S_{\\triangle OAB}=\\frac{R^{3}\\sqrt{x^{2}-R^{2}}}{x^{2}}=R^{2}\\sqrt{u\\left(1-u\\right)}$ với $u=\\frac{R^{2}}{x^{2}}\\in (0;\\frac{1}{4}]$. (0,50đ)\nVì $u\\left(1-u\\right)$ đồng biến trên $(0;\\frac{1}{4}]$ nên cực đại đạt tại $u=\\frac{1}{4}\\Leftrightarrow x=2R\\Leftrightarrow M\\equiv H$, với $S_{\\max}=\\frac{R^{2}\\sqrt{3}}{4}$. (0,50đ)",
-      "finalAnswer": "Vì $u\\left(1-u\\right)$ đồng biến trên $(0;\\frac{1}{4}]$ nên cực đại đạt tại $u=\\frac{1}{4}\\Leftrightarrow x=2R\\Leftrightarrow M\\equiv H$, với $S_{\\max}=\\frac{R^{2}\\sqrt{3}}{4}$. (0,50đ)"
+      "solution": "a) (1,0 điểm). Gọi $K$ là giao điểm của $OM$ và $AB$. Vì $MA = MB$ và $OA = OB = R$ nên $OM$ là đường trung trực của $AB$, do đó $OM \\perp AB$ tại $K$. (0,25đ) Xét tam giác vuông $OAM$ có đường cao $AK$: $OK \\cdot OM = OA^2 = R^2$. (0,25đ) Xét hai tam giác vuông $\\triangle OKI$ và $\\triangle OHM$ có chung góc $\\widehat{HOM}$, nên $\\triangle OKI \\backsim \\triangle OHM$ (g.g). Suy ra:\n$$\n\\frac{OI}{OM} = \\frac{OK}{OH} \\implies OI \\cdot OH = OK \\cdot OM = R^2 \\implies OI = \\frac{R^2}{OH}.\n$$\n(0,25đ) Vì $O, H, R$ cố định và $I$ nằm trên tia $OH$ nên điểm $I$ cố định khi $M$ di động trên $d$. (0,25đ) b) (1,0 điểm). Đặt $OM = x$. Vì $M \\in d$ và $OH = 2R$ nên $x \\ge 2R$. Ta có $OK = \\dfrac{R^2}{x}$ và\n$$\nAK = \\sqrt{OA^2 - OK^2} = \\sqrt{R^2 - \\frac{R^4}{x^2}} = \\frac{R\\sqrt{x^2 - R^2}}{x}.\n$$\nDiện tích tam giác $OAB$ là:\n$$\nS_{\\triangle OAB} = \\frac{1}{2} OK \\cdot AB = OK \\cdot AK = \\frac{R^3\\sqrt{x^2 - R^2}}{x^2}.\n$$\n(0,50đ) Đặt $u = \\dfrac{R^2}{x^2}$. Do $x \\ge 2R$ nên $u \\in \\left(0;\\, \\dfrac{1}{4}\\right]$. Khi đó:\n$$\nS_{\\triangle OAB} = R^2\\sqrt{u(1 - u)}.\n$$\nHàm $g(u) = u(1 - u) = \\frac{1}{4} - \\left(u - \\frac{1}{2}\\right)^2$ đồng biến nghiêm ngặt trên $\\left(0;\\, \\dfrac{1}{4}\\right]$, nên đạt cực đại tại $u = \\dfrac{1}{4} \\iff x = 2R \\iff M \\equiv H$. (0,25đ) Giá trị lớn nhất của diện tích là $S_{\\max} = R^2\\sqrt{\\dfrac{1}{4}\\cdot\\dfrac{3}{4}} = \\dfrac{R^2\\sqrt{3}}{4}$. (0,25đ)",
+      "finalAnswer": "Vì $u\\left(1-u\\right)$ đồng biến trên $(0;\\frac{1}{4}]$ nên cực đại đạt tại $u=\\frac{1}{4}\\Leftrightarrow x=2R\\Leftrightarrow M\\equiv H$, với $S_{\\max}=\\frac{R^{2}\\sqrt{3}}{4}$."
     },
     {
       "number": 9,
       "topic": "Bất đẳng thức",
       "skill": "Cauchy-Schwarz dạng Engel",
       "difficulty": "VD - VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho ba số thực dương $a,b,c$ thỏa mãn $ab+bc+ca=3$. Chứng minh rằng\n$$\\frac{a^{3}}{b+2c}+\\frac{b^{3}}{c+2a}+\\frac{c^{3}}{a+2b}\\ge 1.$$\nDấu đẳng thức xảy ra khi nào?",
-      "solution": "Bất đẳng thức (Cauchy-Schwarz dạng Engel)\nViết $VT=\\frac{a^{4}}{ab+2ca}+\\frac{b^{4}}{bc+2ab}+\\frac{c^{4}}{ca+2bc}$. (0,50đ)\nTheo Cauchy-Schwarz dạng Engel: $VT\\ge \\frac{\\left(a^{2}+b^{2}+c^{2}\\right)^{2}}{3\\left(ab+bc+ca\\right)}$. (0,75đ)\nDo $a^{2}+b^{2}+c^{2}\\ge ab+bc+ca$ nên $VT\\ge \\frac{ab+bc+ca}{3}=1$. Đẳng thức xảy ra khi $a=b=c=1$. (0,75đ)",
-      "finalAnswer": "Do $a^{2}+b^{2}+c^{2}\\ge ab+bc+ca$ nên $VT\\ge \\frac{ab+bc+ca}{3}=1$. Đẳng thức xảy ra khi $a=b=c=1$. (0,75đ)"
+      "solution": "Nhân cả tử và mẫu của từng phân thức lần lượt với $a, b, c$:\n$$\n\\mathrm{VT} = \\frac{a^4}{ab + 2ca} + \\frac{b^4}{bc + 2ab} + \\frac{c^4}{ca + 2bc}.\n$$\n(0,50đ) Áp dụng bất đẳng thức Cauchy–Schwarz dạng Engel:\n$$\n\\mathrm{VT} \\ge \\frac{(a^2 + b^2 + c^2)^2}{(ab + 2ca) + (bc + 2ab) + (ca + 2bc)} = \\frac{(a^2 + b^2 + c^2)^2}{3(ab + bc + ca)}.\n$$\n(0,75đ) Lại có bất đẳng thức quen thuộc $a^2 + b^2 + c^2 \\ge ab + bc + ca > 0$. Do đó:\n$$\n\\mathrm{VT} \\ge \\frac{(ab + bc + ca)^2}{3(ab + bc + ca)} = \\frac{ab + bc + ca}{3} = \\frac{3}{3} = 1.\n$$\n(0,50đ) Dấu đẳng thức xảy ra khi và chỉ khi $a = b = c = 1$. (0,25đ)",
+      "finalAnswer": "Do $a^{2}+b^{2}+c^{2}\\ge ab+bc+ca$ nên $VT\\ge \\frac{ab+bc+ca}{3}=1$. Đẳng thức xảy ra khi $a=b=c=1$."
     },
     {
       "number": 10,
       "topic": "Số học & Toán suy luận",
       "skill": "Kẹp giữa 2 số chính phương liên tiếp & Bất biến tích",
       "difficulty": "VDC",
-      "points": 2.0,
-      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình $x^{4}+x^{2}+1=y^{2}$.\nb) (1,0 điểm) Trên bảng ban đầu viết $2026$ số $1$. Thực hiện quy tắc sau: ở mỗi bước, người ta xóa đi hai số bất kỳ $a,b$ đang có trên bảng và viết thêm vào bảng số $a+b+ab$. Hỏi sau đúng $2025$ bước, số duy nhất còn lại trên bảng là số nào?\n--- HẾT ---",
-      "solution": "Số học & Toán suy luận (Kẹp chính phương & Bất biến)\na) (1,0 điểm). Với mọi $x\\in \\mathbb{Z}$: $\\left(x^{2}\\right)^{2}<x^{4}+x^{2}+1\\le \\left(x^{2}+1\\right)^{2}$. (0,50đ)\nDo $y^{2}$ là số chính phương nên $y^{2}=\\left(x^{2}+1\\right)^{2}\\Leftrightarrow x^{2}=0\\Leftrightarrow x=0\\Rightarrow y=\\pm 1$. Nghiệm $\\left(0;1\\right),\\left(0;-1\\right)$. (0,50đ)\nb) (1,0 điểm). Xét bất biến $P=\\prod \\left(a_{i}+1\\right)$. Vì $\\left(a+b+ab\\right)+1=\\left(a+1\\right)\\left(b+1\\right)$ nên $P$ không đổi qua mọi bước. (0,75đ)\nBan đầu $P=2^{2026}$, nên số cuối cùng $N$ thỏa mãn $N+1=2^{2026}\\Rightarrow N=2^{2026}-1$. (0,25đ)",
-      "finalAnswer": "$\\left(0;1\\right),\\left(0;-1\\right)$. (0,50đ)"
+      "points": 2,
+      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình $x^{4}+x^{2}+1=y^{2}$.\nb) (1,0 điểm) Trên bảng ban đầu viết $2026$ số $1$. Thực hiện quy tắc sau: ở mỗi bước, người ta xóa đi hai số bất kỳ $a,b$ đang có trên bảng và viết thêm vào bảng số $a+b+ab$. Hỏi sau đúng $2025$ bước, số duy nhất còn lại trên bảng là số nào?",
+      "solution": "a) (1,0 điểm). Với mọi số nguyên $x$, ta luôn có $x^2 \\ge 0$, do đó:\n$$\n(x^2)^2 = x^4 \\le x^4 + x^2 + 1 \\le x^4 + 2x^2 + 1 = (x^2 + 1)^2.\n$$\nVì $x^4 + x^2 + 1 > x^4$ với mọi $x \\in \\mathbb{Z}$, ta được bất đẳng thức kép:\n$$\n(x^2)^2 < y^2 \\le (x^2 + 1)^2.\n$$\n(0,50đ) Do $y^2$ là số chính phương nằm giữa hai số chính phương liên tiếp nên bắt buộc $y^2 = (x^2 + 1)^2$, tức là:\n$$\nx^4 + x^2 + 1 = x^4 + 2x^2 + 1 \\iff x^2 = 0 \\iff x = 0.\n$$\n(0,25đ) Thay $x = 0$ vào phương trình ta được $y^2 = 1 \\iff y = \\pm 1$. Vậy các cặp nghiệm nguyên là $(0;\\, 1)$ và $(0;\\, -1)$. (0,25đ) b) (1,0 điểm). Xét đại lượng bất biến là tích các số tăng thêm $1$ đơn vị:\n$$\nP = \\prod_{i} (a_i + 1).\n$$\n(0,25đ) Mỗi khi xóa đi hai số $a, b$ và thay bằng $c = a + b + ab$, ta có:\n$$\nc + 1 = a + b + ab + 1 = (a + 1)(b + 1).\n$$\nNhư vậy tích $P$ hoàn toàn không thay đổi sau mỗi bước biến đổi. (0,50đ) Ban đầu trên bảng có $2026$ số $1$ nên $P = (1 + 1)^{2026} = 2^{2026}$. Sau $2025$ bước, trên bảng còn lại duy nhất một số $N$, khi đó $N + 1 = 2^{2026} \\implies N = 2^{2026} - 1$. (0,25đ) \\begin{tabular}{|c|l|l|c|c|} Câu & Chuyên đề (GDPT 2018) & Ý tưởng & phương pháp giải chủ đạo & Mức độ & Điểm \\\\ 1 & Lượng giác & Hạ bậc bậc ba kết hợp công thức nhân đôi – cộng góc & Hiểu – VD & 2,0 \\\\ 2 & Hàm số Mũ – Logarit & Tách tổng hai bình phương bằng $0$: $(2^x-x-1)^2+(x-1)^2=0$ & VD & 2,0 \\\\ 3 & Tổ hợp & Đếm & Chia kẹo Euler bị chặn kết hợp Nguyên lí bao hàm – loại trừ & VD – VDC & 2,0 \\\\ 4 & Giới hạn & Liên tục & Khai triển $(e^x-1)/x$; Định lí giá trị trung gian cho dây cung & VD – VDC & 2,0 \\\\ 5 & Dãy số & Ánh xạ co (định lí kẹp) cho dãy không đơn điệu ($q = 4/5$) & VDC & 2,0 \\\\ 6 & Đạo hàm & Tối ưu thực tế & Mô hình hóa chi phí lắp cáp bờ biển – đảo bằng đạo hàm & VD & 2,0 \\\\ 7 & Xác suất cổ điển & Bổ đề Kaplansky trên vòng tròn (không dùng Bayes) & VD – VDC & 2,0 \\\\ 8 & Hình học phẳng & Cực – đối cực sơ cấp ($OI\\cdot OH = R^2$) & cực trị $S_{\\triangle OAB}$ & VDC & 2,0 \\\\ 9 & Bất đẳng thức & Bất đẳng thức Cauchy–Schwarz dạng Engel & VD – VDC & 2,0 \\\\ 10 & Số học & Toán suy luận & Kẹp giữa 2 số chính phương liên tiếp & Bất biến tích $\\prod(a_i+1)$ & VDC & 2,0 \\\\ TỔNG ĐIỂM TOÀN ĐỀ (10 CÂU TỰ LUẬN – 180 PHÚT) & 20,0 \\\\ \\end{tabular}",
+      "finalAnswer": "$\\left(0;1\\right),\\left(0;-1\\right)$."
     }
   ]
 }

@@ -2,10 +2,11 @@
   "examNumber": 30,
   "title": "Đề minh họa số 30",
   "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+  "author": "Lý Thành Lộc",
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,9 +14,9 @@
       "topic": "Lượng giác: Phương trình phân thức, nhân đôi",
       "skill": "Lượng giác: Phương trình phân thức, nhân đôi",
       "difficulty": "TH - VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{2\\cos2x-8\\cos x+5}{2\\sin x-\\sqrt{3}}=0.$$",
-      "solution": "ĐK: $\\sin x\\ne \\frac{\\sqrt{3}}{2}$. Tử số: $\\left(2\\cos x-1\\right)\\left(2\\cos x-3\\right)=0\\Rightarrow \\cos x=\\frac{1}{2}\\Leftrightarrow x=\\pm \\frac{\\pi}{3}+k2\\pi$. Loại $\\frac{\\pi}{3}+k2\\pi$. Nghiệm: $x=-\\frac{\\pi}{3}+k2\\pi$.",
+      "solution": "- Điều kiện xác định (0,25 điểm): $2\\sin x - \\sqrt{3} \\neq 0 \\iff \\sin x \\neq \\dfrac{\\sqrt{3}}{2} \\iff x \\neq \\dfrac{\\pi}{3} + k2\\pi$ và $x \\neq \\dfrac{2\\pi}{3} + k2\\pi\\ (k \\in \\mathbb{Z})$.\n- Biến đổi phương trình (0,75 điểm): Cho tử thức bằng $0$:\n$$\n2(2\\cos^2 x - 1) - 8\\cos x + 5 = 0 \\iff 4\\cos^2 x - 8\\cos x + 3 = 0 \\iff (2\\cos x - 1)(2\\cos x - 3) = 0.\n$$\n\n- Giải phương trình (0,50 điểm): Do $2\\cos x - 3 < 0$, ta chỉ nhận $2\\cos x - 1 = 0 \\iff \\cos x = \\dfrac{1}{2} \\iff x = \\pm\\dfrac{\\pi}{3} + k2\\pi\\ (k \\in \\mathbb{Z})$.\n- Đối chiếu điều kiện và kết luận (0,50 điểm): Loại $x = \\dfrac{\\pi}{3} + k2\\pi$. Vậy tập nghiệm là $S = \\left\\{-\\dfrac{\\pi}{3} + k2\\pi \\;\\middle|\\; k \\in \\mathbb{Z}\\right\\}$.",
       "finalAnswer": "$x=-\\frac{\\pi}{3}+k2\\pi$"
     },
     {
@@ -23,19 +24,19 @@
       "topic": "Mũ - Logarit: Hàm đặc trưng f(t)=log₃t + t",
       "skill": "Mũ - Logarit: Hàm đặc trưng f(t)=log₃t + t",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$\\log_{3}\\left(x^{2}+4x+5\\right)+x^{2}+4x+5=\\log_{3}\\left(6x+8\\right)+6x+8.$$",
-      "solution": "ĐK: $x>-\\frac{4}{3}$. Hàm $f\\left(t\\right)=\\log_{3}t+t$ đồng biến trên $\\left(0;+\\infty\\right)$. Giải $x^{2}+4x+5=6x+8\\Leftrightarrow x^{2}-2x-3=0\\Leftrightarrow x\\in {-1;3}$.",
-      "finalAnswer": "ĐK: $x>-\\frac{4}{3}$. Hàm $f\\left(t\\right)=\\log_{3}t+t$ đồng biến trên $\\left(0;+\\infty\\right)$. Giải $x^{2}+4x+5=6x+8\\Leftrightarrow x^{2}-2x-3=0\\Leftrightarrow x\\in {-1;3}$"
+      "solution": "- Điều kiện xác định (0,50 điểm): $x^2 + 4x + 5 = (x + 2)^2 + 1 > 0,\\ \\forall x \\in \\mathbb{R}$, và $6x + 8 > 0 \\iff x > -\\dfrac{4}{3}$.\n- Hàm đặc trưng (0,75 điểm): Xét hàm số $f(t) = \\log_3 t + t$ trên $(0; +\\infty)$. Ta có\n$$\nf'(t) = \\frac{1}{t\\ln 3} + 1 > 0, \\quad \\forall t > 0,\n$$\nnên $f(t)$ đồng biến trên $(0; +\\infty)$. Do đó $f(x^2 + 4x + 5) = f(6x + 8) \\iff x^2 + 4x + 5 = 6x + 8$.\n- Giải và kết luận (0,75 điểm): $x^2 - 2x - 3 = 0 \\iff x = 3$ hoặc $x = -1$. Cả hai giá trị đều thỏa mãn $x > -\\dfrac{4}{3}$. Vậy $S = \\{-1;\\ 3\\}$.",
+      "finalAnswer": "ĐK: $x>-\\frac{4}{3}$. Hàm $f\\left(t\\right)=\\log_{3}t+t$ đồng biến trên $\\left(0;+\\infty\\right)$. Giải $x^{2}+4x+5=6x+8\\Leftrightarrow x^{2}-2x-3=0\\Leftrightarrow x\\in \\{-1;3\\}$"
     },
     {
       "number": 3,
       "topic": "Dãy số & Giới hạn: Tuyến tính cấp 1 & giới hạn tổng",
       "skill": "Dãy số & Giới hạn: Tuyến tính cấp 1 & giới hạn tổng",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=1$ và $u_{n+1}=2u_{n}+3$, $\\forall n\\in \\mathbb{N}^*$.\na) (1,0 điểm) Tìm công thức số hạng tổng quát của dãy số $\\left(u_{n}\\right)$.\nb) (1,0 điểm) Tính giới hạn $\\lim_{n\\to +\\infty}\\frac{u_{1}+u_{2}+\\ldots +u_{n}}{2^{n}}$.",
-      "solution": "a) $u_{n+1}+3=2\\left(u_{n}+3\\right)\\Rightarrow u_{n}=2^{n+1}-3$.\nb) $S_{n}=4\\cdot 2^{n}-4-3n\\Rightarrow \\lim_{n\\to +\\infty}\\frac{S_{n}}{2^{n}}=4$.",
+      "solution": "a) (1,0 điểm):\n- Cộng $3$ vào hai vế: $u_{n+1} + 3 = 2(u_n + 3)$. (0,50 điểm)\n- Đặt $v_n = u_n + 3$, ta có $(v_n)$ là cấp số nhân với $v_1 = 4$, công bội $q = 2$, nên $v_n = 4 \\cdot 2^{n-1} = 2^{n+1}$. Vậy $u_n = 2^{n+1} - 3,\\ \\forall n \\in \\mathbb{N}^*$. (0,50 điểm) b) (1,0 điểm):\n- Tính tổng: $S_n = \\sum_{k=1}^{n} (2^{k+1} - 3) = 4 \\cdot \\dfrac{2^n - 1}{2 - 1} - 3n = 4 \\cdot 2^n - 4 - 3n$. (0,50 điểm)\n- Tính giới hạn: $\\displaystyle\\lim_{n \\to +\\infty} \\frac{S_n}{2^n} = \\lim_{n \\to +\\infty} \\left(4 - \\frac{4}{2^n} - \\frac{3n}{2^n}\\right) = 4$. (0,50 điểm)",
       "finalAnswer": "b) $S_{n}=4\\cdot 2^{n}-4-3n\\Rightarrow \\lim_{n\\to +\\infty}\\frac{S_{n}}{2^{n}}=4$"
     },
     {
@@ -43,9 +44,9 @@
       "topic": "Hệ phương trình: Đối xứng loại 2",
       "skill": "Hệ phương trình: Đối xứng loại 2",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+2y=5 \\\\ y^{2}+2x=5. \\end{cases}$$",
-      "solution": "Trừ hai phương trình: $\\left(x-y\\right)\\left(x+y-2\\right)=0$. Thu được 4 nghiệm: $\\left(-1\\pm \\sqrt{6};-1\\pm \\sqrt{6}\\right)$ và $\\left(1\\pm \\sqrt{2};1\\mp \\sqrt{2}\\right)$.",
+      "solution": "- Trừ hai phương trình vế theo vế (0,50 điểm):\n$$\n(x^2 - y^2) - 2(x - y) = 0 \\iff (x - y)(x + y - 2) = 0 \\iff \\left[\\begin{array}{l} x = y \\\\ x + y = 2. \\end{array}\\right.\n$$\n\n- Trường hợp 1 (0,75 điểm): $x = y \\implies x^2 + 2x - 5 = 0 \\iff x = y = -1 \\pm \\sqrt{6}$.\n- Trường hợp 2 (0,75 điểm): $y = 2 - x \\implies x^2 + 2(2 - x) = 5 \\iff x^2 - 2x - 1 = 0 \\iff x = 1 \\pm \\sqrt{2}$, suy ra $y = 1 \\mp \\sqrt{2}$.\n- Vậy hệ có $4$ nghiệm thực: $(-1-\\sqrt{6}; -1-\\sqrt{6}), (-1+\\sqrt{6}; -1+\\sqrt{6}), (1-\\sqrt{2}; 1+\\sqrt{2}), (1+\\sqrt{2}; 1-\\sqrt{2})$.",
       "finalAnswer": "$\\left(-1\\pm \\sqrt{6};-1\\pm \\sqrt{6}\\right)$ và $\\left(1\\pm \\sqrt{2};1\\mp \\sqrt{2}\\right)$"
     },
     {
@@ -53,9 +54,9 @@
       "topic": "Toán thực tế: Tối ưu chi phí rào vườn (AM-GM)",
       "skill": "Toán thực tế: Tối ưu chi phí rào vườn (AM-GM)",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một khu vườn hình chữ nhật có diện tích $200$ m$^2$ được rào xung quanh. Giá lưới cho hai cạnh chiều dài là $100$ nghìn đồng/m, và cho hai cạnh chiều rộng là $200$ nghìn đồng/m.\na) (1,0 điểm) Gọi $x$ (m) là độ dài cạnh chiều rộng ($x>0$). Lập hàm số biểu thị tổng chi phí $T\\left(x\\right)$ (nghìn đồng) theo $x$.\nb) (1,0 điểm) Tìm kích thước khu vườn để tổng chi phí làm hàng rào nhỏ nhất và tính chi phí nhỏ nhất đó.",
-      "solution": "a) $T\\left(x\\right)=400x+\\frac{40000}{x}$ ($x>0$).\nb) Theo AM-GM: $T\\left(x\\right)\\ge 8000$ nghìn đồng ($8$ triệu đồng) khi rộng $x=10$ m, dài $20$ m.",
+      "solution": "a) (1,0 điểm):\n- Chiều dài khu vườn là $y = \\dfrac{200}{x}$ (m). (0,25 điểm)\n- Tổng chi phí: $T(x) = 2x \\cdot 200 + 2 \\cdot \\dfrac{200}{x} \\cdot 100 = 400x + \\dfrac{40\\,000}{x}$ (nghìn đồng), với $x > 0$. (0,75 điểm) b) (1,0 điểm):\n- Áp dụng bất đẳng thức AM–GM cho hai số dương:\n$$\nT(x) = 400x + \\frac{40\\,000}{x} \\ge 2\\sqrt{400x \\cdot \\frac{40\\,000}{x}} = 2 \\cdot 4000 = 8000 \\text{ (nghìn đồng)}. \\quad \\text{(0,50 điểm)}\n$$\n\n- Dấu bằng xảy ra khi $400x = \\dfrac{40\\,000}{x} \\iff x = 10\\text{ m}$ (nhận), khi đó chiều dài là $20\\text{ m}$. Vậy chi phí nhỏ nhất là $8$ triệu đồng. (0,50 điểm)",
       "finalAnswer": "b) Theo AM-GM: $T\\left(x\\right)\\ge 8000$ nghìn đồng ($8$ triệu đồng) khi rộng $x=10$ m, dài $20$ m"
     },
     {
@@ -63,9 +64,9 @@
       "topic": "Bất đẳng thức: Nesbitt (Cauchy-Schwarz Engel)",
       "skill": "Bất đẳng thức: Nesbitt (Cauchy-Schwarz Engel)",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho các số thực dương $a,b,c$. Chứng minh bất đẳng thức sau:\n$$\\frac{a}{b+c}+\\frac{b}{c+a}+\\frac{c}{a+b}\\ge \\frac{3}{2}.$$",
-      "solution": "Cauchy-Schwarz Engel: $\\sum \\frac{a^{2}}{ab+ac}\\ge \\frac{\\left(a+b+c\\right)^{2}}{2\\left(ab+bc+ca\\right)}\\ge \\frac{3}{2}$ vì $\\left(a+b+c\\right)^{2}\\ge 3\\left(ab+bc+ca\\right)$. Dấu bằng khi $a=b=c$.",
+      "solution": "- Áp dụng bất đẳng thức Cauchy–Schwarz dạng Engel (1,00 điểm):\n$$\n\\frac{a}{b + c} + \\frac{b}{c + a} + \\frac{c}{a + b} = \\frac{a^2}{ab + ac} + \\frac{b^2}{bc + ba} + \\frac{c^2}{ca + cb} \\ge \\frac{(a + b + c)^2}{2(ab + bc + ca)}.\n$$\n\n- Sử dụng bất đẳng thức cơ bản (0,75 điểm): Ta có $(a + b + c)^2 - 3(ab + bc + ca) = \\dfrac{1}{2}\\big[(a - b)^2 + (b - c)^2 + (c - a)^2\\big] \\ge 0$, suy ra $(a + b + c)^2 \\ge 3(ab + bc + ca)$.\n- Hoàn tất chứng minh (0,25 điểm): Do đó $\\text{VT} \\ge \\dfrac{3(ab + bc + ca)}{2(ab + bc + ca)} = \\dfrac{3}{2}$. Dấu bằng xảy ra khi và chỉ khi $a = b = c$.",
       "finalAnswer": "Cauchy-Schwarz Engel: $\\sum \\frac{a^{2}}{ab+ac}\\ge \\frac{\\left(a+b+c\\right)^{2}}{2\\left(ab+bc+ca\\right)}\\ge \\frac{3}{2}$ vì $\\left(a+b+c\\right)^{2}\\ge 3\\left(ab+bc+ca\\right)$. Dấu bằng khi $a=b=c$"
     },
     {
@@ -73,9 +74,9 @@
       "topic": "Hình học phẳng: Tứ giác nội tiếp, tiếp tuyến & vuông góc OA",
       "skill": "Hình học phẳng: Tứ giác nội tiếp, tiếp tuyến & vuông góc OA",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho đường tròn $\\left(O;R\\right)$ và dây cung $BC$ cố định ($BC<2R$). Điểm $A$ nằm trên cung lớn $BC$ sao cho $\\triangle ABC$ nhọn. Các đường cao $AD,BE,CF$ cắt nhau tại trực tâm $H$.\na) (1,0 điểm) Chứng minh bốn điểm $A,E,H,F$ cùng thuộc một đường tròn và $AE\\cdot AC=AF\\cdot AB$.\nb) (1,0 điểm) Chứng minh rằng đường thẳng $EF$ vuông góc với bán kính $OA$.",
-      "solution": "a) $\\widehat{AEH}=\\widehat{AFH}=90^\\circ\\Rightarrow AEHF$ nội tiếp đường tròn đường kính $AH$. $\\triangle AEB∽\\triangle AFC\\Rightarrow AE\\cdot AC=AF\\cdot AB$.\nb) Kẻ tiếp tuyến $Ax$ của $\\left(O\\right)$. Có $\\widehat{xAC}=\\widehat{ABC}=\\widehat{AEF}\\Rightarrow EF\\parallel Ax$. Mà $OA\\perp Ax\\Rightarrow EF\\perp OA$.",
+      "solution": "a) (1,0 điểm):\n- Vì $BE, CF$ là đường cao nên $\\widehat{AEH} = \\widehat{AFH} = 90^\\circ$. Do đó bốn điểm $A, E, H, F$ cùng thuộc đường tròn đường kính $AH$. (0,50 điểm)\n- Xét $\\triangle AEB$ và $\\triangle AFC$ có góc chung $\\widehat{A}$ và $\\widehat{AEB} = \\widehat{AFC} = 90^\\circ \\implies \\triangle AEB \\backsim \\triangle AFC$ (g–g) $\\implies \\dfrac{AE}{AF} = \\dfrac{AB}{AC} \\implies AE \\cdot AC = AF \\cdot AB$. (0,50 điểm) b) (1,0 điểm):\n- Kẻ tiếp tuyến $Ax$ của đường tròn $(O)$ tại $A$ (về phía chứa $C$). Ta có $OA \\perp Ax$ và $\\widehat{xAC} = \\widehat{ABC}$ (góc tạo bởi tiếp tuyến và dây cung bằng góc nội tiếp cùng chắn cung $AC$). (0,50 điểm)\n- Do tứ giác $BFEC$ nội tiếp ($\\widehat{BFC} = \\widehat{BEC} = 90^\\circ$), suy ra $\\widehat{AEF} = \\widehat{ABC} = \\widehat{xAC}$. Hai góc này ở vị trí so le trong nên $EF \\parallel Ax$. Mà $OA \\perp Ax$, do đó $EF \\perp OA$. (0,50 điểm)",
       "finalAnswer": "b) Kẻ tiếp tuyến $Ax$ của $\\left(O\\right)$. Có $\\widehat{xAC}=\\widehat{ABC}=\\widehat{AEF}\\Rightarrow EF\\parallel Ax$. Mà $OA\\perp Ax\\Rightarrow EF\\perp OA$"
     },
     {
@@ -83,9 +84,9 @@
       "topic": "Tọa độ Oxy: Giao điểm, vuông góc & khoảng cách max",
       "skill": "Tọa độ Oxy: Giao điểm, vuông góc & khoảng cách max",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho hai đường thẳng $d_{1}:x+2y-5=0$ và $d_{2}:2x-y+5=0$.\na) (1,0 điểm) Tìm tọa độ giao điểm $A$ của $d_{1},d_{2}$ và chứng minh rằng $d_{1}\\perp d_{2}$.\nb) (1,0 điểm) Viết phương trình đường thẳng $\\Delta$ đi qua $M\\left(2;4\\right)$ sao cho khoảng cách từ $A$ đến $\\Delta$ đạt giá trị lớn nhất.",
-      "solution": "a) Giao điểm $A\\left(-1;3\\right)$. $\\vec n_1\\cdot \\vec n_2=1\\cdot 2+2\\cdot \\left(-1\\right)=0\\Rightarrow d_{1}\\perp d_{2}$.\nb) $d\\left(A;\\Delta\\right)\\le AM$, max khi $\\Delta \\perp AM$ tại $M\\left(2;4\\right)$: $3x+y-10=0$.",
+      "solution": "a) (1,0 điểm):\n- Tọa độ giao điểm $A$ là nghiệm hệ $\\begin{cases} x + 2y = 5 \\\\ 2x - y = -5 \\end{cases} \\iff \\begin{cases} x = -1 \\\\ y = 3. \\end{cases}$ Vậy $A(-1; 3)$. (0,50 điểm)\n- Vectơ pháp tuyến: $\\vec{n}_1 = (1; 2)$, $\\vec{n}_2 = (2; -1)$. Ta có $\\vec{n}_1 \\cdot \\vec{n}_2 = 1 \\cdot 2 + 2 \\cdot (-1) = 0$, nên $d_1 \\perp d_2$. (0,50 điểm) b) (1,0 điểm):\n- Với mọi đường thẳng $\\Delta$ đi qua $M$, gọi $K$ là hình chiếu vuông góc của $A$ trên $\\Delta$. Khi đó $d(A; \\Delta) = AK \\le AM$. (0,50 điểm)\n- Dấu bằng xảy ra khi và chỉ khi $K \\equiv M$, tức $\\Delta \\perp AM$ tại $M$. Vectơ pháp tuyến là $\\overrightarrow{AM} = (3; 1)$. Phương trình $\\Delta$: $3(x - 2) + 1(y - 4) = 0 \\iff 3x + y - 10 = 0$. (0,50 điểm)",
       "finalAnswer": "b) $d\\left(A;\\Delta\\right)\\le AM$, max khi $\\Delta \\perp AM$ tại $M\\left(2;4\\right)$: $3x+y-10=0$"
     },
     {
@@ -93,9 +94,9 @@
       "topic": "Tổ hợp - Xác suất (TDM CĐ 01 & 13): Kĩ năng bó & Bernoulli",
       "skill": "Tổ hợp - Xác suất (TDM CĐ 01 & 13): Kĩ năng bó & Bernoulli",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "a) (1,0 điểm) Có $8$ cuốn sách khác nhau gồm $3$ cuốn Toán, $3$ cuốn Lí và $2$ cuốn Hóa xếp ngẫu nhiên thành hàng ngang. Tính xác suất để các cuốn cùng môn luôn đứng kề nhau.\nb) (1,0 điểm) Một xạ thủ bắn $5$ phát đạn độc lập vào bia, xác suất bắn trúng mỗi phát là $p=\\frac{2}{3}$. Tính xác suất để xạ thủ bắn trúng ít nhất $4$ phát.",
-      "solution": "a) Kĩ năng bó: $P=\\frac{3!\\cdot 3!\\cdot 3!\\cdot 2!}{8!}=\\frac{3}{280}$.\nb) Bernoulli độc lập: $P\\left(X\\ge 4\\right)=C_{5}^{4}\\left(\\frac{2}{3}\\right)^{4}\\left(\\frac{1}{3}\\right)+C_{5}^{5}\\left(\\frac{2}{3}\\right)^{5}=\\frac{80+32}{243}=\\frac{112}{243}$.",
+      "solution": "a) (1,0 điểm) — [TDM Chủ đề 01: Kĩ năng bó trong bài toán đếm]:\n- Số phần tử không gian mẫu: $n(\\Omega) = 8!$. (0,25 điểm)\n- Bó $3$ cuốn Toán thành $1$ khối, $3$ cuốn Lí thành $1$ khối, $2$ cuốn Hóa thành $1$ khối. Hoán vị $3$ khối có $3!$ cách. (0,25 điểm)\n- Hoán vị nội bộ trong từng khối: $3! \\cdot 3! \\cdot 2!$ cách. (0,25 điểm)\n- Xác suất cần tìm: $P = \\dfrac{3! \\cdot 3! \\cdot 3! \\cdot 2!}{8!} = \\dfrac{432}{40\\,320} = \\dfrac{3}{280}$. (0,25 điểm) b) (1,0 điểm) — [TDM Chủ đề 13: Xác suất Bernoulli độc lập]:\n- Gọi $X$ là số phát bắn trúng ($X \\in \\{0; 1; 2; 3; 4; 5\\}$). Vì các phát bắn độc lập với $p = \\dfrac{2}{3}, q = \\dfrac{1}{3}$: (0,25 điểm)\n- $P(X = 4) = C_5^4 \\left(\\dfrac{2}{3}\\right)^4 \\left(\\dfrac{1}{3}\\right) = 5 \\cdot \\dfrac{16}{243} = \\dfrac{80}{243}$. (0,25 điểm)\n- $P(X = 5) = C_5^5 \\left(\\dfrac{2}{3}\\right)^5 = \\dfrac{32}{243}$. (0,25 điểm)\n- Vậy $P(X \\ge 4) = \\dfrac{80}{243} + \\dfrac{32}{243} = \\dfrac{112}{243}$. (0,25 điểm)",
       "finalAnswer": "b) Bernoulli độc lập: $P\\left(X\\ge 4\\right)=C_{5}^{4}\\left(\\frac{2}{3}\\right)^{4}\\left(\\frac{1}{3}\\right)+C_{5}^{5}\\left(\\frac{2}{3}\\right)^{5}=\\frac{80+32}{243}=\\frac{112}{243}$"
     },
     {
@@ -103,9 +104,9 @@
       "topic": "Số học: Hiệu hai bình phương & đồng dư modulo 48",
       "skill": "Số học: Hiệu hai bình phương & đồng dư modulo 48",
       "difficulty": "VDC",
-      "points": 2.0,
-      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình $x^{2}-y^{2}=15$.\nb) (1,0 điểm) Chứng minh rằng với mọi số tự nhiên $n$, biểu thức $A=7^{2n}-1$ luôn chia hết cho $48$.\n--- HẾT ---\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Cán bộ coi thi không giải thích gì thêm.",
-      "solution": "a) $\\left(x-y\\right)\\left(x+y\\right)=15\\Rightarrow \\left(x;y\\right)\\in {\\left(\\pm 8;\\pm 7\\right);\\left(\\pm 4;\\pm 1\\right)}$.\nb) $7^{2n}-1=49^{n}-1\\equiv 1^{n}-1=0 (\\mod 48)$.",
+      "points": 2,
+      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình $x^{2}-y^{2}=15$.\nb) (1,0 điểm) Chứng minh rằng với mọi số tự nhiên $n$, biểu thức $A=7^{2n}-1$ luôn chia hết cho $48$.",
+      "solution": "a) (1,0 điểm):\n- Phân tích: $x^2 - y^2 = (x - y)(x + y) = 15$. Do $x, y \\in \\mathbb{Z}$, $x - y$ và $x + y$ cùng tính chẵn lẻ (và đều là ước lẻ của $15$). (0,50 điểm)\n- Giải $8$ cặp ước của $15$: $(\\pm 1; \\pm 15), (\\pm 15; \\pm 1), (\\pm 3; \\pm 5), (\\pm 5; \\pm 3)$, ta được $8$ nghiệm nguyên:\n$$\n(x; y) \\in \\{(\\pm 8;\\ \\pm 7);\\ (\\pm 4;\\ \\pm 1)\\}. \\quad \\text{(0,50 điểm)}\n$$\nb) (1,0 điểm):\n- Viết $A = 7^{2n} - 1 = 49^n - 1$. (0,50 điểm)\n- Với $n = 0$: $A = 0 \\vdots 48$. Với $n \\ge 1$, theo hằng đẳng thức $a^n - b^n = (a - b)(a^{n-1} + \\dots + b^{n-1})$ (hoặc đồng dư $49 \\equiv 1 \\pmod{48}$):\n$$\n49^n \\equiv 1^n = 1 \\pmod{48} \\implies 49^n - 1 \\equiv 0 \\pmod{48}.\n$$\nVậy $7^{2n} - 1 \\vdots 48$ với mọi $n \\in \\mathbb{N}$. (0,50 điểm) \\begin{tabularx}{\\linewidth}{|c|X|c|c|} Câu & Chuyên đề & Kỹ năng trọng tâm & Mức độ & Điểm \\\\ 1 & Lượng giác: Phương trình phân thức, nhân đôi & Thông hiểu – Vận dụng & 2,0 \\\\ 2 & Mũ – Logarit: Hàm đặc trưng $f(t)=\\log_3 t + t$ & Vận dụng & 2,0 \\\\ 3 & Dãy số & Giới hạn: Tuyến tính cấp 1 & giới hạn tổng & Vận dụng & 2,0 \\\\ 4 & Hệ phương trình: Đối xứng loại 2 & Vận dụng & 2,0 \\\\ 5 & Toán thực tế: Tối ưu chi phí rào vườn (AM–GM) & Vận dụng & 2,0 \\\\ 6 & Bất đẳng thức: Nesbitt (Cauchy–Schwarz Engel) & Vận dụng cao & 2,0 \\\\ 7 & Hình học phẳng: Tứ giác nội tiếp, tiếp tuyến & vuông góc $OA$ & Vận dụng & 2,0 \\\\ 8 & Tọa độ $Oxy$: Giao điểm, vuông góc & khoảng cách lớn nhất & Vận dụng & 2,0 \\\\ 9 & Tổ hợp – Xác suất (TDM CĐ 01 & 13): Kĩ năng bó & Bernoulli & Vận dụng cao & 2,0 \\\\ 10 & Số học: Hiệu hai bình phương & đồng dư modulo $48$ & Vận dụng cao & 2,0 \\\\ Tổng điểm & 20,0 \\\\ \\end{tabularx}",
       "finalAnswer": "b) $7^{2n}-1=49^{n}-1\\equiv 1^{n}-1=0 (\\mod 48)$"
     }
   ]

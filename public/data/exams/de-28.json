@@ -2,10 +2,11 @@
   "examNumber": 28,
   "title": "Đề minh họa số 28",
   "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+  "author": "Lý Thành Lộc",
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,100 +14,100 @@
       "topic": "Lượng giác: Phương trình phân thức, nhân tử hóa",
       "skill": "Lượng giác: Phương trình phân thức, nhân tử hóa",
       "difficulty": "TH - VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\cos2x+\\sqrt{3}\\sin2x+1}{\\sin x}=0.$$",
-      "solution": "ĐK (0,25 điểm): $\\sin x\\ne 0\\Leftrightarrow x\\ne k\\pi$ ($k\\in \\mathbb{Z}$).\nBiến đổi (0,75 điểm): $2\\cos x\\left(\\cos x+\\sqrt{3}\\sin x\\right)=0$.\nKết luận (1,00 điểm): $x=\\frac{\\pi}{2}+k\\pi$ hoặc $x=-\\frac{\\pi}{6}+k\\pi$ ($k\\in \\mathbb{Z}$). Cả hai đều nhận.",
-      "finalAnswer": "(1,00 điểm): $x=\\frac{\\pi}{2}+k\\pi$ hoặc $x=-\\frac{\\pi}{6}+k\\pi$ ($k\\in \\mathbb{Z}$). Cả hai đều nhận"
+      "solution": "- Điều kiện xác định (0,25 điểm): $\\sin x \\neq 0 \\iff x \\neq k\\pi\\ (k \\in \\mathbb{Z})$.\n- Biến đổi phương trình (0,75 điểm): Cho tử thức bằng $0$:\n$$\n\\cos 2x + \\sqrt{3}\\sin 2x + 1 = 0 \\iff 2\\cos^2 x + 2\\sqrt{3}\\sin x\\cos x = 0 \\iff 2\\cos x(\\cos x + \\sqrt{3}\\sin x) = 0.\n$$\n\n- Giải phương trình cơ bản (0,50 điểm):\n- $\\cos x = 0 \\iff x = \\dfrac{\\pi}{2} + k\\pi\\ (k \\in \\mathbb{Z})$.\n- $\\cos x + \\sqrt{3}\\sin x = 0 \\iff \\tan x = -\\dfrac{1}{\\sqrt{3}} \\iff x = -\\dfrac{\\pi}{6} + k\\pi\\ (k \\in \\mathbb{Z})$.\n- Đối chiếu điều kiện và kết luận (0,50 điểm): Cả hai họ nghiệm đều thỏa mãn $\\sin x \\neq 0$. Vậy\n$$\nS = \\left\\{ \\dfrac{\\pi}{2} + k\\pi;\\ -\\dfrac{\\pi}{6} + k\\pi \\;\\middle|\\; k \\in \\mathbb{Z} \\right\\}.\n$$",
+      "finalAnswer": ": $x=\\frac{\\pi}{2}+k\\pi$ hoặc $x=-\\frac{\\pi}{6}+k\\pi$ ($k\\in \\mathbb{Z}$). Cả hai đều nhận"
     },
     {
       "number": 2,
       "topic": "Mũ - Logarit: Phương trình mũ tham số, hàm lồi",
       "skill": "Mũ - Logarit: Phương trình mũ tham số, hàm lồi",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$9^{x}-2\\left(x+1\\right)3^{x}+2x+1=0.$$",
-      "solution": "Đặt $t=3^{x}>0$: $\\left(t-1\\right)\\left(t-2x-1\\right)=0$. (0,75 điểm)\n$t=1\\Rightarrow x=0$. (0,25 điểm)\n$3^{x}=2x+1$: $f\\left(x\\right)=3^{x}-2x-1$ có $f''\\left(x\\right)=3^{x}\\left(\\ln 3\\right)^{2}>0$ nên có tối đa 2 nghiệm. Thử được $x=0,x=1$. Vậy $S={0;1}$. (1,00 điểm)",
-      "finalAnswer": "$S={0;1}$. (1,00 điểm)"
+      "solution": "- Đặt ẩn phụ và phân tích nhân tử (0,75 điểm): Đặt $t = 3^x > 0$. Phương trình trở thành:\n$$\nt^2 - 2(x + 1)t + (2x + 1) = 0 \\iff (t - 1)(t - 2x - 1) = 0 \\iff \\left[\\begin{array}{l} t = 1 \\\\ t = 2x + 1. \\end{array}\\right.\n$$\n\n- Trường hợp 1 (0,25 điểm): $t = 1 \\iff 3^x = 1 \\iff x = 0$.\n- Trường hợp 2 (1,00 điểm): $3^x = 2x + 1$. Xét hàm số $f(x) = 3^x - 2x - 1$ trên $\\mathbb{R}$. Ta có\n$$\nf'(x) = 3^x \\ln 3 - 2, \\qquad f''(x) = 3^x (\\ln 3)^2 > 0, \\quad \\forall x \\in \\mathbb{R}.\n$$\nDo đó $f'(x)$ đồng biến và có đúng một nghiệm, suy ra $f(x) = 0$ có tối đa $2$ nghiệm trên $\\mathbb{R}$. Nhận thấy $f(0) = 0$ và $f(1) = 0$, nên phương trình có đúng hai nghiệm $x = 0$ và $x = 1$.\n- Kết luận: Tập nghiệm là $S = \\{0;\\ 1\\}$.",
+      "finalAnswer": "$S=\\{0;1\\}$."
     },
     {
       "number": 3,
       "topic": "Dãy số & Giới hạn: Truy hồi phân thức, AM-GM & Weierstrass",
       "skill": "Dãy số & Giới hạn: Truy hồi phân thức, AM-GM & Weierstrass",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=3$ và\n$$u_{n+1}=\\frac{1}{2}\\left(u_{n}+\\frac{4}{u_{n}}\\right), \\forall n\\in \\mathbb{N}^*.$$\na) (1,0 điểm) Chứng minh rằng $u_{n}>2$ với mọi $n\\ge 1$ và dãy số $\\left(u_{n}\\right)$ là dãy số giảm.\nb) (1,0 điểm) Chứng minh dãy số $\\left(u_{n}\\right)$ có giới hạn hữu hạn và tìm $\\lim_{n\\to +\\infty}u_{n}$.",
-      "solution": "a) (1,0 điểm): Quy nạp & AM-GM cho $u_{n}>2$. Xét $u_{n+1}-u_{n}=\\frac{4-u_{n}^{2}}{2u_{n}}<0$ suy ra $\\left(u_{n}\\right)$ giảm.\nb) (1,0 điểm): Giảm và bị chặn dưới bởi $2\\Rightarrow$ tồn tại $L\\ge 2$ thỏa $L=\\frac{1}{2}\\left(L+\\frac{4}{L}\\right)\\Rightarrow L=2$.",
-      "finalAnswer": "b) (1,0 điểm): Giảm và bị chặn dưới bởi $2\\Rightarrow$ tồn tại $L\\ge 2$ thỏa $L=\\frac{1}{2}\\left(L+\\frac{4}{L}\\right)\\Rightarrow L=2$"
+      "solution": "a) (1,0 điểm):\n- Chứng minh $u_n > 2$ bằng quy nạp: Với $n = 1$, $u_1 = 3 > 2$. Giả sử $u_k > 2$. Theo bất đẳng thức AM–GM:\n$$\nu_{k+1} = \\frac{1}{2}\\left(u_k + \\frac{4}{u_k}\\right) \\ge \\sqrt{u_k \\cdot \\frac{4}{u_k}} = 2.\n$$\nDấu bằng xảy ra khi $u_k = \\dfrac{4}{u_k} \\iff u_k = 2$ (trái giả thiết quy nạp), nên $u_{k+1} > 2$. Vậy $u_n > 2,\\ \\forall n \\ge 1$. (0,50 điểm)\n- Xét hiệu: $u_{n+1} - u_n = \\dfrac{4 - u_n^2}{2u_n} < 0$ (vì $u_n > 2$). Suy ra $(u_n)$ là dãy số giảm. (0,50 điểm) b) (1,0 điểm):\n- Dãy số $(u_n)$ giảm và bị chặn dưới bởi $2$, nên theo định lí Weierstrass, $(u_n)$ có giới hạn hữu hạn $L \\ge 2$. (0,50 điểm)\n- Chuyển qua giới hạn trong hệ thức truy hồi: $L = \\dfrac{1}{2}\\left(L + \\dfrac{4}{L}\\right) \\iff L^2 = 4 \\iff L = 2$ (vì $L \\ge 2$). Vậy $\\displaystyle\\lim_{n \\to +\\infty} u_n = 2$. (0,50 điểm)",
+      "finalAnswer": "b): Giảm và bị chặn dưới bởi $2\\Rightarrow$ tồn tại $L\\ge 2$ thỏa $L=\\frac{1}{2}\\left(L+\\frac{4}{L}\\right)\\Rightarrow L=2$"
     },
     {
       "number": 4,
       "topic": "Hệ phương trình: Đẳng cấp bậc 4 đưa về (x$^2$+y$^2$; xy)",
       "skill": "Hệ phương trình: Đẳng cấp bậc 4 đưa về (x$^2$+y$^2$; xy)",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+y^{2}+xy=7 \\\\ x^{4}+y^{4}+x^{2}=21. \\end{cases}$$",
-      "solution": "Phân tích $x^{4}+y^{4}+x^{2}=\\left(x^{2}+y^{2}+xy\\right)\\left(x^{2}+y^{2}-xy\\right)=21\\Rightarrow x^{2}+y^{2}-xy=3$. (1,00 điểm)\nGiải được $x^{2}+y^{2}=5,xy=2\\Rightarrow x+y=\\pm 3$. Nghiệm: $\\left(-2;-1\\right),\\left(-1;-2\\right),\\left(1;2\\right),\\left(2;1\\right)$. (1,00 điểm)",
-      "finalAnswer": "$\\left(-2;-1\\right),\\left(-1;-2\\right),\\left(1;2\\right),\\left(2;1\\right)$. (1,00 điểm)"
+      "solution": "- Phân tích nhân tử (0,50 điểm):\n$$\nx^4 + y^4 + x^2y^2 = (x^2 + y^2)^2 - x^2y^2 = (x^2 + y^2 + xy)(x^2 + y^2 - xy).\n$$\n\n- Thế phương trình (1) vào (2) (0,50 điểm): Do $x^2 + y^2 + xy = 7$, ta suy ra $x^2 + y^2 - xy = \\dfrac{21}{7} = 3$.\n- Giải hệ theo $(x^2+y^2;\\ xy)$ (0,50 điểm):\n$$\n\\begin{cases} x^2 + y^2 + xy = 7 \\\\ x^2 + y^2 - xy = 3 \\end{cases} \\iff \\begin{cases} x^2 + y^2 = 5 \\\\ xy = 2. \\end{cases}\n$$\n\n- Tìm nghiệm $(x; y)$ và kết luận (0,50 điểm): Suy ra $(x + y)^2 = 5 + 4 = 9 \\iff x + y = \\pm 3$.\n- $x + y = 3, xy = 2 \\implies (x; y) \\in \\{(1; 2);\\ (2; 1)\\}$.\n- $x + y = -3, xy = 2 \\implies (x; y) \\in \\{(-1; -2);\\ (-2; -1)\\}$. Vậy hệ có $4$ nghiệm thực: $(-2; -1), (-1; -2), (1; 2), (2; 1)$.",
+      "finalAnswer": "$\\left(-2;-1\\right),\\left(-1;-2\\right),\\left(1;2\\right),\\left(2;1\\right)$."
     },
     {
       "number": 5,
       "topic": "Toán thực tế: Tối ưu lợi nhuận sản xuất (đạo hàm)",
       "skill": "Toán thực tế: Tối ưu lợi nhuận sản xuất (đạo hàm)",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một xưởng sản xuất mỗi ngày $x$ sản phẩm ($10\\le x\\le 100$) với tổng chi phí là $C\\left(x\\right)=x^{2}+20x+400$ (nghìn đồng). Giá bán mỗi sản phẩm khi sản xuất $x$ sản phẩm là $p\\left(x\\right)=140-x$ (nghìn đồng).\na) (1,0 điểm) Lập hàm số biểu thị tổng lợi nhuận $L\\left(x\\right)$ (nghìn đồng) của xưởng mỗi ngày theo $x$.\nb) (1,0 điểm) Xác định số sản phẩm $x$ cần sản xuất mỗi ngày để lợi nhuận đạt giá trị lớn nhất và tính lợi nhuận lớn nhất đó.",
-      "solution": "a) (1,0 điểm): $L\\left(x\\right)=x\\left(140-x\\right)-\\left(x^{2}+20x+400\\right)=-2x^{2}+120x-400$, $x\\in [10;100]$.\nb) (1,0 điểm): $L'\\left(x\\right)=-4x+120=0\\Leftrightarrow x=30$. Lợi nhuận lớn nhất $L\\left(30\\right)=1400$ nghìn đồng.",
-      "finalAnswer": "b) (1,0 điểm): $L'\\left(x\\right)=-4x+120=0\\Leftrightarrow x=30$. Lợi nhuận lớn nhất $L\\left(30\\right)=1400$ nghìn đồng"
+      "solution": "a) (1,0 điểm):\n- Doanh thu khi bán $x$ sản phẩm: $R(x) = x \\cdot p(x) = x(140 - x) = 140x - x^2$ (nghìn đồng). (0,50 điểm)\n- Hàm số lợi nhuận: $L(x) = R(x) - C(x) = (140x - x^2) - (x^2 + 20x + 400) = -2x^2 + 120x - 400$ với $x \\in [10; 100]$. (0,50 điểm) b) (1,0 điểm):\n- Ta có $L'(x) = -4x + 120$. Cho $L'(x) = 0 \\iff x = 30 \\in [10; 100]$. (0,50 điểm)\n- Tính giá trị: $L(10) = 600$, $L(30) = 1400$, $L(100) = -8400$. Vậy lợi nhuận lớn nhất là $1\\,400$ nghìn đồng ($1,4$ triệu đồng) khi sản xuất $30$ sản phẩm mỗi ngày. (0,50 điểm)",
+      "finalAnswer": "b): $L'\\left(x\\right)=-4x+120=0\\Leftrightarrow x=30$. Lợi nhuận lớn nhất $L\\left(30\\right)=1400$ nghìn đồng"
     },
     {
       "number": 6,
       "topic": "Bất đẳng thức: Đổi biến x=1/a & Cauchy-Schwarz (IMO 1995)",
       "skill": "Bất đẳng thức: Đổi biến x=1/a & Cauchy-Schwarz (IMO 1995)",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $abc=1$. Chứng minh rằng:\n$$\\frac{1}{a^{3}\\left(b+c\\right)}+\\frac{1}{b^{3}\\left(c+a\\right)}+\\frac{1}{c^{3}\\left(a+b\\right)}\\ge \\frac{3}{2}.$$",
-      "solution": "Đặt $x=1/a,y=1/b,z=1/c$ ($xyz=1$). Vế trái thành $\\sum \\frac{x^{2}}{y+z}$. (1,00 điểm)\nÁp dụng Cauchy-Schwarz Engel và AM-GM: $\\sum \\frac{x^{2}}{y+z}\\ge \\frac{x+y+z}{2}\\ge \\frac{3}{2}$. Dấu bằng khi $a=b=c=1$. (1,00 điểm)",
-      "finalAnswer": "Áp dụng Cauchy-Schwarz Engel và AM-GM: $\\sum \\frac{x^{2}}{y+z}\\ge \\frac{x+y+z}{2}\\ge \\frac{3}{2}$. Dấu bằng khi $a=b=c=1$. (1,00 điểm)"
+      "solution": "- Đổi biến (0,50 điểm): Đặt $x = \\dfrac{1}{a}, y = \\dfrac{1}{b}, z = \\dfrac{1}{c}$. Khi đó $x, y, z > 0$ và $xyz = 1$.\n- Biến đổi vế trái (0,50 điểm): Vì $abc = 1 \\implies b + c = \\dfrac{1}{y} + \\dfrac{1}{z} = \\dfrac{y + z}{yz} = x(y + z)$, do đó:\n$$\n\\frac{1}{a^3(b + c)} = \\frac{x^3}{x(y + z)} = \\frac{x^2}{y + z}.\n$$\nTương tự cho hai phân thức còn lại, bất đẳng thức cần chứng minh trở thành:\n$$\n\\frac{x^2}{y + z} + \\frac{y^2}{z + x} + \\frac{z^2}{x + y} \\ge \\frac{3}{2}.\n$$\n\n- Áp dụng Cauchy–Schwarz Engel và AM–GM (1,00 điểm):\n$$\n\\frac{x^2}{y + z} + \\frac{y^2}{z + x} + \\frac{z^2}{x + y} \\ge \\frac{(x + y + z)^2}{2(x + y + z)} = \\frac{x + y + z}{2} \\ge \\frac{3\\sqrt[3]{xyz}}{2} = \\frac{3}{2}.\n$$\nDấu đẳng thức xảy ra khi và chỉ khi $a = b = c = 1$.",
+      "finalAnswer": "Áp dụng Cauchy-Schwarz Engel và AM-GM: $\\sum \\frac{x^{2}}{y+z}\\ge \\frac{x+y+z}{2}\\ge \\frac{3}{2}$. Dấu bằng khi $a=b=c=1$."
     },
     {
       "number": 7,
       "topic": "Hình học phẳng: Tiếp tuyến, tứ giác nội tiếp & phân giác",
       "skill": "Hình học phẳng: Tiếp tuyến, tứ giác nội tiếp & phân giác",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Từ một điểm $A$ nằm ngoài đường tròn $\\left(O;R\\right)$, kẻ hai tiếp tuyến $AB,AC$ tới $\\left(O\\right)$ ($B,C$ là các tiếp điểm). Gọi $H$ là giao điểm của $AO$ và $BC$. Một đường thẳng đi qua $A$ (không đi qua $O$) cắt $\\left(O\\right)$ tại hai điểm phân biệt $D$ và $E$ ($D$ nằm giữa $A$ và $E$).\na) (1,0 điểm) Chứng minh rằng tứ giác $ABOC$ nội tiếp và $AD\\cdot AE=AH\\cdot AO$.\nb) (1,0 điểm) Chứng minh rằng tứ giác $DHOE$ nội tiếp đường tròn và $HA$ là tia phân giác của góc $\\widehat{DHE}$.",
-      "solution": "a) (1,0 điểm): $\\widehat{ABO}=\\widehat{ACO}=90^\\circ\\Rightarrow ABOC$ nội tiếp. $AD\\cdot AE=AB^{2}=AH\\cdot AO$.\nb) (1,0 điểm): $\\triangle ADH∽\\triangle AOE\\Rightarrow DHOE$ nội tiếp. Do $OD=OE$ nên $\\widehat{DHO}=\\widehat{EHO}$, suy ra $HA$ là phân giác $\\widehat{DHE}$.",
-      "finalAnswer": "b) (1,0 điểm): $\\triangle ADH∽\\triangle AOE\\Rightarrow DHOE$ nội tiếp. Do $OD=OE$ nên $\\widehat{DHO}=\\widehat{EHO}$, suy ra $HA$ là phân giác $\\widehat{DHE}$"
+      "solution": "a) (1,0 điểm):\n- Vì $AB, AC$ là tiếp tuyến của $(O)$ nên $\\widehat{ABO} = \\widehat{ACO} = 90^\\circ \\implies \\widehat{ABO} + \\widehat{ACO} = 180^\\circ$, do đó tứ giác $ABOC$ nội tiếp đường tròn đường kính $AO$. (0,50 điểm)\n- Xét $\\triangle ABD \\backsim \\triangle AEB$ (g–g) $\\implies AB^2 = AD \\cdot AE$. Trong tam giác vuông $ABO$ có đường cao $BH$, ta có $AB^2 = AH \\cdot AO$. Do đó $AD \\cdot AE = AH \\cdot AO$. (0,50 điểm) b) (1,0 điểm):\n- Từ $AD \\cdot AE = AH \\cdot AO \\implies \\dfrac{AD}{AO} = \\dfrac{AH}{AE}$. Kết hợp góc chung $\\widehat{DAE}$, suy ra $\\triangle ADH \\backsim \\triangle AOE$ (c–g–c). Do đó $\\widehat{ADH} = \\widehat{AOE}$, kéo theo tứ giác $DHOE$ nội tiếp đường tròn. (0,50 điểm)\n- Do tứ giác $DHOE$ nội tiếp và $OD = OE = R$, ta có $\\widehat{DHO} = \\widehat{DEO}$ và $\\widehat{EHO} = \\widehat{EDO}$. Mà $\\triangle ODE$ cân tại $O$ nên $\\widehat{DEO} = \\widehat{EDO}$, suy ra $\\widehat{DHO} = \\widehat{EHO}$. Từ đó $HO$ (hay $HA$) là tia phân giác của $\\widehat{DHE}$ (vì $H$ nằm trên đoạn $AO$, góc kề bù tương ứng bằng nhau). (0,50 điểm)",
+      "finalAnswer": "b): $\\triangle ADH∽\\triangle AOE\\Rightarrow DHOE$ nội tiếp. Do $OD=OE$ nên $\\widehat{DHO}=\\widehat{EHO}$, suy ra $HA$ là phân giác $\\widehat{DHE}$"
     },
     {
       "number": 8,
       "topic": "Tọa độ Oxy: Tiếp tuyến & cực trị diện tích tam giác",
       "skill": "Tọa độ Oxy: Tiếp tuyến & cực trị diện tích tam giác",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho đường tròn $\\left(C\\right):\\left(x-1\\right)^{2}+\\left(y-2\\right)^{2}=25$ có tâm $I$ và điểm $M\\left(4;6\\right)$.\na) (1,0 điểm) Chứng minh điểm $M$ nằm trên đường tròn $\\left(C\\right)$ và viết phương trình tiếp tuyến của $\\left(C\\right)$ tại $M$.\nb) (1,0 điểm) Tìm tọa độ các điểm $N$ thuộc đường tròn $\\left(C\\right)$ sao cho diện tích tam giác $IMN$ đạt giá trị lớn nhất.",
-      "solution": "a) (1,0 điểm): $I\\left(1;2\\right),R=5,IM^{2}=25\\Rightarrow M\\in \\left(C\\right)$. Tiếp tuyến: $3x+4y-36=0$.\nb) (1,0 điểm): $S_{\\triangle IMN}$ max $\\Leftrightarrow \\overrightarrow{IN}\\perp \\overrightarrow{IM}$. Tìm được $N_{1}\\left(-3;5\\right)$ và $N_{2}\\left(5;-1\\right)$.",
-      "finalAnswer": "b) (1,0 điểm): $S_{\\triangle IMN}$ max $\\Leftrightarrow \\overrightarrow{IN}\\perp \\overrightarrow{IM}$. Tìm được $N_{1}\\left(-3;5\\right)$ và $N_{2}\\left(5;-1\\right)$"
+      "solution": "a) (1,0 điểm):\n- Đường tròn $(C)$ có tâm $I(1; 2)$ và bán kính $R = 5$. Tính $IM^2 = (4 - 1)^2 + (6 - 2)^2 = 9 + 16 = 25 = R^2$, nên $M \\in (C)$. (0,50 điểm)\n- Tiếp tuyến tại $M(4; 6)$ có vectơ pháp tuyến $\\overrightarrow{IM} = (3; 4)$ nên phương trình là:\n$$\n3(x - 4) + 4(y - 6) = 0 \\iff 3x + 4y - 36 = 0. \\quad \\text{(0,50 điểm)}\n$$\nb) (1,0 điểm):\n- Ta có $S_{\\triangle IMN} = \\dfrac{1}{2} IM \\cdot IN \\cdot \\sin\\widehat{MIN} = \\dfrac{25}{2}\\sin\\widehat{MIN} \\le \\dfrac{25}{2}$. (0,50 điểm)\n- Dấu bằng xảy ra khi và chỉ khi $\\sin\\widehat{MIN} = 1 \\iff \\overrightarrow{IN} \\perp \\overrightarrow{IM}$ và $|\\overrightarrow{IN}| = 5$. Vì $\\overrightarrow{IM} = (3; 4)$, suy ra $\\overrightarrow{IN} = (-4; 3)$ hoặc $\\overrightarrow{IN} = (4; -3)$.\n- Do đó tọa độ các điểm cần tìm là $N_1(-3; 5)$ và $N_2(5; -1)$. (0,50 điểm)",
+      "finalAnswer": "b): $S_{\\triangle IMN}$ max $\\Leftrightarrow \\overrightarrow{IN}\\perp \\overrightarrow{IM}$. Tìm được $N_{1}\\left(-3;5\\right)$ và $N_{2}\\left(5;-1\\right)$"
     },
     {
       "number": 9,
       "topic": "Tổ hợp - Xác suất (TDM CĐ 14 & 18): Tam giác vuông & tô màu",
       "skill": "Tổ hợp - Xác suất (TDM CĐ 14 & 18): Tam giác vuông & tô màu",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "a) (1,0 điểm) Cho đa giác đều $12$ đỉnh $A_{2}\\ldots A_{12}$ nội tiếp đường tròn $\\left(O\\right)$. Chọn ngẫu nhiên $3$ đỉnh từ $12$ đỉnh để tạo thành một tam giác. Tính xác suất để tam giác chọn được là tam giác vuông.\nb) (1,0 điểm) Có $4$ màu khác nhau dùng để tô màu $4$ ô vuông xếp thành một vòng tròn khép kín sao cho hai ô kề nhau bất kì có màu khác nhau. Hỏi có tất cả bao nhiêu cách tô màu thỏa mãn?",
-      "solution": "a) (1,0 điểm): $n\\left(\\Omega\\right)=C_{12}^{3}=220$. Có $6$ đường kính, mỗi đường kính tạo $10$ tam giác vuông $\\Rightarrow 60$ tam giác vuông. Xác suất $P=\\frac{60}{220}=\\frac{3}{11}$.\nb) (1,0 điểm): Công thức tô màu vòng tròn TDM: $u_{n}=\\left(p-1\\right)\\left(-1\\right)^{n}+\\left(p-1\\right)^{n}$. Với $p=4,n=4$: $u_{4}=3+81=84$ cách.",
-      "finalAnswer": "b) (1,0 điểm): Công thức tô màu vòng tròn TDM: $u_{n}=\\left(p-1\\right)\\left(-1\\right)^{n}+\\left(p-1\\right)^{n}$. Với $p=4,n=4$: $u_{4}=3+81=84$ cách"
+      "solution": "a) (1,0 điểm) — [TDM Chủ đề 14: Đếm tam giác trong đa giác đều]:\n- Số tam giác tạo thành từ $12$ đỉnh: $n(\\Omega) = C_{12}^3 = 220$. (0,25 điểm)\n- Một tam giác nội tiếp $(O)$ là tam giác vuông khi và chỉ khi có một cạnh là đường kính của $(O)$. Đa giác đều $12$ đỉnh có $\\dfrac{12}{2} = 6$ đường kính. (0,25 điểm)\n- Với mỗi đường kính, chọn $1$ trong $10$ đỉnh còn lại để tạo thành $1$ tam giác vuông. Số tam giác vuông phân biệt là $6 \\cdot 10 = 60$. (0,25 điểm)\n- Xác suất cần tìm: $P = \\dfrac{60}{220} = \\dfrac{3}{11}$. (0,25 điểm) b) (1,0 điểm) — [TDM Chủ đề 18: Kĩ năng tô màu vòng tròn]:\n- Gọi $u_n$ là số cách tô màu $n$ ô vuông xếp thành vòng tròn bằng $p = 4$ màu sao cho hai ô kề nhau khác màu ($n \\ge 2$). (0,25 điểm)\n- Áp dụng công thức truy hồi $u_n + u_{n-1} = p(p-1)^{n-1}$ với $u_2 = p(p-1) = 12$, ta được công thức tổng quát phiên bản TDM:\n$$\nu_n = (p - 1)(-1)^n + (p - 1)^n. \\quad \\text{(0,50 điểm)}\n$$\n\n- Thay $p = 4, n = 4$: $u_4 = (4 - 1)(-1)^4 + (4 - 1)^4 = 3 + 81 = 84$ (cách). (0,25 điểm)",
+      "finalAnswer": "b): Công thức tô màu vòng tròn TDM: $u_{n}=\\left(p-1\\right)\\left(-1\\right)^{n}+\\left(p-1\\right)^{n}$. Với $p=4,n=4$: $u_{4}=3+81=84$ cách"
     },
     {
       "number": 10,
       "topic": "Số học: Phương trình ước số & chia hết 30",
       "skill": "Số học: Phương trình ước số & chia hết 30",
       "difficulty": "VDC",
-      "points": 2.0,
-      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình $xy-2x-3y+1=0$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên $n$, biểu thức $A=n^{5}-n$ luôn chia hết cho $30$.\n--- HẾT ---\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Cán bộ coi thi không giải thích gì thêm.",
-      "solution": "a) (1,0 điểm): $\\left(x-3\\right)\\left(y-2\\right)=5\\Rightarrow \\left(x;y\\right)\\in {\\left(-2;1\\right),\\left(2;-3\\right),\\left(4;7\\right),\\left(8;3\\right)}$.\nb) (1,0 điểm): $n^{5}-n=\\left(n-2\\right)\\left(n-1\\right)n\\left(n+1\\right)\\left(n+2\\right)+5\\left(n-1\\right)n\\left(n+1\\right)$ chia hết cho $5$ và $6$, nên chia hết cho $30$.",
-      "finalAnswer": "b) (1,0 điểm): $n^{5}-n=\\left(n-2\\right)\\left(n-1\\right)n\\left(n+1\\right)\\left(n+2\\right)+5\\left(n-1\\right)n\\left(n+1\\right)$ chia hết cho $5$ và $6$, nên chia hết cho $30$"
+      "points": 2,
+      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình $xy-2x-3y+1=0$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên $n$, biểu thức $A=n^{5}-n$ luôn chia hết cho $30$.",
+      "solution": "a) (1,0 điểm):\n- Biến đổi phương trình:\n$$\nxy - 2x - 3y + 1 = 0 \\iff x(y - 2) - 3(y - 2) = 5 \\iff (x - 3)(y - 2) = 5. \\quad \\text{(0,50 điểm)}\n$$\n\n- Do $x, y \\in \\mathbb{Z}$, xét $4$ trường hợp ước của $5$:\n- $(x - 3; y - 2) = (1; 5) \\implies (x; y) = (4; 7)$.\n- $(x - 3; y - 2) = (5; 1) \\implies (x; y) = (8; 3)$.\n- $(x - 3; y - 2) = (-1; -5) \\implies (x; y) = (2; -3)$.\n- $(x - 3; y - 2) = (-5; -1) \\implies (x; y) = (-2; 1)$.\n- Vậy tập nghiệm nguyên là $\\{(-2; 1),\\ (2; -3),\\ (4; 7),\\ (8; 3)\\}$. (0,50 điểm) b) (1,0 điểm):\n- Phân tích: $A = n^5 - n = n(n^4 - 1) = n(n^2 - 1)(n^2 + 1) = n(n - 1)(n + 1)(n^2 + 1)$. (0,25 điểm)\n- Vì $(n - 1)n(n + 1)$ là tích $3$ số nguyên liên tiếp nên chia hết cho $2$ và $3$, do đó $A \\vdots 6$. (0,25 điểm)\n- Viết $A = (n - 1)n(n + 1)\\big[(n^2 - 4) + 5\\big] = (n - 2)(n - 1)n(n + 1)(n + 2) + 5(n - 1)n(n + 1)$. Vì tích $5$ số nguyên liên tiếp chia hết cho $5$ và số hạng sau chia hết cho $5$, nên $A \\vdots 5$. (0,25 điểm)\n- Do $\\gcd(5; 6) = 1$, suy ra $A \\vdots 30$ với mọi $n \\in \\mathbb{Z}$. (0,25 điểm) \\begin{tabularx}{\\linewidth}{|c|X|c|c|} Câu & Chuyên đề & Kỹ năng trọng tâm & Mức độ & Điểm \\\\ 1 & Lượng giác: Phương trình phân thức, nhân tử hóa & Thông hiểu – Vận dụng & 2,0 \\\\ 2 & Mũ – Logarit: Phương trình mũ chứa tham số, hàm lồi & Vận dụng & 2,0 \\\\ 3 & Dãy số & Giới hạn: Truy hồi phân thức, AM–GM & Weierstrass & Vận dụng & 2,0 \\\\ 4 & Hệ phương trình: Đẳng cấp bậc $4$ rút gọn về $(x^2+y^2; xy)$ & Vận dụng & 2,0 \\\\ 5 & Toán thực tế: Tối ưu lợi nhuận sản xuất (đạo hàm) & Vận dụng & 2,0 \\\\ 6 & Bất đẳng thức: Đổi biến $x=1/a$ & Cauchy–Schwarz (IMO 1995) & Vận dụng cao & 2,0 \\\\ 7 & Hình học phẳng: Tiếp tuyến, tứ giác nội tiếp & phân giác & Vận dụng & 2,0 \\\\ 8 & Tọa độ $Oxy$: Tiếp tuyến đường tròn & cực trị diện tích tam giác & Vận dụng & 2,0 \\\\ 9 & Tổ hợp – Xác suất (TDM Chủ đề 14 & 18): Đếm tam giác vuông & tô màu vòng tròn & Vận dụng cao & 2,0 \\\\ 10 & Số học: Phương trình ước số & chia hết $30$ & Vận dụng cao & 2,0 \\\\ Tổng điểm & 20,0 \\\\ \\end{tabularx}",
+      "finalAnswer": "b): $n^{5}-n=\\left(n-2\\right)\\left(n-1\\right)n\\left(n+1\\right)\\left(n+2\\right)+5\\left(n-1\\right)n\\left(n+1\\right)$ chia hết cho $5$ và $6$, nên chia hết cho $30$"
     }
   ]
 }

@@ -2,10 +2,11 @@
   "examNumber": 37,
   "title": "Đề minh họa số 37",
   "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+  "author": "Lý Thành Lộc",
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,100 +14,100 @@
       "topic": "Lượng giác",
       "skill": "Phương trình đẳng cấp bậc ba (chia cos$^3$x)",
       "difficulty": "Hiểu - VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác trên tập số thực:\n$$2\\sin^{3}x-\\sin^{2}x\\cos x-2\\sin x\\cos^{2}x+\\cos^{3}x=0.$$",
-      "solution": "Lượng giác - Đẳng cấp bậc ba\n• Xét $\\cos x=0\\Rightarrow 2\\sin^{3}x=0$ (loại). Chia $\\cos^{3}x$: $2\\tan^{3}x-\\tan^{2}x-2\\tan x+1=0$. (1,00đ)\n• $\\left(2\\tan x-1\\right)\\left(\\tan x-1\\right)\\left(\\tan x+1\\right)=0\\Rightarrow x=\\pm \\frac{\\pi}{4}+k\\pi$ hoặc $x=\\arctan\\frac{1}{2}+k\\pi$ ($k\\in \\mathbb{Z}$). (1,00đ)",
-      "finalAnswer": "• $\\left(2\\tan x-1\\right)\\left(\\tan x-1\\right)\\left(\\tan x+1\\right)=0\\Rightarrow x=\\pm \\frac{\\pi}{4}+k\\pi$ hoặc $x=\\arctan\\frac{1}{2}+k\\pi$ ($k\\in \\mathbb{Z}$). (1,00đ)"
+      "solution": "Xét $\\cos x = 0 \\implies \\sin^2 x = 1$. Thay vào phương trình ta được $2\\sin^3 x = 0$ (vô lí), vậy $\\cos x \\neq 0$. (0,50đ) Chia cả hai vế cho $\\cos^3 x \\neq 0$, ta thu được phương trình theo $\\tan x$:\n$$\n2\\tan^3 x - \\tan^2 x - 2\\tan x + 1 = 0.\n$$\n(0,50đ) Phân tích thành nhân tử:\n$$\n\\tan^2 x(2\\tan x - 1) - (2\\tan x - 1) = 0 \\iff (2\\tan x - 1)(\\tan x - 1)(\\tan x + 1) = 0.\n$$\n(0,50đ) Suy ra $\\tan x \\in \\left\\{-1;\\, \\dfrac{1}{2};\\, 1\\right\\}$. Vậy nghiệm của phương trình là:\n$$\nx = \\pm\\frac{\\pi}{4} + k\\pi \\quad \\text{hoặc} \\quad x = \\arctan\\frac{1}{2} + k\\pi \\quad (k \\in \\mathbb{Z}).\n$$\n(0,50đ)",
+      "finalAnswer": "• $\\left(2\\tan x-1\\right)\\left(\\tan x-1\\right)\\left(\\tan x+1\\right)=0\\Rightarrow x=\\pm \\frac{\\pi}{4}+k\\pi$ hoặc $x=\\arctan\\frac{1}{2}+k\\pi$ ($k\\in \\mathbb{Z}$)."
     },
     {
       "number": 2,
       "topic": "Hàm số Mũ - Logarit",
       "skill": "Cặp cơ số liên hợp ($\\sqrt{}$5-2)($\\sqrt{}$5+2)=1",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$\\left(\\sqrt{5}-2\\right)^{x^{2}-1}+\\left(\\sqrt{5}+2\\right)^{x^{2}-1}=18.$$",
-      "solution": "Mũ - Logarit - Cơ số liên hợp\n• Đặt $t=\\left(\\sqrt{5}+2\\right)^{x^{2}-1}>0\\Rightarrow t+\\frac{1}{t}=18\\Leftrightarrow t=9\\pm 4\\sqrt{5}=\\left(\\sqrt{5}+2\\right)^{\\pm 2}$. (1,25đ)\n• $x^{2}-1=\\pm 2\\Rightarrow x^{2}=3$ (loại $x^{2}=-1$) $\\Rightarrow x=\\pm \\sqrt{3}$. (0,75đ)",
-      "finalAnswer": "• $x^{2}-1=\\pm 2\\Rightarrow x^{2}=3$ (loại $x^{2}=-1$) $\\Rightarrow x=\\pm \\sqrt{3}$. (0,75đ)"
+      "solution": "Nhận xét $\\bigl(\\sqrt{5} - 2\\bigr)\\bigl(\\sqrt{5} + 2\\bigr) = 5 - 4 = 1$, nên $\\sqrt{5} - 2 = \\bigl(\\sqrt{5} + 2\\bigr)^{-1}$. (0,50đ) Đặt $t = \\bigl(\\sqrt{5} + 2\\bigr)^{x^2 - 1} > 0$, phương trình trở thành:\n$$\nt + \\frac{1}{t} = 18 \\iff t^2 - 18t + 1 = 0 \\iff t = 9 \\pm 4\\sqrt{5} = \\bigl(\\sqrt{5} \\pm 2\\bigr)^2.\n$$\n(0,75đ) Suy ra:\n$$\n\\bigl(\\sqrt{5} + 2\\bigr)^{x^2 - 1} = \\bigl(\\sqrt{5} + 2\\bigr)^{\\pm 2} \\iff x^2 - 1 = \\pm 2.\n$$\n(0,50đ) Trường hợp $x^2 - 1 = -2 \\iff x^2 = -1$ (vô nghiệm thực). Trường hợp $x^2 - 1 = 2 \\iff x = \\pm\\sqrt{3}$. Vậy $S = \\{-\\sqrt{3};\\, \\sqrt{3}\\}$. (0,25đ)",
+      "finalAnswer": "• $x^{2}-1=\\pm 2\\Rightarrow x^{2}=3$ (loại $x^{2}=-1$) $\\Rightarrow x=\\pm \\sqrt{3}$."
     },
     {
       "number": 3,
       "topic": "Tổ hợp & Đếm",
       "skill": "Truy hồi Fibonacci (144) & Lucas (123)",
       "difficulty": "VD - VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Xét các xâu nhị phân độ dài 10 (mỗi ký tự là 0 hoặc 1) không có hai chữ số 1 nào đứng liền nhau.\na) Có tất cả bao nhiêu xâu như vậy?\nb) Nếu xếp 10 chữ số đó thành một vòng tròn (chữ số đầu và cuối kề nhau), có bao nhiêu cách xếp thỏa mãn?",
-      "solution": "Tổ hợp - Truy hồi Fibonacci & Lucas\n• a) $a_{1}=2,a_{2}=3,a_{n}=a_{n-1}+a_{n-2}\\Rightarrow a_{10}=144$. (1,00đ)\n• b) Vòng tròn: $x_{1}=0$ có $a_{9}=89$; $x_{1}=1$ ($x_{2}=x_{10}=0$) có $a_{7}=34$. Tổng: $89+34=123$. (1,00đ)",
-      "finalAnswer": "$89+34=123$. (1,00đ)"
+      "solution": "a) Gọi $a_n$ là số xâu nhị phân độ dài $n$ không có hai số $1$ liền nhau. Ta có $a_1 = 2$ ($0, 1$) và $a_2 = 3$ ($00, 01, 10$). (0,25đ) Với $n \\ge 3$, chia làm $2$ trường hợp rời nhau theo ký tự cuối cùng:\n- Kết thúc bằng $0$: $n - 1$ ký tự đầu tùy ý hợp lệ $\\implies a_{n-1}$ xâu.\n- Kết thúc bằng $1$: ký tự kế cuối bắt buộc là $0$, $n - 2$ ký tự đầu hợp lệ $\\implies a_{n-2}$ xâu. Do đó $a_n = a_{n-1} + a_{n-2}$. Tính dần: $a_3=5, a_4=8, a_5=13, a_6=21, a_7=34, a_8=55, a_9=89, a_{10}=144$. (0,75đ) b) Khi xếp thành vòng tròn, xét theo vị trí số $1$ (cố định vị trí đầu tiên là $x_1$):\n- Nếu $x_1 = 0$: $9$ vị trí còn lại $(x_2,\\dots,x_{10})$ là xâu thẳng độ dài $9$ hợp lệ $\\implies a_9 = 89$ cách.\n- Nếu $x_1 = 1$: bắt buộc $x_2 = 0$ và $x_{10} = 0$, $7$ vị trí giữa $(x_3,\\dots,x_9)$ là xâu thẳng độ dài $7$ hợp lệ $\\implies a_7 = 34$ cách. (0,75đ) Vậy có tất cả $89 + 34 = 123$ cách xếp (số Lucas $L_{10}$). (0,25đ)",
+      "finalAnswer": "$89+34=123$."
     },
     {
       "number": 4,
       "topic": "Giới hạn & Liên tục",
       "skill": "Giới hạn 1^$\\infty$ (e$^2$) & điểm bất động IVT",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Thực hiện các yêu cầu sau:\na) Tính giới hạn: $L=\\lim_{x\\to 0}\\left(\\frac{1+3x}{1+x}\\right)^{1/\\sin x}$.\nb) Cho hàm số $f:[0;1]\\to [0;1]$ liên tục trên $[0;1]$. Chứng minh tồn tại $c\\in [0;1]$ sao cho $f\\left(c\\right)=c$.",
-      "solution": "Giới hạn $1^{\\infty}$ & Điểm bất động\n• a) $\\left(1+\\frac{2x}{1+x}\\right)^{\\frac{1+x}{2x}\\cdot \\frac{2}{1+x}\\cdot \\frac{x}{\\sin x}}\\to e^{2}$. (1,00đ)\n• b) Đặt $g\\left(x\\right)=f\\left(x\\right)-x$: $g\\left(0\\right)\\ge 0\\ge g\\left(1\\right)\\Rightarrow$ tồn tại $c\\in [0;1]$ để $g\\left(c\\right)=0\\Leftrightarrow f\\left(c\\right)=c$. (1,00đ)",
-      "finalAnswer": "• b) Đặt $g\\left(x\\right)=f\\left(x\\right)-x$: $g\\left(0\\right)\\ge 0\\ge g\\left(1\\right)\\Rightarrow$ tồn tại $c\\in [0;1]$ để $g\\left(c\\right)=0\\Leftrightarrow f\\left(c\\right)=c$. (1,00đ)"
+      "solution": "a) Viết lại biểu thức dưới dạng mũ cơ số $e$:\n$$\n\\left(\\frac{1+3x}{1+x}\\right)^{\\frac{1}{\\sin x}} = \\left(1 + \\frac{2x}{1+x}\\right)^{\\frac{1+x}{2x} \\cdot \\frac{2}{1+x} \\cdot \\frac{x}{\\sin x}}.\n$$\n(0,50đ) Khi $x \\to 0$: $\\dfrac{2x}{1+x} \\to 0 \\implies \\left(1+\\dfrac{2x}{1+x}\\right)^{\\frac{1+x}{2x}} \\to e$; đồng thời $\\dfrac{2}{1+x} \\to 2$ và $\\dfrac{x}{\\sin x} \\to 1$. Vậy $L = e^2$. (0,50đ) b) Xét hàm phụ $g(x) = f(x) - x$, liên tục trên $[0;\\, 1]$ (vì $f$ và hàm $x$ liên tục trên $[0;\\, 1]$). (0,25đ) Do $f(x) \\in [0;\\, 1]$ với mọi $x \\in [0;\\, 1]$ nên:\n$$\ng(0) = f(0) - 0 \\ge 0 \\qquad \\text{và} \\qquad g(1) = f(1) - 1 \\le 0.\n$$\n(0,50đ) Nếu $g(0)=0$ chọn $c=0$; nếu $g(1)=0$ chọn $c=1$. Nếu $g(0) > 0 > g(1)$, theo định lí giá trị trung gian, tồn tại $c \\in (0;\\, 1)$ sao cho $g(c) = 0 \\iff f(c) = c$. (0,25đ)",
+      "finalAnswer": "• b) Đặt $g\\left(x\\right)=f\\left(x\\right)-x$: $g\\left(0\\right)\\ge 0\\ge g\\left(1\\right)\\Rightarrow$ tồn tại $c\\in [0;1]$ để $g\\left(c\\right)=0\\Leftrightarrow f\\left(c\\right)=c$."
     },
     {
       "number": 5,
       "topic": "Dãy số",
       "skill": "Lượng giác hóa dãy truy hồi (cos)",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=\\frac{1}{2}$ và $u_{n+1}=2u_{n}^{2}-1$ ($\\forall n\\ge 1$). Tìm công thức số hạng tổng quát $u_{n}$ theo $n$ và tính $u_{2026}$.",
-      "solution": "Dãy số - Lượng giác hóa\n• Quy nạp $u_{n}=\\cos\\left(\\frac{2^{n-1}\\pi}{3}\\right)$ nhờ $2\\cos^{2}\\alpha -1=\\cos 2\\alpha$. (1,50đ)\n• Vì $2^{2025}\\equiv 2$ (mod 3), $u_{2026}=\\cos\\frac{2\\pi}{3}=-\\frac{1}{2}$. (0,50đ)",
-      "finalAnswer": "• Vì $2^{2025}\\equiv 2$ (mod 3), $u_{2026}=\\cos\\frac{2\\pi}{3}=-\\frac{1}{2}$. (0,50đ)"
+      "solution": "Nhận thấy $u_1 = \\dfrac{1}{2} = \\cos\\dfrac{\\pi}{3}$. Ta chứng minh bằng quy nạp rằng:\n$$\nu_n = \\cos\\left(\\frac{2^{n-1}\\pi}{3}\\right) \\qquad (\\forall n \\ge 1).\n$$\n(0,75đ) Thật vậy:\n- Với $n = 1$: $u_1 = \\cos\\dfrac{\\pi}{3} = \\dfrac{1}{2}$ (đúng).\n- Giả sử đúng với $n = k$: $u_k = \\cos\\left(\\dfrac{2^{k-1}\\pi}{3}\\right)$. Khi đó:\n$$\nu_{k+1} = 2u_k^2 - 1 = 2\\cos^2\\left(\\frac{2^{k-1}\\pi}{3}\\right) - 1 = \\cos\\left(\\frac{2^k \\pi}{3}\\right).\n$$\nVậy công thức đúng với mọi $n \\ge 1$. (0,75đ) Với $n = 2026$: do $2 \\equiv -1 \\pmod{3}$ nên $2^{2025} \\equiv (-1)^{2025} \\equiv -1 \\equiv 2 \\pmod{3}$, tức $2^{2025} = 6m + 2$ ($m \\in \\mathbb{N}$). Suy ra:\n$$\nu_{2026} = \\cos\\left(\\frac{(6m + 2)\\pi}{3}\\right) = \\cos\\left(2m\\pi + \\frac{2\\pi}{3}\\right) = \\cos\\frac{2\\pi}{3} = -\\frac{1}{2}.\n$$\n(0,50đ)",
+      "finalAnswer": "• Vì $2^{2025}\\equiv 2$ (mod 3), $u_{2026}=\\cos\\frac{2\\pi}{3}=-\\frac{1}{2}$."
     },
     {
       "number": 6,
       "topic": "Đạo hàm & Tối ưu",
       "skill": "Tối ưu lon trụ kín (h=2r=6 dm)",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một nhà máy cần thiết kế một lon nước giải khát hình trụ tròn xoay có nắp kín với thể tích cố định $V=54\\pi$ dm$^3$. Bỏ qua độ dày vật liệu, hãy tìm bán kính đáy $r$ và chiều cao $h$ của lon sao cho tổng diện tích vật liệu dùng để làm lon là nhỏ nhất.",
-      "solution": "Đạo hàm - Tối ưu lon trụ kín\n• $h=\\frac{54}{r^{2}}\\Rightarrow S\\left(r\\right)=2\\pi r^{2}+\\frac{108\\pi}{r}$, $S'\\left(r\\right)=4\\pi r-\\frac{108\\pi}{r^{2}}=0\\Leftrightarrow r=3$ dm. (1,50đ)\n• Kết luận: $r=3$ dm, $h=6$ dm ($S_{\\min}=54\\pi$ dm$^2$). (0,50đ)",
-      "finalAnswer": "$r=3$ dm, $h=6$ dm ($S_{\\min}=54\\pi$ dm$^2$). (0,50đ)"
+      "solution": "Gọi $r > 0$ (dm) là bán kính đáy và $h > 0$ (dm) là chiều cao lon trụ. Do $V = \\pi r^2 h = 54\\pi$ nên $h = \\dfrac{54}{r^2}$. (0,50đ) Tổng diện tích toàn phần vật liệu làm lon kín là:\n$$\nS(r) = 2\\pi r^2 + 2\\pi r h = 2\\pi r^2 + \\frac{108\\pi}{r} \\qquad (r > 0).\n$$\n(0,50đ) Tính đạo hàm và giải $S'(r) = 0$:\n$$\nS'(r) = 4\\pi r - \\frac{108\\pi}{r^2} = 0 \\iff 4r^3 = 108 \\iff r^3 = 27 \\iff r = 3\\text{ dm}.\n$$\n(0,50đ) Vì $S'(r) < 0$ khi $0 < r < 3$ và $S'(r) > 0$ khi $r > 3$, nên $S(r)$ đạt giá trị nhỏ nhất tại $r = 3$ dm. Khi đó $h = \\dfrac{54}{3^2} = 6$ dm (tức $h = 2r$) và $S_{\\min} = 54\\pi\\text{ dm}^2$. (0,50đ)",
+      "finalAnswer": "$r=3$ dm, $h=6$ dm ($S_{\\min}=54\\pi$ dm$^2$)."
     },
     {
       "number": 7,
       "topic": "Xác suất cổ điển",
       "skill": "Xác suất hình học (7/16)",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Hai bạn An và Bình hẹn gặp nhau tại thư viện trong khoảng thời gian từ 12h00 đến 13h00. Mỗi bạn đến ngẫu nhiên độc lập trong khoảng này và chờ tối đa 15 phút. Tính xác suất để hai bạn gặp được nhau.",
-      "solution": "Xác suất hình học\n• Miền $\\mid x-y\\mid \\le \\frac{1}{4}$ trong $[0;1]^{2}$; phần bù gồm 2 tam giác vuông cân cạnh $\\frac{3}{4}$. (1,50đ)\n• $P=1-\\left(\\frac{3}{4}\\right)^{2}=\\frac{7}{16}$. (0,50đ)",
-      "finalAnswer": "• $P=1-\\left(\\frac{3}{4}\\right)^{2}=\\frac{7}{16}$. (0,50đ)"
+      "solution": "Gọi $x, y$ lần lượt là thời điểm (tính bằng giờ kể từ $12\\text{h}00$) mà An và Bình đến thư viện. Không gian mẫu $\\Omega$ là hình vuông đơn vị $[0;\\, 1] \\times [0;\\, 1]$ có diện tích $S_\\Omega = 1$. (0,50đ) Vì $15$ phút bằng $\\dfrac{1}{4}$ giờ, hai bạn gặp được nhau khi và chỉ khi:\n$$\n|x - y| \\le \\frac{1}{4} \\iff -\\frac{1}{4} \\le x - y \\le \\frac{1}{4}.\n$$\n(0,50đ) Phần biến cố đối (hai bạn không gặp nhau) gồm hai tam giác vuông cân ở hai góc $(0;\\, 1)$ và $(1;\\, 0)$ của hình vuông, mỗi tam giác có hai cạnh góc vuông đều bằng $1 - \\dfrac{1}{4} = \\dfrac{3}{4}$. (0,50đ) Tổng diện tích hai tam giác là $2 \\cdot \\dfrac{1}{2} \\cdot \\left(\\dfrac{3}{4}\\right)^2 = \\dfrac{9}{16}$. Vậy xác suất để hai bạn gặp được nhau là:\n$$\nP = 1 - \\frac{9}{16} = \\frac{7}{16}.\n$$\n(0,50đ)",
+      "finalAnswer": "• $P=1-\\left(\\frac{3}{4}\\right)^{2}=\\frac{7}{16}$."
     },
     {
       "number": 8,
       "topic": "Hình học phẳng",
       "skill": "Trục & tâm đẳng phương 3 đường tròn",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp $\\left(O\\right)$, ba đường cao $AD,BE,CF$ cắt nhau tại trực tâm $H$. Gọi $M=EF\\cap BC$.\na) Chứng minh $M$ có cùng phương tích đối với $\\left(O\\right)$, $\\left(O_{1}\\right)$ đường kính $BC$, và $\\left(O_{2}\\right)$ đường kính $AH$.\nb) Gọi $K\\ne A$ là giao điểm thứ hai của $AM$ và $\\left(O\\right)$. Chứng minh $K\\in \\left(O_{2}\\right)$ và $\\widehat{HKA}=90^\\circ$.",
-      "solution": "Hình học phẳng - Tâm đẳng phương\n• a) $BFEC$ nội tiếp $\\left(O_{1}\\right)$, $AEHF$ nội tiếp $\\left(O_{2}\\right)$. $BC=\\left(O\\right)\\cap \\left(O_{1}\\right)$, $EF=\\left(O_{1}\\right)\\cap \\left(O_{2}\\right)\\Rightarrow M$ là tâm đẳng phương. (1,25đ)\n• b) $AM$ là trục đẳng phương của $\\left(O\\right)$ và $\\left(O_{2}\\right)$, nên $K\\in \\left(O_{2}\\right)\\Rightarrow \\widehat{HKA}=90^\\circ$. (0,75đ)",
-      "finalAnswer": "• b) $AM$ là trục đẳng phương của $\\left(O\\right)$ và $\\left(O_{2}\\right)$, nên $K\\in \\left(O_{2}\\right)\\Rightarrow \\widehat{HKA}=90^\\circ$. (0,75đ)"
+      "solution": "a) Vì $\\widehat{BEC} = \\widehat{BFC} = 90^\\circ$ nên tứ giác $BFEC$ nội tiếp đường tròn $(O_1)$ đường kính $BC$. Tương tự $\\widehat{AEH} = \\widehat{AFH} = 90^\\circ$ nên tứ giác $AEHF$ nội tiếp đường tròn $(O_2)$ đường kính $AH$. (0,50đ) Xét ba đường tròn $(O), (O_1), (O_2)$:\n- Đường thẳng $BC$ là trục đẳng phương của $(O)$ và $(O_1)$ (hai giao điểm là $B, C$).\n- Đường thẳng $EF$ là trục đẳng phương của $(O_1)$ và $(O_2)$ (hai giao điểm là $E, F$). Vì $M = EF \\cap BC$, nên $M$ là tâm đẳng phương của ba đường tròn $(O), (O_1), (O_2)$, suy ra:\n$$\n\\mathcal{P}_{M/(O)} = \\mathcal{P}_{M/(O_1)} = \\mathcal{P}_{M/(O_2)}.\n$$\n(0,75đ) b) Vì $M$ có cùng phương tích đối với $(O)$ và $(O_2)$, đồng thời $A$ là một giao điểm chung của $(O)$ và $(O_2)$, nên đường thẳng $AM$ chính là trục đẳng phương của $(O)$ và $(O_2)$. (0,50đ) Do $K \\neq A$ là giao điểm thứ hai của $AM$ với $(O)$, suy ra $K$ cũng phải là giao điểm thứ hai của $AM$ với $(O_2)$. Mà $(O_2)$ là đường tròn đường kính $AH$, nên $\\widehat{HKA} = 90^\\circ$. (0,25đ)",
+      "finalAnswer": "• b) $AM$ là trục đẳng phương của $\\left(O\\right)$ và $\\left(O_{2}\\right)$, nên $K\\in \\left(O_{2}\\right)\\Rightarrow \\widehat{HKA}=90^\\circ$."
     },
     {
       "number": 9,
       "topic": "Bất đẳng thức",
       "skill": "Bất đẳng thức Schur bậc ba",
       "difficulty": "VD - VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho ba số thực không âm $a,b,c$ thỏa mãn $a+b+c=1$. Chứng minh rằng:\n$$4\\left(ab+bc+ca\\right)-9abc\\le 1.$$",
-      "solution": "Bất đẳng thức - Schur bậc ba\n• Schur: $a\\left(a-b\\right)\\left(a-c\\right)+b\\left(b-c\\right)\\left(b-a\\right)+c\\left(c-a\\right)\\left(c-b\\right)\\ge 0$. (1,00đ)\n• Khai triển: $p^{3}-4pq+9r\\ge 0$; thay $p=1\\Rightarrow 4q-9r\\le 1$. (1,00đ)",
-      "finalAnswer": "• Khai triển: $p^{3}-4pq+9r\\ge 0$; thay $p=1\\Rightarrow 4q-9r\\le 1$. (1,00đ)"
+      "solution": "Với mọi $a, b, c \\ge 0$, áp dụng bất đẳng thức Schur bậc $3$:\n$$\na(a - b)(a - c) + b(b - c)(b - a) + c(c - a)(c - b) \\ge 0.\n$$\n(0,50đ) Khai triển vế trái (hoặc chứng minh trực tiếp bằng giả sử $a \\ge b \\ge c \\ge 0$: $(a-b)[a(a-c) - b(b-c)] + c(a-c)(b-c) \\ge 0$):\n$$\na^3 + b^3 + c^3 + 3abc \\ge ab(a + b) + bc(b + c) + ca(c + a).\n$$\n(0,75đ) Đặt $p = a + b + c = 1$, $q = ab + bc + ca$, $r = abc$. Chú ý đồng nhất thức:\n$$\n(a + b + c)^3 - 4(a + b + c)(ab + bc + ca) + 9abc = a(a - b)(a - c) + b(b - c)(b - a) + c(c - a)(c - b) \\ge 0.\n$$\n(0,50đ) Thay $a + b + c = 1$, ta thu được $1 - 4q + 9r \\ge 0 \\iff 4(ab + bc + ca) - 9abc \\le 1$. Đẳng thức xảy ra khi $a = b = c = \\dfrac{1}{3}$ hoặc $(a, b, c) = \\left(\\dfrac{1}{2}, \\dfrac{1}{2}, 0\\right)$ cùng các hoán vị. (0,25đ)",
+      "finalAnswer": "• Khai triển: $p^{3}-4pq+9r\\ge 0$; thay $p=1\\Rightarrow 4q-9r\\le 1$."
     },
     {
       "number": 10,
       "topic": "Số học & Suy luận",
       "skill": "Lùi vô hạn Fermat & tô màu bàn cờ",
       "difficulty": "VDC",
-      "points": 2.0,
-      "stem": "Thực hiện các yêu cầu sau:\na) Chứng minh phương trình $x^{3}+2y^{3}+4z^{3}=0$ chỉ có nghiệm nguyên duy nhất $\\left(0;0;0\\right)$.\nb) Bàn cờ vua $8\\times 8$ bị khoét bỏ 2 ô ở hai góc đối diện. Có thể lát kín 62 ô còn lại bằng 31 quân domino $1\\times 2$ không? Giải thích.\n----- HẾT -----",
-      "solution": "Số học - Lùi vô hạn & Tô màu bàn cờ\n• a) Lùi vô hạn mod 2: $x,y,z$ đều chẵn, lặp vô hạn $\\Rightarrow \\left(0;0;0\\right)$ duy nhất. (1,00đ)\n• b) Không lát được: bỏ 2 góc đối diện cùng màu còn 30 vs 32 ô; 31 domino luôn che 31 vs 31. (1,00đ)",
-      "finalAnswer": "• b) Không lát được: bỏ 2 góc đối diện cùng màu còn 30 vs 32 ô; 31 domino luôn che 31 vs 31. (1,00đ)"
+      "points": 2,
+      "stem": "Thực hiện các yêu cầu sau:\na) Chứng minh phương trình $x^{3}+2y^{3}+4z^{3}=0$ chỉ có nghiệm nguyên duy nhất $\\left(0;0;0\\right)$.\nb) Bàn cờ vua $8\\times 8$ bị khoét bỏ 2 ô ở hai góc đối diện. Có thể lát kín 62 ô còn lại bằng 31 quân domino $1\\times 2$ không? Giải thích.",
+      "solution": "a) Giả sử tồn tại nghiệm nguyên $(x, y, z) \\neq (0, 0, 0)$. Từ $x^3 = -2(y^3 + 2z^3) \\vdots 2 \\implies x$ chẵn, đặt $x = 2x_1$ ($x_1 \\in \\mathbb{Z}$). (0,25đ) Thay lại và chia cho $2$: $4x_1^3 + y^3 + 2z^3 = 0 \\implies y$ chẵn, đặt $y = 2y_1$. Thay lại và chia cho $2$: $2x_1^3 + 4y_1^3 + z^3 = 0 \\implies z$ chẵn, đặt $z = 2z_1$. (0,50đ) Thay $x=2x_1, y=2y_1, z=2z_1$ và chia cho $8$, ta lại được $x_1^3 + 2y_1^3 + 4z_1^3 = 0$. Lặp lại vô hạn lần, suy ra $x, y, z$ chia hết cho $2^k$ với mọi $k \\in \\mathbb{N}^*$, mâu thuẫn với giả thiết $(x, y, z) \\neq (0, 0, 0)$. Vậy $(0; 0; 0)$ là nghiệm duy nhất. (0,25đ) b) Không thể lát kín được. (0,25đ) Tô màu bàn cờ $8 \\times 8$ xen kẽ hai màu đen và trắng như bàn cờ vua thông thường: ban đầu có đúng $32$ ô đen và $32$ ô trắng. (0,25đ) Hai ô vuông ở hai góc đối diện của bàn cờ $8 \\times 8$ luôn có cùng màu (cùng đen hoặc cùng trắng). Khi khoét bỏ hai ô đó, $62$ ô còn lại gồm $30$ ô một màu và $32$ ô màu kia. (0,25đ) Mỗi quân domino $1 \\times 2$ luôn che đúng $1$ ô đen và $1$ ô trắng, nên $31$ quân domino luôn che đúng $31$ ô đen và $31$ ô trắng $\\neq (30; 32)$, mâu thuẫn. (0,25đ) \\begin{tabular}{|c|l|l|c|c|} Câu & Chuyên đề (GDPT 2018) & Ý tưởng & phương pháp giải chủ đạo & Mức độ & Điểm \\\\ 1 & Lượng giác & Phương trình đẳng cấp bậc ba (chia $\\cos^3 x$) & Hiểu – VD & 2,0 \\\\ 2 & Hàm số Mũ – Logarit & Cặp cơ số liên hợp $(\\sqrt{5}-2)(\\sqrt{5}+2)=1$ & VD & 2,0 \\\\ 3 & Tổ hợp & Đếm & Hệ thức truy hồi Fibonacci ($a_{10}=144$) & Lucas ($123$) & VD – VDC & 2,0 \\\\ 4 & Giới hạn & Liên tục & Giới hạn dạng $1^\\infty$ ($e^2$) & định lí điểm bất động & VD & 2,0 \\\\ 5 & Dãy số & Lượng giác hóa dãy truy hồi ($u_n = \\cos\\frac{2^{n-1}\\pi}{3}$) & VDC & 2,0 \\\\ 6 & Đạo hàm & Tối ưu thực tế & Tối ưu diện tích toàn phần lon trụ kín ($h=2r=6$ dm) & VD & 2,0 \\\\ 7 & Xác suất cổ điển & Xác suất hình học (miền $|x-y|\\le 1/4$ trong $[0;1]^2$) & VD & 2,0 \\\\ 8 & Hình học phẳng & Trục đẳng phương & tâm đẳng phương 3 đường tròn & VDC & 2,0 \\\\ 9 & Bất đẳng thức & Bất đẳng thức Schur bậc ba ($4q - 9r \\le p^3$) & VD – VDC & 2,0 \\\\ 10 & Số học & Toán suy luận & Lùi vô hạn Fermat & tô màu bàn cờ bất biến & VDC & 2,0 \\\\ TỔNG ĐIỂM TOÀN ĐỀ (10 CÂU TỰ LUẬN – 180 PHÚT) & 20,0 \\\\ \\end{tabular}",
+      "finalAnswer": "• b) Không lát được: bỏ 2 góc đối diện cùng màu còn 30 vs 32 ô; 31 domino luôn che 31 vs 31."
     }
   ]
 }

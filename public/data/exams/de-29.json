@@ -2,10 +2,11 @@
   "examNumber": 29,
   "title": "Đề minh họa số 29",
   "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+  "author": "Lý Thành Lộc",
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,19 +14,19 @@
       "topic": "Lượng giác: Phương trình đa biến nhân tử hóa",
       "skill": "Lượng giác: Phương trình đa biến nhân tử hóa",
       "difficulty": "TH - VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\sin2x+\\cos2x+3\\sin x-\\cos x-2=0.$$",
-      "solution": "Phân tích nhân tử (1,00 điểm): $\\left(2\\sin x-1\\right)\\left(\\cos x-\\sin x+1\\right)=0$.\nGiải (1,00 điểm): $x=\\frac{\\pi}{6}+k2\\pi;\\frac{5\\pi}{6}+k2\\pi;\\frac{\\pi}{2}+k2\\pi;\\pi +k2\\pi$ ($k\\in \\mathbb{Z}$).",
-      "finalAnswer": "Giải (1,00 điểm): $x=\\frac{\\pi}{6}+k2\\pi;\\frac{5\\pi}{6}+k2\\pi;\\frac{\\pi}{2}+k2\\pi;\\pi +k2\\pi$ ($k\\in \\mathbb{Z}$)"
+      "solution": "- Biến đổi và phân tích nhân tử (1,00 điểm):\n$$\n\\begin{align*} \\sin 2x + \\cos 2x + 3\\sin x - \\cos x - 2 &= 0 \\\\ \\iff 2\\sin x\\cos x + (1 - 2\\sin^2 x) + 3\\sin x - \\cos x - 2 &= 0 \\\\ \\iff \\cos x(2\\sin x - 1) - (2\\sin^2 x - 3\\sin x + 1) &= 0 \\\\ \\iff \\cos x(2\\sin x - 1) - (2\\sin x - 1)(\\sin x - 1) &= 0 \\\\ \\iff (2\\sin x - 1)(\\cos x - \\sin x + 1) &= 0. \\end{align*}\n$$\n\n- Giải các phương trình cơ bản (1,00 điểm):\n- $2\\sin x - 1 = 0 \\iff \\sin x = \\dfrac{1}{2} \\iff x = \\dfrac{\\pi}{6} + k2\\pi$ hoặc $x = \\dfrac{5\\pi}{6} + k2\\pi\\ (k \\in \\mathbb{Z})$.\n- $\\cos x - \\sin x + 1 = 0 \\iff \\cos\\left(x + \\dfrac{\\pi}{4}\\right) = -\\dfrac{\\sqrt{2}}{2} \\iff x = \\dfrac{\\pi}{2} + k2\\pi$ hoặc $x = \\pi + k2\\pi\\ (k \\in \\mathbb{Z})$.",
+      "finalAnswer": "Giải: $x=\\frac{\\pi}{6}+k2\\pi;\\frac{5\\pi}{6}+k2\\pi;\\frac{\\pi}{2}+k2\\pi;\\pi +k2\\pi$ ($k\\in \\mathbb{Z}$)"
     },
     {
       "number": 2,
       "topic": "Mũ - Logarit: Hàm đặc trưng f(t)=2ᵗ+t",
       "skill": "Mũ - Logarit: Hàm đặc trưng f(t)=2ᵗ+t",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$2^{x^{2}-1}+x^{2}-1=2^{x+5}+x+5.$$",
-      "solution": "Hàm đặc trưng $f\\left(t\\right)=2^{t}+t$ đồng biến trên $\\mathbb{R}$. Suy ra $x^{2}-1=x+5\\Leftrightarrow x^{2}-x-6=0\\Leftrightarrow x=-2$ hoặc $x=3$.",
+      "solution": "- Xét hàm đặc trưng (0,75 điểm): Xét hàm số $f(t) = 2^t + t$ trên $\\mathbb{R}$. Ta có\n$$\nf'(t) = 2^t \\ln 2 + 1 > 0, \\quad \\forall t \\in \\mathbb{R},\n$$\nnên $f(t)$ đồng biến trên $\\mathbb{R}$.\n- Đưa về phương trình đại số (0,50 điểm): Phương trình đã cho có dạng $f(x^2 - 1) = f(x + 5) \\iff x^2 - 1 = x + 5$.\n- Giải và kết luận (0,75 điểm): $x^2 - x - 6 = 0 \\iff x = 3$ hoặc $x = -2$. Vậy tập nghiệm là $S = \\{-2;\\ 3\\}$.",
       "finalAnswer": "Hàm đặc trưng $f\\left(t\\right)=2^{t}+t$ đồng biến trên $\\mathbb{R}$. Suy ra $x^{2}-1=x+5\\Leftrightarrow x^{2}-x-6=0\\Leftrightarrow x=-2$ hoặc $x=3$"
     },
     {
@@ -33,19 +34,19 @@
       "topic": "Dãy số & Giới hạn: Nghịch đảo truy hồi & tổng sai phân",
       "skill": "Dãy số & Giới hạn: Nghịch đảo truy hồi & tổng sai phân",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=\\frac{1}{2}$ và\n$$u_{n+1}=\\frac{u_{n}}{2u_{n}+1}, \\forall n\\in \\mathbb{N}^*.$$\na) (1,0 điểm) Tìm công thức số hạng tổng quát của dãy số $\\left(u_{n}\\right)$.\nb) (1,0 điểm) Tính giới hạn $\\lim_{n\\to +\\infty}\\sum_{k=1}^{n}u_{k}u_{k+1}$.",
-      "solution": "a) (1,0 điểm): $\\frac{1}{u_{n+1}}=\\frac{1}{u_{n}}+2\\Rightarrow \\frac{1}{u_{n}}=2n\\Rightarrow u_{n}=\\frac{1}{2n}$.\nb) (1,0 điểm): $u_{k}u_{k+1}=\\frac{1}{4}\\left(\\frac{1}{k}-\\frac{1}{k+1}\\right)\\Rightarrow \\lim_{n\\to +\\infty}S_{n}=\\frac{1}{4}$.",
-      "finalAnswer": "b) (1,0 điểm): $u_{k}u_{k+1}=\\frac{1}{4}\\left(\\frac{1}{k}-\\frac{1}{k+1}\\right)\\Rightarrow \\lim_{n\\to +\\infty}S_{n}=\\frac{1}{4}$"
+      "solution": "a) (1,0 điểm):\n- Dễ thấy $u_n > 0$ với mọi $n \\ge 1$ (bằng quy nạp). Nghịch đảo hệ thức truy hồi:\n$$\n\\frac{1}{u_{n+1}} = \\frac{2u_n + 1}{u_n} = \\frac{1}{u_n} + 2. \\quad \\text{(0,50 điểm)}\n$$\n\n- Đặt $v_n = \\dfrac{1}{u_n}$, ta có $(v_n)$ là cấp số cộng với $v_1 = 2$ và công sai $d = 2$, nên $v_n = 2n$. Do đó $u_n = \\dfrac{1}{2n}$ với mọi $n \\in \\mathbb{N}^*$. (0,50 điểm) b) (1,0 điểm):\n- Ta có $u_k u_{k+1} = \\dfrac{1}{4k(k+1)} = \\dfrac{1}{4}\\left(\\dfrac{1}{k} - \\dfrac{1}{k+1}\\right)$. (0,50 điểm)\n- Tổng riêng: $S_n = \\sum_{k=1}^{n} u_k u_{k+1} = \\dfrac{1}{4}\\left(1 - \\dfrac{1}{n+1}\\right)$. Suy ra $\\displaystyle\\lim_{n \\to +\\infty} S_n = \\frac{1}{4}$. (0,50 điểm)",
+      "finalAnswer": "b): $u_{k}u_{k+1}=\\frac{1}{4}\\left(\\frac{1}{k}-\\frac{1}{k+1}\\right)\\Rightarrow \\lim_{n\\to +\\infty}S_{n}=\\frac{1}{4}$"
     },
     {
       "number": 4,
       "topic": "Hệ phương trình: Đối xứng theo biến tịnh tiến (x-1; y-1)",
       "skill": "Hệ phương trình: Đối xứng theo biến tịnh tiến (x-1; y-1)",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+y^{2}-2x-2y=2 \\\\ \\left(x-1\\right)\\left(y-1\\right)=1. \\end{cases}$$",
-      "solution": "Đặt $u=x-1,v=y-1$: $u^{2}+v^{2}=4,uv=1\\Rightarrow u+v=\\pm \\sqrt{6},u-v=\\pm \\sqrt{2}$.\nKết luận 4 nghiệm: $\\left(1\\pm \\frac{\\sqrt{6}+\\sqrt{2}}{2};1\\pm \\frac{\\sqrt{6}-\\sqrt{2}}{2}\\right)$ và các hoán vị tương ứng.",
+      "solution": "- Đặt ẩn phụ (0,50 điểm): Đặt $u = x - 1$, $v = y - 1$. Chú ý $x^2 + y^2 - 2x - 2y = (x - 1)^2 + (y - 1)^2 - 2 = u^2 + v^2 - 2$.\n- Hệ phương trình trở thành: $\\begin{cases} u^2 + v^2 = 4 \\\\ uv = 1. \\end{cases}$ (0,50 điểm)\n- Tìm $(u; v)$ (0,50 điểm): Ta có $(u + v)^2 = 6 \\implies u + v = \\pm\\sqrt{6}$ và $(u - v)^2 = 2 \\implies u - v = \\pm\\sqrt{2}$.\n- Kết luận nghiệm $(x; y) = (u+1; v+1)$ (0,50 điểm): Hệ có $4$ nghiệm thực:\n$$\n\\left(1 + \\frac{\\sqrt{6}+\\sqrt{2}}{2};\\ 1 + \\frac{\\sqrt{6}-\\sqrt{2}}{2}\\right),\\quad \\left(1 + \\frac{\\sqrt{6}-\\sqrt{2}}{2};\\ 1 + \\frac{\\sqrt{6}+\\sqrt{2}}{2}\\right),\n$$\n\n$$\n\\left(1 - \\frac{\\sqrt{6}+\\sqrt{2}}{2};\\ 1 - \\frac{\\sqrt{6}-\\sqrt{2}}{2}\\right),\\quad \\left(1 - \\frac{\\sqrt{6}-\\sqrt{2}}{2};\\ 1 - \\frac{\\sqrt{6}+\\sqrt{2}}{2}\\right).\n$$",
       "finalAnswer": "4 nghiệm: $\\left(1\\pm \\frac{\\sqrt{6}+\\sqrt{2}}{2};1\\pm \\frac{\\sqrt{6}-\\sqrt{2}}{2}\\right)$ và các hoán vị tương ứng"
     },
     {
@@ -53,19 +54,19 @@
       "topic": "Toán thực tế: Tối ưu chi phí đường ống (đạo hàm)",
       "skill": "Toán thực tế: Tối ưu chi phí đường ống (đạo hàm)",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một nhà máy tại $A$ trên bờ sông thẳng cần nối đường ống đến trạm bơm $B$ cách bờ $BH=3$ km ($AH=4$ km). Chi phí trên bờ là $3$ tỷ đồng/km, dưới nước là $5$ tỷ đồng/km. Ống nối từ $A$ đến $M\\in AH$ ($HM=x$, $0\\le x\\le 4$) rồi nối thẳng đến $B$.\na) (1,0 điểm) Lập hàm số biểu thị tổng chi phí $C\\left(x\\right)$ (tỷ đồng) theo $x$.\nb) (1,0 điểm) Tìm $x$ để tổng chi phí lắp đặt nhỏ nhất và tính chi phí nhỏ nhất đó.",
-      "solution": "a) (1,0 điểm): $C\\left(x\\right)=3\\left(4-x\\right)+5\\sqrt{x^{2}+9}$, $x\\in [0;4]$.\nb) (1,0 điểm): $C'\\left(x\\right)=0\\Leftrightarrow x=\\frac{9}{4}=2,25$ km. Chi phí nhỏ nhất $C\\left(2,25\\right)=24$ tỷ đồng.",
-      "finalAnswer": "b) (1,0 điểm): $C'\\left(x\\right)=0\\Leftrightarrow x=\\frac{9}{4}=2,25$ km. Chi phí nhỏ nhất $C\\left(2,25\\right)=24$ tỷ đồng"
+      "solution": "a) (1,0 điểm):\n- Chiều dài ống trên bờ là $AM = 4 - x$ (km); chiều dài ống dưới nước là $MB = \\sqrt{x^2 + 3^2} = \\sqrt{x^2 + 9}$ (km). (0,50 điểm)\n- Tổng chi phí: $C(x) = 3(4 - x) + 5\\sqrt{x^2 + 9}$ (tỷ đồng), với $x \\in [0; 4]$. (0,50 điểm) b) (1,0 điểm):\n- $C'(x) = -3 + \\dfrac{5x}{\\sqrt{x^2 + 9}} = 0 \\iff 5x = 3\\sqrt{x^2 + 9} \\iff 16x^2 = 81 \\iff x = \\dfrac{9}{4} = 2{,}25$ km (nhận vì $x \\in [0; 4]$). (0,50 điểm)\n- So sánh các giá trị: $C(0) = 27$, $C\\left(\\dfrac{9}{4}\\right) = 24$, $C(4) = 25$. Vậy chi phí nhỏ nhất là $24$ tỷ đồng khi $HM = 2{,}25\\text{ km}$. (0,50 điểm)",
+      "finalAnswer": "b): $C'\\left(x\\right)=0\\Leftrightarrow x=\\frac{9}{4}=2,25$ km. Chi phí nhỏ nhất $C\\left(2,25\\right)=24$ tỷ đồng"
     },
     {
       "number": 6,
       "topic": "Bất đẳng thức: Kỹ thuật Cauchy ngược dấu (AM-GM)",
       "skill": "Bất đẳng thức: Kỹ thuật Cauchy ngược dấu (AM-GM)",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $a+b+c=3$. Chứng minh rằng:\n$$\\frac{a^{2}}{a+2b^{2}}+\\frac{b^{2}}{b+2c^{2}}+\\frac{c^{2}}{c+2a^{2}}\\ge 1.$$",
-      "solution": "Cauchy ngược dấu: $\\frac{a^{2}}{a+2b^{2}}=a-\\frac{2ab^{2}}{a+2b^{2}}\\ge a-\\frac{2}{3}\\sqrt[3]{a^{2}}\\ge a-\\frac{2}{9}\\left(a+b+ab\\right)$.\nCộng chu trình và dùng $ab+bc+ca\\le 3$ được $VT\\ge 3-\\frac{2}{9}\\left(6+3\\right)=1$. Dấu bằng khi $a=b=c=1$.",
+      "solution": "- Kỹ thuật Cauchy ngược dấu (0,75 điểm): Theo bất đẳng thức AM–GM:\n$$\n\\frac{a^2}{a + 2b^2} = a - \\frac{2ab^2}{a + 2b^2} \\ge a - \\frac{2ab^2}{3\\sqrt[3]{a \\cdot b^2 \\cdot b^2}} = a - \\frac{2}{3}\\sqrt[3]{a^2b^2}.\n$$\n\n- Đánh giá tiếp bằng AM–GM (0,75 điểm):\n$$\n\\sqrt[3]{a^2b^2} = \\sqrt[3]{a \\cdot b \\cdot ab} \\le \\frac{a + b + ab}{3} \\implies \\frac{a^2}{a + 2b^2} \\ge a - \\frac{2}{9}(a + b + ab).\n$$\n\n- Cộng theo chu trình và kết luận (0,50 điểm):\n$$\n\\text{VT} \\ge (a + b + c) - \\frac{2}{9}\\big(2(a + b + c) + ab + bc + ca\\big) = 3 - \\frac{2}{9}(6 + ab + bc + ca).\n$$\nVì $ab + bc + ca \\le \\dfrac{(a + b + c)^2}{3} = 3$, suy ra $\\text{VT} \\ge 3 - \\dfrac{2}{9} \\cdot 9 = 1$. Dấu đẳng thức xảy ra khi $a = b = c = 1$.",
       "finalAnswer": "Cộng chu trình và dùng $ab+bc+ca\\le 3$ được $VT\\ge 3-\\frac{2}{9}\\left(6+3\\right)=1$. Dấu bằng khi $a=b=c=1$"
     },
     {
@@ -73,40 +74,40 @@
       "topic": "Hình học phẳng: Tâm nội tiếp tam giác trực tâm & đối xứng",
       "skill": "Hình học phẳng: Tâm nội tiếp tam giác trực tâm & đối xứng",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác nhọn $ABC$ nội tiếp $\\left(O\\right)$, chân các đường cao là $D,E,F$ và trực tâm là $H$.\na) (1,0 điểm) Chứng minh bốn điểm $A,F,H,E$ cùng thuộc một đường tròn và $H$ là tâm đường tròn nội tiếp $\\triangle DEF$.\nb) (1,0 điểm) Đường thẳng $AD$ cắt $\\left(O\\right)$ tại $K\\ne A$. Chứng minh $D$ là trung điểm của đoạn $HK$.",
-      "solution": "a) (1,0 điểm): $\\widehat{AFH}=\\widehat{AEH}=90^\\circ\\Rightarrow AFHE$ nội tiếp. Các tứ giác nội tiếp suy ra $\\widehat{HDF}=\\widehat{HDE}$, nên $H$ là tâm nội tiếp $\\triangle DEF$.\nb) (1,0 điểm): $\\widehat{CBK}=\\widehat{CAK}=\\widehat{CBH}$ và $BC\\perp HK\\Rightarrow D$ là trung điểm $HK$.",
-      "finalAnswer": "b) (1,0 điểm): $\\widehat{CBK}=\\widehat{CAK}=\\widehat{CBH}$ và $BC\\perp HK\\Rightarrow D$ là trung điểm $HK$"
+      "solution": "a) (1,0 điểm):\n- Ta có $\\widehat{AFH} = \\widehat{AEH} = 90^\\circ \\implies$ bốn điểm $A, F, H, E$ cùng thuộc đường tròn đường kính $AH$. (0,50 điểm)\n- Tương tự, tứ giác $BFHD$ và $CEHD$ nội tiếp. Ta có $\\widehat{HDF} = \\widehat{HBF}$ và $\\widehat{HDE} = \\widehat{HCE}$. Mà $\\widehat{HBF} = \\widehat{HCE} = 90^\\circ - \\widehat{A}$, suy ra $\\widehat{HDF} = \\widehat{HDE}$, tức $HD$ là phân giác $\\widehat{FDE}$. Tương tự $HE$ là phân giác $\\widehat{DEF}$, nên $H$ là tâm đường tròn nội tiếp $\\triangle DEF$. (0,50 điểm) b) (1,0 điểm):\n- Ta có $\\widehat{CBK} = \\widehat{CAK}$ (góc nội tiếp cùng chắn cung $CK$). Lại có $\\widehat{CBH} = 90^\\circ - \\widehat{C} = \\widehat{CAK}$ (cùng phụ $\\widehat{ACB}$). (0,50 điểm)\n- Suy ra $\\widehat{CBK} = \\widehat{CBH}$, tức $BC$ là tia phân giác góc $\\widehat{HBK}$. Mà $BC \\perp HK$ (do $AD \\perp BC$), nên $\\triangle BHK$ cân tại $B$, kéo theo $D$ là trung điểm của đoạn thẳng $HK$. (0,50 điểm)",
+      "finalAnswer": "b): $\\widehat{CBK}=\\widehat{CAK}=\\widehat{CBH}$ và $BC\\perp HK\\Rightarrow D$ là trung điểm $HK$"
     },
     {
       "number": 8,
       "topic": "Tọa độ Oxy: Đường cao, diện tích & trực tâm tam giác",
       "skill": "Tọa độ Oxy: Đường cao, diện tích & trực tâm tam giác",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có $A\\left(1;1\\right)$, $B\\left(5;3\\right)$ và $C\\left(2;6\\right)$.\na) (1,0 điểm) Viết phương trình đường cao $AH$ của tam giác $ABC$ và tính diện tích tam giác $ABC$.\nb) (1,0 điểm) Tìm tọa độ trực tâm $H_{0}$ của tam giác $ABC$.",
-      "solution": "a) (1,0 điểm): $AH:x-y=0$; $S_{\\triangle ABC}=9$.\nb) (1,0 điểm): $BH:x+5y-20=0$. Giao $AH$ cho trực tâm $H_{0}\\left(\\frac{10}{3};\\frac{10}{3}\\right)$.",
-      "finalAnswer": "b) (1,0 điểm): $BH:x+5y-20=0$. Giao $AH$ cho trực tâm $H_{0}\\left(\\frac{10}{3};\\frac{10}{3}\\right)$"
+      "solution": "a) (1,0 điểm):\n- Ta có $\\overrightarrow{BC} = (-3; 3)$, chọn vectơ pháp tuyến của $AH$ là $\\vec{n} = (1; -1)$. Phương trình $AH$ qua $A(1; 1)$: $x - y = 0$. (0,50 điểm)\n- Ta có $\\overrightarrow{AB} = (4; 2)$, $\\overrightarrow{AC} = (1; 5)$. Diện tích $S_{\\triangle ABC} = \\dfrac{1}{2}|4 \\cdot 5 - 2 \\cdot 1| = \\dfrac{18}{2} = 9$. (0,50 điểm) b) (1,0 điểm):\n- Đường cao $BH$ qua $B(5; 3)$ có vectơ pháp tuyến $\\overrightarrow{AC} = (1; 5)$ nên phương trình là: $(x - 5) + 5(y - 3) = 0 \\iff x + 5y - 20 = 0$. (0,50 điểm)\n- Tọa độ trực tâm $H_0$ là nghiệm hệ $\\begin{cases} x - y = 0 \\\\ x + 5y - 20 = 0 \\end{cases} \\iff x = y = \\dfrac{10}{3}$. Vậy $H_0\\left(\\dfrac{10}{3}; \\dfrac{10}{3}\\right)$. (0,50 điểm)",
+      "finalAnswer": "b): $BH:x+5y-20=0$. Giao $AH$ cho trực tâm $H_{0}\\left(\\frac{10}{3};\\frac{10}{3}\\right)$"
     },
     {
       "number": 9,
       "topic": "Tổ hợp - Xác suất (TDM CĐ 03 & 15): Tổng số & hình chữ nhật",
       "skill": "Tổ hợp - Xác suất (TDM CĐ 03 & 15): Tổng số & hình chữ nhật",
       "difficulty": "VDC",
-      "points": 2.0,
-      "stem": "a) (1,0 điểm) Từ tập hợp $A={1;2;3;4;5}$, lập tất cả các số tự nhiên có $5$ chữ số đôi một khác nhau. Tính tổng tất cả các số lập được.\nb) (1,0 điểm) Cho đa giác đều $10$ đỉnh nội tiếp $\\left(O\\right)$. Chọn ngẫu nhiên $4$ đỉnh tạo thành một tứ giác. Tính xác suất để tứ giác là hình chữ nhật.",
-      "solution": "a) (1,0 điểm): $5!=120$ số; mỗi chữ số xuất hiện $4!=24$ lần mỗi hàng. Tổng $=24\\cdot 15\\cdot 11111=3999960$.\nb) (1,0 điểm): $n\\left(\\Omega\\right)=C_{10}^{4}=210$. Số hình chữ nhật $=C_{5}^{2}=10$. Xác suất $P=\\frac{1}{21}$.",
-      "finalAnswer": "b) (1,0 điểm): $n\\left(\\Omega\\right)=C_{10}^{4}=210$. Số hình chữ nhật $=C_{5}^{2}=10$. Xác suất $P=\\frac{1}{21}$"
+      "points": 2,
+      "stem": "a) (1,0 điểm) Từ tập hợp $A=\\{1;2;3;4;5\\}$, lập tất cả các số tự nhiên có $5$ chữ số đôi một khác nhau. Tính tổng tất cả các số lập được.\nb) (1,0 điểm) Cho đa giác đều $10$ đỉnh nội tiếp $\\left(O\\right)$. Chọn ngẫu nhiên $4$ đỉnh tạo thành một tứ giác. Tính xác suất để tứ giác là hình chữ nhật.",
+      "solution": "a) (1,0 điểm) — [TDM Chủ đề 03: Tính tổng các số tự nhiên lập được]:\n- Có $5! = 120$ số tự nhiên có $5$ chữ số đôi một khác nhau lập từ $\\{1; 2; 3; 4; 5\\}$. (0,25 điểm)\n- Mỗi chữ số xuất hiện ở mỗi hàng (đơn vị, chục, trăm, nghìn, chục nghìn) đúng $4! = 24$ lần. (0,25 điểm)\n- Tổng các chữ số ở mỗi hàng là $24 \\cdot (1 + 2 + 3 + 4 + 5) = 24 \\cdot 15 = 360$. (0,25 điểm)\n- Tổng của tất cả các số lập được là: $360 \\cdot 11\\,111 = 3\\,999\\,960$. (0,25 điểm) b) (1,0 điểm) — [TDM Chủ đề 15: Đếm tứ giác trong đa giác đều]:\n- Số tứ giác tạo thành từ $10$ đỉnh: $n(\\Omega) = C_{10}^4 = 210$. (0,25 điểm)\n- Một tứ giác nội tiếp $(O)$ là hình chữ nhật khi và chỉ khi hai đường chéo của nó là hai đường kính phân biệt của $(O)$. Đa giác đều $10$ đỉnh có $5$ đường kính. (0,50 điểm)\n- Số hình chữ nhật là $C_5^2 = 10$. Vậy xác suất cần tìm là $P = \\dfrac{10}{210} = \\dfrac{1}{21}$. (0,25 điểm)",
+      "finalAnswer": "b): $n\\left(\\Omega\\right)=C_{10}^{4}=210$. Số hình chữ nhật $=C_{5}^{2}=10$. Xác suất $P=\\frac{1}{21}$"
     },
     {
       "number": 10,
       "topic": "Số học: Chia hết đa thức & đồng dư modulo 3",
       "skill": "Số học: Chia hết đa thức & đồng dư modulo 3",
       "difficulty": "VDC",
-      "points": 2.0,
-      "stem": "a) (1,0 điểm) Tìm tất cả các số nguyên dương $n$ sao cho $n^{2}+3$ chia hết cho $n-1$.\nb) (1,0 điểm) Chứng minh rằng phương trình $x^{2}-3y^{2}=2$ không có nghiệm nguyên $\\left(x;y\\right)$.\n--- HẾT ---\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Cán bộ coi thi không giải thích gì thêm.",
-      "solution": "a) (1,0 điểm): $n^{2}+3=\\left(n-1\\right)\\left(n+1\\right)+4\\Rightarrow \\left(n-1\\right)|4\\Rightarrow n\\in {2;3;5}$.\nb) (1,0 điểm): Xét modulo $3$: $x^{2}\\equiv 2 (\\mod 3)$ vô lí vì số chính phương chỉ đồng dư $0$ hoặc $1 (\\mod 3)$.",
-      "finalAnswer": "b) (1,0 điểm): Xét modulo $3$: $x^{2}\\equiv 2 (\\mod 3)$ vô lí vì số chính phương chỉ đồng dư $0$ hoặc $1 (\\mod 3)$"
+      "points": 2,
+      "stem": "a) (1,0 điểm) Tìm tất cả các số nguyên dương $n$ sao cho $n^{2}+3$ chia hết cho $n-1$.\nb) (1,0 điểm) Chứng minh rằng phương trình $x^{2}-3y^{2}=2$ không có nghiệm nguyên $\\left(x;y\\right)$.",
+      "solution": "a) (1,0 điểm):\n- Biến đổi: $n^2 + 3 = (n^2 - 1) + 4 = (n - 1)(n + 1) + 4$. Do đó $(n - 1) \\mid (n^2 + 3) \\iff (n - 1) \\mid 4$. (0,50 điểm)\n- Vì $n$ nguyên dương nên $n - 1 \\ge 0$, suy ra $n - 1 \\in \\{1; 2; 4\\} \\iff n \\in \\{2; 3; 5\\}$. (0,50 điểm) b) (1,0 điểm):\n- Giả sử tồn tại cặp số nguyên $(x; y)$ thỏa $x^2 - 3y^2 = 2$. Xét theo modulo $3$, ta có $x^2 \\equiv 2 \\pmod 3$. (0,50 điểm)\n- Tuy nhiên, với mọi $x \\in \\mathbb{Z}$, $x^2 \\equiv 0$ hoặc $1 \\pmod 3$ (không thể đồng dư với $2 \\pmod 3$). Mâu thuẫn! Vậy phương trình vô nghiệm nguyên. (0,50 điểm) \\begin{tabularx}{\\linewidth}{|c|X|c|c|} Câu & Chuyên đề & Kỹ năng trọng tâm & Mức độ & Điểm \\\\ 1 & Lượng giác: Phương trình đa biến nhân tử hóa & Thông hiểu – Vận dụng & 2,0 \\\\ 2 & Mũ – Logarit: Hàm đặc trưng $f(t)=2^t+t$ & Vận dụng & 2,0 \\\\ 3 & Dãy số & Giới hạn: Nghịch đảo truy hồi & tổng sai phân & Vận dụng & 2,0 \\\\ 4 & Hệ phương trình: Đối xứng theo biến tịnh tiến $(x-1; y-1)$ & Vận dụng & 2,0 \\\\ 5 & Toán thực tế: Tối ưu chi phí đường ống (đạo hàm) & Vận dụng & 2,0 \\\\ 6 & Bất đẳng thức: Kỹ thuật Cauchy ngược dấu (AM–GM) & Vận dụng cao & 2,0 \\\\ 7 & Hình học phẳng: Đường tròn nội tiếp tam giác trực tâm & đối xứng & Vận dụng & 2,0 \\\\ 8 & Tọa độ $Oxy$: Đường cao, diện tích & trực tâm tam giác & Vận dụng & 2,0 \\\\ 9 & Tổ hợp – Xác suất (TDM CĐ 03 & 15): Tổng các số & hình chữ nhật & Vận dụng cao & 2,0 \\\\ 10 & Số học: Phép chia đa thức số nguyên & đồng dư modulo $3$ & Vận dụng cao & 2,0 \\\\ Tổng điểm & 20,0 \\\\ \\end{tabularx}",
+      "finalAnswer": "b): Xét modulo $3$: $x^{2}\\equiv 2 (\\mod 3)$ vô lí vì số chính phương chỉ đồng dư $0$ hoặc $1 (\\mod 3)$"
     }
   ]
 }

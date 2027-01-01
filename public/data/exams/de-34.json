@@ -2,10 +2,11 @@
   "examNumber": 34,
   "title": "Đề minh họa số 34",
   "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+  "author": "Lý Thành Lộc",
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,100 +14,100 @@
       "topic": "Phương trình lượng giác chứa mẫu thức",
       "skill": "Nhân tử cos 2x, lọc ĐKXĐ",
       "difficulty": "TH - VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin3x-\\sin x+2\\cos^{2}x-1}{\\sin x+\\cos x}=0.$$",
-      "solution": "ĐKXĐ: $\\sin x+\\cos x\\ne 0\\Leftrightarrow x\\ne -\\frac{\\pi}{4}+k\\pi$ ($k\\in \\mathbb{Z}$). (0,50 điểm)\nTử số: $\\cos2x\\left(2\\sin x+1\\right)=0$. (0,50 điểm)\nGiải $\\cos2x=0$ (giữ $\\frac{\\pi}{4}+k\\pi$, loại $-\\frac{\\pi}{4}+k\\pi$) và $\\sin x=-\\frac{1}{2}$ (giữ $-\\frac{\\pi}{6}+k2\\pi,\\frac{7\\pi}{6}+k2\\pi$). (0,75 điểm)\nKết luận $S={\\frac{\\pi}{4}+k\\pi;-\\frac{\\pi}{6}+k2\\pi;\\frac{7\\pi}{6}+k2\\pi |k\\in \\mathbb{Z}}$. (0,25 điểm)",
-      "finalAnswer": "$S={\\frac{\\pi}{4}+k\\pi;-\\frac{\\pi}{6}+k2\\pi;\\frac{7\\pi}{6}+k2\\pi |k\\in \\mathbb{Z}}$. (0,25 điểm)"
+      "solution": "- Điều kiện xác định: $\\sin x + \\cos x \\neq 0 \\iff \\sqrt{2}\\sin\\left(x + \\dfrac{\\pi}{4}\\right) \\neq 0 \\iff x \\neq -\\dfrac{\\pi}{4} + k\\pi\\ (k \\in \\mathbb{Z})$. (0,50 điểm)\n- Với điều kiện đó, phương trình tương đương tử số bằng $0$:\n$$\n(\\sin 3x - \\sin x) + (2\\cos^2 x - 1) = 0 \\iff 2\\cos 2x \\sin x + \\cos 2x = 0 \\iff \\cos 2x(2\\sin x + 1) = 0.\n$$\n(0,50 điểm)\n- Giải hai trường hợp:\n- $\\cos 2x = 0 \\iff x = \\dfrac{\\pi}{4} + k\\dfrac{\\pi}{2}\\ (k \\in \\mathbb{Z})$, tách thành $x = \\dfrac{\\pi}{4} + m\\pi$ (nhận) và $x = -\\dfrac{\\pi}{4} + m\\pi$ (loại do ĐKXĐ).\n- $\\sin x = -\\dfrac{1}{2} \\iff x = -\\dfrac{\\pi}{6} + k2\\pi$ hoặc $x = \\dfrac{7\\pi}{6} + k2\\pi$ (đều thỏa mãn ĐKXĐ). (0,75 điểm)\n- Vậy tập nghiệm của phương trình là $S = \\left\\{\\dfrac{\\pi}{4} + k\\pi;\\ -\\dfrac{\\pi}{6} + k2\\pi;\\ \\dfrac{7\\pi}{6} + k2\\pi \\mid k \\in \\mathbb{Z}\\right\\}$. (0,25 điểm)",
+      "finalAnswer": "$S=\\left\\{\\frac{\\pi}{4}+k\\pi;-\\frac{\\pi}{6}+k2\\pi;\\frac{7\\pi}{6}+k2\\pi |k\\in \\mathbb{Z}\\right\\}$."
     },
     {
       "number": 2,
       "topic": "Phương trình logarit không tham số",
       "skill": "Tích hai logarit",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình logarit sau trên tập xác định:\n$$\\log_{2}x\\cdot \\log_{5}x=2\\log_{2}x+\\log_{5}x-2.$$",
-      "solution": "ĐKXĐ: $x>0$. (0,25 điểm)\nNhóm nhân tử: $\\left(\\log_{2}x-1\\right)\\left(\\log_{5}x-2\\right)=0$. (1,25 điểm)\nKết quả: $x=2$ hoặc $x=25$ (nhận). Vậy $S={2;25}$. (0,50 điểm)",
-      "finalAnswer": "$S={2;25}$. (0,50 điểm)"
+      "solution": "- Điều kiện xác định: $x > 0$. (0,25 điểm)\n- Chuyển tất cả các hạng tử về một vế và nhóm nhân tử:\n$$\n\\log_2 x \\cdot \\log_5 x - 2\\log_2 x - \\log_5 x + 2 = 0 \\iff \\log_2 x(\\log_5 x - 2) - (\\log_5 x - 2) = 0.\n$$\n(0,50 điểm)\n- Suy ra $(\\log_2 x - 1)(\\log_5 x - 2) = 0 \\iff \\left[\\begin{array}{l} \\log_2 x = 1 \\\\ \\log_5 x = 2. \\end{array}\\right.$ (0,75 điểm)\n- Giải ra $x = 2$ hoặc $x = 25$ (đều thỏa mãn $x > 0$). Vậy $S = \\{2;\\ 25\\}$. (0,50 điểm)",
+      "finalAnswer": "$S=\\{2;25\\}$."
     },
     {
       "number": 3,
       "topic": "Dãy số không thuần nhất & tổng, giới hạn",
       "skill": "Dãy phụ v_n = u_n + n",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=3$ và:\n$$u_{n+1}=2u_{n}+n-1, \\forall n\\in \\mathbb{N}^*.$$\na) (1,0 điểm) Tìm công thức số hạng tổng quát của dãy số $\\left(u_{n}\\right)$.\nb) (1,0 điểm) Đặt $S_{n}=u_{1}+u_{2}+\\ldots +u_{n}$. Rút gọn $S_{n}$ theo $n$ và tính $\\lim_{n\\to +\\infty}\\frac{S_{n}}{2^{n}}$.",
-      "solution": "a) Có $u_{n+1}+\\left(n+1\\right)=2\\left(u_{n}+n\\right)$. Đặt $v_{n}=u_{n}+n$, CSN $q=2,v_{1}=4\\Rightarrow v_{n}=2^{n+1}$. (0,50 điểm)\nSuy ra $u_{n}=2^{n+1}-n$. (0,50 điểm)\nb) $S_{n}=2^{n+2}-4-\\frac{n\\left(n+1\\right)}{2}$. (0,50 điểm) $\\lim_{n\\to +\\infty}\\frac{S_{n}}{2^{n}}=4$. (0,50 điểm)",
-      "finalAnswer": "b) $S_{n}=2^{n+2}-4-\\frac{n\\left(n+1\\right)}{2}$. (0,50 điểm) $\\lim_{n\\to +\\infty}\\frac{S_{n}}{2^{n}}=4$. (0,50 điểm)"
+      "solution": "- a) (1,00 điểm) Cộng thêm $n + 1$ vào hai vế hệ thức truy hồi:\n$$\nu_{n+1} + (n + 1) = 2u_n + 2n = 2(u_n + n).\n$$\n(0,25 điểm)\n- Đặt $v_n = u_n + n$ thì $(v_n)$ là cấp số nhân công bội $q = 2$ và số hạng đầu $v_1 = u_1 + 1 = 4$. (0,25 điểm)\n- Suy ra $v_n = 4 \\cdot 2^{n-1} = 2^{n+1}$, do đó $u_n = 2^{n+1} - n,\\ \\forall n \\in \\mathbb{N}^*$. (0,50 điểm)\n- b) (1,00 điểm) Ta có:\n$$\nS_n = \\sum_{k=1}^{n} (2^{k+1} - k) = \\sum_{k=1}^{n} 2^{k+1} - \\sum_{k=1}^{n} k = 4(2^n - 1) - \\frac{n(n+1)}{2} = 2^{n+2} - 4 - \\frac{n(n+1)}{2}.\n$$\n(0,50 điểm)\n- Tính giới hạn:\n$$\n\\lim_{n \\to +\\infty} \\frac{S_n}{2^n} = \\lim_{n \\to +\\infty} \\left(4 - \\frac{4}{2^n} - \\frac{n(n+1)}{2^{n+1}}\\right) = 4.\n$$\n(0,50 điểm)",
+      "finalAnswer": "b) $S_{n}=2^{n+2}-4-\\frac{n\\left(n+1\\right)}{2}$. $\\lim_{n\\to +\\infty}\\frac{S_{n}}{2^{n}}=4$."
     },
     {
       "number": 4,
       "topic": "Hệ phương trình đối xứng loại I",
       "skill": "Bẫy S$^2$ $\\ge$ 4P",
       "difficulty": "TH - VD",
-      "points": 2.0,
-      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$x^{2}+y^{2}+xy=7, x+y+xy=5.$$",
-      "solution": "Đặt $S=x+y,P=xy$ ($S^{2}\\ge 4P$). Hệ thành $S^{2}-P=7,S+P=5$. (0,25 điểm)\nSuy ra $S^{2}+S-12=0\\Leftrightarrow S=3$ ($P=2$) hoặc $S=-4$ ($P=9$). (0,75 điểm)\nLoại $S=-4,P=9$ (do $S^{2}-4P=-20<0$). Nghiệm thực: $\\left(1;2\\right),\\left(2;1\\right)$. (1,00 điểm)",
-      "finalAnswer": "$\\left(1;2\\right),\\left(2;1\\right)$. (1,00 điểm)"
+      "points": 2,
+      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+y^{2}+xy=7 \\\\ x+y+xy=5 \\end{cases}$$",
+      "solution": "- Đặt $S = x + y$, $P = xy$ (điều kiện có nghiệm thực: $S^2 \\ge 4P$). (0,25 điểm)\n- Hệ phương trình trở thành:\n$$\n\\begin{cases} S^2 - P = 7 \\\\ S + P = 5. \\end{cases}\n$$\nCộng hai phương trình: $S^2 + S - 12 = 0 \\iff (S + 4)(S - 3) = 0$. (0,75 điểm)\n- Với $S = -4 \\implies P = 9$: kiểm tra $S^2 - 4P = 16 - 36 = -20 < 0$ (loại, vô nghiệm thực). (0,25 điểm)\n- Với $S = 3 \\implies P = 2$: kiểm tra $S^2 - 4P = 1 > 0$. Khi đó $x, y$ là nghiệm của $t^2 - 3t + 2 = 0 \\implies t \\in \\{1; 2\\}$. Vậy hệ phương trình có $2$ nghiệm: $(x; y) \\in \\{(1; 2);\\ (2; 1)\\}$. (0,75 điểm)",
+      "finalAnswer": "$\\left(1;2\\right),\\left(2;1\\right)$."
     },
     {
       "number": 5,
       "topic": "Tối ưu chi phí lắp đặt cáp qua sông",
       "skill": "Đạo hàm trên [0; 8]",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một công ty điện lực cần kéo dây cáp từ trạm phát điện $A$ nằm trên một bờ sông thẳng đến trạm biến áp $B$ nằm trên bờ sông đối diện. Biết bề rộng con sông là 4 km, khoảng cách từ hình chiếu vuông góc $H$ của $A$ trên bờ bên kia đến $B$ là 8 km. Chi phí lắp đặt dây cáp dưới nước là 5 triệu đồng/km và trên bờ là 3 triệu đồng/km. Người ta kéo dây thẳng từ $A$ đến một điểm $M$ nằm trên đoạn $HB$ rồi kéo dọc bờ từ $M$ đến $B$.\na) (1,0 điểm) Đặt $HM=x$ (km, $0\\le x\\le 8$). Lập hàm số biểu thị tổng chi phí lắp đặt $f\\left(x\\right)$ (triệu đồng) theo $x$.\nb) (1,0 điểm) Xác định vị trí điểm $M$ để tổng chi phí lắp đặt là nhỏ nhất và tính chi phí nhỏ nhất đó.",
-      "solution": "a) $AM=\\sqrt{x^{2}+16}$, $MB=8-x$, $f\\left(x\\right)=5\\sqrt{x^{2}+16}+3\\left(8-x\\right)$ trên $[0;8]$. (1,00 điểm)\nb) $f'\\left(x\\right)=\\frac{5x}{\\sqrt{x^{2}+16}}-3=0\\Leftrightarrow x=3$ km. (0,50 điểm)\nSo sánh $f\\left(0\\right)=44,f\\left(3\\right)=40,f\\left(8\\right)=20\\sqrt{5}$. Kết luận min $=40$ triệu đồng khi $HM=3$ km. (0,50 điểm)",
-      "finalAnswer": "min $=40$ triệu đồng khi $HM=3$ km. (0,50 điểm)"
+      "solution": "- a) (1,00 điểm) Xét tam giác vuông $AHM$ tại $H$: $AM = \\sqrt{AH^2 + HM^2} = \\sqrt{x^2 + 16}$ (km). Đoạn cáp trên bờ là $MB = 8 - x$ (km). (0,50 điểm)\n- Hàm tổng chi phí (triệu đồng) trên đoạn $[0; 8]$ là:\n$$\nf(x) = 5\\sqrt{x^2 + 16} + 3(8 - x), \\quad 0 \\le x \\le 8.\n$$\n(0,50 điểm)\n- b) (1,00 điểm) Đạo hàm trên $(0; 8)$:\n$$\nf'(x) = \\frac{5x}{\\sqrt{x^2 + 16}} - 3.\n$$\nCho $f'(x) = 0 \\iff 5x = 3\\sqrt{x^2 + 16} \\iff 25x^2 = 9x^2 + 144 \\iff 16x^2 = 144 \\iff x = 3$ (do $x \\ge 0$). (0,50 điểm)\n- So sánh giá trị tại các điểm biên và điểm tới hạn: $f(0) = 44$ triệu; $f(3) = 5 \\cdot 5 + 3 \\cdot 5 = 40$ triệu; $f(8) = 5\\sqrt{80} = 20\\sqrt{5} \\approx 44{,}72$ triệu. Vậy chi phí nhỏ nhất là $40$ triệu đồng khi $M$ cách $H$ một khoảng $3\\ \\mathrm{km}$ (tức cách $B$ một khoảng $5\\ \\mathrm{km}$). (0,50 điểm)",
+      "finalAnswer": "min $=40$ triệu đồng khi $HM=3$ km."
     },
     {
       "number": 6,
       "topic": "Bất đẳng thức ba biến có điều kiện tổng",
       "skill": "Cauchy ngược dấu",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $a+b+c=3$. Chứng minh rằng:\n$$\\frac{a}{1+b^{2}}+\\frac{b}{1+c^{2}}+\\frac{c}{1+a^{2}}\\ge \\frac{3}{2}.$$",
-      "solution": "Cauchy ngược dấu: $\\frac{a}{1+b^{2}}=a-\\frac{ab^{2}}{1+b^{2}}\\ge a-\\frac{ab}{2}$ (do $1+b^{2}\\ge 2b$). (1,25 điểm)\nCộng vòng hoán vị: $VT\\ge \\left(a+b+c\\right)-\\frac{ab+bc+ca}{2}\\ge 3-\\frac{3}{2}=\\frac{3}{2}$. Dấu bằng khi $a=b=c=1$. (0,75 điểm)",
-      "finalAnswer": "Cộng vòng hoán vị: $VT\\ge \\left(a+b+c\\right)-\\frac{ab+bc+ca}{2}\\ge 3-\\frac{3}{2}=\\frac{3}{2}$. Dấu bằng khi $a=b=c=1$. (0,75 điểm)"
+      "solution": "- Sử dụng kỹ thuật Cauchy ngược dấu. Với mọi $a, b > 0$:\n$$\n\\frac{a}{1 + b^2} = a - \\frac{ab^2}{1 + b^2}.\n$$\n(0,50 điểm)\n- Theo bất đẳng thức AM–GM cho $2$ số dương $1$ và $b^2$: $1 + b^2 \\ge 2b$. Do đó:\n$$\n\\frac{ab^2}{1 + b^2} \\le \\frac{ab^2}{2b} = \\frac{ab}{2} \\implies \\frac{a}{1 + b^2} \\ge a - \\frac{ab}{2}.\n$$\n(0,75 điểm)\n- Cộng ba bất đẳng thức tương tự theo vòng hoán vị $(a, b, c)$:\n$$\n\\frac{a}{1 + b^2} + \\frac{b}{1 + c^2} + \\frac{c}{1 + a^2} \\ge (a + b + c) - \\frac{ab + bc + ca}{2}.\n$$\nVì $a + b + c = 3$ và $ab + bc + ca \\le \\dfrac{(a + b + c)^2}{3} = 3$, suy ra:\n$$\n\\text{VT} \\ge 3 - \\frac{3}{2} = \\frac{3}{2}.\n$$\nĐẳng thức xảy ra khi và chỉ khi $a = b = c = 1$. (0,75 điểm)",
+      "finalAnswer": "Cộng vòng hoán vị: $VT\\ge \\left(a+b+c\\right)-\\frac{ab+bc+ca}{2}\\ge 3-\\frac{3}{2}=\\frac{3}{2}$. Dấu bằng khi $a=b=c=1$."
     },
     {
       "number": 7,
       "topic": "Hình học phẳng - Nửa đường tròn & tiếp tuyến",
       "skill": "Không dùng HHKG/Oxyz",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho nửa đường tròn tâm $O$ đường kính $AB=2R$. Lấy điểm $C$ thuộc nửa đường tròn ($C$ khác $A$ và $B$). Kẻ $CH\\perp AB$ tại $H$. Gọi $D,E$ lần lượt là hình chiếu vuông góc của $H$ lên $AC$ và $BC$.\na) (1,0 điểm) Chứng minh rằng tứ giác $CDHE$ là hình chữ nhật và $CD\\cdot CA=CE\\cdot CB$.\nb) (1,0 điểm) Chứng minh rằng tứ giác $ABED$ nội tiếp đường tròn và $OC\\perp DE$.",
-      "solution": "a) Ba góc vuông $\\angle ACB=\\angle CDH=\\angle CEH=90^\\circ\\Rightarrow CDHE$ là hình chữ nhật. (0,50 điểm)\nHệ thức lượng: $CD\\cdot CA=CH^{2}=CE\\cdot CB$. (0,50 điểm)\nb) $\\triangle CDE∽\\triangle CBA$ (c.g.c) $\\Rightarrow \\angle CDE=\\angle CBA\\Rightarrow ABED$ nội tiếp. (0,50 điểm)\nTiếp tuyến $Cx$: $\\angle xCB=\\angle CAB=\\angle CED\\Rightarrow Cx\\parallel DE\\Rightarrow OC\\perp DE$. (0,50 điểm)",
-      "finalAnswer": "Tiếp tuyến $Cx$: $\\angle xCB=\\angle CAB=\\angle CED\\Rightarrow Cx\\parallel DE\\Rightarrow OC\\perp DE$. (0,50 điểm)"
+      "solution": "- a) (1,00 điểm) Vì $C$ nằm trên nửa đường tròn đường kính $AB$ nên $\\widehat{ACB} = 90^\\circ$. Lại có $HD \\perp AC$, $HE \\perp BC$ nên $\\widehat{CDH} = \\widehat{CEH} = 90^\\circ$. Tứ giác $CDHE$ có ba góc vuông nên là hình chữ nhật. (0,50 điểm)\n- Trong $\\triangle AHC$ vuông tại $H$ có đường cao $HD$: $CD \\cdot CA = CH^2$. Tương tự trong $\\triangle BHC$ vuông tại $H$ có đường cao $HE$: $CE \\cdot CB = CH^2$. Suy ra $CD \\cdot CA = CE \\cdot CB$. (0,50 điểm)\n- b) (1,00 điểm) Từ $CD \\cdot CA = CE \\cdot CB \\implies \\dfrac{CD}{CB} = \\dfrac{CE}{CA}$, cùng góc $\\widehat{C}$ chung nên $\\triangle CDE \\backsim \\triangle CBA$ (c.g.c). Do đó $\\widehat{CDE} = \\widehat{CBA}$, suy ra $\\widehat{ADE} + \\widehat{ABE} = 180^\\circ$, nên tứ giác $ABED$ nội tiếp. (0,50 điểm)\n- Kẻ tiếp tuyến $Cx$ của nửa đường tròn $(O)$ (tia $Cx$ và $A$ nằm khác phía đối với $BC$? Theo cung $BC$: $\\widehat{xCB} = \\widehat{CAB}$). Do $CDHE$ là hình chữ nhật nên $\\widehat{CED} = \\widehat{CHD} = \\widehat{CAB}$ (cùng phụ $\\widehat{ACH}$), suy ra $\\widehat{xCB} = \\widehat{CED}$ ở vị trí so le trong nên $Cx \\parallel DE$. Vì $OC \\perp Cx$ nên $OC \\perp DE$. (0,50 điểm)",
+      "finalAnswer": "Tiếp tuyến $Cx$: $\\angle xCB=\\angle CAB=\\angle CED\\Rightarrow Cx\\parallel DE\\Rightarrow OC\\perp DE$."
     },
     {
       "number": 8,
       "topic": "Tọa độ Oxy - Đường tròn tiếp xúc đường thẳng",
       "skill": "Tiếp điểm & song song",
       "difficulty": "TH - VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho đường thẳng $d:3x-4y+10=0$ và điểm $M\\left(1;2\\right)$.\na) (1,0 điểm) Tính khoảng cách từ $M$ đến $d$ và viết phương trình đường tròn $\\left(C\\right)$ tâm $M$ tiếp xúc với đường thẳng $d$.\nb) (1,0 điểm) Tìm tọa độ tiếp điểm $H$ của $\\left(C\\right)$ với $d$ và viết phương trình đường thẳng $d'$ đi qua $M$ song song với $d$.",
-      "solution": "a) $d\\left(M,d\\right)=\\frac{|3-8+10|}{5}=1$. Đường tròn $\\left(C\\right):\\left(x-1\\right)^{2}+\\left(y-2\\right)^{2}=1$. (1,00 điểm)\nb) Đường $MH:x=1+3t,y=2-4t$ cắt $d$ tại $t=-\\frac{1}{5}\\Rightarrow H\\left(\\frac{2}{5};\\frac{14}{5}\\right)$. (0,50 điểm)\nĐường thẳng $d'\\parallel d$ đi qua $M\\left(1;2\\right)$: $3x-4y+5=0$. (0,50 điểm)",
-      "finalAnswer": "Đường thẳng $d'\\parallel d$ đi qua $M\\left(1;2\\right)$: $3x-4y+5=0$. (0,50 điểm)"
+      "solution": "- a) (1,00 điểm) Khoảng cách từ $M(1; 2)$ đến $d : 3x - 4y + 10 = 0$:\n$$\nd(M, d) = \\frac{|3\\cdot 1 - 4\\cdot 2 + 10|}{\\sqrt{3^2 + (-4)^2}} = \\frac{5}{5} = 1.\n$$\n(0,50 điểm)\n- Đường tròn $(C)$ tâm $M(1; 2)$ tiếp xúc với $d$ nên bán kính $R = d(M, d) = 1$. Phương trình $(C)$: $(x - 1)^2 + (y - 2)^2 = 1$. (0,50 điểm)\n- b) (1,00 điểm) Đường thẳng $MH$ đi qua $M(1; 2)$ và vuông góc với $d$ có vectơ chỉ phương $\\vec{u} = (3; -4)$, phương trình tham số: $\\begin{cases} x = 1 + 3t \\\\ y = 2 - 4t. \\end{cases}$ Thay vào $d$: $3(1 + 3t) - 4(2 - 4t) + 10 = 0 \\iff 25t + 5 = 0 \\iff t = -\\dfrac{1}{5}$. Vậy tiếp điểm là $H\\left(\\dfrac{2}{5};\\ \\dfrac{14}{5}\\right)$. (0,50 điểm)\n- Đường thẳng $d'$ song song với $d$ có dạng $3x - 4y + c = 0$ ($c \\neq 10$). Vì $M(1; 2) \\in d'$ nên $3\\cdot 1 - 4\\cdot 2 + c = 0 \\iff c = 5$. Vậy $d' : 3x - 4y + 5 = 0$. (0,50 điểm)",
+      "finalAnswer": "Đường thẳng $d'\\parallel d$ đi qua $M\\left(1;2\\right)$: $3x-4y+5=0$."
     },
     {
       "number": 9,
       "topic": "Tổ hợp - Xác suất (TDM CĐ 06 & CĐ 09)",
       "skill": "Không XS có ĐK / Bayes",
       "difficulty": "VDC",
-      "points": 2.0,
-      "stem": "a) (1,0 điểm) Một hộp chứa 5 viên bi đỏ và 7 viên bi xanh cùng kích thước. Lấy ngẫu nhiên đồng thời 4 viên bi từ hộp. Tính xác suất để trong 4 viên bi lấy ra có số bi đỏ lớn hơn số bi xanh.\nb) (1,0 điểm) Chọn ngẫu nhiên 3 số khác nhau từ tập hợp $S={1;2;\\ldots;10}$. Tính xác suất để trong 3 số được chọn không có hai số nào liên tiếp nhau.",
-      "solution": "a) (CĐ 06) $n\\left(\\Omega\\right)=C_{12}^{4}=495$. Số cách (3 đỏ, 1 xanh) hoặc (4 đỏ, 0 xanh): $C_{5}^{3}C_{7}^{1}+C_{5}^{4}=75$. Xác suất $P=\\frac{75}{495}=\\frac{5}{33}$. (1,00 điểm)\nb) (CĐ 09) $n\\left(\\Omega\\right)=C_{10}^{3}=120$. Tịnh tiến $a'=a,b'=b-1,c'=c-2$ ($1\\le a'<b'<c'\\le 8$): $C_{8}^{3}=56$. Xác suất $P=\\frac{56}{120}=\\frac{7}{15}$. (1,00 điểm)",
-      "finalAnswer": "b) (CĐ 09) $n\\left(\\Omega\\right)=C_{10}^{3}=120$. Tịnh tiến $a'=a,b'=b-1,c'=c-2$ ($1\\le a'<b'<c'\\le 8$): $C_{8}^{3}=56$. Xác suất $P=\\frac{56}{120}=\\frac{7}{15}$. (1,00 điểm)"
+      "points": 2,
+      "stem": "a) (1,0 điểm) Một hộp chứa 5 viên bi đỏ và 7 viên bi xanh cùng kích thước. Lấy ngẫu nhiên đồng thời 4 viên bi từ hộp. Tính xác suất để trong 4 viên bi lấy ra có số bi đỏ lớn hơn số bi xanh.\nb) (1,0 điểm) Chọn ngẫu nhiên 3 số khác nhau từ tập hợp $S=\\{1;2;\\ldots;10\\}$. Tính xác suất để trong 3 số được chọn không có hai số nào liên tiếp nhau.",
+      "solution": "- a) (1,00 điểm) (Kỹ thuật gộp phép thử – CĐ 06) Số phần tử của không gian mẫu là $n(\\Omega) = C_{12}^4 = 495$. (0,25 điểm)\n- Để trong $4$ bi lấy ra có số bi đỏ lớn hơn số bi xanh, chỉ xảy ra $2$ trường hợp rời nhau:\n- $3$ bi đỏ và $1$ bi xanh: $C_5^3 \\cdot C_7^1 = 10 \\cdot 7 = 70$ cách.\n- $4$ bi đỏ và $0$ bi xanh: $C_5^4 = 5$ cách. (0,50 điểm)\n- Vậy $n(A) = 70 + 5 = 75$, xác suất cần tìm là $P(A) = \\dfrac{75}{495} = \\dfrac{5}{33}$. (0,25 điểm)\n- b) (1,00 điểm) (Kỹ thuật đánh số thứ tự / tịnh tiến chỉ số – CĐ 09) Số phần tử của không gian mẫu là $n(\\Omega) = C_{10}^3 = 120$. (0,25 điểm)\n- Gọi $3$ số được chọn là $a, b, c$ với $1 \\le a < b < c \\le 10$. Điều kiện không có hai số nào liên tiếp tương đương $b - a \\ge 2$ và $c - b \\ge 2$. (0,25 điểm)\n- Đặt $a' = a$, $b' = b - 1$, $c' = c - 2$. Khi đó tương ứng $1$–$1$ với bộ ba số nguyên thỏa $1 \\le a' < b' < c' \\le 8$. Số cách chọn là $n(B) = C_8^3 = 56$. (0,25 điểm)\n- Xác suất cần tìm là $P(B) = \\dfrac{56}{120} = \\dfrac{7}{15}$. (0,25 điểm)",
+      "finalAnswer": "b) (CĐ 09) $n\\left(\\Omega\\right)=C_{10}^{3}=120$. Tịnh tiến $a'=a,b'=b-1,c'=c-2$ ($1\\le a'<b'<c'\\le 8$): $C_{8}^{3}=56$. Xác suất $P=\\frac{56}{120}=\\frac{7}{15}$."
     },
     {
       "number": 10,
       "topic": "Số học - PT Diophantine & chia hết quy nạp",
       "skill": "(x-3)(y-3)=9 & mod 64",
       "difficulty": "VDC",
-      "points": 2.0,
-      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình: $\\frac{1}{x}+\\frac{1}{y}=\\frac{1}{3}$.\nb) (1,0 điểm) Chứng minh rằng với mọi số tự nhiên $n$, biểu thức $9^{n}-8n-1$ chia hết cho 64.\n--- HẾT ---\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Cán bộ coi thi không giải thích gì thêm.",
-      "solution": "a) $\\left(x-3\\right)\\left(y-3\\right)=9$ với $x,y>3\\Rightarrow \\left(x;y\\right)\\in {\\left(4;12\\right);\\left(6;6\\right);\\left(12;4\\right)}$. (1,00 điểm)\nb) Quy nạp: $n=0$ đúng ($0\\vdots 64$). Bước quy nạp: $9^{k+1}-8\\left(k+1\\right)-1=9\\left(9^{k}-8k-1\\right)+64k\\vdots 64$. ĐPCM. (1,00 điểm)",
-      "finalAnswer": "b) Quy nạp: $n=0$ đúng ($0\\vdots 64$). Bước quy nạp: $9^{k+1}-8\\left(k+1\\right)-1=9\\left(9^{k}-8k-1\\right)+64k\\vdots 64$. ĐPCM. (1,00 điểm)"
+      "points": 2,
+      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên dương $\\left(x;y\\right)$ thỏa mãn phương trình: $\\frac{1}{x}+\\frac{1}{y}=\\frac{1}{3}$.\nb) (1,0 điểm) Chứng minh rằng với mọi số tự nhiên $n$, biểu thức $9^{n}-8n-1$ chia hết cho 64.",
+      "solution": "- a) (1,00 điểm) Quy đồng và biến đổi phương trình (với $x, y \\in \\mathbb{N}^*$):\n$$\n\\frac{1}{x} + \\frac{1}{y} = \\frac{1}{3} \\iff 3(x + y) = xy \\iff (x - 3)(y - 3) = 9.\n$$\n(0,50 điểm)\n- Do $x, y > 0$ và $\\dfrac{1}{x}, \\dfrac{1}{y} < \\dfrac{1}{3}$ nên $x > 3,\\ y > 3$, tức $x - 3, y - 3$ là hai ước nguyên dương của $9$:\n- $x - 3 = 1,\\ y - 3 = 9 \\implies (4; 12)$.\n- $x - 3 = 3,\\ y - 3 = 3 \\implies (6; 6)$.\n- $x - 3 = 9,\\ y - 3 = 1 \\implies (12; 4)$. Vậy có $3$ cặp nghiệm nguyên dương: $(4; 12)$, $(6; 6)$, $(12; 4)$. (0,50 điểm)\n- b) (1,00 điểm) Chứng minh bằng quy nạp toán học mệnh đề $P(n) : (9^n - 8n - 1)\\ \\vdots\\ 64$ với mọi $n \\in \\mathbb{N}$.\n- Bước cơ sở: Với $n = 0$: $9^0 - 8\\cdot 0 - 1 = 0\\ \\vdots\\ 64$ (đúng). (Với $n = 1$: $9 - 8 - 1 = 0\\ \\vdots\\ 64$, đúng.) (0,25 điểm)\n- Bước quy nạp: Giả sử $P(k)$ đúng với $k \\ge 0$, tức $9^k - 8k - 1\\ \\vdots\\ 64$. Xét với $n = k + 1$:\n$$\n9^{k+1} - 8(k + 1) - 1 = 9(9^k - 8k - 1) + 64k.\n$$\n(0,50 điểm)\n- Vì $9^k - 8k - 1\\ \\vdots\\ 64$ (giả thiết quy nạp) và $64k\\ \\vdots\\ 64$, suy ra $9^{k+1} - 8(k+1) - 1\\ \\vdots\\ 64$. Vậy theo nguyên lí quy nạp, $9^n - 8n - 1$ chia hết cho $64$ với mọi $n \\in \\mathbb{N}$. (0,25 điểm) \\begin{tabularx}{\\linewidth}{|c|>{\\arraybackslash}X|c|c|c|} Câu & Chủ đề / Chuyên đề (GDPT 2018) & Mức độ & Điểm & Ghi chú kỹ thuật \\\\ 1 & Phương trình lượng giác chứa mẫu thức & Thông hiểu – VD & 2,0 & Nhân tử $\\cos 2x$, lọc ĐKXĐ \\\\ 2 & Phương trình logarit không tham số & Vận dụng & 2,0 & Nhóm nhân tử tích hai log \\\\ 3 & Dãy số không thuần nhất & tổng, giới hạn & Vận dụng cao & 2,0 & Dãy phụ $v_n = u_n + n$ \\\\ 4 & Hệ phương trình đối xứng loại I & Thông hiểu – VD & 2,0 & Bẫy điều kiện $S^2 \\ge 4P$ \\\\ 5 & Tối ưu chi phí lắp đặt cáp qua sông & Vận dụng & 2,0 & Đạo hàm trên $[0; 8]$ \\\\ 6 & Bất đẳng thức ba biến có điều kiện tổng & Vận dụng cao & 2,0 & Cauchy ngược dấu + AM–GM \\\\ 7 & Hình học phẳng – Nửa đường tròn & tiếp tuyến & Vận dụng & 2,0 & Không dùng HHKG/Oxyz \\\\ 8 & Tọa độ $Oxy$ – Đường tròn tiếp xúc đường thẳng & Thông hiểu – VD & 2,0 & Tìm tiếp điểm & song song \\\\ 9 & Tổ hợp – Xác suất (TDM CĐ 06 & CĐ 09) & Vận dụng cao & 2,0 & Không XS có ĐK / Bayes \\\\ 10 & Số học – PT Diophantine & chia hết quy nạp & Vận dụng cao & 2,0 & PT $(x-3)(y-3)=9$, mod $64$ \\\\ Tổng cộng & 20,0 & 180 phút, không dùng MTCT \\\\ \\end{tabularx}",
+      "finalAnswer": "b) Quy nạp: $n=0$ đúng ($0\\vdots 64$). Bước quy nạp: $9^{k+1}-8\\left(k+1\\right)-1=9\\left(9^{k}-8k-1\\right)+64k\\vdots 64$. ĐPCM."
     }
   ]
 }

@@ -2,10 +2,11 @@
   "examNumber": 27,
   "title": "Đề minh họa số 27",
   "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+  "author": "Lý Thành Lộc",
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,29 +14,29 @@
       "topic": "Lượng giác: Phương trình phân thức, nhân tử hóa",
       "skill": "Lượng giác: Phương trình phân thức, nhân tử hóa",
       "difficulty": "TH - VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin2x+2\\sin x-\\cos x-1}{2\\cos x-\\sqrt{3}}=0.$$",
-      "solution": "Điều kiện xác định (0,25 điểm): $2\\cos x-\\sqrt{3}\\ne 0\\Leftrightarrow x\\ne \\pm \\frac{\\pi}{6}+k2\\pi$ ($k\\in \\mathbb{Z}$).\nBiến đổi (0,75 điểm): $\\sin2x+2\\sin x-\\cos x-1=0\\Leftrightarrow \\left(2\\sin x-1\\right)\\left(\\cos x+1\\right)=0$.\nGiải cơ bản (0,50 điểm): $\\sin x=\\frac{1}{2}\\Leftrightarrow x=\\frac{\\pi}{6}+k2\\pi$ hoặc $x=\\frac{5\\pi}{6}+k2\\pi$; $\\cos x=-1\\Leftrightarrow x=\\pi +k2\\pi$.\nKết luận (0,50 điểm): Loại $x=\\frac{\\pi}{6}+k2\\pi$. Vậy $S={\\frac{5\\pi}{6}+k2\\pi;\\pi +k2\\pi |k\\in \\mathbb{Z}}$.",
-      "finalAnswer": "(0,50 điểm): Loại $x=\\frac{\\pi}{6}+k2\\pi$. Vậy $S={\\frac{5\\pi}{6}+k2\\pi;\\pi +k2\\pi |k\\in \\mathbb{Z}}$"
+      "solution": "- Điều kiện xác định (0,25 điểm): $2\\cos x - \\sqrt{3} \\neq 0 \\iff \\cos x \\neq \\dfrac{\\sqrt{3}}{2} \\iff x \\neq \\pm\\dfrac{\\pi}{6} + k2\\pi\\ (k \\in \\mathbb{Z})$.\n- Biến đổi phương trình (0,75 điểm): Cho tử thức bằng $0$:\n$$\n\\sin 2x + 2\\sin x - \\cos x - 1 = 0 \\iff 2\\sin x(\\cos x + 1) - (\\cos x + 1) = 0 \\iff (2\\sin x - 1)(\\cos x + 1) = 0.\n$$\n\n- Giải các phương trình cơ bản (0,50 điểm):\n- $2\\sin x - 1 = 0 \\iff \\sin x = \\dfrac{1}{2} \\iff x = \\dfrac{\\pi}{6} + k2\\pi$ hoặc $x = \\dfrac{5\\pi}{6} + k2\\pi\\ (k \\in \\mathbb{Z})$.\n- $\\cos x + 1 = 0 \\iff \\cos x = -1 \\iff x = \\pi + k2\\pi\\ (k \\in \\mathbb{Z})$.\n- Đối chiếu điều kiện và kết luận (0,50 điểm): Loại $x = \\dfrac{\\pi}{6} + k2\\pi$. Vậy tập nghiệm của phương trình là\n$$\nS = \\left\\{ \\dfrac{5\\pi}{6} + k2\\pi;\\ \\pi + k2\\pi \\;\\middle|\\; k \\in \\mathbb{Z} \\right\\}.\n$$",
+      "finalAnswer": ": Loại $x=\\frac{\\pi}{6}+k2\\pi$. Vậy $S=\\left\\{\\frac{5\\pi}{6}+k2\\pi;\\pi +k2\\pi |k\\in \\mathbb{Z}\\right\\}$"
     },
     {
       "number": 2,
       "topic": "Mũ - Logarit: Phương trình logarit, hàm đặc trưng",
       "skill": "Mũ - Logarit: Phương trình logarit, hàm đặc trưng",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$\\log_{2}\\left(x^{2}+3x+2\\right)+x^{2}+3x+2=\\log_{2}\\left(2x+8\\right)+2x+8.$$",
-      "solution": "Điều kiện (0,50 điểm): $x^{2}+3x+2>0$ và $2x+8>0\\Leftrightarrow x\\in \\left(-4;-2\\right)\\cup \\left(-1;+\\infty\\right)$.\nHàm đặc trưng (0,75 điểm): $f\\left(t\\right)=\\log_{2}t+t$ có $f'\\left(t\\right)=\\frac{1}{t\\ln 2}+1>0$ trên $\\left(0;+\\infty\\right)$ nên đồng biến. Do đó $x^{2}+3x+2=2x+8$.\nKết luận (0,75 điểm): $x^{2}+x-6=0\\Leftrightarrow x=2$ hoặc $x=-3$ (cả hai thỏa mãn). Vậy $S={-3;2}$.",
-      "finalAnswer": "(0,75 điểm): $x^{2}+x-6=0\\Leftrightarrow x=2$ hoặc $x=-3$ (cả hai thỏa mãn). Vậy $S={-3;2}$"
+      "solution": "- Điều kiện xác định (0,50 điểm):\n$$\n\\begin{cases} x^2 + 3x + 2 > 0 \\\\ 2x + 8 > 0 \\end{cases} \\iff \\begin{cases} x < -2 \\text{ hoặc } x > -1 \\\\ x > -4 \\end{cases} \\iff x \\in (-4; -2) \\cup (-1; +\\infty).\n$$\n\n- Phương pháp hàm đặc trưng (0,75 điểm): Xét hàm số $f(t) = \\log_2 t + t$ trên khoảng $(0; +\\infty)$. Ta có\n$$\nf'(t) = \\frac{1}{t\\ln 2} + 1 > 0, \\quad \\forall t > 0,\n$$\nnên $f(t)$ đồng biến trên $(0; +\\infty)$. Phương trình đã cho có dạng $f(x^2 + 3x + 2) = f(2x + 8)$.\n- Giải và kết luận (0,75 điểm): Do $f$ đồng biến nên\n$$\nx^2 + 3x + 2 = 2x + 8 \\iff x^2 + x - 6 = 0 \\iff x = 2 \\text{ hoặc } x = -3.\n$$\nCả hai giá trị đều thỏa mãn điều kiện xác định. Vậy $S = \\{-3;\\ 2\\}$.",
+      "finalAnswer": ": $x^{2}+x-6=0\\Leftrightarrow x=2$ hoặc $x=-3$ (cả hai thỏa mãn). Vậy $S=\\{-3;2\\}$"
     },
     {
       "number": 3,
       "topic": "Dãy số & Giới hạn: Sai phân cấp 2, tính tổng & giới hạn",
       "skill": "Dãy số & Giới hạn: Sai phân cấp 2, tính tổng & giới hạn",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=2$, $u_{2}=4$ và\n$$u_{n+2}=4u_{n+1}-3u_{n}, \\forall n\\in \\mathbb{N}^*.$$\na) (1,0 điểm) Tìm công thức số hạng tổng quát của dãy số $\\left(u_{n}\\right)$.\nb) (1,0 điểm) Tính giới hạn $\\lim_{n\\to +\\infty}\\frac{u_{1}+u_{2}+\\ldots +u_{n}}{3^{n}}$.",
-      "solution": "a) (1,0 điểm): Phương trình đặc trưng $r^{2}-4r+3=0\\Leftrightarrow r=1,r=3$. Đặt $u_{n}=A+B\\cdot 3^{n}$. Từ $u_{1}=2,u_{2}=4$ giải được $A=1,B=\\frac{1}{3}$. Vậy $u_{n}=1+3^{n-1}$.\nb) (1,0 điểm): $S_{n}=n+\\frac{3^{n}-1}{2}$. Do đó $\\lim_{n\\to +\\infty}\\frac{S_{n}}{3^{n}}=\\lim_{n\\to +\\infty}\\left(\\frac{n}{3^{n}}+\\frac{1}{2}-\\frac{1}{2\\cdot 3^{n}}\\right)=\\frac{1}{2}$.",
+      "solution": "a) (1,0 điểm):\n- Phương trình đặc trưng: $r^2 - 4r + 3 = 0 \\iff r = 1$ hoặc $r = 3$. (0,25 điểm)\n- Nghiệm tổng quát có dạng $u_n = A + B \\cdot 3^n$. (0,25 điểm)\n- Từ $u_1 = 2$ và $u_2 = 4$, ta có hệ:\n$$\n\\begin{cases} A + 3B = 2 \\\\ A + 9B = 4 \\end{cases} \\iff \\begin{cases} A = 1 \\\\ B = \\dfrac{1}{3}. \\end{cases}\n$$\n\n- Vậy $u_n = 1 + 3^{n-1}$ với mọi $n \\in \\mathbb{N}^*$. (0,50 điểm) b) (1,0 điểm):\n- Tính tổng: $S_n = \\sum_{k=1}^{n} (1 + 3^{k-1}) = n + \\dfrac{3^n - 1}{3 - 1} = n + \\dfrac{3^n - 1}{2}$. (0,50 điểm)\n- Tính giới hạn:\n$$\n\\lim_{n \\to +\\infty} \\frac{S_n}{3^n} = \\lim_{n \\to +\\infty} \\left( \\frac{n}{3^n} + \\frac{1}{2} - \\frac{1}{2 \\cdot 3^n} \\right) = 0 + \\frac{1}{2} - 0 = \\frac{1}{2}. \\quad \\text{(0,50 điểm)}\n$$",
       "finalAnswer": "$u_{n}=1+3^{n-1}$"
     },
     {
@@ -43,59 +44,59 @@
       "topic": "Hệ phương trình: Đối xứng loại 1, ẩn phụ (S; P)",
       "skill": "Hệ phương trình: Đối xứng loại 1, ẩn phụ (S; P)",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+y^{2}+xy=7 \\\\ x+y+xy=5. \\end{cases}$$",
-      "solution": "Đặt $S=x+y$, $P=xy$ ($S^{2}\\ge 4P$). Hệ trở thành $S^{2}-P=7$ và $S+P=5$. (0,50 điểm)\nCộng vế: $S^{2}+S-12=0\\Leftrightarrow S=3$ hoặc $S=-4$. Với $S=-4\\Rightarrow P=9$, loại vì $S^{2}-4P=-20<0$. (0,75 điểm)\nVới $S=3,P=2$: $x,y$ là nghiệm của $t^{2}-3t+2=0$. Vậy $\\left(x;y\\right)\\in {\\left(1;2\\right);\\left(2;1\\right)}$. (0,75 điểm)",
-      "finalAnswer": "$\\left(x;y\\right)\\in {\\left(1;2\\right);\\left(2;1\\right)}$. (0,75 điểm)"
+      "solution": "- Đặt ẩn phụ (0,50 điểm): Đặt $S = x + y$, $P = xy$ (điều kiện có nghiệm thực: $S^2 \\ge 4P$). Ta có $x^2 + y^2 = S^2 - 2P$.\n- Hệ phương trình trở thành:\n$$\n\\begin{cases} S^2 - P = 7 \\\\ S + P = 5. \\end{cases}\n$$\n\n- Giải hệ theo $(S; P)$ (0,75 điểm): Cộng hai phương trình vế theo vế ta được\n$$\nS^2 + S - 12 = 0 \\iff (S - 3)(S + 4) = 0 \\iff S = 3 \\text{ hoặc } S = -4.\n$$\n\n- Với $S = 3 \\implies P = 2$. Kiểm tra $S^2 - 4P = 9 - 8 = 1 > 0$ (nhận).\n- Với $S = -4 \\implies P = 9$. Kiểm tra $S^2 - 4P = 16 - 36 = -20 < 0$ (loại vì không có nghiệm thực).\n- Tìm $(x; y)$ và kết luận (0,75 điểm): Với $S = 3, P = 2$, $x$ và $y$ là nghiệm của phương trình $t^2 - 3t + 2 = 0 \\iff t = 1$ hoặc $t = 2$. Vậy hệ có hai nghiệm thực: $(x; y) \\in \\{(1; 2);\\ (2; 1)\\}$.",
+      "finalAnswer": "$\\left(x;y\\right)\\in \\{\\left(1;2\\right);\\left(2;1\\right)\\}$."
     },
     {
       "number": 5,
       "topic": "Toán thực tế: Tối ưu diện tích ven sông (đạo hàm)",
       "skill": "Toán thực tế: Tối ưu diện tích ven sông (đạo hàm)",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một người nông dân muốn rào một mảnh đất hình chữ nhật dọc theo một bờ sông thẳng (không cần rào cạnh giáp sông) và ngăn mảnh đất thành $3$ ô hình chữ nhật nhỏ hơn bằng $2$ đoạn hàng rào song song với cạnh vuông góc bờ sông. Tổng chiều dài vật liệu làm hàng rào là $120m$.\na) (1,0 điểm) Gọi $x$ (m) là độ dài cạnh vuông góc với bờ sông. Lập hàm số biểu thị diện tích $S\\left(x\\right)$ của toàn bộ mảnh đất theo $x$.\nb) (1,0 điểm) Tìm kích thước mảnh đất để diện tích lớn nhất và tính diện tích lớn nhất đó.",
-      "solution": "a) (1,0 điểm): $4x+y=120\\Rightarrow y=120-4x$ ($0<x<30$). Diện tích $S\\left(x\\right)=x\\left(120-4x\\right)=-4x^{2}+120x$.\nb) (1,0 điểm): $S'\\left(x\\right)=-8x+120=0\\Leftrightarrow x=15\\in \\left(0;30\\right)$. Khi đó $y=60$ m và $S_{\\max}=900$ m$^2$.",
-      "finalAnswer": "b) (1,0 điểm): $S'\\left(x\\right)=-8x+120=0\\Leftrightarrow x=15\\in \\left(0;30\\right)$. Khi đó $y=60$ m và $S_{\\max}=900$ m$^2$"
+      "solution": "a) (1,0 điểm):\n- Gọi $x$ (m) là độ dài cạnh vuông góc với bờ sông và $y$ (m) là độ dài cạnh song song với bờ sông ($x > 0, y > 0$).\n- Do có $4$ đoạn hàng rào vuông góc bờ sông và $1$ đoạn song song bờ sông nên $4x + y = 120 \\implies y = 120 - 4x$. Điều kiện: $0 < x < 30$. (0,50 điểm)\n- Hàm số diện tích: $S(x) = xy = x(120 - 4x) = -4x^2 + 120x$, với $x \\in (0; 30)$. (0,50 điểm) b) (1,0 điểm):\n- Ta có $S'(x) = -8x + 120$. Cho $S'(x) = 0 \\iff x = 15 \\in (0; 30)$. (0,50 điểm)\n- Bảng biến thiên cho thấy $S(x)$ đạt giá trị lớn nhất tại $x = 15$. Khi đó $y = 120 - 4 \\cdot 15 = 60\\text{ m}$ và $S_{\\max} = 15 \\cdot 60 = 900\\text{ m}^2$. (0,50 điểm)",
+      "finalAnswer": "b): $S'\\left(x\\right)=-8x+120=0\\Leftrightarrow x=15\\in \\left(0;30\\right)$. Khi đó $y=60$ m và $S_{\\max}=900$ m$^2$"
     },
     {
       "number": 6,
       "topic": "Bất đẳng thức: Cauchy-Schwarz Engel & AM-GM",
       "skill": "Bất đẳng thức: Cauchy-Schwarz Engel & AM-GM",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $a+b+c=3$. Chứng minh rằng:\n$$\\frac{a}{a+2bc}+\\frac{b}{b+2ca}+\\frac{c}{c+2ab}\\ge 1.$$",
-      "solution": "Áp dụng Cauchy-Schwarz Engel: $VT=\\sum \\frac{a^{2}}{a^{2}+2abc}\\ge \\frac{\\left(a+b+c\\right)^{2}}{a^{2}+b^{2}+c^{2}+6abc}$. (0,75 điểm)\nTheo AM-GM: $\\left(a+b+c\\right)\\left(ab+bc+ca\\right)\\ge 9abc$. Do $a+b+c=3\\Rightarrow ab+bc+ca\\ge 3abc$. (0,75 điểm)\nSuy ra $a^{2}+b^{2}+c^{2}+6abc\\le \\left(a+b+c\\right)^{2}=9\\Rightarrow VT\\ge 1$. Dấu bằng khi $a=b=c=1$. (0,50 điểm)",
-      "finalAnswer": "Suy ra $a^{2}+b^{2}+c^{2}+6abc\\le \\left(a+b+c\\right)^{2}=9\\Rightarrow VT\\ge 1$. Dấu bằng khi $a=b=c=1$. (0,50 điểm)"
+      "solution": "- Áp dụng bất đẳng thức Cauchy–Schwarz dạng Engel (0,75 điểm): Vì $a, b, c > 0$, ta có\n$$\n\\frac{a}{a + 2bc} + \\frac{b}{b + 2ca} + \\frac{c}{c + 2ab} = \\frac{a^2}{a^2 + 2abc} + \\frac{b^2}{b^2 + 2abc} + \\frac{c^2}{c^2 + 2abc} \\ge \\frac{(a + b + c)^2}{a^2 + b^2 + c^2 + 6abc}.\n$$\n\n- Chứng minh bổ đề $ab + bc + ca \\ge 3abc$ (0,75 điểm): Theo bất đẳng thức AM–GM:\n$$\n(a + b + c)(ab + bc + ca) \\ge 3\\sqrt[3]{abc} \\cdot 3\\sqrt[3]{a^2b^2c^2} = 9abc.\n$$\nDo $a + b + c = 3$, suy ra $ab + bc + ca \\ge 3abc$.\n- Hoàn tất chứng minh (0,50 điểm):\n$$\na^2 + b^2 + c^2 + 6abc \\le a^2 + b^2 + c^2 + 2(ab + bc + ca) = (a + b + c)^2 = 9.\n$$\nDo đó $\\text{VT} \\ge \\dfrac{9}{9} = 1$. Dấu đẳng thức xảy ra khi và chỉ khi $a = b = c = 1$.",
+      "finalAnswer": "Suy ra $a^{2}+b^{2}+c^{2}+6abc\\le \\left(a+b+c\\right)^{2}=9\\Rightarrow VT\\ge 1$. Dấu bằng khi $a=b=c=1$."
     },
     {
       "number": 7,
       "topic": "Hình học phẳng: Tứ giác nội tiếp, trực tâm, đường kính",
       "skill": "Hình học phẳng: Tứ giác nội tiếp, trực tâm, đường kính",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác nhọn $ABC$ nội tiếp đường tròn $\\left(O\\right)$, các đường cao $AD,BE,CF$ cắt nhau tại trực tâm $H$. Gọi $M$ là trung điểm của cạnh $BC$.\na) (1,0 điểm) Chứng minh rằng tứ giác $BFEC$ nội tiếp đường tròn và $BH\\cdot BE+CH\\cdot CF=BC^{2}$.\nb) (1,0 điểm) Gọi $H'$ là điểm đối xứng với $H$ qua $M$. Chứng minh rằng $H'$ nằm trên đường tròn $\\left(O\\right)$ và $AH'$ là đường kính của $\\left(O\\right)$.",
-      "solution": "a) (1,0 điểm): $\\widehat{BFC}=\\widehat{BEC}=90^\\circ\\Rightarrow BFEC$ nội tiếp đường tròn đường kính $BC$. Tam giác đồng dạng cho $BH\\cdot BE=BD\\cdot BC$ và $CH\\cdot CF=CD\\cdot BC$, cộng lại được $BC^{2}$.\nb) (1,0 điểm): $M$ là trung điểm chung của $BC$ và $HH'\\Rightarrow BHCH'$ là hình bình hành. Suy ra $BH'\\perp AB$ và $CH'\\perp AC$, nên $H'$ thuộc đường tròn đường kính $AH'$, tức $H'\\in \\left(O\\right)$ và $AH'$ là đường kính của $\\left(O\\right)$.",
-      "finalAnswer": "b) (1,0 điểm): $M$ là trung điểm chung của $BC$ và $HH'\\Rightarrow BHCH'$ là hình bình hành. Suy ra $BH'\\perp AB$ và $CH'\\perp AC$, nên $H'$ thuộc đường tròn đường kính $AH'$, tức $H'\\in \\left(O\\right)$ và $AH'$ là đường kính của $\\left(O\\right)$"
+      "solution": "a) (1,0 điểm):\n- Vì $BE, CF$ là đường cao của $\\triangle ABC$ nên $\\widehat{BFC} = \\widehat{BEC} = 90^\\circ$. Hai đỉnh $E, F$ cùng nhìn đoạn $BC$ dưới góc $90^\\circ$, suy ra tứ giác $BFEC$ nội tiếp đường tròn đường kính $BC$. (0,50 điểm)\n- Chứng minh $\\triangle BDH \\backsim \\triangle BEC$ (g–g) $\\implies BH \\cdot BE = BD \\cdot BC$. Tương tự $\\triangle CDH \\backsim \\triangle CFB$ (g–g) $\\implies CH \\cdot CF = CD \\cdot BC$. Cộng hai đẳng thức:\n$$\nBH \\cdot BE + CH \\cdot CF = (BD + CD) \\cdot BC = BC^2. \\quad \\text{(0,50 điểm)}\n$$\nb) (1,0 điểm):\n- Vì $M$ là trung điểm chung của $BC$ và $HH'$, tứ giác $BHCH'$ là hình bình hành. (0,25 điểm)\n- Suy ra $BH' \\parallel CH$ và $CH' \\parallel BH$. Mà $CH \\perp AB$ và $BH \\perp AC$ nên $BH' \\perp AB$ và $CH' \\perp AC$. (0,50 điểm)\n- Do đó $\\widehat{ABH'} = \\widehat{ACH'} = 90^\\circ$. Suy ra $H'$ thuộc đường tròn đường kính $AH'$, và $A, B, C, H'$ cùng thuộc đường tròn đường kính $AH'$. Vì đường tròn ngoại tiếp $\\triangle ABC$ là duy nhất nên $H' \\in (O)$ và $AH'$ là đường kính của $(O)$. (0,25 điểm)",
+      "finalAnswer": "b): $M$ là trung điểm chung của $BC$ và $HH'\\Rightarrow BHCH'$ là hình bình hành. Suy ra $BH'\\perp AB$ và $CH'\\perp AC$, nên $H'$ thuộc đường tròn đường kính $AH'$, tức $H'\\in \\left(O\\right)$ và $AH'$ là đường kính của $\\left(O\\right)$"
     },
     {
       "number": 8,
       "topic": "Tọa độ Oxy: Tìm đỉnh tam giác & đường tròn ngoại tiếp",
       "skill": "Tọa độ Oxy: Tìm đỉnh tam giác & đường tròn ngoại tiếp",
       "difficulty": "VD",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có đỉnh $A\\left(1;3\\right)$, đường trung tuyến $BM$ có phương trình $x-y+1=0$ và đường cao $CH$ có phương trình $2x+y-3=0$.\na) (1,0 điểm) Tìm tọa độ các đỉnh $B$ và $C$ của tam giác $ABC$.\nb) (1,0 điểm) Viết phương trình đường tròn ngoại tiếp tam giác $ABC$.",
-      "solution": "a) (1,0 điểm): $AB$ qua $A\\left(1;3\\right)$ và vuông góc $CH:2x+y-3=0$ nên $AB:x-2y+5=0$. Giao $BM:x-y+1=0$ cho $B\\left(3;4\\right)$. Đặt $M\\left(t-1;t\\right)\\in BM\\Rightarrow C\\left(2t-3;2t-3\\right)$. Thế vào $CH$ được $t=2\\Rightarrow C\\left(1;1\\right)$.\nb) (1,0 điểm): Trung trực $AC$: $y=2$; trung trực $AB$: $4x+2y-15=0$. Tâm $I\\left(\\frac{11}{4};2\\right)$, $R^{2}=\\frac{65}{16}$. Phương trình: $\\left(x-\\frac{11}{4}\\right)^{2}+\\left(y-2\\right)^{2}=\\frac{65}{16}$.",
-      "finalAnswer": "b) (1,0 điểm): Trung trực $AC$: $y=2$; trung trực $AB$: $4x+2y-15=0$. Tâm $I\\left(\\frac{11}{4};2\\right)$, $R^{2}=\\frac{65}{16}$. Phương trình: $\\left(x-\\frac{11}{4}\\right)^{2}+\\left(y-2\\right)^{2}=\\frac{65}{16}$"
+      "solution": "a) (1,0 điểm):\n- Đường thẳng $AB$ đi qua $A(1; 3)$ và vuông góc với $CH: 2x + y - 3 = 0$, nên có phương trình:\n$$\nx - 2y + 5 = 0. \\quad \\text{(0,25 điểm)}\n$$\n\n- Tọa độ $B$ là nghiệm hệ $\\begin{cases} x - 2y + 5 = 0 \\\\ x - y + 1 = 0 \\end{cases} \\iff \\begin{cases} x = 3 \\\\ y = 4. \\end{cases}$ Vậy $B(3; 4)$. (0,25 điểm)\n- Điểm $M \\in BM$ nên $M(t - 1; t)$. Vì $M$ là trung điểm $AC$ nên $C = 2M - A = (2t - 3; 2t - 3)$. (0,25 điểm)\n- Thay $C$ vào $CH: 2x + y - 3 = 0 \\implies 2(2t - 3) + (2t - 3) - 3 = 0 \\implies 6t = 12 \\implies t = 2$. Vậy $C(1; 1)$. (0,25 điểm) b) (1,0 điểm):\n- Phương trình đường trung trực của $AC$ (với $A(1;3), C(1;1)$): $y = 2$. (0,25 điểm)\n- Phương trình đường trung trực của $AB$ (trung điểm $(2; \\frac{7}{2})$, $\\overrightarrow{AB}=(2;1)$): $2(x - 2) + (y - \\frac{7}{2}) = 0 \\iff 4x + 2y - 15 = 0$. (0,25 điểm)\n- Tâm $I$ là giao điểm hai đường trung trực: $y = 2 \\implies 4x = 11 \\implies x = \\dfrac{11}{4}$. Vậy $I\\left(\\dfrac{11}{4}; 2\\right)$ và $R^2 = IA^2 = \\left(\\dfrac{7}{4}\\right)^2 + 1^2 = \\dfrac{65}{16}$. (0,25 điểm)\n- Phương trình đường tròn ngoại tiếp $\\triangle ABC$: $\\left(x - \\dfrac{11}{4}\\right)^2 + (y - 2)^2 = \\dfrac{65}{16}$. (0,25 điểm)",
+      "finalAnswer": "b): Trung trực $AC$: $y=2$; trung trực $AB$: $4x+2y-15=0$. Tâm $I\\left(\\frac{11}{4};2\\right)$, $R^{2}=\\frac{65}{16}$. Phương trình: $\\left(x-\\frac{11}{4}\\right)^{2}+\\left(y-2\\right)^{2}=\\frac{65}{16}$"
     },
     {
       "number": 9,
       "topic": "Tổ hợp - Xác suất (TDM CĐ 08 & 10): Vách ngăn & Euler",
       "skill": "Tổ hợp - Xác suất (TDM CĐ 08 & 10): Vách ngăn & Euler",
       "difficulty": "VDC",
-      "points": 2.0,
+      "points": 2,
       "stem": "a) (1,0 điểm) Có $10$ học sinh gồm $6$ học sinh nam và $4$ học sinh nữ được xếp ngẫu nhiên thành một hàng ngang. Tính xác suất để không có hai học sinh nữ nào đứng cạnh nhau.\nb) (1,0 điểm) Tìm số bộ ba số nguyên dương $\\left(x;y;z\\right)$ thỏa mãn phương trình $x+y+z=20$ sao cho $x\\ge 2$, $y\\ge 3$ và $z\\ge 1$.",
-      "solution": "a) (1,0 điểm): $n\\left(\\Omega\\right)=10!$. Xếp $6$ nam ($6!$ cách), chọn và xếp $4$ nữ vào $7$ khoảng trống ($A_{7}^{4}$ cách). Xác suất $P=\\frac{6!\\cdot A_{7}^{4}}{10!}=\\frac{1}{6}$.\nb) (1,0 điểm): Đặt $x'=x-2,y'=y-3,z'=z-1\\ge 0$. Khi đó $x'+y'+z'=14$. Theo bài toán chia kẹo Euler, số nghiệm là $C_{16}^{2}=120$.",
+      "solution": "a) (1,0 điểm) — [Kĩ năng vách ngăn & Xác suất cổ điển]:\n- Số phần tử không gian mẫu: $n(\\Omega) = 10!$. (0,25 điểm)\n- Bước 1: Xếp $6$ học sinh nam thành một hàng ngang có $6!$ cách. (0,25 điểm)\n- Bước 2: Giữa $6$ học sinh nam và ở hai đầu hàng tạo ra $7$ vị trí trống. Để không có hai học sinh nữ nào đứng cạnh nhau, ta xếp $4$ học sinh nữ vào $4$ trong $7$ vị trí trống đó: có $A_7^4 = 7 \\cdot 6 \\cdot 5 \\cdot 4$ cách. (0,25 điểm)\n- Xác suất cần tìm:\n$$\nP = \\frac{6! \\cdot A_7^4}{10!} = \\frac{7 \\cdot 6 \\cdot 5 \\cdot 4}{10 \\cdot 9 \\cdot 8 \\cdot 7} = \\frac{120}{720} = \\frac{1}{6}. \\quad \\text{(0,25 điểm)}\n$$\nb) (1,0 điểm) — [Bài toán chia kẹo Euler]:\n- Đặt $x' = x - 2$, $y' = y - 3$, $z' = z - 1$. Khi đó $x', y', z' \\in \\mathbb{N}$ (số nguyên không âm). (0,25 điểm)\n- Phương trình trở thành:\n$$\nx' + y' + z' = 20 - 2 - 3 - 1 = 14. \\quad \\text{(0,25 điểm)}\n$$\n\n- Áp dụng bài toán chia kẹo Euler, số nghiệm nguyên không âm $(x'; y'; z')$ là\n$$\nC_{14 + 3 - 1}^{3 - 1} = C_{16}^2 = \\frac{16 \\cdot 15}{2} = 120. \\quad \\text{(0,50 điểm)}\n$$",
       "finalAnswer": "$C_{16}^{2}=120$"
     },
     {
@@ -103,10 +104,10 @@
       "topic": "Số học: Nghiệm nguyên đưa về tích & modulo 121",
       "skill": "Số học: Nghiệm nguyên đưa về tích & modulo 121",
       "difficulty": "VDC",
-      "points": 2.0,
-      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình $x^{2}-xy-2y^{2}+x-2y=5$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên $n$, biểu thức $B=n^{2}+3n+5$ không chia hết cho $121$.\n--- HẾT ---\nThí sinh không được sử dụng tài liệu và máy tính cầm tay. Cán bộ coi thi không giải thích gì thêm.",
-      "solution": "a) (1,0 điểm): Đưa về tích $\\left(x-2y\\right)\\left(x+y+1\\right)=5$. Xét $4$ cặp ước của $5$ (lưu ý hiệu $3y+1\\equiv 1 (\\mod 3)$), thu được nghiệm $\\left(x;y\\right)\\in {\\left(-3;1\\right);\\left(3;1\\right)}$.\nb) (1,0 điểm): Giả sử $121|B\\Rightarrow 121|4B=\\left(2n+3\\right)^{2}+11$. Suy ra $11|\\left(2n+3\\right)\\Rightarrow 121|\\left(2n+3\\right)^{2}\\Rightarrow 121|11$ (vô lí).",
-      "finalAnswer": "b) (1,0 điểm): Giả sử $121|B\\Rightarrow 121|4B=\\left(2n+3\\right)^{2}+11$. Suy ra $11|\\left(2n+3\\right)\\Rightarrow 121|\\left(2n+3\\right)^{2}\\Rightarrow 121|11$ (vô lí)"
+      "points": 2,
+      "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình $x^{2}-xy-2y^{2}+x-2y=5$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên $n$, biểu thức $B=n^{2}+3n+5$ không chia hết cho $121$.",
+      "solution": "a) (1,0 điểm):\n- Biến đổi phương trình về dạng tích:\n$$\nx^2 - xy - 2y^2 + x - 2y = 5 \\iff (x - 2y)(x + y) + (x - 2y) = 5 \\iff (x - 2y)(x + y + 1) = 5. \\quad \\text{(0,50 điểm)}\n$$\n\n- Do $x, y \\in \\mathbb{Z}$, ta xét $4$ cặp ước của $5$: $(1; 5), (5; 1), (-1; -5), (-5; -1)$ và dùng $(x + y + 1) - (x - 2y) = 3y + 1 \\equiv 1 \\pmod 3$:\n- $(x-2y, x+y+1) = (1, 5) \\implies 3y+1 = 4 \\implies y = 1, x = 3$.\n- $(x-2y, x+y+1) = (5, 1) \\implies 3y+1 = -4$ (loại).\n- $(x-2y, x+y+1) = (-1, -5) \\implies 3y+1 = -4$ (loại).\n- $(x-2y, x+y+1) = (-5, -1) \\implies 3y+1 = 4 \\implies y = 1, x = -3$.\n- Vậy nghiệm nguyên là $(x; y) \\in \\{(-3; 1);\\ (3; 1)\\}$. (0,50 điểm) b) (1,0 điểm):\n- Giả sử tồn tại số nguyên $n$ sao cho $121 \\mid B = n^2 + 3n + 5$. Khi đó $121 \\mid 4B$. (0,25 điểm)\n- Biến đổi: $4B = 4n^2 + 12n + 20 = (2n + 3)^2 + 11$. (0,25 điểm)\n- Do $11 \\mid 121 \\mid 4B$ và $11 \\mid 11$, suy ra $11 \\mid (2n + 3)^2$. Vì $11$ là số nguyên tố nên $11 \\mid (2n + 3)$, kéo theo $121 \\mid (2n + 3)^2$. (0,25 điểm)\n- Kết hợp $121 \\mid 4B$, suy ra $121 \\mid 11$ (vô lí). Vậy $B$ không chia hết cho $121$ với mọi $n \\in \\mathbb{Z}$. (0,25 điểm) \\begin{tabularx}{\\linewidth}{|c|X|c|c|} Câu & Chuyên đề & Kỹ năng trọng tâm & Mức độ & Điểm \\\\ 1 & Lượng giác: Phương trình phân thức, nhân tử hóa, loại nghiệm & Thông hiểu – Vận dụng & 2,0 \\\\ 2 & Mũ – Logarit: Phương trình logarit, hàm đặc trưng đơn điệu & Vận dụng & 2,0 \\\\ 3 & Dãy số & Giới hạn: Phương trình sai phân cấp 2, tính tổng & giới hạn & Vận dụng & 2,0 \\\\ 4 & Hệ phương trình: Đối xứng loại 1, đặt ẩn phụ $(S; P)$ & Vận dụng & 2,0 \\\\ 5 & Toán thực tế: Tối ưu diện tích mảnh đất ven sông (đạo hàm) & Vận dụng & 2,0 \\\\ 6 & Bất đẳng thức: Cauchy–Schwarz Engel & bổ đề AM–GM & Vận dụng cao & 2,0 \\\\ 7 & Hình học phẳng: Tứ giác nội tiếp, trực tâm, đường kính $(O)$ & Vận dụng & 2,0 \\\\ 8 & Tọa độ $Oxy$: Tìm đỉnh tam giác từ trung tuyến & đường cao, đường tròn ngoại tiếp & Vận dụng & 2,0 \\\\ 9 & Tổ hợp – Xác suất (TDM Chuyên đề 08 & 10): Kĩ năng vách ngăn & chia kẹo Euler & Vận dụng cao & 2,0 \\\\ 10 & Số học: Phương trình nghiệm nguyên đưa về tích & chia hết modulo $121$ & Vận dụng cao & 2,0 \\\\ Tổng điểm & 20,0 \\\\ \\end{tabularx}",
+      "finalAnswer": "b): Giả sử $121|B\\Rightarrow 121|4B=\\left(2n+3\\right)^{2}+11$. Suy ra $11|\\left(2n+3\\right)\\Rightarrow 121|\\left(2n+3\\right)^{2}\\Rightarrow 121|11$ (vô lí)"
     }
   ]
 }

@@ -2,10 +2,11 @@
   "examNumber": 25,
   "title": "Đề minh họa số 25",
   "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+  "author": "Lý Thành Lộc",
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,29 +14,29 @@
       "topic": "Lượng giác",
       "skill": "PT phân thức lượng giác, loại nghiệm theo chẵn/lẻ",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\sin3x-\\sqrt{3}\\cos3x+2\\sin x}{2\\cos x+1}=0.$$",
-      "solution": "Điều kiện: $\\cos x\\ne -\\frac{1}{2}\\Leftrightarrow x\\ne \\pm \\frac{2\\pi}{3}+k2\\pi$. (0,50 điểm)\nĐưa về $\\sin\\left(3x-\\frac{\\pi}{3}\\right)=\\sin\\left(-x\\right)\\Leftrightarrow x=\\frac{\\pi}{12}+\\frac{k\\pi}{2}$ hoặc $x=\\frac{2\\pi}{3}+k\\pi$. (1,00 điểm)\nLoại $x=\\frac{2\\pi}{3}+m2\\pi$, giữ $x=-\\frac{\\pi}{3}+k2\\pi$. Kết luận $S={\\frac{\\pi}{12}+\\frac{k\\pi}{2};-\\frac{\\pi}{3}+k2\\pi |k\\in \\mathbb{Z}}$. (0,50 điểm)",
-      "finalAnswer": "$S={\\frac{\\pi}{12}+\\frac{k\\pi}{2};-\\frac{\\pi}{3}+k2\\pi |k\\in \\mathbb{Z}}$. (0,50 điểm)"
+      "solution": "Điều kiện xác định: $2\\cos x + 1 \\neq 0 \\iff \\cos x \\neq -\\dfrac{1}{2} \\iff x \\neq \\pm\\dfrac{2\\pi}{3} + k2\\pi$ ($k \\in \\mathbb{Z}$). (0,50 điểm) Với điều kiện trên, phương trình tương đương với:\n$$\n\\sin 3x - \\sqrt{3}\\cos 3x + 2\\sin x = 0 \\iff \\frac{1}{2}\\sin 3x - \\frac{\\sqrt{3}}{2}\\cos 3x = -\\sin x \\iff \\sin\\left(3x - \\frac{\\pi}{3}\\right) = \\sin(-x).\n$$\n(0,50 điểm) Giải phương trình lượng giác cơ bản:\n$$\n\\left[\\begin{array}{l} 3x - \\dfrac{\\pi}{3} = -x + k2\\pi \\\\ 3x - \\dfrac{\\pi}{3} = \\pi + x + k2\\pi \\end{array}\\right. \\iff \\left[\\begin{array}{l} x = \\dfrac{\\pi}{12} + \\dfrac{k\\pi}{2} \\\\ x = \\dfrac{2\\pi}{3} + k\\pi \\end{array}\\right. \\quad (k \\in \\mathbb{Z}).\n$$\n(0,50 điểm) Đối chiếu điều kiện $x \\neq \\pm\\dfrac{2\\pi}{3} + m2\\pi$:\n- Họ $x = \\dfrac{\\pi}{12} + \\dfrac{k\\pi}{2}$ hoàn toàn thỏa mãn điều kiện.\n- Họ $x = \\dfrac{2\\pi}{3} + k\\pi$: với $k = 2m$ được $x = \\dfrac{2\\pi}{3} + m2\\pi$ (loại); với $k = 2m + 1$ được $x = \\dfrac{5\\pi}{3} + m2\\pi = -\\dfrac{\\pi}{3} + (m+1)2\\pi$ (nhận vì $\\cos x = \\dfrac{1}{2} \\neq -\\dfrac{1}{2}$). Kết luận: Tập nghiệm là $S = \\left\\{\\dfrac{\\pi}{12} + \\dfrac{k\\pi}{2};\\; -\\dfrac{\\pi}{3} + k2\\pi \\;\\middle|\\; k \\in \\mathbb{Z}\\right\\}$. (0,50 điểm)",
+      "finalAnswer": "$S=\\left\\{\\frac{\\pi}{12}+\\frac{k\\pi}{2};-\\frac{\\pi}{3}+k2\\pi |k\\in \\mathbb{Z}\\right\\}$."
     },
     {
       "number": 2,
       "topic": "Mũ - Logarit",
       "skill": "Hàm đặc trưng đồng biến f(t) = log_3(t) + t",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$\\log_{3}\\left(\\frac{x^{2}+2x+3}{2x^{2}+1}\\right)=x^{2}-2x-2.$$",
-      "solution": "Tập xác định $\\mathbb{R}$. Đưa phương trình về $\\log_{3}\\left(x^{2}+2x+3\\right)+\\left(x^{2}+2x+3\\right)=\\log_{3}\\left(2x^{2}+1\\right)+\\left(2x^{2}+1\\right)$. (1,00 điểm)\nHàm $f\\left(t\\right)=\\log_{3}t+t$ đồng biến trên $\\left(0;+\\infty\\right)$, suy ra $x^{2}-2x-2=0\\Leftrightarrow x=1\\pm \\sqrt{3}$. (1,00 điểm)",
-      "finalAnswer": "Hàm $f\\left(t\\right)=\\log_{3}t+t$ đồng biến trên $\\left(0;+\\infty\\right)$, suy ra $x^{2}-2x-2=0\\Leftrightarrow x=1\\pm \\sqrt{3}$. (1,00 điểm)"
+      "solution": "Điều kiện xác định: $x^2 + 2x + 3 = (x + 1)^2 + 2 > 0$ và $2x^2 + 1 > 0$ với mọi $x \\in \\mathbb{R}$, nên tập xác định là $\\mathbb{R}$. (0,50 điểm) Phương trình tương đương với:\n$$\n\\log_3(x^2 + 2x + 3) - \\log_3(2x^2 + 1) = (2x^2 + 1) - (x^2 + 2x + 3)\n$$\n\n$$\n\\iff \\log_3(x^2 + 2x + 3) + (x^2 + 2x + 3) = \\log_3(2x^2 + 1) + (2x^2 + 1).\n$$\n(0,50 điểm) Xét hàm số $f(t) = \\log_3 t + t$ trên $(0; +\\infty)$. Ta có $f'(t) = \\dfrac{1}{t\\ln 3} + 1 > 0$ với mọi $t > 0$, nên $f(t)$ đồng biến nghiêm ngặt trên $(0; +\\infty)$. (0,50 điểm) Do đó $f(x^2 + 2x + 3) = f(2x^2 + 1) \\iff x^2 + 2x + 3 = 2x^2 + 1 \\iff x^2 - 2x - 2 = 0 \\iff x = 1 \\pm \\sqrt{3}$. Kết luận: Tập nghiệm là $S = \\{1 - \\sqrt{3};\\; 1 + \\sqrt{3}\\}$. (0,50 điểm)",
+      "finalAnswer": "Hàm $f\\left(t\\right)=\\log_{3}t+t$ đồng biến trên $\\left(0;+\\infty\\right)$, suy ra $x^{2}-2x-2=0\\Leftrightarrow x=1\\pm \\sqrt{3}$."
     },
     {
       "number": 3,
       "topic": "Dãy số - Giới hạn",
       "skill": "Dãy Sylvester, sai phân rút gọn tổng & giới hạn",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=2$ và $u_{n+1}=u_{n}^{2}-u_{n}+1$, $\\forall n\\in \\mathbb{N}^*$.\na) (1,0 điểm) Chứng minh $u_{n}>1$ với mọi $n\\ge 1$ và $\\frac{1}{u_{1}}+\\frac{1}{u_{2}}+\\ldots +\\frac{1}{u_{n}}=1-\\frac{1}{u_{n+1}-1}$.\nb) (1,0 điểm) Tính giới hạn $\\lim_{n\\to +\\infty}\\left(\\frac{1}{u_{1}}+\\frac{1}{u_{2}}+\\ldots +\\frac{1}{u_{n}}\\right)$.",
-      "solution": "a) (1,00 điểm): Quy nạp cho $u_{n}>1$. Từ $u_{n+1}-1=u_{n}\\left(u_{n}-1\\right)\\Rightarrow \\frac{1}{u_{n}}=\\frac{1}{u_{n}-1}-\\frac{1}{u_{n+1}-1}$, cộng lại suy ra tổng bằng $1-\\frac{1}{u_{n+1}-1}$.\nb) (1,00 điểm): Do $u_{n+1}-u_{n}=\\left(u_{n}-1\\right)^{2}\\ge 1\\Rightarrow u_{n}\\ge n+1\\to +\\infty$, suy ra giới hạn bằng $1$.",
+      "solution": "a) Chứng minh $u_n > 1$ và đẳng thức tổng (1,00 điểm):\n- Ta có $u_1 = 2 > 1$. Giả sử $u_n > 1$, khi đó $u_{n+1} - 1 = u_n(u_n - 1) > 0 \\implies u_{n+1} > 1$. Theo quy nạp, $u_n > 1$ với mọi $n \\ge 1$. (0,25 điểm)\n- Từ $u_{n+1} - 1 = u_n(u_n - 1)$, ta biến đổi:\n$$\n\\frac{1}{u_{n+1} - 1} = \\frac{1}{u_n(u_n - 1)} = \\frac{1}{u_n - 1} - \\frac{1}{u_n} \\implies \\frac{1}{u_n} = \\frac{1}{u_n - 1} - \\frac{1}{u_{n+1} - 1}.\n$$\n(0,50 điểm)\n- Cộng vế theo vế từ $k = 1$ đến $n$ (rút gọn liên tiếp):\n$$\n\\frac{1}{u_1} + \\frac{1}{u_2} + \\dots + \\frac{1}{u_n} = \\frac{1}{u_1 - 1} - \\frac{1}{u_{n+1} - 1} = 1 - \\frac{1}{u_{n+1} - 1} \\quad (\\text{vì } u_1 = 2).\n$$\n(0,25 điểm) b) Tính giới hạn (1,00 điểm):\n- Ta có $u_{n+1} - u_n = (u_n - 1)^2$. Bằng quy nạp, với $u_1 = 2$ thì $u_n - 1 \\ge 1 \\implies u_{n+1} - u_n \\ge 1$ với mọi $n \\ge 1$. (0,50 điểm)\n- Suy ra $u_n \\ge u_1 + (n - 1) = n + 1$ với mọi $n \\ge 1$, nên $u_{n+1} - 1 \\ge n + 1 \\implies 0 < \\dfrac{1}{u_{n+1} - 1} \\le \\dfrac{1}{n + 1} \\to 0$ khi $n \\to +\\infty$.\n- Vậy $\\displaystyle\\lim_{n \\to +\\infty} \\left(\\frac{1}{u_1} + \\frac{1}{u_2} + \\dots + \\frac{1}{u_n}\\right) = \\lim_{n \\to +\\infty} \\left(1 - \\frac{1}{u_{n+1} - 1}\\right) = 1$. (0,50 điểm)",
       "finalAnswer": "$1-\\frac{1}{u_{n+1}-1}$"
     },
     {
@@ -43,29 +44,29 @@
       "topic": "Hệ phương trình",
       "skill": "Đặt ẩn phụ t = $\\sqrt{}$(x$^2$ - y$^2$) khử bậc ba",
       "difficulty": "Vận dụng",
-      "points": 2.0,
-      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$x+y+\\sqrt{x^{2}-y^{2}}=12$$\n$$y\\sqrt{x^{2}-y^{2}}=12.$$",
-      "solution": "Đặt $t=\\sqrt{x^{2}-y^{2}}>0$, suy ra $y=\\frac{12}{t},x-y=12-t-\\frac{24}{t}$. (0,75 điểm)\nTừ $t^{2}=\\left(x+y\\right)\\left(x-y\\right)$ thu được $t^{2}-7t+12=0\\Leftrightarrow t=3$ hoặc $t=4$, suy ra nghiệm $\\left(5;4\\right)$ và $\\left(5;3\\right)$. (1,25 điểm)",
-      "finalAnswer": "$\\left(5;3\\right)$. (1,25 điểm)"
+      "points": 2,
+      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x+y+\\sqrt{x^{2}-y^{2}}=12 \\\\ y\\sqrt{x^{2}-y^{2}}=12 \\end{cases}$$",
+      "solution": "Điều kiện xác định: $x^2 - y^2 \\ge 0$. Từ phương trình thứ hai suy ra $y > 0$ và $t = \\sqrt{x^2 - y^2} > 0$. (0,25 điểm) Từ hai phương trình ta biểu diễn $x, y$ theo $t$:\n$$\ny = \\frac{12}{t}, \\qquad x + y = 12 - t \\implies x - y = 12 - t - \\frac{24}{t}.\n$$\n(0,50 điểm) Thay vào đẳng thức $t^2 = x^2 - y^2 = (x + y)(x - y)$:\n$$\nt^2 = (12 - t)\\left(12 - t - \\frac{24}{t}\\right) \\iff t^3 = (12 - t)(12t - t^2 - 24).\n$$\nKhai triển và rút gọn:\n$$\nt^3 = t^3 - 24t^2 + 168t - 288 \\iff 24t^2 - 168t + 288 = 0 \\iff t^2 - 7t + 12 = 0 \\iff \\left[\\begin{array}{l} t = 3 \\\\ t = 4. \\end{array}\\right.\n$$\n(0,75 điểm)\n- Với $t = 3$: $y = 4$, $x = 12 - 3 - 4 = 5$ (thỏa mãn $x^2 - y^2 = 9 = 3^2$).\n- Với $t = 4$: $y = 3$, $x = 12 - 4 - 3 = 5$ (thỏa mãn $x^2 - y^2 = 16 = 4^2$). Kết luận: Hệ có hai nghiệm $(5; 4)$ và $(5; 3)$. (0,50 điểm)",
+      "finalAnswer": "$\\left(5;3\\right)$."
     },
     {
       "number": 5,
       "topic": "Hàm số - Thực tế",
       "skill": "Tối ưu diện tích uốn dây thành hình vuông & đường tròn",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Người ta cắt một sợi dây thép dài $20m$ thành hai đoạn: đoạn thứ nhất có độ dài $x$ ($0\\le x\\le 20$) được uốn thành hình vuông, đoạn còn lại $20-x$ được uốn thành đường tròn.\na) (1,0 điểm) Lập hàm số biểu thị tổng diện tích $S\\left(x\\right)$ (tính bằng $m^2$) của hai hình tạo thành theo $x$.\nb) (1,0 điểm) Tìm giá trị nhỏ nhất và giá trị lớn nhất của $S\\left(x\\right)$ trên đoạn $[0;20]$ (giữ kết quả chính xác).",
-      "solution": "a) (1,00 điểm): $S\\left(x\\right)=\\frac{x^{2}}{16}+\\frac{\\left(20-x\\right)^{2}}{4\\pi}$ với $x\\in [0;20]$.\nb) (1,00 điểm): $S'\\left(x\\right)=0\\Leftrightarrow x=\\frac{80}{\\pi +4}$. So sánh $S\\left(0\\right)=\\frac{100}{\\pi}$, $S\\left(20\\right)=25$, $S\\left(\\frac{80}{\\pi +4}\\right)=\\frac{100}{\\pi +4}$: $\\min S=\\frac{100}{\\pi +4}$ tại $x=\\frac{80}{\\pi +4}$, $\\max S=\\frac{100}{\\pi}$ tại $x=0$.",
-      "finalAnswer": "b) (1,00 điểm): $S'\\left(x\\right)=0\\Leftrightarrow x=\\frac{80}{\\pi +4}$. So sánh $S\\left(0\\right)=\\frac{100}{\\pi}$, $S\\left(20\\right)=25$, $S\\left(\\frac{80}{\\pi +4}\\right)=\\frac{100}{\\pi +4}$: $\\min S=\\frac{100}{\\pi +4}$ tại $x=\\frac{80}{\\pi +4}$, $\\max S=\\frac{100}{\\pi}$ tại $x=0$"
+      "solution": "a) Lập hàm số $S(x)$ (1,00 điểm):\n- Đoạn dây dài $x$ uốn thành hình vuông cạnh $\\dfrac{x}{4}$, có diện tích $S_1 = \\dfrac{x^2}{16}$. (0,50 điểm)\n- Đoạn dây dài $20 - x$ uốn thành đường tròn bán kính $r = \\dfrac{20 - x}{2\\pi}$, có diện tích $S_2 = \\pi r^2 = \\dfrac{(20 - x)^2}{4\\pi}$.\n- Tổng diện tích hai hình là:\n$$\nS(x) = \\frac{x^2}{16} + \\frac{(20 - x)^2}{4\\pi}, \\quad x \\in [0;\\; 20].\n$$\n(0,50 điểm) b) Tìm giá trị lớn nhất và nhỏ nhất của $S(x)$ (1,00 điểm):\n- Đạo hàm: $S'(x) = \\dfrac{x}{8} - \\dfrac{20 - x}{2\\pi} = \\dfrac{(\\pi + 4)x - 80}{8\\pi}$. Giải $S'(x) = 0 \\iff x = \\dfrac{80}{\\pi + 4} \\in (0;\\; 20)$. (0,50 điểm)\n- Tính giá trị tại hai đầu mút và điểm tới hạn:\n$$\nS(0) = \\frac{100}{\\pi}, \\qquad S(20) = 25, \\qquad S\\left(\\frac{80}{\\pi + 4}\\right) = \\frac{100}{\\pi + 4}.\n$$\nSo sánh vì $\\pi < 4 < \\pi + 4$, ta được $\\dfrac{100}{\\pi + 4} < 25 < \\dfrac{100}{\\pi}$.\n- Kết luận: $\\min_{x \\in [0;20]} S(x) = \\dfrac{100}{\\pi + 4}\\text{ m}^2$ tại $x = \\dfrac{80}{\\pi + 4}\\text{ m}$, và $\\max_{x \\in [0;20]} S(x) = \\dfrac{100}{\\pi}\\text{ m}^2$ tại $x = 0\\text{ m}$. (0,50 điểm)",
+      "finalAnswer": "b): $S'\\left(x\\right)=0\\Leftrightarrow x=\\frac{80}{\\pi +4}$. So sánh $S\\left(0\\right)=\\frac{100}{\\pi}$, $S\\left(20\\right)=25$, $S\\left(\\frac{80}{\\pi +4}\\right)=\\frac{100}{\\pi +4}$: $\\min S=\\frac{100}{\\pi +4}$ tại $x=\\frac{80}{\\pi +4}$, $\\max S=\\frac{100}{\\pi}$ tại $x=0$"
     },
     {
       "number": 6,
       "topic": "Bất đẳng thức",
       "skill": "Đổi biến nghịch đảo, Cauchy-Schwarz & AM-GM",
       "difficulty": "Vận dụng cao",
-      "points": 1.0,
+      "points": 1,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $abc=1$. Chứng minh rằng:\n$$\\frac{1}{a^{3}\\left(b+c\\right)}+\\frac{1}{b^{3}\\left(c+a\\right)}+\\frac{1}{c^{3}\\left(a+b\\right)}\\ge \\frac{3}{2}.$$",
-      "solution": "Đặt $x=\\frac{1}{a},y=\\frac{1}{b},z=\\frac{1}{c}$ ($xyz=1$). Áp dụng Cauchy--Schwarz và AM--GM: $VT=\\sum \\frac{x^{2}}{y+z}\\ge \\frac{x+y+z}{2}\\ge \\frac{3}{2}$. Dấu bằng tại $a=b=c=1$.",
+      "solution": "Đặt $x = \\dfrac{1}{a},\\; y = \\dfrac{1}{b},\\; z = \\dfrac{1}{c}$. Khi đó $x, y, z > 0$ và $xyz = 1$. (0,25 điểm) Viết lại vế trái theo $x, y, z$:\n$$\n\\frac{1}{a^3(b + c)} = \\frac{x^3}{\\frac{1}{y} + \\frac{1}{z}} = \\frac{x^3 yz}{y + z} = \\frac{x^2}{y + z}.\n$$\nÁp dụng bất đẳng thức Cauchy–Schwarz dạng Engel:\n$$\n\\text{VT} = \\frac{x^2}{y + z} + \\frac{y^2}{z + x} + \\frac{z^2}{x + y} \\ge \\frac{(x + y + z)^2}{2(x + y + z)} = \\frac{x + y + z}{2}.\n$$\n(0,50 điểm) Theo bất đẳng thức AM–GM, $x + y + z \\ge 3\\sqrt[3]{xyz} = 3$, suy ra $\\text{VT} \\ge \\dfrac{3}{2}$. Dấu bằng xảy ra khi và chỉ khi $a = b = c = 1$. (0,25 điểm)",
       "finalAnswer": "Đặt $x=\\frac{1}{a},y=\\frac{1}{b},z=\\frac{1}{c}$ ($xyz=1$). Áp dụng Cauchy--Schwarz và AM--GM: $VT=\\sum \\frac{x^{2}}{y+z}\\ge \\frac{x+y+z}{2}\\ge \\frac{3}{2}$. Dấu bằng tại $a=b=c=1$"
     },
     {
@@ -73,40 +74,40 @@
       "topic": "Hình học phẳng",
       "skill": "Trục đẳng phương, tâm đẳng phương & trực tâm",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp đường tròn $\\left(O\\right)$, các đường cao $BE$ và $CF$ cắt nhau tại trực tâm $H$. Đường thẳng $EF$ cắt đường thẳng $BC$ tại điểm $K$. Gọi $M$ là trung điểm của cạnh $BC$. Chứng minh rằng $AK\\perp HM$.",
-      "solution": "Gọi $T$ là giao điểm thứ hai của $\\left(O\\right)$ và $\\left(AEHF\\right)$. Dùng tâm đẳng phương của $\\left(O\\right),\\left(AEHF\\right),\\left(BCEF\\right)$ suy ra $K,T,A$ thẳng hàng. (1,00 điểm) Lấy đường kính $AA'$ của $\\left(O\\right)$, $BHCA'$ là hình bình hành nên $H,M,A'$ thẳng hàng; từ $\\widehat{ATH}=\\widehat{ATA'}=90^\\circ$ suy ra $H,T,A'$ thẳng hàng, vậy $AK\\perp HM$. (1,00 điểm)",
-      "finalAnswer": "$AK\\perp HM$. (1,00 điểm)"
+      "solution": "- Gọi $T$ là giao điểm thứ hai của đường tròn $(O)$ với đường tròn đường kính $AH$ (tức đường tròn $(AEHF)$). Do $BE \\perp AC, CF \\perp AB$ nên tứ giác $BCEF$ nội tiếp; và $K = EF \\cap BC$. (0,25 điểm)\n- Xét ba đường tròn $(O)$, $(AEHF)$ và $(BCEF)$:\n- Trục đẳng phương của $(O)$ và $(AEHF)$ là đường thẳng $AT$.\n- Trục đẳng phương của $(O)$ và $(BCEF)$ là đường thẳng $BC$.\n- Trục đẳng phương của $(AEHF)$ và $(BCEF)$ là đường thẳng $EF$. Theo định lý tâm đẳng phương, ba đường thẳng $AT, BC, EF$ đồng quy tại điểm $K$ (vì $K = BC \\cap EF$). Do đó $K, T, A$ thẳng hàng. (0,75 điểm)\n- Gọi $A'$ là điểm đối xứng với $A$ qua tâm $O$ (tức $AA'$ là đường kính của $(O)$). Ta có $BH \\perp AC$ và $A'C \\perp AC \\implies BH \\parallel A'C$; tương tự $CH \\parallel A'B$, nên $BHCA'$ là hình bình hành. Vì $M$ là trung điểm của đường chéo $BC$ nên $M$ cũng là trung điểm của đường chéo $HA'$, suy ra $H, M, A'$ thẳng hàng. (0,50 điểm)\n- Vì $T \\in (AEHF)$ đường kính $AH$ nên $\\widehat{ATH} = 90^\\circ$. Mặt khác, $T \\in (O)$ đường kính $AA'$ nên $\\widehat{ATA'} = 90^\\circ$. Do đó ba điểm $H, T, A'$ thẳng hàng, tức $HT$ trùng với đường thẳng $HM$. Suy ra $AT \\perp HM$, hay $AK \\perp HM$. (0,50 điểm)",
+      "finalAnswer": "$AK\\perp HM$."
     },
     {
       "number": 8,
       "topic": "Tọa độ Oxy",
       "skill": "Đường phân giác, phép đối xứng & đường cao tam giác",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có đỉnh $A\\left(1;3\\right)$, đường phân giác trong của góc $B$ có phương trình $x-y=0$ và đường cao kẻ từ đỉnh $C$ có phương trình $2x+y-4=0$. Tìm tọa độ các đỉnh $B,C$ của tam giác $ABC$.",
-      "solution": "$AB\\perp CH$ và qua $A\\left(1;3\\right)\\Rightarrow AB:x-2y+5=0\\Rightarrow B\\left(5;5\\right)$. (1,00 điểm) Lấy $A'\\left(3;1\\right)$ đối xứng $A$ qua $x-y=0$, suy ra $BC:2x-y-5=0\\Rightarrow C\\left(\\frac{9}{4};-\\frac{1}{2}\\right)$. (1,00 điểm)",
-      "finalAnswer": "$AB\\perp CH$ và qua $A\\left(1;3\\right)\\Rightarrow AB:x-2y+5=0\\Rightarrow B\\left(5;5\\right)$. (1,00 điểm) Lấy $A'\\left(3;1\\right)$ đối xứng $A$ qua $x-y=0$, suy ra $BC:2x-y-5=0\\Rightarrow C\\left(\\frac{9}{4};-\\frac{1}{2}\\right)$. (1,00 điểm)"
+      "solution": "- Đường thẳng $AB$ vuông góc với đường cao $CH: 2x + y - 4 = 0$ nên có vectơ pháp tuyến $\\vec{n}_{AB} = (1; -2)$. Vì $AB$ đi qua $A(1; 3)$ nên:\n$$\nAB:\\; 1(x - 1) - 2(y - 3) = 0 \\iff x - 2y + 5 = 0.\n$$\n(0,50 điểm)\n- Đỉnh $B$ là giao điểm của $AB$ và đường phân giác $d: x - y = 0$:\n$$\n\\begin{cases} x - 2y + 5 = 0 \\\\ x - y = 0 \\end{cases} \\iff B(5; 5).\n$$\n(0,50 điểm)\n- Gọi $A'$ là điểm đối xứng của $A(1; 3)$ qua đường phân giác $d: x - y = 0$. Ta có $A'(3; 1)$ và $A'$ phải nằm trên đường thẳng $BC$. Đường thẳng $BC$ đi qua $B(5; 5)$ và $A'(3; 1)$ có vectơ chỉ phương $\\vec{u} = (-2; -4) \\parallel (1; 2)$, suy ra:\n$$\nBC:\\; 2(x - 5) - 1(y - 5) = 0 \\iff 2x - y - 5 = 0.\n$$\n(0,50 điểm)\n- Đỉnh $C$ là giao điểm của $BC$ và đường cao $CH: 2x + y - 4 = 0$:\n$$\n\\begin{cases} 2x - y - 5 = 0 \\\\ 2x + y - 4 = 0 \\end{cases} \\iff \\begin{cases} x = \\dfrac{9}{4} \\\\ y = -\\dfrac{1}{2}. \\end{cases}\n$$\nKết luận: $B(5; 5)$ và $C\\left(\\dfrac{9}{4};\\; -\\dfrac{1}{2}\\right)$. (0,50 điểm)",
+      "finalAnswer": "$AB\\perp CH$ và qua $A\\left(1;3\\right)\\Rightarrow AB:x-2y+5=0\\Rightarrow B\\left(5;5\\right)$. Lấy $A'\\left(3;1\\right)$ đối xứng $A$ qua $x-y=0$, suy ra $BC:2x-y-5=0\\Rightarrow C\\left(\\frac{9}{4};-\\frac{1}{2}\\right)$."
     },
     {
       "number": 9,
       "topic": "Tổ hợp - Xác suất",
       "skill": "Xác suất tổng chia hết cho 3; truy hồi xâu nhị phân",
       "difficulty": "Vận dụng cao",
-      "points": 3.0,
-      "stem": "a) (1,5 điểm) Cho tập hợp $S={1;2;3;\\ldots;15}$. Chọn ngẫu nhiên $3$ số phân biệt từ $S$. Tính xác suất để tổng của $3$ số được chọn chia hết cho $3$.\nb) (1,5 điểm) Gọi $a_{n}$ là số các xâu nhị phân độ dài $n$ ($n\\ge 1$) không chứa hai kí tự $1$ đứng cạnh nhau. 1) Thiết lập hệ thức truy hồi tính $a_{n}$ theo $a_{n-1}$ và $a_{n-2}$ ($n\\ge 3$). 2) Tính $a_{10}$.",
-      "solution": "a) (1,50 điểm): $n\\left(\\Omega\\right)=C_{15}^{3}=455$. Chia $S$ thành $3$ nhóm theo $\\bmod3$ (mỗi nhóm $5$ số): $n\\left(E\\right)=3C_{5}^{3}+5^{3}=155$. Xác suất $P\\left(E\\right)=\\frac{155}{455}=\\frac{31}{91}$.\nb) (1,50 điểm): $a_{1}=2,a_{2}=3$, $a_{n}=a_{n-1}+a_{n-2}$ ($n\\ge 3$). Suy ra $a_{10}=144$.",
-      "finalAnswer": "b) (1,50 điểm): $a_{1}=2,a_{2}=3$, $a_{n}=a_{n-1}+a_{n-2}$ ($n\\ge 3$). Suy ra $a_{10}=144$"
+      "points": 3,
+      "stem": "a) (1,5 điểm) Cho tập hợp $S=\\{1;2;3;\\ldots;15\\}$. Chọn ngẫu nhiên $3$ số phân biệt từ $S$. Tính xác suất để tổng của $3$ số được chọn chia hết cho $3$.\nb) (1,5 điểm) Gọi $a_{n}$ là số các xâu nhị phân độ dài $n$ ($n\\ge 1$) không chứa hai kí tự $1$ đứng cạnh nhau. 1) Thiết lập hệ thức truy hồi tính $a_{n}$ theo $a_{n-1}$ và $a_{n-2}$ ($n\\ge 3$). 2) Tính $a_{10}$.",
+      "solution": "a) Tính xác suất (1,50 điểm):\n- Số phần tử không gian mẫu: $n(\\Omega) = C_{15}^3 = 455$. (0,25 điểm)\n- Chia tập $S = \\{1; 2; \\dots; 15\\}$ thành $3$ tập con theo số dư khi chia cho $3$: $A_0 = \\{3; 6; 9; 12; 15\\}$ ($5$ phần tử), $A_1 = \\{1; 4; 7; 10; 13\\}$ ($5$ phần tử), $A_2 = \\{2; 5; 8; 11; 14\\}$ ($5$ phần tử). (0,25 điểm)\n- Tổng $3$ số chia hết cho $3$ xảy ra trong $4$ trường hợp rời nhau:\n- Cả $3$ số thuộc $A_0$: $C_5^3 = 10$ cách.\n- Cả $3$ số thuộc $A_1$: $C_5^3 = 10$ cách.\n- Cả $3$ số thuộc $A_2$: $C_5^3 = 10$ cách.\n- Mỗi tập $A_0, A_1, A_2$ chọn đúng $1$ số: $C_5^1 \\cdot C_5^1 \\cdot C_5^1 = 125$ cách. Suy ra số kết quả thuận lợi là $n(E) = 10 + 10 + 10 + 125 = 155$. (0,75 điểm)\n- Xác suất cần tìm là $P(E) = \\dfrac{155}{455} = \\dfrac{31}{91}$. (0,25 điểm) b) Đếm xâu nhị phân không có hai số $1$ kề nhau (1,50 điểm):\n- 1) (1,00 điểm): Tính trực tiếp: $a_1 = 2$ ($\\{0, 1\\}$), $a_2 = 3$ ($\\{00, 01, 10\\}$). Với $n \\ge 3$, chia các xâu hợp lệ độ dài $n$ thành hai nhóm rời nhau theo kí tự cuối cùng:\n- Kết thúc bằng $0$: $n - 1$ kí tự đầu là một xâu hợp lệ độ dài $n - 1$ bất kì $\\implies$ có $a_{n-1}$ xâu.\n- Kết thúc bằng $1$: kí tự liền trước bắt buộc phải là $0$ (nếu là $1$ sẽ tạo thành $11$), nên $n - 2$ kí tự đầu là một xâu hợp lệ độ dài $n - 2$ bất kì $\\implies$ có $a_{n-2}$ xâu. Do đó $a_n = a_{n-1} + a_{n-2}$ với mọi $n \\ge 3$.\n- 2) (0,50 điểm): Tính liên tiếp theo hệ thức truy hồi: $a_1 = 2,\\; a_2 = 3,\\; a_3 = 5,\\; a_4 = 8,\\; a_5 = 13,\\; a_6 = 21,\\; a_7 = 34,\\; a_8 = 55,\\; a_9 = 89,\\; a_{10} = 144$. Kết luận: $a_{10} = 144$.",
+      "finalAnswer": "b): $a_{1}=2,a_{2}=3$, $a_{n}=a_{n-1}+a_{n-2}$ ($n\\ge 3$). Suy ra $a_{10}=144$"
     },
     {
       "number": 10,
       "topic": "Số học",
       "skill": "PT nghiệm nguyên bậc hai theo biệt thức $\\Delta$ $\\ge$ 0",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
-      "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$x^{2}+y^{2}-xy=x+y+2.$$\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
-      "solution": "Viết lại $x^{2}-\\left(y+1\\right)x+\\left(y^{2}-y-2\\right)=0$. Từ $\\Delta =-3\\left(y^{2}-2y-3\\right)\\ge 0\\Rightarrow -1\\le y\\le 3$. (1,00 điểm) Thử $y\\in {-1;0;1;2;3}$ thu được $6$ nghiệm: $\\left(-1;0\\right),\\left(0;-1\\right),\\left(0;2\\right),\\left(2;0\\right),\\left(2;3\\right),\\left(3;2\\right)$. (1,00 điểm)",
-      "finalAnswer": "$\\left(-1;0\\right),\\left(0;-1\\right),\\left(0;2\\right),\\left(2;0\\right),\\left(2;3\\right),\\left(3;2\\right)$. (1,00 điểm)"
+      "points": 2,
+      "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$x^{2}+y^{2}-xy=x+y+2.$$",
+      "solution": "Xem phương trình là phương trình bậc hai theo ẩn $x$:\n$$\nx^2 - (y + 1)x + (y^2 - y - 2) = 0.\n$$\n(0,50 điểm) Điều kiện cần để phương trình có nghiệm $x \\in \\mathbb{R}$ là:\n$$\n\\Delta = (y + 1)^2 - 4(y^2 - y - 2) = -3y^2 + 6y + 9 = -3(y^2 - 2y - 3) \\ge 0\n$$\n\n$$\n\\iff (y + 1)(y - 3) \\le 0 \\iff -1 \\le y \\le 3.\n$$\n(0,50 điểm) Vì $y \\in \\mathbb{Z}$, ta xét lần lượt $y \\in \\{-1; 0; 1; 2; 3\\}$:\n- $y = -1$: $x^2 = 0 \\iff x = 0 \\implies (0; -1)$.\n- $y = 0$: $x^2 - x - 2 = 0 \\iff x = -1$ hoặc $x = 2 \\implies (-1; 0),\\; (2; 0)$.\n- $y = 1$: $x^2 - 2x - 2 = 0$ (nghiệm $x = 1 \\pm \\sqrt{3} \\notin \\mathbb{Z}$, loại).\n- $y = 2$: $x^2 - 3x = 0 \\iff x = 0$ hoặc $x = 3 \\implies (0; 2),\\; (3; 2)$.\n- $y = 3$: $x^2 - 4x + 4 = 0 \\iff x = 2 \\implies (2; 3)$. (0,75 điểm) Kết luận: Có $6$ cặp số nguyên thỏa mãn: $(-1; 0),\\; (0; -1),\\; (0; 2),\\; (2; 0),\\; (2; 3),\\; (3; 2)$. (0,25 điểm) \\begin{tabularx}{\\linewidth}{|c|l|X|c|c|} Câu & Chuyên đề & Nội dung trọng tâm & Năng lực đánh giá & Mức độ & Điểm \\\\ 1 & Lượng giác & PT phân thức lượng giác, loại nghiệm theo chẵn/lẻ & Vận dụng & 2,0 \\\\ 2 & Mũ – Logarit & Hàm đặc trưng đồng biến $f(t)=\\log_3 t + t$ & Vận dụng & 2,0 \\\\ 3 & Dãy số – Giới hạn & Dãy Sylvester, sai phân rút gọn tổng & giới hạn & Vận dụng cao & 2,0 \\\\ 4 & Hệ phương trình & Đặt ẩn phụ $t = \\sqrt{x^2-y^2}$ khử bậc ba & Vận dụng & 2,0 \\\\ 5 & Hàm số – Thực tế & Tối ưu diện tích uốn dây thành hình vuông & đường tròn & Vận dụng & 2,0 \\\\ 6 & Bất đẳng thức & Đổi biến nghịch đảo, Cauchy–Schwarz & AM–GM & Vận dụng cao & 1,0 \\\\ 7 & Hình học phẳng & Trục đẳng phương, tâm đẳng phương & trực tâm & Vận dụng cao & 2,0 \\\\ 8 & Tọa độ $Oxy$ & Đường phân giác, phép đối xứng & đường cao tam giác & Vận dụng & 2,0 \\\\ 9 & Tổ hợp – XS & Xác suất tổng chia hết cho 3; truy hồi xâu nhị phân & Vận dụng cao & 3,0 \\\\ 10 & Số học & PT nghiệm nguyên bậc hai theo biệt thức $\\Delta \\ge 0$ & Vận dụng cao & 2,0 \\\\ Tổng cộng (10 câu tự luận, 180 phút, không dùng máy tính): & 20,0 \\\\ \\end{tabularx}",
+      "finalAnswer": "$\\left(-1;0\\right),\\left(0;-1\\right),\\left(0;2\\right),\\left(2;0\\right),\\left(2;3\\right),\\left(3;2\\right)$."
     }
   ]
 }

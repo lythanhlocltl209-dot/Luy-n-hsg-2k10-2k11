@@ -2,10 +2,11 @@
   "examNumber": 26,
   "title": "Đề minh họa số 26",
   "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+  "author": "Lý Thành Lộc",
   "tag": "LTL",
   "type": "essay",
   "durationMinutes": 180,
-  "totalPoints": 20.0,
+  "totalPoints": 20,
   "questionCount": 10,
   "questions": [
     {
@@ -13,39 +14,39 @@
       "topic": "Lượng giác",
       "skill": "",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$\\frac{\\cos4x+2\\sin^{2}x-\\cos2x}{2\\sin x-\\sqrt{2}}=0.$$",
-      "solution": "Điều kiện: $\\sin x\\ne \\frac{\\sqrt{2}}{2}\\Leftrightarrow x\\ne \\frac{\\pi}{4}+k2\\pi,x\\ne \\frac{3\\pi}{4}+k2\\pi$. (0,50 điểm)\nRút gọn tử số thành $2\\cos2x\\left(\\cos2x-1\\right)=0$. (0,50 điểm)\nGiải và đối chiếu điều kiện được $S={k\\pi;-\\frac{\\pi}{4}+k2\\pi;-\\frac{3\\pi}{4}+k2\\pi |k\\in \\mathbb{Z}}$. (1,00 điểm)",
-      "finalAnswer": "Giải và đối chiếu điều kiện được $S={k\\pi;-\\frac{\\pi}{4}+k2\\pi;-\\frac{3\\pi}{4}+k2\\pi |k\\in \\mathbb{Z}}$. (1,00 điểm)"
+      "solution": "Điều kiện xác định: $2\\sin x - \\sqrt{2} \\neq 0 \\iff \\sin x \\neq \\dfrac{\\sqrt{2}}{2} \\iff x \\neq \\dfrac{\\pi}{4} + k2\\pi$ và $x \\neq \\dfrac{3\\pi}{4} + k2\\pi$ ($k \\in \\mathbb{Z}$). (0,50 điểm) Sử dụng công thức $2\\sin^2 x = 1 - \\cos 2x$ và $\\cos 4x = 2\\cos^2 2x - 1$, tử số trở thành:\n$$\n(2\\cos^2 2x - 1) + (1 - \\cos 2x) - \\cos 2x = 2\\cos^2 2x - 2\\cos 2x = 2\\cos 2x(\\cos 2x - 1) = 0.\n$$\n(0,50 điểm) Giải từng trường hợp:\n- $\\cos 2x = 1 \\iff 2x = k2\\pi \\iff x = k\\pi$ ($k \\in \\mathbb{Z}$). Khi đó $\\sin x = 0 \\neq \\dfrac{\\sqrt{2}}{2}$ (nhận). (0,25 điểm)\n- $\\cos 2x = 0 \\iff 2x = \\dfrac{\\pi}{2} + k\\pi \\iff x = \\dfrac{\\pi}{4} + \\dfrac{k\\pi}{2}$ ($k \\in \\mathbb{Z}$). Đối chiếu điều kiện $\\sin x \\neq \\dfrac{\\sqrt{2}}{2}$, ta loại các điểm ứng với $x = \\dfrac{\\pi}{4} + m2\\pi$ ($k = 4m$) và $x = \\dfrac{3\\pi}{4} + m2\\pi$ ($k = 4m + 1$); giữ lại $x = \\dfrac{5\\pi}{4} + m2\\pi = -\\dfrac{3\\pi}{4} + (m+1)2\\pi$ ($k = 4m + 2$) và $x = \\dfrac{7\\pi}{4} + m2\\pi = -\\dfrac{\\pi}{4} + (m+1)2\\pi$ ($k = 4m + 3$). (0,50 điểm) Kết luận: $S = \\left\\{k\\pi;\\; -\\dfrac{\\pi}{4} + k2\\pi;\\; -\\dfrac{3\\pi}{4} + k2\\pi \\;\\middle|\\; k \\in \\mathbb{Z}\\right\\}$. (0,25 điểm)",
+      "finalAnswer": "Giải và đối chiếu điều kiện được $S=\\left\\{k\\pi;-\\frac{\\pi}{4}+k2\\pi;-\\frac{3\\pi}{4}+k2\\pi |k\\in \\mathbb{Z}\\right\\}$."
     },
     {
       "number": 2,
       "topic": "Mũ - Logarit",
       "skill": "",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$4^{x}-\\left(x+2\\right)2^{x}+2x=0.$$",
-      "solution": "Đặt $t=2^{x}>0$, phương trình thành $\\left(t-2\\right)\\left(t-x\\right)=0$. (0,75 điểm)\n$2^{x}=2\\Leftrightarrow x=1$; hàm $g\\left(x\\right)=2^{x}-x$ đạt cực tiểu tại $x_{0}=\\log_{2}\\left(\\frac{1}{\\ln 2}\\right)\\in \\left(0;1\\right)$ có $g\\left(x_{0}\\right)>0$, nên $2^{x}=x$ vô nghiệm. Kết luận $S={1}$. (1,25 điểm)",
-      "finalAnswer": "$S={1}$. (1,25 điểm)"
+      "solution": "Đặt $t = 2^x$ ($t > 0$). Phương trình trở thành:\n$$\nt^2 - (x + 2)t + 2x = 0 \\iff (t - 2)(t - x) = 0 \\iff \\left[\\begin{array}{l} 2^x = 2 \\\\ 2^x = x. \\end{array}\\right.\n$$\n(0,75 điểm)\n- Với $2^x = 2 \\iff x = 1$. (0,25 điểm)\n- Với $2^x = x$: xét hàm số $g(x) = 2^x - x$ trên $\\mathbb{R}$. Ta có $g'(x) = 2^x \\ln 2 - 1$. Giải $g'(x) = 0 \\iff x = x_0 = \\log_2\\left(\\dfrac{1}{\\ln 2}\\right)$. (0,50 điểm)\n- Vì $\\dfrac{1}{2} < \\ln 2 < 1 \\implies 1 < \\dfrac{1}{\\ln 2} < 2 \\implies 0 < x_0 < 1$. Ta suy ra:\n$$\ng(x_0) = \\frac{1}{\\ln 2} - x_0 > 1 - 1 = 0.\n$$\nDo đó $g(x) > 0$ với mọi $x \\in \\mathbb{R}$, phương trình $2^x = x$ vô nghiệm. (0,50 điểm) Kết luận: Tập nghiệm là $S = \\{1\\}$.",
+      "finalAnswer": "$S=\\{1\\}$."
     },
     {
       "number": 3,
       "topic": "Dãy số - Giới hạn",
       "skill": "",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho dãy số $\\left(u_{n}\\right)$ xác định bởi $u_{1}=2$ và $u_{n+1}=\\frac{2u_{n}+3}{u_{n}+2}$, $\\forall n\\in \\mathbb{N}^*$.\na) (1,0 điểm) Chứng minh rằng $u_{n}>\\sqrt{3}$ với mọi $n\\ge 1$ và dãy số $\\left(u_{n}\\right)$ là dãy số giảm.\nb) (1,0 điểm) Chứng minh dãy số $\\left(u_{n}\\right)$ có giới hạn hữu hạn và tìm $\\lim_{n\\to +\\infty}u_{n}$.",
-      "solution": "a) (1,00 điểm): Quy nạp $u_{n}>\\sqrt{3}$ từ $u_{n+1}-\\sqrt{3}=\\frac{\\left(2-\\sqrt{3}\\right)\\left(u_{n}-\\sqrt{3}\\right)}{u_{n}+2}>0$; xét $u_{n+1}-u_{n}=\\frac{3-u_{n}^{2}}{u_{n}+2}<0$ suy ra dãy giảm.\nb) (1,00 điểm): Dãy giảm và bị chặn dưới bởi $\\sqrt{3}$ nên có giới hạn $L\\ge \\sqrt{3}$. Từ $L=\\frac{2L+3}{L+2}$ suy ra $L=\\sqrt{3}$.",
-      "finalAnswer": "b) (1,00 điểm): Dãy giảm và bị chặn dưới bởi $\\sqrt{3}$ nên có giới hạn $L\\ge \\sqrt{3}$. Từ $L=\\frac{2L+3}{L+2}$ suy ra $L=\\sqrt{3}$"
+      "solution": "\\textbf{a) Chứng minh $u_n > \\sqrt{3}$ và $(u_n)$ giảm (1,00 điểm):}\n- Ta có $u_1 = 2 > \\sqrt{3}$. Giả sử $u_n > \\sqrt{3}$, ta xét:\n$$\nu_{n+1} - \\sqrt{3} = \\frac{2u_n + 3}{u_n + 2} - \\sqrt{3} = \\frac{(2 - \\sqrt{3})(u_n - \\sqrt{3})}{u_n + 2} > 0 \\implies u_{n+1} > \\sqrt{3}.\n$$\nTheo quy nạp, $u_n > \\sqrt{3}$ với mọi $n \\ge 1$. (0,50 điểm)\n- Xét hiệu:\n$$\nu_{n+1} - u_n = \\frac{2u_n + 3}{u_n + 2} - u_n = \\frac{3 - u_n^2}{u_n + 2} < 0 \\quad (\\text{do } u_n > \\sqrt{3} \\implies u_n^2 > 3).\n$$\nVậy $(u_n)$ là dãy số giảm nghiêm ngặt. (0,50 điểm) b) Tìm giới hạn (1,00 điểm):\n- Vì $(u_n)$ là dãy số giảm và bị chặn dưới bởi $\\sqrt{3}$, theo định lý Weierstrass dãy $(u_n)$ có giới hạn hữu hạn $L \\ge \\sqrt{3}$. (0,50 điểm)\n- Chuyển qua giới hạn hệ thức truy hồi:\n$$\nL = \\frac{2L + 3}{L + 2} \\iff L^2 + 2L = 2L + 3 \\iff L^2 = 3 \\implies L = \\sqrt{3} \\quad (\\text{vì } L \\ge \\sqrt{3}).\n$$\nKết luận: $\\displaystyle\\lim_{n \\to +\\infty} u_n = \\sqrt{3}$. (0,50 điểm)",
+      "finalAnswer": "b): Dãy giảm và bị chặn dưới bởi $\\sqrt{3}$ nên có giới hạn $L\\ge \\sqrt{3}$. Từ $L=\\frac{2L+3}{L+2}$ suy ra $L=\\sqrt{3}$"
     },
     {
       "number": 4,
       "topic": "Hệ phương trình",
       "skill": "",
       "difficulty": "Vận dụng",
-      "points": 2.0,
-      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$x^{2}+y^{2}-2xy+x-y=2$$\n$$x^{2}-y^{2}=3.$$",
-      "solution": "PT1 thành $\\left(x-y-1\\right)\\left(x-y+2\\right)=0$. Thế vào $\\left(x-y\\right)\\left(x+y\\right)=3$: thu được hai nghiệm $\\left(2;1\\right)$ và $\\left(-\\frac{7}{4};\\frac{1}{4}\\right)$.",
+      "points": 2,
+      "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+y^{2}-2xy+x-y=2 \\\\ x^{2}-y^{2}=3 \\end{cases}$$",
+      "solution": "Phương trình thứ nhất tương đương với:\n$$\n(x - y)^2 + (x - y) - 2 = 0 \\iff (x - y - 1)(x - y + 2) = 0 \\iff \\left[\\begin{array}{l} x - y = 1 \\\\ x - y = -2. \\end{array}\\right.\n$$\n(0,75 điểm) Viết phương trình thứ hai dưới dạng $(x - y)(x + y) = 3$:\n- Trường hợp 1: $x - y = 1 \\implies x + y = 3$. Cộng và trừ hai phương trình thu được $x = 2,\\; y = 1$. (0,50 điểm)\n- Trường hợp 2: $x - y = -2 \\implies x + y = -\\dfrac{3}{2}$. Cộng và trừ hai phương trình thu được $x = -\\dfrac{7}{4},\\; y = \\dfrac{1}{4}$. (0,50 điểm) Kết luận: Hệ có hai nghiệm $(2; 1)$ và $\\left(-\\dfrac{7}{4};\\; \\dfrac{1}{4}\\right)$. (0,25 điểm)",
       "finalAnswer": "$\\left(-\\frac{7}{4};\\frac{1}{4}\\right)$"
     },
     {
@@ -53,19 +54,19 @@
       "topic": "Hàm số - Thực tế",
       "skill": "",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Một nhân viên cứu hộ đứng tại điểm $A$ trên bờ biển thẳng muốn nhanh chóng bơi đến cứu một người đang gặp nạn tại điểm $B$ dưới nước. Khoảng cách vuông góc $BH=60m$ và $AH=100m$. Nhân viên chạy trên cát từ $A$ đến $C$ ($AC=x$) với vận tốc $5m / s$, rồi bơi thẳng từ $C$ đến $B$ với vận tốc $3m / s$.\na) (1,0 điểm) Lập hàm số biểu thị tổng thời gian $T\\left(x\\right)$ (tính bằng giây) theo $x$.\nb) (1,0 điểm) Xác định $x$ để thời gian ngắn nhất và tính thời gian ngắn nhất đó.",
-      "solution": "a) (1,00 điểm): $T\\left(x\\right)=\\frac{x}{5}+\\frac{\\sqrt{\\left(100-x\\right)^{2}+3600}}{3}$ trên $[0;100]$.\nb) (1,00 điểm): $T'\\left(x\\right)=0\\Leftrightarrow x=55m$. Thời gian ngắn nhất $T\\left(55\\right)=11+25=36s$.",
-      "finalAnswer": "b) (1,00 điểm): $T'\\left(x\\right)=0\\Leftrightarrow x=55m$. Thời gian ngắn nhất $T\\left(55\\right)=11+25=36s$"
+      "solution": "a) Lập hàm số $T(x)$ (1,00 điểm):\n- Quãng đường chạy trên cát là $AC = x$ ($0 \\le x \\le 100$), thời gian chạy là $\\dfrac{x}{5}\\text{ (s)}$. (0,25 điểm)\n- Quãng đường bơi là $CB = \\sqrt{CH^2 + BH^2} = \\sqrt{(100 - x)^2 + 60^2}$, thời gian bơi là $\\dfrac{\\sqrt{(100 - x)^2 + 3600}}{3}\\text{ (s)}$.\n- Tổng thời gian:\n$$\nT(x) = \\frac{x}{5} + \\frac{\\sqrt{(100 - x)^2 + 3600}}{3}, \\quad x \\in [0;\\; 100].\n$$\n(0,75 điểm) b) Tìm thời gian ngắn nhất (1,00 điểm):\n- Đạo hàm: $T'(x) = \\dfrac{1}{5} - \\dfrac{100 - x}{3\\sqrt{(100 - x)^2 + 3600}}$. Giải $T'(x) = 0 \\iff 3\\sqrt{(100 - x)^2 + 3600} = 5(100 - x)$ ($x \\le 100$). Bình phương hai vế: $9(100 - x)^2 + 9\\cdot 3600 = 25(100 - x)^2 \\iff 16(100 - x)^2 = 9\\cdot 3600 \\iff 100 - x = \\dfrac{3\\cdot 60}{4} = 45 \\iff x = 55\\text{ (m)}$. (0,50 điểm)\n- So sánh tại điểm tới hạn và hai đầu mút:\n$$\nT(55) = \\frac{55}{5} + \\frac{\\sqrt{45^2 + 60^2}}{3} = 11 + 25 = 36\\text{ (s)}, \\qquad T(0) = \\frac{\\sqrt{13600}}{3} \\approx 38{,}87\\text{ (s)}, \\qquad T(100) = 40\\text{ (s)}.\n$$\nKết luận: Thời gian ngắn nhất là $36$ giây khi $x = 55\\text{ m}$. (0,50 điểm)",
+      "finalAnswer": "b): $T'\\left(x\\right)=0\\Leftrightarrow x=55m$. Thời gian ngắn nhất $T\\left(55\\right)=11+25=36s$"
     },
     {
       "number": 6,
       "topic": "Bất đẳng thức",
       "skill": "",
       "difficulty": "Vận dụng cao",
-      "points": 1.0,
+      "points": 1,
       "stem": "Cho các số thực dương $a,b,c$ thỏa mãn $ab+bc+ca=3$. Chứng minh rằng:\n$$a^{3}+b^{3}+c^{3}+6abc\\ge 9.$$",
-      "solution": "Dùng bất đẳng thức Schur: $a^{3}+b^{3}+c^{3}+6abc\\ge \\left(a+b+c\\right)\\left(ab+bc+ca\\right)=3\\left(a+b+c\\right)\\ge 3\\sqrt{3\\left(ab+bc+ca\\right)}=9$. Dấu bằng tại $a=b=c=1$.",
+      "solution": "Áp dụng bất đẳng thức Schur bậc ba cho ba số thực dương $a, b, c$:\n$$\na^3 + b^3 + c^3 + 3abc \\ge ab(a + b) + bc(b + c) + ca(c + a).\n$$\nCộng thêm $3abc$ vào hai vế, ta thu được:\n$$\na^3 + b^3 + c^3 + 6abc \\ge ab(a + b) + bc(b + c) + ca(c + a) + 3abc = (a + b + c)(ab + bc + ca).\n$$\n(0,50 điểm) Thay $ab + bc + ca = 3$ và dùng bất đẳng thức $(a + b + c)^2 \\ge 3(ab + bc + ca) = 9 \\implies a + b + c \\ge 3$:\n$$\na^3 + b^3 + c^3 + 6abc \\ge 3(a + b + c) \\ge 3 \\cdot 3 = 9.\n$$\nDấu bằng xảy ra khi và chỉ khi $a = b = c = 1$. (0,50 điểm)",
       "finalAnswer": "Dùng bất đẳng thức Schur: $a^{3}+b^{3}+c^{3}+6abc\\ge \\left(a+b+c\\right)\\left(ab+bc+ca\\right)=3\\left(a+b+c\\right)\\ge 3\\sqrt{3\\left(ab+bc+ca\\right)}=9$. Dấu bằng tại $a=b=c=1$"
     },
     {
@@ -73,19 +74,19 @@
       "topic": "Hình học phẳng",
       "skill": "",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
+      "points": 2,
       "stem": "Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp $\\left(O\\right)$, các đường cao $BE$ và $CF$ cắt nhau tại $H$. Đường thẳng $EF$ cắt $\\left(O\\right)$ tại $P$ và $Q$.\na) (1,0 điểm) Chứng minh $OA\\perp EF$.\nb) (1,0 điểm) Chứng minh $AP=AQ$ và $AP^{2}=AE\\cdot AC$.",
-      "solution": "a) (1,00 điểm): Kẻ tiếp tuyến $Ax$, dùng tứ giác $BCEF$ nội tiếp suy ra $Ax\\parallel EF\\Rightarrow OA\\perp EF$.\nb) (1,00 điểm): Do $OA\\perp PQ\\Rightarrow AP=AQ$. Từ $\\triangle APE∽\\triangle ACP$ (g.g) suy ra $AP^{2}=AE\\cdot AC$.",
-      "finalAnswer": "b) (1,00 điểm): Do $OA\\perp PQ\\Rightarrow AP=AQ$. Từ $\\triangle APE∽\\triangle ACP$ (g.g) suy ra $AP^{2}=AE\\cdot AC$"
+      "solution": "a) Chứng minh $OA \\perp EF$ (1,00 điểm):\n- Kẻ tiếp tuyến $Ax$ của đường tròn $(O)$ tại $A$ (nằm cùng phía với $B$ đối với $AC$? Lấy về phía $B$: $\\widehat{xAB} = \\widehat{ACB}$). (0,25 điểm)\n- Vì $BE \\perp AC, CF \\perp AB$ nên tứ giác $BCEF$ nội tiếp đường tròn đường kính $BC$, suy ra $\\widehat{AEF} = \\widehat{ABC}$ (hoặc $\\widehat{AFE} = \\widehat{ACB}$). (0,50 điểm)\n- Do đó $\\widehat{xAF} = \\widehat{AFE}$ (hai góc so le trong bằng nhau), suy ra $Ax \\parallel EF$. Vì $OA \\perp Ax$ nên $OA \\perp EF$. (0,25 điểm) b) Chứng minh $AP = AQ$ và $AP^2 = AE \\cdot AC$ (1,00 điểm):\n- Vì $OA \\perp PQ$ nên đường kính qua $A$ vuông góc với dây $PQ$, suy ra $A$ là điểm chính giữa cung $PQ$ của $(O)$, tức $\\overset{\\frown}{AP} = \\overset{\\frown}{AQ} \\implies AP = AQ$. (0,50 điểm)\n- Xét $\\triangle APE$ và $\\triangle ACP$: có $\\widehat{PAC}$ chung và $\\widehat{APE} = \\widehat{ACP}$ (vì hai góc nội tiếp cùng chắn hai cung bằng nhau $\\overset{\\frown}{AQ} = \\overset{\\frown}{AP}$). Do đó $\\triangle APE \\backsim \\triangle ACP$ (g.g), suy ra:\n$$\n\\frac{AP}{AC} = \\frac{AE}{AP} \\iff AP^2 = AE \\cdot AC.\n$$\n(0,50 điểm)",
+      "finalAnswer": "b): Do $OA\\perp PQ\\Rightarrow AP=AQ$. Từ $\\triangle APE∽\\triangle ACP$ (g.g) suy ra $AP^{2}=AE\\cdot AC$"
     },
     {
       "number": 8,
       "topic": "Tọa độ Oxy",
       "skill": "",
       "difficulty": "Vận dụng",
-      "points": 2.0,
+      "points": 2,
       "stem": "Trong mặt phẳng tọa độ $Oxy$, cho đường tròn $\\left(C\\right):\\left(x-2\\right)^{2}+\\left(y-1\\right)^{2}=5$ và điểm $A\\left(5;2\\right)$. Từ $A$ kẻ hai tiếp tuyến $AB$ và $AC$ đến $\\left(C\\right)$ ($B,C$ là tiếp điểm). Lập phương trình đường thẳng $BC$ và tìm tọa độ $B,C$.",
-      "solution": "Tâm $I\\left(2;1\\right)$, $R=\\sqrt{5}$, $\\overrightarrow{IA}=\\left(3;1\\right)$. Đường đối cực $BC:3\\left(x-2\\right)+1\\left(y-1\\right)=5\\Leftrightarrow 3x+y-12=0$. Giải hệ với $\\left(C\\right)$ thu được $B\\left(3;3\\right)$ và $C\\left(4;0\\right)$.",
+      "solution": "- Đường tròn $(C)$ có tâm $I(2; 1)$ và bán kính $R = \\sqrt{5}$. Ta có $\\overrightarrow{IA} = (3; 1)$. (0,25 điểm)\n- Đường thẳng $BC$ là đường đối cực của điểm $A$ đối với $(C)$, vuông góc với $IA$ (nhận $\\overrightarrow{IA} = (3; 1)$ làm vectơ pháp tuyến). Với mọi điểm $M \\in BC$, theo tính chất tiếp tuyến ta có $IB^2 = IH \\cdot IA$ (với $H = IA \\cap BC$), tức $\\overrightarrow{IA}\\cdot\\overrightarrow{IM} = R^2$:\n$$\n3(x - 2) + 1(y - 1) = 5 \\iff 3x + y - 12 = 0.\n$$\n(0,75 điểm)\n- Tọa độ hai tiếp điểm $B, C$ là nghiệm của hệ:\n$$\n\\begin{cases} 3x + y - 12 = 0 \\\\ (x - 2)^2 + (y - 1)^2 = 5. \\end{cases}\n$$\nRút $y = 12 - 3x$ thế vào phương trình thứ hai:\n$$\n(x - 2)^2 + (11 - 3x)^2 = 5 \\iff 10x^2 - 70x + 120 = 0 \\iff x^2 - 7x + 12 = 0 \\iff \\left[\\begin{array}{l} x = 3 \\implies y = 3 \\\\ x = 4 \\implies y = 0. \\end{array}\\right.\n$$\nKết luận: $BC: 3x + y - 12 = 0$; hai tiếp điểm là $(3; 3)$ và $(4; 0)$. (1,00 điểm)",
       "finalAnswer": "Tâm $I\\left(2;1\\right)$, $R=\\sqrt{5}$, $\\overrightarrow{IA}=\\left(3;1\\right)$. Đường đối cực $BC:3\\left(x-2\\right)+1\\left(y-1\\right)=5\\Leftrightarrow 3x+y-12=0$. Giải hệ với $\\left(C\\right)$ thu được $B\\left(3;3\\right)$ và $C\\left(4;0\\right)$"
     },
     {
@@ -93,19 +94,19 @@
       "topic": "Tổ hợp - Xác suất",
       "skill": "",
       "difficulty": "Vận dụng cao",
-      "points": 3.0,
+      "points": 3,
       "stem": "a) (1,5 điểm) Một hộp đựng $12$ thẻ đánh số từ $1$ đến $12$. Rút ngẫu nhiên đồng thời $4$ thẻ. Tính xác suất để tích các số trên $4$ thẻ chia hết cho $4$.\nb) (1,5 điểm) Chia $10$ chiếc kẹo giống nhau cho $4$ em nhỏ sao cho mỗi em nhận ít nhất $1$ chiếc. 1) Có bao nhiêu cách chia? 2) Có bao nhiêu cách chia nếu em lớn nhất nhận không quá $4$ chiếc?",
-      "solution": "a) (1,50 điểm): $n\\left(\\Omega\\right)=C_{12}^{4}=495$. Biến cố đối: $n\\left(\\overline{E}\\right)=C_{6}^{4}+C_{6}^{3}\\cdot C_{3}^{1}=75\\Rightarrow n\\left(E\\right)=420\\Rightarrow P\\left(E\\right)=\\frac{420}{495}=\\frac{28}{33}$.\nb) (1,50 điểm): 1) Chia kẹo Euler: $C_{9}^{3}=84$ cách. 2) Phần bù $x_{1}\\ge 5$: $C_{5}^{3}=10$ cách, suy ra $84-10=74$ cách.",
-      "finalAnswer": "b) (1,50 điểm): 1) Chia kẹo Euler: $C_{9}^{3}=84$ cách. 2) Phần bù $x_{1}\\ge 5$: $C_{5}^{3}=10$ cách, suy ra $84-10=74$ cách"
+      "solution": "a) Tính xác suất (1,50 điểm):\n- Số phần tử không gian mẫu: $n(\\Omega) = C_{12}^4 = 495$. (0,25 điểm)\n- Chia $12$ số từ $1$ đến $12$ thành $3$ nhóm: $L = \\{1; 3; 5; 7; 9; 11\\}$ ($6$ số lẻ), $C_2 = \\{2; 6; 10\\}$ ($3$ số chia $4$ dư $2$), $C_4 = \\{4; 8; 12\\}$ ($3$ số chia hết cho $4$). (0,25 điểm)\n- Gọi $E$ là biến cố tích $4$ số chia hết cho $4$, suy ra biến cố đối $\\overline{E}$ là tích $4$ số không chia hết cho $4$. Điều này xảy ra trong đúng $2$ trường hợp rời nhau:\n- Cả $4$ số đều lẻ: $C_6^4 = 15$ cách.\n- Gồm $3$ số lẻ và $1$ số chia $4$ dư $2$: $C_6^3 \\cdot C_3^1 = 20 \\cdot 3 = 60$ cách. Do đó $n(\\overline{E}) = 15 + 60 = 75 \\implies n(E) = 495 - 75 = 420$. (0,75 điểm)\n- Xác suất cần tìm: $P(E) = \\dfrac{420}{495} = \\dfrac{28}{33}$. (0,25 điểm) b) Bài toán chia kẹo Euler (1,50 điểm):\n- 1) (0,75 điểm): Số cách chia $10$ chiếc kẹo giống nhau cho $4$ em nhỏ sao cho mỗi em ít nhất $1$ chiếc tương đương số nghiệm nguyên dương của phương trình $x_1 + x_2 + x_3 + x_4 = 10$. Theo công thức chia kẹo Euler, số cách là $C_{10-1}^{4-1} = C_9^3 = 84$ cách.\n- 2) (0,75 điểm): Giả sử $x_1$ là số kẹo của em lớn nhất. Ta dùng phần bù: đếm số cách chia mà $x_1 \\ge 5$. Đặt $y_1 = x_1 - 4 \\ge 1$, phương trình trở thành $y_1 + x_2 + x_3 + x_4 = 6$ (với $y_1, x_2, x_3, x_4 \\in \\mathbb{Z}^+$), có $C_{6-1}^{4-1} = C_5^3 = 10$ cách. Vậy số cách chia thỏa mãn $x_1 \\le 4$ là $84 - 10 = 74$ cách.",
+      "finalAnswer": "b): 1) Chia kẹo Euler: $C_{9}^{3}=84$ cách. 2) Phần bù $x_{1}\\ge 5$: $C_{5}^{3}=10$ cách, suy ra $84-10=74$ cách"
     },
     {
       "number": 10,
       "topic": "Số học",
       "skill": "",
       "difficulty": "Vận dụng cao",
-      "points": 2.0,
-      "stem": "Tìm tất cả các cặp số nguyên tố $\\left(p;q\\right)$ thỏa mãn phương trình:\n$$p^{2}-2q^{2}=1.$$\n--- HẾT ---\n(Thí sinh không được sử dụng tài liệu và máy tính cầm tay. Giám thị không giải thích gì thêm.)",
-      "solution": "Xét $\\bmod3$: $q=3\\Rightarrow p^{2}=19$ (loại); $q\\ne 3\\Rightarrow q^{2}\\equiv 1\\Rightarrow 3|p\\Rightarrow p=3\\Rightarrow q=2$. Nghiệm duy nhất $\\left(p;q\\right)=\\left(3;2\\right)$.",
+      "points": 2,
+      "stem": "Tìm tất cả các cặp số nguyên tố $\\left(p;q\\right)$ thỏa mãn phương trình:\n$$p^{2}-2q^{2}=1.$$",
+      "solution": "Xét phương trình $p^2 - 2q^2 = 1$ với $p, q$ là các số nguyên tố. Ta xét số dư của $q$ khi chia cho $3$: (0,25 điểm)\n- Trường hợp 1: $q = 3$. Thay vào phương trình được $p^2 = 2\\cdot 3^2 + 1 = 19$ (vô nghiệm vì $19$ không là số chính phương). (0,50 điểm)\n- Trường hợp 2: $q \\neq 3$. Vì $q$ là số nguyên tố nên $3 \\nmid q$, do đó $q^2 \\equiv 1 \\pmod 3$. Thay vào phương trình:\n$$\np^2 = 2q^2 + 1 \\equiv 2\\cdot 1 + 1 = 3 \\equiv 0 \\pmod 3 \\implies 3 \\mid p^2 \\implies 3 \\mid p.\n$$\nVì $p$ là số nguyên tố nên bắt buộc $p = 3$. Thay $p = 3$ vào phương trình:\n$$\n3^2 - 2q^2 = 1 \\iff 2q^2 = 8 \\iff q^2 = 4 \\implies q = 2 \\quad (\\text{là số nguyên tố, thỏa mãn}).\n$$\n(1,00 điểm) Kết luận: Cặp số nguyên tố duy nhất thỏa mãn là $(p; q) = (3; 2)$. (0,25 điểm) \\begin{tabularx}{\\linewidth}{|c|l|X|c|c|} Câu & Chuyên đề & Nội dung trọng tâm & Năng lực đánh giá & Mức độ & Điểm \\\\ 1 & Lượng giác & PT phân thức lượng giác, loại nghiệm theo modulo & Vận dụng & 2,0 \\\\ 2 & Mũ – Logarit & PT mũ bậc hai ẩn $t = 2^x$ kết hợp cực trị hàm số & Vận dụng & 2,0 \\\\ 3 & Dãy số – Giới hạn & Dãy phân tuyến tính, định lý Weierstrass & Vận dụng cao & 2,0 \\\\ 4 & Hệ phương trình & Phân tích nhân tử theo $(x - y)$ & Vận dụng & 2,0 \\\\ 5 & Hàm số – Thực tế & Tối ưu thời gian chạy – bơi (định luật Snell) & Vận dụng & 2,0 \\\\ 6 & Bất đẳng thức & Bất đẳng thức Schur bậc ba & AM–GM & Vận dụng cao & 1,0 \\\\ 7 & Hình học phẳng & Tiếp tuyến, trực tâm, đồng dạng & phương tích & Vận dụng cao & 2,0 \\\\ 8 & Tọa độ $Oxy$ & Đường đối cực, tiếp tuyến & tọa độ tiếp điểm & Vận dụng & 2,0 \\\\ 9 & Tổ hợp – XS & Xác suất tích chia hết cho 4; chia kẹo Euler & Vận dụng cao & 3,0 \\\\ 10 & Số học & PT Pell nguyên tố $p^2 - 2q^2 = 1$ bằng $\\bmod 3$ & Vận dụng cao & 2,0 \\\\ Tổng cộng (10 câu tự luận, 180 phút, không dùng máy tính): & 20,0 \\\\ \\end{tabularx}",
       "finalAnswer": "$\\left(p;q\\right)=\\left(3;2\\right)$"
     }
   ]
