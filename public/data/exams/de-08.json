@@ -106,7 +106,7 @@
       "difficulty": "",
       "points": 2,
       "stem": "Tìm tất cả các số nguyên tố $p$ sao cho $2^{p}+p^{2}$ cũng là một số nguyên tố.",
-      "solution": "- Xét $p = 2$: $2^2 + 2^2 = 8$ là hợp số (loại). Xét $p = 3$: $2^3 + 3^2 = 8 + 9 = 17$ là số nguyên tố (nhận $p = 3$). (0,50 điểm)\n- Xét $p > 3$: Vì $p$ là số nguyên tố lớn hơn $3$ nên $p$ lẻ và $p$ không chia hết cho $3$.\n- Vì $p$ lẻ nên $2^p = 2\\cdot 4^{\\frac{p-1}{2}} \\equiv 2\\cdot 1^{\\frac{p-1}{2}} \\equiv 2 \\pmod 3$.\n- Vì $p \\not\\vdots 3$ nên $p^2 \\equiv 1 \\pmod 3$. (1,00 điểm)\n- Cộng lại ta có $2^p + p^2 \\equiv 2 + 1 \\equiv 0 \\pmod 3$, tức $(2^p + p^2) \\vdots 3$. Mà $2^p + p^2 > 3$ nên $2^p + p^2$ là hợp số (loại). Vậy số nguyên tố duy nhất thỏa mãn đề bài là $p = 3$. (0,50 điểm)\n- Chủ đề (GDPT 2018)\n- Lượng giác (Lớp 11)\n- Dãy số – Giới hạn\n- Mũ – Logarit\n- Tọa độ $Oxy$\n- Hình không gian (11)\n- Lượng giác thực tế\n- Hình học phẳng\n- Bất đẳng thức\n- Tổ hợp – Xác suất\n- Số học\n- 20,0\n\\end{tabularx} } \\end{minipage}",
+      "solution": "- Xét $p = 2$: $2^2 + 2^2 = 8$ là hợp số (loại). Xét $p = 3$: $2^3 + 3^2 = 8 + 9 = 17$ là số nguyên tố (nhận $p = 3$). (0,50 điểm)\n- Xét $p > 3$: Vì $p$ là số nguyên tố lớn hơn $3$ nên $p$ lẻ và $p$ không chia hết cho $3$.\n- Vì $p$ lẻ nên $2^p = 2\\cdot 4^{\\frac{p-1}{2}} \\equiv 2\\cdot 1^{\\frac{p-1}{2}} \\equiv 2 \\pmod 3$.\n- Vì $p \\not\\vdots 3$ nên $p^2 \\equiv 1 \\pmod 3$. (1,00 điểm)\n- Cộng lại ta có $2^p + p^2 \\equiv 2 + 1 \\equiv 0 \\pmod 3$, tức $(2^p + p^2) \\vdots 3$. Mà $2^p + p^2 > 3$ nên $2^p + p^2$ là hợp số (loại). Vậy số nguyên tố duy nhất thỏa mãn đề bài là $p = 3$. (0,50 điểm)",
       "finalAnswer": "số nguyên tố duy nhất thỏa mãn đề bài là $p=3$."
     }
   ],
