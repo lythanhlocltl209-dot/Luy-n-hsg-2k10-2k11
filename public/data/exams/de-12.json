@@ -49,7 +49,7 @@
       "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$\\sqrt{2x+3}+\\sqrt{x+1}=3x-16+2\\sqrt{2x^{2}+5x+3}.$$",
       "solution": "Điều kiện: $x\\ge -1$. Đặt $a=\\sqrt{2x+3}>0$, $b=\\sqrt{x+1}\\ge 0$. Khi đó $a^{2}+b^{2}=3x+4$. (0,75 điểm)\nPhương trình thành $\\left(a+b\\right)^{2}-\\left(a+b\\right)-20=0\\Rightarrow a+b=5$ (vì $a+b>0$). (0,75 điểm)\nGiải $\\sqrt{2x+3}+\\sqrt{x+1}=5$: vế trái đồng biến nghiêm ngặt với mọi $x\\ge -1$, tại $x=3$ thỏa mãn nên $x=3$ là nghiệm duy nhất. (0,50 điểm)",
-      "finalAnswer": "nhất."
+      "finalAnswer": "Phương trình có nghiệm duy nhất $x=3$."
     },
     {
       "number": 5,
@@ -105,7 +105,7 @@
       "points": 3,
       "stem": "a) (1,5 điểm) Cho đa giác đều có $20$ đỉnh nội tiếp đường tròn $\\left(O\\right)$. Chọn ngẫu nhiên $3$ đỉnh của đa giác để lập thành một tam giác. Tính xác suất để tam giác được chọn là một tam giác tù không có cạnh nào là cạnh của đa giác đã cho.\nb) (1,5 điểm) Trên bảng viết $2026$ số tự nhiên liên tiếp $1,2,3,\\ldots,2026$. Mỗi bước, ta xóa hai số bất kỳ $a,b$ trên bảng và viết thêm vào bảng số $|a-b|$. Lặp lại thao tác đó cho đến khi trên bảng chỉ còn lại đúng một số. Hỏi số cuối cùng còn lại trên bảng có thể bằng $0$ hay không? Vì sao?",
       "solution": "a) Xác suất cổ điển (1,50 điểm):\n$n\\left(\\Omega\\right)=C_{20}^{3}=1140$. Chọn $1$ đỉnh làm đỉnh góc tù: $20$ cách. Hai cung kề đỉnh góc tù có độ dài $d_{1},d_{2}\\ge 2$ thỏa $d_{1}+d_{2}\\le 9$. (0,75 điểm)\nĐặt $x=d_{1}-2\\ge 0,y=d_{2}-2\\ge 0\\Rightarrow x+y\\le 5$, số cặp là $C_{7}^{2}=21$. Suy ra $n\\left(A\\right)=20\\cdot 21=420\\Rightarrow P\\left(A\\right)=\\frac{420}{1140}=\\frac{7}{19}$. (0,75 điểm)\nb) Toán suy luận - Bất biến chẵn lẻ (1,50 điểm):\nTổng ban đầu $T_{0}=\\frac{2026\\cdot 2027}{2}=1013\\cdot 2027$ là số lẻ. (0,50 điểm)\nMỗi bước tổng thay đổi $-2\\min\\left(a,b\\right)$ là số chẵn nên tính chẵn lẻ của tổng là bất biến. Số cuối cùng phải là số lẻ, không thể bằng $0$. (1,00 điểm)",
-      "finalAnswer": "chẵn nên tính chẵn lẻ của tổng là bất biến. Số cuối cùng phải là số lẻ, không thể bằng $0$."
+      "finalAnswer": "a) $P\\left(A\\right)=\\frac{7}{19}$. b) Không thể bằng $0$ (số cuối cùng phải là số lẻ do tính chẵn lẻ của tổng bất biến)."
     },
     {
       "number": 10,

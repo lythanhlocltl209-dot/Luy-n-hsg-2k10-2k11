@@ -94,7 +94,7 @@
       "skill": "Tổ hợp - Xác suất (TDM CĐ 02 & 05): Hoán vị lặp & đồng dư",
       "difficulty": "VDC",
       "points": 2,
-      "stem": "a) (1,0 điểm) Xếp ngẫu nhiên $7$ chữ cái của chuỗi `ANGIANG` (2 chữ A, 2 chữ N, 2 chữ G, 1 chữ I) thành hàng ngang. Tính xác suất để chuỗi bắt đầu và kết thúc đều bằng chữ A.\nb) (1,0 điểm) Từ tập $S={1;2;\\ldots;15}$, chọn ngẫu nhiên $3$ số phân biệt. Tính xác suất để tổng $3$ số được chọn chia hết cho $3$.",
+      "stem": "a) (1,0 điểm) Xếp ngẫu nhiên $7$ chữ cái của chuỗi `ANGIANG` (2 chữ A, 2 chữ N, 2 chữ G, 1 chữ I) thành hàng ngang. Tính xác suất để chuỗi bắt đầu và kết thúc đều bằng chữ A.\nb) (1,0 điểm) Từ tập $S=\\{1;2;\\ldots;15\\}$, chọn ngẫu nhiên $3$ số phân biệt. Tính xác suất để tổng $3$ số được chọn chia hết cho $3$.",
       "solution": "a) Hoán vị lặp: $n\\left(\\Omega\\right)=\\frac{7!}{2!2!2!}=630$; thuận lợi: $\\frac{5!}{2!2!}=30\\Rightarrow P=\\frac{1}{21}$.\nb) Phân tập đồng dư modulo 3: mỗi tập 5 số. Thuận lợi: $3C_{5}^{3}+5^{3}=155$; $n\\left(\\Omega\\right)=C_{15}^{3}=455\\Rightarrow P=\\frac{31}{91}$.",
       "finalAnswer": "b) Phân tập đồng dư modulo 3: mỗi tập 5 số. Thuận lợi: $3C_{5}^{3}+5^{3}=155$; $n\\left(\\Omega\\right)=C_{15}^{3}=455\\Rightarrow P=\\frac{31}{91}$"
     },

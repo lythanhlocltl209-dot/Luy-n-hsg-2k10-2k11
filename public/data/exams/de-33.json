@@ -25,8 +25,8 @@
       "difficulty": "Vận dụng",
       "points": 2,
       "stem": "Giải phương trình mũ - logarit sau trên tập xác định:\n$$9^{\\log_{2}x}-10x^{\\log_{2}3}+9=0.$$",
-      "solution": "ĐKXĐ: $x>0$. (0,25 điểm)\nChứng minh $x^{\\log_{2}3}=3^{\\log_{2}x}$ và $9^{\\log_{2}x}=\\left(3^{\\log_{2}x}\\right)^{2}$. (0,50 điểm)\nĐặt $t=3^{\\log_{2}x}>0$, thu được $t^{2}-10t+9=0\\Leftrightarrow t=1$ hoặc $t=9$. (0,75 điểm)\nTrả lại ẩn: $\\log_{2}x=0\\Rightarrow x=1$; $\\log_{2}x=2\\Rightarrow x=4$. Vậy $S={1;4}$. (0,50 điểm)",
-      "finalAnswer": "$S={1;4}$."
+      "solution": "ĐKXĐ: $x>0$. (0,25 điểm)\nChứng minh $x^{\\log_{2}3}=3^{\\log_{2}x}$ và $9^{\\log_{2}x}=\\left(3^{\\log_{2}x}\\right)^{2}$. (0,50 điểm)\nĐặt $t=3^{\\log_{2}x}>0$, thu được $t^{2}-10t+9=0\\Leftrightarrow t=1$ hoặc $t=9$. (0,75 điểm)\nTrả lại ẩn: $\\log_{2}x=0\\Rightarrow x=1$; $\\log_{2}x=2\\Rightarrow x=4$. Vậy $S=\\{1;4\\}$. (0,50 điểm)",
+      "finalAnswer": "$S=\\{1;4\\}$."
     },
     {
       "number": 3,
@@ -46,7 +46,7 @@
       "points": 2,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{3}-y^{3}=7\\left(x-y\\right) \\\\ x^{2}+y^{2}=5 \\end{cases}$$",
       "solution": "Phương trình (1) $\\Leftrightarrow \\left(x-y\\right)\\left(x^{2}+xy+y^{2}-7\\right)=0$. (0,50 điểm)\nTH1: $x=y\\Rightarrow 2x^{2}=5\\Rightarrow \\left(\\frac{\\sqrt{10}}{2};\\frac{\\sqrt{10}}{2}\\right)$ và $\\left(-\\frac{\\sqrt{10}}{2};-\\frac{\\sqrt{10}}{2}\\right)$. (0,50 điểm)\nTH2: $x^{2}+xy+y^{2}=7$ kết hợp $x^{2}+y^{2}=5\\Rightarrow xy=2$. (0,25 điểm)\nSuy ra $\\left(x+y\\right)^{2}=9\\Rightarrow x+y=\\pm 3$, thu được $\\left(1;2\\right),\\left(2;1\\right),\\left(-1;-2\\right),\\left(-2;-1\\right)$. (0,50 điểm)\nKết luận đầy đủ 6 cặp nghiệm thực của hệ. (0,25 điểm)",
-      "finalAnswer": "đầy đủ 6 cặp nghiệm thực của hệ."
+      "finalAnswer": "Hệ có $6$ cặp nghiệm: $\\left(\\frac{\\sqrt{10}}{2};\\frac{\\sqrt{10}}{2}\\right)$, $\\left(-\\frac{\\sqrt{10}}{2};-\\frac{\\sqrt{10}}{2}\\right)$, $\\left(1;2\\right)$, $\\left(2;1\\right)$, $\\left(-1;-2\\right)$, $\\left(-2;-1\\right)$."
     },
     {
       "number": 5,

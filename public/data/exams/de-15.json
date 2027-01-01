@@ -68,8 +68,8 @@
       "difficulty": "Vận dụng",
       "points": 2,
       "stem": "Giải phương trình mũ sau trên $\\mathbb{R}$:\n$$2^{x^{2}-3x+2}+2^{x+1}=2^{x^{2}-2x+3}+1.$$",
-      "solution": "Đặt $u=x^{2}-3x+2,v=x+1\\Rightarrow u+v=x^{2}-2x+3$. Phương trình thành $\\left(2^{u}-1\\right)\\left(2^{v}-1\\right)=0\\Leftrightarrow u=0$ hoặc $v=0\\Leftrightarrow x\\in {-1;1;2}$.",
-      "finalAnswer": "Đặt $u=x^{2}-3x+2,v=x+1\\Rightarrow u+v=x^{2}-2x+3$. Phương trình thành $\\left(2^{u}-1\\right)\\left(2^{v}-1\\right)=0\\Leftrightarrow u=0$ hoặc $v=0\\Leftrightarrow x\\in {-1;1;2}$"
+      "solution": "Đặt $u=x^{2}-3x+2,v=x+1\\Rightarrow u+v=x^{2}-2x+3$. Phương trình thành $\\left(2^{u}-1\\right)\\left(2^{v}-1\\right)=0\\Leftrightarrow u=0$ hoặc $v=0\\Leftrightarrow x\\in \\{-1;1;2\\}$.",
+      "finalAnswer": "Đặt $u=x^{2}-3x+2,v=x+1\\Rightarrow u+v=x^{2}-2x+3$. Phương trình thành $\\left(2^{u}-1\\right)\\left(2^{v}-1\\right)=0\\Leftrightarrow u=0$ hoặc $v=0\\Leftrightarrow x\\in \\{-1;1;2\\}$"
     },
     {
       "number": 7,
@@ -103,9 +103,9 @@
       "skill": "Khai triển đa thức, song ánh mod 3; Dirichlet 52 số",
       "difficulty": "Vận dụng cao",
       "points": 3,
-      "stem": "a) (1,5 điểm) 1) Tìm hệ số của $x^{8}$ trong khai triển của biểu thức $P\\left(x\\right)=\\left(1+x^{2}-x^{3}\\right)^{8}$.\n2) Từ tập hợp $X={1,2,3,\\ldots,20}$, chọn ngẫu nhiên $3$ số phân biệt. Tính xác suất để $3$ số được chọn có tổng chia hết cho $3$ và không có hai số nào liên tiếp nhau.\nb) (1,5 điểm) Chứng minh rằng trong $52$ số nguyên bất kỳ, luôn tồn tại hai số sao cho tổng hoặc hiệu của chúng chia hết cho $100$.",
-      "solution": "a) (1,50 điểm): 1) Hệ số $x^{8}$ ứng với $\\left(k;i\\right)\\in {\\left(4;0\\right),\\left(3;2\\right)}$ cho $C_{8}^{4}+C_{8}^{3}C_{3}^{2}=70+168=238$. 2) Đặt $x=a,y=b-1,z=c-2\\in {1..18}$ với $x+y+z\\equiv 0 (\\mod 3)$, đếm được $3C_{6}^{3}+6^{3}=276\\Rightarrow P=\\frac{276}{1140}=\\frac{23}{95}$.\nb) Dirichlet (1,50 điểm): Chia $100$ số dư thành $51$ nhóm ${0},{1;99},\\ldots,{49;51},{50}$. Xếp $52$ số vào $51$ nhóm có ít nhất $2$ số cùng nhóm $\\Rightarrow$ hiệu hoặc tổng chia hết cho $100$.",
-      "finalAnswer": "$100$"
+      "stem": "a) (1,5 điểm) 1) Tìm hệ số của $x^{8}$ trong khai triển của biểu thức $P\\left(x\\right)=\\left(1+x^{2}-x^{3}\\right)^{8}$.\n2) Từ tập hợp $X=\\{1,2,3,\\ldots,20\\}$, chọn ngẫu nhiên $3$ số phân biệt. Tính xác suất để $3$ số được chọn có tổng chia hết cho $3$ và không có hai số nào liên tiếp nhau.\nb) (1,5 điểm) Chứng minh rằng trong $52$ số nguyên bất kỳ, luôn tồn tại hai số sao cho tổng hoặc hiệu của chúng chia hết cho $100$.",
+      "solution": "a) (1,50 điểm): 1) Hệ số $x^{8}$ ứng với $\\left(k;i\\right)\\in \\{\\left(4;0\\right),\\left(3;2\\right)\\}$ cho $C_{8}^{4}+C_{8}^{3}C_{3}^{2}=70+168=238$. 2) Đặt $x=a,y=b-1,z=c-2\\in \\{1..18\\}$ với $x+y+z\\equiv 0 (\\mod 3)$, đếm được $3C_{6}^{3}+6^{3}=276\\Rightarrow P=\\frac{276}{1140}=\\frac{23}{95}$.\nb) Dirichlet (1,50 điểm): Chia $100$ số dư thành $51$ nhóm ${0},{1;99},\\ldots,{49;51},{50}$. Xếp $52$ số vào $51$ nhóm có ít nhất $2$ số cùng nhóm $\\Rightarrow$ hiệu hoặc tổng chia hết cho $100$.",
+      "finalAnswer": "a) 1) Hệ số của $x^{8}$ là $238$; 2) $P=\\frac{23}{95}$. b) Điều phải chứng minh (theo nguyên lý Dirichlet với $51$ nhóm số dư)."
     },
     {
       "number": 10,
@@ -114,8 +114,8 @@
       "difficulty": "Vận dụng cao",
       "points": 2,
       "stem": "Tìm tất cả các bộ ba số nguyên tố $\\left(p;q;r\\right)$ thỏa mãn $p^{q}+q^{p}=r$.",
-      "solution": "Vì $r>2$ lẻ nên một trong hai số $p,q$ bằng $2$, giả sử $p=2$: $2^{q}+q^{2}=r$. Với $q=3\\Rightarrow r=17$ (nhận). Với $q>3$: $2^{q}+q^{2}\\equiv 2+1\\equiv 0 (\\mod 3)$ là hợp số (loại). Vậy $\\left(p;q;r\\right)\\in {\\left(2;3;17\\right),\\left(3;2;17\\right)}$.",
-      "finalAnswer": "$\\left(p;q;r\\right)\\in {\\left(2;3;17\\right),\\left(3;2;17\\right)}$"
+      "solution": "Vì $r>2$ lẻ nên một trong hai số $p,q$ bằng $2$, giả sử $p=2$: $2^{q}+q^{2}=r$. Với $q=3\\Rightarrow r=17$ (nhận). Với $q>3$: $2^{q}+q^{2}\\equiv 2+1\\equiv 0 (\\mod 3)$ là hợp số (loại). Vậy $\\left(p;q;r\\right)\\in \\{\\left(2;3;17\\right),\\left(3;2;17\\right)\\}$.",
+      "finalAnswer": "$\\left(p;q;r\\right)\\in \\{\\left(2;3;17\\right),\\left(3;2;17\\right)\\}$"
     }
   ]
 }

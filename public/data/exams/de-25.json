@@ -94,7 +94,7 @@
       "skill": "Xác suất tổng chia hết cho 3; truy hồi xâu nhị phân",
       "difficulty": "Vận dụng cao",
       "points": 3,
-      "stem": "a) (1,5 điểm) Cho tập hợp $S={1;2;3;\\ldots;15}$. Chọn ngẫu nhiên $3$ số phân biệt từ $S$. Tính xác suất để tổng của $3$ số được chọn chia hết cho $3$.\nb) (1,5 điểm) Gọi $a_{n}$ là số các xâu nhị phân độ dài $n$ ($n\\ge 1$) không chứa hai kí tự $1$ đứng cạnh nhau. 1) Thiết lập hệ thức truy hồi tính $a_{n}$ theo $a_{n-1}$ và $a_{n-2}$ ($n\\ge 3$). 2) Tính $a_{10}$.",
+      "stem": "a) (1,5 điểm) Cho tập hợp $S=\\{1;2;3;\\ldots;15\\}$. Chọn ngẫu nhiên $3$ số phân biệt từ $S$. Tính xác suất để tổng của $3$ số được chọn chia hết cho $3$.\nb) (1,5 điểm) Gọi $a_{n}$ là số các xâu nhị phân độ dài $n$ ($n\\ge 1$) không chứa hai kí tự $1$ đứng cạnh nhau. 1) Thiết lập hệ thức truy hồi tính $a_{n}$ theo $a_{n-1}$ và $a_{n-2}$ ($n\\ge 3$). 2) Tính $a_{10}$.",
       "solution": "a) (1,50 điểm): $n\\left(\\Omega\\right)=C_{15}^{3}=455$. Chia $S$ thành $3$ nhóm theo $\\bmod3$ (mỗi nhóm $5$ số): $n\\left(E\\right)=3C_{5}^{3}+5^{3}=155$. Xác suất $P\\left(E\\right)=\\frac{155}{455}=\\frac{31}{91}$.\nb) (1,50 điểm): $a_{1}=2,a_{2}=3$, $a_{n}=a_{n-1}+a_{n-2}$ ($n\\ge 3$). Suy ra $a_{10}=144$.",
       "finalAnswer": "b) (1,50 điểm): $a_{1}=2,a_{2}=3$, $a_{n}=a_{n-1}+a_{n-2}$ ($n\\ge 3$). Suy ra $a_{10}=144$"
     },
@@ -105,7 +105,7 @@
       "difficulty": "Vận dụng cao",
       "points": 2,
       "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình:\n$$x^{2}+y^{2}-xy=x+y+2.$$",
-      "solution": "Viết lại $x^{2}-\\left(y+1\\right)x+\\left(y^{2}-y-2\\right)=0$. Từ $\\Delta =-3\\left(y^{2}-2y-3\\right)\\ge 0\\Rightarrow -1\\le y\\le 3$. (1,00 điểm) Thử $y\\in {-1;0;1;2;3}$ thu được $6$ nghiệm: $\\left(-1;0\\right),\\left(0;-1\\right),\\left(0;2\\right),\\left(2;0\\right),\\left(2;3\\right),\\left(3;2\\right)$. (1,00 điểm)",
+      "solution": "Viết lại $x^{2}-\\left(y+1\\right)x+\\left(y^{2}-y-2\\right)=0$. Từ $\\Delta =-3\\left(y^{2}-2y-3\\right)\\ge 0\\Rightarrow -1\\le y\\le 3$. (1,00 điểm) Thử $y\\in \\{-1;0;1;2;3\\}$ thu được $6$ nghiệm: $\\left(-1;0\\right),\\left(0;-1\\right),\\left(0;2\\right),\\left(2;0\\right),\\left(2;3\\right),\\left(3;2\\right)$. (1,00 điểm)",
       "finalAnswer": "$\\left(-1;0\\right),\\left(0;-1\\right),\\left(0;2\\right),\\left(2;0\\right),\\left(2;3\\right),\\left(3;2\\right)$."
     }
   ]

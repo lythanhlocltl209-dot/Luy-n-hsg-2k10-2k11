@@ -25,8 +25,8 @@
       "difficulty": "VD",
       "points": 2,
       "stem": "Giải phương trình mũ sau trên $\\mathbb{R}$:\n$$5^{x^{2}-3x}+5^{x+3}=5^{x^{2}-2x+3}+1.$$",
-      "solution": "Phân tích nhân tử: $\\left(5^{x^{2}-3x}-1\\right)\\left(1-5^{x+3}\\right)=0\\Rightarrow x\\in {-3;0;3}$.",
-      "finalAnswer": "Phân tích nhân tử: $\\left(5^{x^{2}-3x}-1\\right)\\left(1-5^{x+3}\\right)=0\\Rightarrow x\\in {-3;0;3}$"
+      "solution": "Phân tích nhân tử: $\\left(5^{x^{2}-3x}-1\\right)\\left(1-5^{x+3}\\right)=0\\Rightarrow x\\in \\{-3;0;3\\}$.",
+      "finalAnswer": "Phân tích nhân tử: $\\left(5^{x^{2}-3x}-1\\right)\\left(1-5^{x+3}\\right)=0\\Rightarrow x\\in \\{-3;0;3\\}$"
     },
     {
       "number": 3,
@@ -105,7 +105,7 @@
       "difficulty": "VD",
       "points": 2,
       "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn $2xy+x-2y=5$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên $n$, biểu thức $B=n^{2}+n+1$ không chia hết cho $5$.",
-      "solution": "a) $\\left(x-1\\right)\\left(2y+1\\right)=4$. Do $2y+1$ lẻ: $\\left(x;y\\right)\\in {\\left(-3;-1\\right);\\left(5;0\\right)}$.\nb) Xét modulo 5: $n^{2}+n+1\\equiv 1;2;3\\not\\equiv 0 (\\mod 5)$.",
+      "solution": "a) $\\left(x-1\\right)\\left(2y+1\\right)=4$. Do $2y+1$ lẻ: $\\left(x;y\\right)\\in \\{\\left(-3;-1\\right);\\left(5;0\\right)\\}$.\nb) Xét modulo 5: $n^{2}+n+1\\equiv 1;2;3\\not\\equiv 0 (\\mod 5)$.",
       "finalAnswer": "b) Xét modulo 5: $n^{2}+n+1\\equiv 1;2;3\\not\\equiv 0 (\\mod 5)$"
     }
   ]

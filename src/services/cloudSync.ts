@@ -90,6 +90,7 @@ interface QuestionSolutionPayload {
   hint: string;
   finalAnswer: string;
   solutionSteps: string[];
+  solutionImages?: string[];
   rubric: QuestionItem['rubric'];
   extensionOrPitfall: string;
 }
@@ -110,6 +111,7 @@ export function splitExamPayload(exam: ExamPaper): {
     points: q.points,
     content: q.content,
     ...(q.imageUrl ? { imageUrl: q.imageUrl } : {}),
+    ...(q.stemImages && q.stemImages.length > 0 ? { stemImages: q.stemImages } : {}),
   }));
 
   const solutionsByNumber: Record<string, QuestionSolutionPayload> = {};
@@ -118,6 +120,9 @@ export function splitExamPayload(exam: ExamPaper): {
       hint: q.hint,
       finalAnswer: q.finalAnswer,
       solutionSteps: q.solutionSteps,
+      ...(q.solutionImages && q.solutionImages.length > 0
+        ? { solutionImages: q.solutionImages }
+        : {}),
       rubric: q.rubric,
       extensionOrPitfall: q.extensionOrPitfall,
     };
@@ -179,6 +184,9 @@ export function mergeSolutionsIntoExam(
       solutionSteps: Array.isArray(sol.solutionSteps)
         ? sol.solutionSteps
         : q.solutionSteps ?? [],
+      solutionImages: Array.isArray(sol.solutionImages)
+        ? sol.solutionImages
+        : q.solutionImages,
       rubric: Array.isArray(sol.rubric) ? sol.rubric : q.rubric ?? [],
       extensionOrPitfall:
         sol.extensionOrPitfall ?? q.extensionOrPitfall ?? '',
@@ -207,6 +215,7 @@ export function stripFirestoreToExam(raw: Record<string, unknown>): ExamPaper {
     points: typeof q.points === 'number' ? q.points : 2,
     content: String(q.content ?? ''),
     imageUrl: q.imageUrl ? String(q.imageUrl) : undefined,
+    stemImages: Array.isArray(q.stemImages) ? q.stemImages : undefined,
     solutionImages: Array.isArray(q.solutionImages) ? q.solutionImages : undefined,
     hint: String(q.hint ?? ''),
     finalAnswer: String(q.finalAnswer ?? ''),

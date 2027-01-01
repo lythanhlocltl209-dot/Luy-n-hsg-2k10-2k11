@@ -10,12 +10,12 @@
     {
       "number": 1,
       "method": "Quy tắc cộng - nhân & chia trường hợp số $0$",
-      "idea": "Chữ số tận cùng $c$ ảnh hưởng đến cách chọn chữ số đầu $a$ (vì $a\\ne 0$), nên tách $c=0$ và $c\\in {2;4}$.",
+      "idea": "Chữ số tận cùng $c$ ảnh hưởng đến cách chọn chữ số đầu $a$ (vì $a\\ne 0$), nên tách $c=0$ và $c\\in \\{2;4\\}$.",
       "hint": "Chữ số $0$ ảnh hưởng vị trí đầu",
       "difficulty": "Dễ",
       "points": 2,
       "stem": "Từ các chữ số $0,1,2,3,4,5$, có thể lập được bao nhiêu số tự nhiên chẵn gồm $3$ chữ số đôi một khác nhau?",
-      "solution": "- TH1: $c=0$ (1 cách). Chọn $a,b$ khác nhau từ 5 số còn lại: $A_{5}^{2}=20$ cách. (0,75đ)\n- TH2: $c\\in {2;4}$ (2 cách). Chọn $a\\ne 0,c$ (4 cách), chọn $b$ còn lại (4 cách): $2\\cdot 4\\cdot 4=32$ cách. (0,75đ)\n- Tổng cộng: $20+32=52$ số. (0,50đ)",
+      "solution": "- TH1: $c=0$ (1 cách). Chọn $a,b$ khác nhau từ 5 số còn lại: $A_{5}^{2}=20$ cách. (0,75đ)\n- TH2: $c\\in \\{2;4\\}$ (2 cách). Chọn $a\\ne 0,c$ (4 cách), chọn $b$ còn lại (4 cách): $2\\cdot 4\\cdot 4=32$ cách. (0,75đ)\n- Tổng cộng: $20+32=52$ số. (0,50đ)",
       "finalAnswer": "$20+32=52$ số"
     },
     {

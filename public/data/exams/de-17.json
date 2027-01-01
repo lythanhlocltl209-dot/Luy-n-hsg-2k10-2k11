@@ -68,8 +68,8 @@
       "difficulty": "Vận dụng",
       "points": 2,
       "stem": "Giải phương trình logarit sau trên $\\mathbb{R}$:\n$$\\log_{2}\\left(x^{2}+3x+2\\right)+\\log_{2}\\left(x^{2}+7x+12\\right)=3+\\log_{2}3.$$",
-      "solution": "Điều kiện: $x\\in \\left(-\\infty;-4\\right)\\cup \\left(-3;-2\\right)\\cup \\left(-1;+\\infty\\right)$. Phương trình thành $\\left(x^{2}+5x+4\\right)\\left(x^{2}+5x+6\\right)=24$. Đặt $t=x^{2}+5x+5\\Rightarrow t^{2}=25\\Rightarrow t=5\\Rightarrow x\\in {-5;0}$ (thỏa mãn).",
-      "finalAnswer": "Điều kiện: $x\\in \\left(-\\infty;-4\\right)\\cup \\left(-3;-2\\right)\\cup \\left(-1;+\\infty\\right)$. Phương trình thành $\\left(x^{2}+5x+4\\right)\\left(x^{2}+5x+6\\right)=24$. Đặt $t=x^{2}+5x+5\\Rightarrow t^{2}=25\\Rightarrow t=5\\Rightarrow x\\in {-5;0}$ (thỏa mãn)"
+      "solution": "Điều kiện: $x\\in \\left(-\\infty;-4\\right)\\cup \\left(-3;-2\\right)\\cup \\left(-1;+\\infty\\right)$. Phương trình thành $\\left(x^{2}+5x+4\\right)\\left(x^{2}+5x+6\\right)=24$. Đặt $t=x^{2}+5x+5\\Rightarrow t^{2}=25\\Rightarrow t=5\\Rightarrow x\\in \\{-5;0\\}$ (thỏa mãn).",
+      "finalAnswer": "Điều kiện: $x\\in \\left(-\\infty;-4\\right)\\cup \\left(-3;-2\\right)\\cup \\left(-1;+\\infty\\right)$. Phương trình thành $\\left(x^{2}+5x+4\\right)\\left(x^{2}+5x+6\\right)=24$. Đặt $t=x^{2}+5x+5\\Rightarrow t^{2}=25\\Rightarrow t=5\\Rightarrow x\\in \\{-5;0\\}$ (thỏa mãn)"
     },
     {
       "number": 7,
@@ -103,8 +103,8 @@
       "skill": "Lập số chẵn không kề; nguyên tắc cực hạn",
       "difficulty": "Vận dụng cao",
       "points": 3,
-      "stem": "a) (1,5 điểm) Từ tập hợp $S={0,1,2,3,4,5,6,7}$, lập ngẫu nhiên một số tự nhiên có $5$ chữ số đôi một khác nhau. Tính xác suất để số lập được là số chẵn và luôn có mặt hai chữ số $1$ và $2$ sao cho hai chữ số này không đứng cạnh nhau.\nb) (1,5 điểm) Trên một bảng hình tròn có viết $2026$ số thực sao cho mỗi số đều bằng trung bình cộng của hai số đứng kề nó. Chứng minh rằng tất cả $2026$ số trên bảng đều bằng nhau.",
-      "solution": "a) (1,50 điểm): $n\\left(\\Omega\\right)=7\\cdot A_{7}^{4}=5880$. Chia 3 trường hợp chữ số tận cùng $e=2$ ($320$ số), $e=0$ ($120$ số), $e\\in {4,6}$ ($224$ số) được $n\\left(A\\right)=664\\Rightarrow P\\left(A\\right)=\\frac{83}{735}$.\nb) (1,50 điểm): Xét số lớn nhất $M$ trên bảng (tồn tại do hữu hạn). Nếu $x=M$ kề $y,z$ thì $M=\\frac{y+z}{2}\\le \\frac{M+M}{2}=M\\Rightarrow y=z=M$. Lập luận dọc vòng tròn suy ra mọi số đều bằng $M$.",
+      "stem": "a) (1,5 điểm) Từ tập hợp $S=\\{0,1,2,3,4,5,6,7\\}$, lập ngẫu nhiên một số tự nhiên có $5$ chữ số đôi một khác nhau. Tính xác suất để số lập được là số chẵn và luôn có mặt hai chữ số $1$ và $2$ sao cho hai chữ số này không đứng cạnh nhau.\nb) (1,5 điểm) Trên một bảng hình tròn có viết $2026$ số thực sao cho mỗi số đều bằng trung bình cộng của hai số đứng kề nó. Chứng minh rằng tất cả $2026$ số trên bảng đều bằng nhau.",
+      "solution": "a) (1,50 điểm): $n\\left(\\Omega\\right)=7\\cdot A_{7}^{4}=5880$. Chia 3 trường hợp chữ số tận cùng $e=2$ ($320$ số), $e=0$ ($120$ số), $e\\in \\{4,6\\}$ ($224$ số) được $n\\left(A\\right)=664\\Rightarrow P\\left(A\\right)=\\frac{83}{735}$.\nb) (1,50 điểm): Xét số lớn nhất $M$ trên bảng (tồn tại do hữu hạn). Nếu $x=M$ kề $y,z$ thì $M=\\frac{y+z}{2}\\le \\frac{M+M}{2}=M\\Rightarrow y=z=M$. Lập luận dọc vòng tròn suy ra mọi số đều bằng $M$.",
       "finalAnswer": "b) (1,50 điểm): Xét số lớn nhất $M$ trên bảng (tồn tại do hữu hạn). Nếu $x=M$ kề $y,z$ thì $M=\\frac{y+z}{2}\\le \\frac{M+M}{2}=M\\Rightarrow y=z=M$. Lập luận dọc vòng tròn suy ra mọi số đều bằng $M$"
     },
     {

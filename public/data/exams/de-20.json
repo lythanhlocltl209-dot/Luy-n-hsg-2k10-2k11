@@ -100,7 +100,7 @@
       "skill": "Song ánh kiểu Kaplansky b_k = a_k - (k - 1) kết hợp phân hoạch chẵn lẻ.",
       "difficulty": "Vận dụng cao",
       "points": 2,
-      "stem": "Cho tập hợp $S={1;2;3;\\ldots;15}$. Chọn ngẫu nhiên một tập con gồm $4$ phần tử của $S$. Tính xác suất để trong $4$ số được chọn không có hai số nào là hai số tự nhiên liên tiếp và tổng của $4$ số đó là một số chẵn.",
+      "stem": "Cho tập hợp $S=\\{1;2;3;\\ldots;15\\}$. Chọn ngẫu nhiên một tập con gồm $4$ phần tử của $S$. Tính xác suất để trong $4$ số được chọn không có hai số nào là hai số tự nhiên liên tiếp và tổng của $4$ số đó là một số chẵn.",
       "solution": "Không gian mẫu $n\\left(\\Omega\\right)=C_{15}^{4}=1365$ (0,25 đ). Với bộ $1\\le a_{1}<a_{2}<a_{3}<a_{4}\\le 15$ không có hai số liên tiếp, đặt $b_{k}=a_{k}-\\left(k-1\\right)$ thu được song ánh tới $1\\le b_{1}<b_{2}<b_{3}<b_{4}\\le 12$ (0,75 đ). Vì tổng $a_{i}$ và tổng $b_{i}$ cùng tính chẵn lẻ, chọn từ $6$ số chẵn và $6$ số lẻ trong ${1;\\ldots;12}$ để tổng chẵn có $n\\left(A\\right)=C_{6}^{4}+C_{6}^{2}\\cdot C_{6}^{2}+C_{6}^{4}=255$ cách (0,75 đ). Vậy xác suất $P\\left(A\\right)=\\frac{255}{1365}=\\frac{17}{91}$ (0,25 đ).",
       "finalAnswer": "xác suất $P\\left(A\\right)=\\frac{255}{1365}=\\frac{17}{91}$"
     },

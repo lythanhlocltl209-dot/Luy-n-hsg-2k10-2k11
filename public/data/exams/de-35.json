@@ -16,7 +16,7 @@
       "points": 2,
       "stem": "Giải phương trình lượng giác sau trên $\\mathbb{R}$:\n$$4\\left(\\sin^{3}x+\\cos^{3}x\\right)+5\\sin2x-7\\left(\\sin x+\\cos x\\right)+3=0.$$",
       "solution": "Lượng giác (Đặt ẩn phụ đối xứng)\nĐặt $t=\\sin x+\\cos x=\\sqrt{2}\\sin\\left(x+\\frac{\\pi}{4}\\right)$, điều kiện $|t|\\le \\sqrt{2}$. (0,25đ)\nTa có $\\sin2x=t^{2}-1$ và $\\sin^{3}x+\\cos^{3}x=\\frac{t\\left(3-t^{2}\\right)}{2}$. (0,50đ)\n$$2t\\left(3-t^{2}\\right)+5\\left(t^{2}-1\\right)-7t+3=0\\Leftrightarrow \\left(t-2\\right)\\left(t-1\\right)\\left(2t+1\\right)=0.$$\nLoại $t=2$ (vì $|t|\\le \\sqrt{2}$), nhận $t=1$ hoặc $t=-\\frac{1}{2}$. (0,50đ)\nVới $t=1$: $\\sin\\left(x+\\frac{\\pi}{4}\\right)=\\frac{1}{\\sqrt{2}}\\Leftrightarrow x=k2\\pi$ hoặc $x=\\frac{\\pi}{2}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,25đ)\nVới $t=-\\frac{1}{2}$: $\\sin\\left(x+\\frac{\\pi}{4}\\right)=-\\frac{\\sqrt{2}}{4}\\Leftrightarrow x=-\\frac{\\pi}{4}-\\arcsin\\frac{\\sqrt{2}}{4}+k2\\pi$ hoặc $x=\\frac{3\\pi}{4}+\\arcsin\\frac{\\sqrt{2}}{4}+k2\\pi$ ($k\\in \\mathbb{Z}$). (0,25đ)\nKết luận đầy đủ các họ nghiệm trên $\\mathbb{R}$. (0,25đ)",
-      "finalAnswer": "đầy đủ các họ nghiệm trên $\\mathbb{R}$."
+      "finalAnswer": "$x=k2\\pi$; $x=\\frac{\\pi}{2}+k2\\pi$; $x=-\\frac{\\pi}{4}-\\arcsin\\frac{\\sqrt{2}}{4}+k2\\pi$; $x=\\frac{3\\pi}{4}+\\arcsin\\frac{\\sqrt{2}}{4}+k2\\pi$ ($k\\in \\mathbb{Z}$)."
     },
     {
       "number": 2,
@@ -34,7 +34,7 @@
       "skill": "Định vị hình học trên lưới 5$\\times$6 bằng phép quay vectơ 90$^\\circ$",
       "difficulty": "VDC",
       "points": 2,
-      "stem": "Trong mặt phẳng tọa độ $Oxy$, xét lưới điểm nguyên gồm $30$ điểm có tọa độ $\\left(i;j\\right)$ với $i\\in {1;2;3;4;5}$ và $j\\in {1;2;3;4;5;6}$. Hỏi có tất cả bao nhiêu tam giác vuông cân có cả ba đỉnh đều thuộc lưới điểm đã cho?",
+      "stem": "Trong mặt phẳng tọa độ $Oxy$, xét lưới điểm nguyên gồm $30$ điểm có tọa độ $\\left(i;j\\right)$ với $i\\in \\{1;2;3;4;5\\}$ và $j\\in \\{1;2;3;4;5;6\\}$. Hỏi có tất cả bao nhiêu tam giác vuông cân có cả ba đỉnh đều thuộc lưới điểm đã cho?",
       "solution": "Tổ hợp & Đếm (Định vị hình học bằng vectơ quay $90^\\circ$)\nMỗi tam giác vuông cân $ABC$ vuông tại $A$ trên lưới được xác định duy nhất bởi $A\\left(x_{0};y_{0}\\right)$ và vectơ $\\overrightarrow{AB}=\\left(u_{1};u_{2}\\right)\\ne \\left(0;0\\right)$ sao cho $\\overrightarrow{AC}=\\left(-u_{2};u_{1}\\right)$. (0,50đ)\nVới mỗi cặp nguyên $\\left(p;q\\right)$ ($p\\ge 0,q\\ge 1,p+q\\le 5$) đại diện $4$ góc quay $\\vec{u}_1=\\left(p;q\\right),\\vec{u}_2=\\left(-q;p\\right),\\vec{u}_3=\\left(-p;-q\\right),\\vec{u}_4=\\left(q;-p\\right)$, số tam giác tạo thành trên lưới $5\\times 6$ là: (0,50đ)\n$$N\\left(p,q\\right)=2[\\left(5-p-q\\right)^{+}\\left(6-\\max\\left(p,q\\right)\\right)^{+}+\\left(5-\\max\\left(p,q\\right)\\right)^{+}\\left(6-p-q\\right)^{+}].$$\n$p=0$: $80+48+24+8=160$. (0,25đ)\n$p=1$: $62+34+14+2=112$. (0,25đ)\n$p=2$: $34+20+4=58$; $p=3$: $14+4=18$; $p=4$: $2$. (0,25đ)\nTổng cộng: $160+112+58+18+2=350$ tam giác vuông cân. (0,25đ)",
       "finalAnswer": "$160+112+58+18+2=350$ tam giác vuông cân."
     },

@@ -35,7 +35,7 @@
       "difficulty": "VD - VDC",
       "points": 2,
       "stem": "Có bao nhiêu cách chia $12$ quyển vở giống hệt nhau cho $4$ học sinh phân biệt sao cho mỗi học sinh nhận được ít nhất $1$ quyển vở và không có học sinh nào nhận được quá $4$ quyển vở?",
-      "solution": "Tổ hợp & Đếm (Chia kẹo Euler & Bao hàm - loại trừ)\nĐặt $y_{i}=x_{i}-1$: đếm nghiệm $y_{1}+y_{2}+y_{3}+y_{4}=8$, $0\\le y_{i}\\le 3$. (0,50đ)\nSố nghiệm tổng quát $|U|=C_{11}^{3}=165$. (0,25đ)\nGọi $A_{i}={y_{i}\\ge 4}$: $\\sum |A_{i}|=4C_{7}^{3}=140$, $\\sum |A_{i}\\cap A_{j}|=C_{4}^{2}C_{3}^{3}=6$, giao 3 hoặc 4 tập bằng $\\varnothing$. (1,00đ)\nTheo PIE, số cách chia là $165-140+6=31$. (0,25đ)",
+      "solution": "Tổ hợp & Đếm (Chia kẹo Euler & Bao hàm - loại trừ)\nĐặt $y_{i}=x_{i}-1$: đếm nghiệm $y_{1}+y_{2}+y_{3}+y_{4}=8$, $0\\le y_{i}\\le 3$. (0,50đ)\nSố nghiệm tổng quát $|U|=C_{11}^{3}=165$. (0,25đ)\nGọi $A_{i}=\\{y_{i}\\ge 4\\}$: $\\sum |A_{i}|=4C_{7}^{3}=140$, $\\sum |A_{i}\\cap A_{j}|=C_{4}^{2}C_{3}^{3}=6$, giao 3 hoặc 4 tập bằng $\\varnothing$. (1,00đ)\nTheo PIE, số cách chia là $165-140+6=31$. (0,25đ)",
       "finalAnswer": "$|U|=C_{11}^{3}=165$."
     },
     {

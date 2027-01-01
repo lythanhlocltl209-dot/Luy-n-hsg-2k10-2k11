@@ -43,6 +43,7 @@ export interface QuestionItem {
   content: string;
   imageUrl?: string;
   videoUrl?: string;
+  stemImages?: string[];
   solutionImages?: string[];
   hint: string;
   finalAnswer: string;

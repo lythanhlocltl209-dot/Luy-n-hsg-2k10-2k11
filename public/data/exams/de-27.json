@@ -25,8 +25,8 @@
       "difficulty": "VD",
       "points": 2,
       "stem": "Giải phương trình sau trên $\\mathbb{R}$:\n$$\\log_{2}\\left(x^{2}+3x+2\\right)+x^{2}+3x+2=\\log_{2}\\left(2x+8\\right)+2x+8.$$",
-      "solution": "Điều kiện (0,50 điểm): $x^{2}+3x+2>0$ và $2x+8>0\\Leftrightarrow x\\in \\left(-4;-2\\right)\\cup \\left(-1;+\\infty\\right)$.\nHàm đặc trưng (0,75 điểm): $f\\left(t\\right)=\\log_{2}t+t$ có $f'\\left(t\\right)=\\frac{1}{t\\ln 2}+1>0$ trên $\\left(0;+\\infty\\right)$ nên đồng biến. Do đó $x^{2}+3x+2=2x+8$.\nKết luận (0,75 điểm): $x^{2}+x-6=0\\Leftrightarrow x=2$ hoặc $x=-3$ (cả hai thỏa mãn). Vậy $S={-3;2}$.",
-      "finalAnswer": "(0,75 điểm): $x^{2}+x-6=0\\Leftrightarrow x=2$ hoặc $x=-3$ (cả hai thỏa mãn). Vậy $S={-3;2}$"
+      "solution": "Điều kiện (0,50 điểm): $x^{2}+3x+2>0$ và $2x+8>0\\Leftrightarrow x\\in \\left(-4;-2\\right)\\cup \\left(-1;+\\infty\\right)$.\nHàm đặc trưng (0,75 điểm): $f\\left(t\\right)=\\log_{2}t+t$ có $f'\\left(t\\right)=\\frac{1}{t\\ln 2}+1>0$ trên $\\left(0;+\\infty\\right)$ nên đồng biến. Do đó $x^{2}+3x+2=2x+8$.\nKết luận (0,75 điểm): $x^{2}+x-6=0\\Leftrightarrow x=2$ hoặc $x=-3$ (cả hai thỏa mãn). Vậy $S=\\{-3;2\\}$.",
+      "finalAnswer": "(0,75 điểm): $x^{2}+x-6=0\\Leftrightarrow x=2$ hoặc $x=-3$ (cả hai thỏa mãn). Vậy $S=\\{-3;2\\}$"
     },
     {
       "number": 3,
@@ -45,8 +45,8 @@
       "difficulty": "VD",
       "points": 2,
       "stem": "Giải hệ phương trình sau trên $\\mathbb{R}$:\n$$\\begin{cases} x^{2}+y^{2}+xy=7 \\\\ x+y+xy=5. \\end{cases}$$",
-      "solution": "Đặt $S=x+y$, $P=xy$ ($S^{2}\\ge 4P$). Hệ trở thành $S^{2}-P=7$ và $S+P=5$. (0,50 điểm)\nCộng vế: $S^{2}+S-12=0\\Leftrightarrow S=3$ hoặc $S=-4$. Với $S=-4\\Rightarrow P=9$, loại vì $S^{2}-4P=-20<0$. (0,75 điểm)\nVới $S=3,P=2$: $x,y$ là nghiệm của $t^{2}-3t+2=0$. Vậy $\\left(x;y\\right)\\in {\\left(1;2\\right);\\left(2;1\\right)}$. (0,75 điểm)",
-      "finalAnswer": "$\\left(x;y\\right)\\in {\\left(1;2\\right);\\left(2;1\\right)}$."
+      "solution": "Đặt $S=x+y$, $P=xy$ ($S^{2}\\ge 4P$). Hệ trở thành $S^{2}-P=7$ và $S+P=5$. (0,50 điểm)\nCộng vế: $S^{2}+S-12=0\\Leftrightarrow S=3$ hoặc $S=-4$. Với $S=-4\\Rightarrow P=9$, loại vì $S^{2}-4P=-20<0$. (0,75 điểm)\nVới $S=3,P=2$: $x,y$ là nghiệm của $t^{2}-3t+2=0$. Vậy $\\left(x;y\\right)\\in \\{\\left(1;2\\right);\\left(2;1\\right)\\}$. (0,75 điểm)",
+      "finalAnswer": "$\\left(x;y\\right)\\in \\{\\left(1;2\\right);\\left(2;1\\right)\\}$."
     },
     {
       "number": 5,
@@ -105,7 +105,7 @@
       "difficulty": "VDC",
       "points": 2,
       "stem": "a) (1,0 điểm) Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình $x^{2}-xy-2y^{2}+x-2y=5$.\nb) (1,0 điểm) Chứng minh rằng với mọi số nguyên $n$, biểu thức $B=n^{2}+3n+5$ không chia hết cho $121$.",
-      "solution": "a) (1,0 điểm): Đưa về tích $\\left(x-2y\\right)\\left(x+y+1\\right)=5$. Xét $4$ cặp ước của $5$ (lưu ý hiệu $3y+1\\equiv 1 (\\mod 3)$), thu được nghiệm $\\left(x;y\\right)\\in {\\left(-3;1\\right);\\left(3;1\\right)}$.\nb) (1,0 điểm): Giả sử $121|B\\Rightarrow 121|4B=\\left(2n+3\\right)^{2}+11$. Suy ra $11|\\left(2n+3\\right)\\Rightarrow 121|\\left(2n+3\\right)^{2}\\Rightarrow 121|11$ (vô lí).",
+      "solution": "a) (1,0 điểm): Đưa về tích $\\left(x-2y\\right)\\left(x+y+1\\right)=5$. Xét $4$ cặp ước của $5$ (lưu ý hiệu $3y+1\\equiv 1 (\\mod 3)$), thu được nghiệm $\\left(x;y\\right)\\in \\{\\left(-3;1\\right);\\left(3;1\\right)\\}$.\nb) (1,0 điểm): Giả sử $121|B\\Rightarrow 121|4B=\\left(2n+3\\right)^{2}+11$. Suy ra $11|\\left(2n+3\\right)\\Rightarrow 121|\\left(2n+3\\right)^{2}\\Rightarrow 121|11$ (vô lí).",
       "finalAnswer": "b) (1,0 điểm): Giả sử $121|B\\Rightarrow 121|4B=\\left(2n+3\\right)^{2}+11$. Suy ra $11|\\left(2n+3\\right)\\Rightarrow 121|\\left(2n+3\\right)^{2}\\Rightarrow 121|11$ (vô lí)"
     }
   ]

@@ -114,8 +114,8 @@
       "difficulty": "Vận dụng cao",
       "points": 2,
       "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình $x^{2}+2y^{2}+2xy-5x-5y+6=0$.",
-      "solution": "Đưa về $\\left(x+y-2\\right)\\left(x+y-3\\right)+y^{2}=0$. Do tích 2 số nguyên liên tiếp $\\ge 0$ và $y^{2}\\ge 0$ nên $y=0$ và $x\\in {2;3}$. Vậy $\\left(x;y\\right)\\in {\\left(2;0\\right),\\left(3;0\\right)}$.",
-      "finalAnswer": "$\\left(x;y\\right)\\in {\\left(2;0\\right),\\left(3;0\\right)}$"
+      "solution": "Đưa về $\\left(x+y-2\\right)\\left(x+y-3\\right)+y^{2}=0$. Do tích 2 số nguyên liên tiếp $\\ge 0$ và $y^{2}\\ge 0$ nên $y=0$ và $x\\in \\{2;3\\}$. Vậy $\\left(x;y\\right)\\in \\{\\left(2;0\\right),\\left(3;0\\right)\\}$.",
+      "finalAnswer": "$\\left(x;y\\right)\\in \\{\\left(2;0\\right),\\left(3;0\\right)\\}$"
     }
   ]
 }

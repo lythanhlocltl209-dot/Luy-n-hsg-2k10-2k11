@@ -185,6 +185,25 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
           </figcaption>
         </figure>
       )}
+      {question.stemImages && question.stemImages.length > 0 && (
+        <div className="mt-4 space-y-3">
+          {question.stemImages.map((src, imgIdx) => (
+            <figure key={imgIdx} className="flex flex-col items-center">
+              <img
+                src={src}
+                alt={`Hình minh họa Câu ${question.number}${question.stemImages && question.stemImages.length > 1 ? ` (${imgIdx + 1})` : ''}`}
+                referrerPolicy="no-referrer"
+                loading="lazy"
+                className="max-w-full max-h-[420px] w-auto rounded border border-[#A0E9F8] bg-white p-2 object-contain"
+              />
+              <figcaption className="mt-1.5 text-xs italic text-[#334155] dark:text-slate-400">
+                Hình minh họa Câu {question.number}
+                {question.stemImages && question.stemImages.length > 1 ? ` (${imgIdx + 1})` : ''}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      )}
 
       {/* Quick draft / note area with #90DDF2 horizontal ruled lines */}
       <div className="mt-5 pt-4 border-t border-[#A0E9F8]/60 dark:border-sky-400/20">

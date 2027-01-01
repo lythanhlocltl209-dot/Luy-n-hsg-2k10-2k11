@@ -48,8 +48,8 @@
       "difficulty": "Vận dụng",
       "points": 2,
       "stem": "Giải phương trình vô tỉ sau trên $\\mathbb{R}$:\n$$x^{2}+3x+1=\\left(x+3\\right)\\sqrt{x^{2}+1}.$$",
-      "solution": "Đặt $t=\\sqrt{x^{2}+1}\\ge 1$, phương trình thành $t^{2}+3x-\\left(x+3\\right)t=0\\Leftrightarrow \\left(t-3\\right)\\left(t-x\\right)=0$. (1,00 điểm)\nVới $t=3\\Rightarrow x=\\pm 2\\sqrt{2}$; với $t=x\\Rightarrow \\sqrt{x^{2}+1}=x$ (vô nghiệm). Vậy $S={-2\\sqrt{2};2\\sqrt{2}}$. (1,00 điểm)",
-      "finalAnswer": "$S={-2\\sqrt{2};2\\sqrt{2}}$."
+      "solution": "Đặt $t=\\sqrt{x^{2}+1}\\ge 1$, phương trình thành $t^{2}+3x-\\left(x+3\\right)t=0\\Leftrightarrow \\left(t-3\\right)\\left(t-x\\right)=0$. (1,00 điểm)\nVới $t=3\\Rightarrow x=\\pm 2\\sqrt{2}$; với $t=x\\Rightarrow \\sqrt{x^{2}+1}=x$ (vô nghiệm). Vậy $S=\\{-2\\sqrt{2};2\\sqrt{2}\\}$. (1,00 điểm)",
+      "finalAnswer": "$S=\\{-2\\sqrt{2};2\\sqrt{2}\\}$."
     },
     {
       "number": 5,
@@ -114,7 +114,7 @@
       "difficulty": "Vận dụng cao",
       "points": 2,
       "stem": "Tìm tất cả các cặp số nguyên $\\left(x;y\\right)$ thỏa mãn phương trình $x^{2}+2y^{2}+2xy+3x+3y-2=0$.",
-      "solution": "Coi là phương trình bậc hai theo $x$: $\\Delta =\\left(2y+3\\right)^{2}-4\\left(2y^{2}+3y-2\\right)=17-4y^{2}\\ge 0\\Rightarrow y\\in {-2;-1;0;1;2}$. Chỉ $y=\\pm 2$ cho $\\Delta =1$ chính phương, thu được $4$ nghiệm $\\left(-4;2\\right),\\left(-3;2\\right),\\left(0;-2\\right),\\left(1;-2\\right)$.",
+      "solution": "Coi là phương trình bậc hai theo $x$: $\\Delta =\\left(2y+3\\right)^{2}-4\\left(2y^{2}+3y-2\\right)=17-4y^{2}\\ge 0\\Rightarrow y\\in \\{-2;-1;0;1;2\\}$. Chỉ $y=\\pm 2$ cho $\\Delta =1$ chính phương, thu được $4$ nghiệm $\\left(-4;2\\right),\\left(-3;2\\right),\\left(0;-2\\right),\\left(1;-2\\right)$.",
       "finalAnswer": "$\\left(-4;2\\right),\\left(-3;2\\right),\\left(0;-2\\right),\\left(1;-2\\right)$"
     }
   ]

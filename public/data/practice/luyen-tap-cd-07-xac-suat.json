@@ -15,7 +15,7 @@
       "difficulty": "Dễ",
       "points": 2,
       "stem": "Gieo một con súc sắc cân đối đồng chất một lần. Tính xác suất để xuất hiện mặt có số chấm chẵn.",
-      "solution": "- $\\mid \\Omega \\mid =6$; $A={2;4;6}\\Rightarrow \\mid A\\mid =3$. (1,00đ)\n- $P\\left(A\\right)=\\frac{3}{6}=\\frac{1}{2}$. (1,00đ)",
+      "solution": "- $\\mid \\Omega \\mid =6$; $A=\\{2;4;6\\}\\Rightarrow \\mid A\\mid =3$. (1,00đ)\n- $P\\left(A\\right)=\\frac{3}{6}=\\frac{1}{2}$. (1,00đ)",
       "finalAnswer": "$P\\left(A\\right)=\\frac{3}{6}=\\frac{1}{2}$"
     },
     {

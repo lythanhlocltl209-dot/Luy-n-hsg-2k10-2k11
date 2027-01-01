@@ -260,6 +260,16 @@ export function validateAndNormalizeExamJson(
           ? q.difficulty.trim()
           : undefined;
 
+      const stemImages: string[] | undefined = Array.isArray(q.stemImages)
+        ? q.stemImages.filter(
+            (src: unknown): src is string =>
+              typeof src === 'string' &&
+              (src.startsWith('data:image/') ||
+                src.startsWith('https://') ||
+                src.startsWith('http://'))
+          )
+        : undefined;
+
       const solutionImages: string[] | undefined = Array.isArray(q.solutionImages)
         ? q.solutionImages
             .filter(
@@ -283,6 +293,7 @@ export function validateAndNormalizeExamJson(
         content,
         imageUrl: typeof q.imageUrl === 'string' && q.imageUrl.trim() ? q.imageUrl.trim() : undefined,
         videoUrl: typeof q.videoUrl === 'string' && q.videoUrl.trim() ? q.videoUrl.trim() : undefined,
+        stemImages: stemImages && stemImages.length > 0 ? stemImages : undefined,
         solutionImages: solutionImages && solutionImages.length > 0 ? solutionImages : undefined,
         hint,
         finalAnswer,

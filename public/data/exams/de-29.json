@@ -94,7 +94,7 @@
       "skill": "Tổ hợp - Xác suất (TDM CĐ 03 & 15): Tổng số & hình chữ nhật",
       "difficulty": "VDC",
       "points": 2,
-      "stem": "a) (1,0 điểm) Từ tập hợp $A={1;2;3;4;5}$, lập tất cả các số tự nhiên có $5$ chữ số đôi một khác nhau. Tính tổng tất cả các số lập được.\nb) (1,0 điểm) Cho đa giác đều $10$ đỉnh nội tiếp $\\left(O\\right)$. Chọn ngẫu nhiên $4$ đỉnh tạo thành một tứ giác. Tính xác suất để tứ giác là hình chữ nhật.",
+      "stem": "a) (1,0 điểm) Từ tập hợp $A=\\{1;2;3;4;5\\}$, lập tất cả các số tự nhiên có $5$ chữ số đôi một khác nhau. Tính tổng tất cả các số lập được.\nb) (1,0 điểm) Cho đa giác đều $10$ đỉnh nội tiếp $\\left(O\\right)$. Chọn ngẫu nhiên $4$ đỉnh tạo thành một tứ giác. Tính xác suất để tứ giác là hình chữ nhật.",
       "solution": "a) (1,0 điểm): $5!=120$ số; mỗi chữ số xuất hiện $4!=24$ lần mỗi hàng. Tổng $=24\\cdot 15\\cdot 11111=3999960$.\nb) (1,0 điểm): $n\\left(\\Omega\\right)=C_{10}^{4}=210$. Số hình chữ nhật $=C_{5}^{2}=10$. Xác suất $P=\\frac{1}{21}$.",
       "finalAnswer": "b) (1,0 điểm): $n\\left(\\Omega\\right)=C_{10}^{4}=210$. Số hình chữ nhật $=C_{5}^{2}=10$. Xác suất $P=\\frac{1}{21}$"
     },
@@ -105,7 +105,7 @@
       "difficulty": "VDC",
       "points": 2,
       "stem": "a) (1,0 điểm) Tìm tất cả các số nguyên dương $n$ sao cho $n^{2}+3$ chia hết cho $n-1$.\nb) (1,0 điểm) Chứng minh rằng phương trình $x^{2}-3y^{2}=2$ không có nghiệm nguyên $\\left(x;y\\right)$.",
-      "solution": "a) (1,0 điểm): $n^{2}+3=\\left(n-1\\right)\\left(n+1\\right)+4\\Rightarrow \\left(n-1\\right)|4\\Rightarrow n\\in {2;3;5}$.\nb) (1,0 điểm): Xét modulo $3$: $x^{2}\\equiv 2 (\\mod 3)$ vô lí vì số chính phương chỉ đồng dư $0$ hoặc $1 (\\mod 3)$.",
+      "solution": "a) (1,0 điểm): $n^{2}+3=\\left(n-1\\right)\\left(n+1\\right)+4\\Rightarrow \\left(n-1\\right)|4\\Rightarrow n\\in \\{2;3;5\\}$.\nb) (1,0 điểm): Xét modulo $3$: $x^{2}\\equiv 2 (\\mod 3)$ vô lí vì số chính phương chỉ đồng dư $0$ hoặc $1 (\\mod 3)$.",
       "finalAnswer": "b) (1,0 điểm): Xét modulo $3$: $x^{2}\\equiv 2 (\\mod 3)$ vô lí vì số chính phương chỉ đồng dư $0$ hoặc $1 (\\mod 3)$"
     }
   ]

@@ -15,8 +15,8 @@
       "difficulty": "Dễ",
       "points": 2,
       "stem": "Giải phương trình trên tập số thực:\n$$4^{x}-5\\cdot 2^{x}+4=0.$$",
-      "solution": "- Đặt $t=2^{x}>0$, phương trình thành $t^{2}-5t+4=0\\Leftrightarrow t=1$ hoặc $t=4$ (đều nhận). (1,00đ)\n- $2^{x}=1\\Leftrightarrow x=0$; $2^{x}=4\\Leftrightarrow x=2$. Kết luận $S={0;2}$. (1,00đ)",
-      "finalAnswer": "$S={0;2}$"
+      "solution": "- Đặt $t=2^{x}>0$, phương trình thành $t^{2}-5t+4=0\\Leftrightarrow t=1$ hoặc $t=4$ (đều nhận). (1,00đ)\n- $2^{x}=1\\Leftrightarrow x=0$; $2^{x}=4\\Leftrightarrow x=2$. Kết luận $S=\\{0;2\\}$. (1,00đ)",
+      "finalAnswer": "$S=\\{0;2\\}$"
     },
     {
       "number": 2,

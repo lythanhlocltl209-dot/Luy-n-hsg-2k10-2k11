@@ -233,6 +233,20 @@ export const PrintView: React.FC<PrintViewProps> = ({
                   />
                 </div>
               )}
+              {q.stemImages && q.stemImages.length > 0 && (
+                <div className="mt-3 space-y-2">
+                  {q.stemImages.map((src, imgIdx) => (
+                    <div key={imgIdx} className="flex justify-center">
+                      <img
+                        src={src}
+                        alt={`Hình minh họa Câu ${q.number}${q.stemImages && q.stemImages.length > 1 ? ` (${imgIdx + 1})` : ''}`}
+                        referrerPolicy="no-referrer"
+                        className="max-w-full max-h-[300px] object-contain bg-white border border-[#A0E9F8]/70 rounded p-1"
+                      />
+                    </div>
+                  ))}
+                </div>
+              )}
 
               {layoutMode === 'lined-worksheet' ? (() => {
                 const count = autoLinesByDifficulty
