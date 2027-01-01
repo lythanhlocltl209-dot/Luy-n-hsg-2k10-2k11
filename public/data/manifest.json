@@ -1,5 +1,16 @@
 [
   {
+    "id": "exam-de-33",
+    "category": "exam",
+    "number": 33,
+    "title": "Đề minh họa số 33",
+    "subtitle": "Kỳ thi chọn HSG cấp THPT · Môn Toán · 10 câu tự luận · 180 phút",
+    "questionCount": 10,
+    "totalPoints": 20.0,
+    "durationMinutes": 180,
+    "file": "data/exams/de-33.json"
+  },
+  {
     "id": "practice-cd-01",
     "category": "practice",
     "number": 1,
